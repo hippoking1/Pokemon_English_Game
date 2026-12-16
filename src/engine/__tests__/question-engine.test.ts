@@ -3,6 +3,7 @@ import { GRAMMAR_TEMPLATES } from '../../data/packs/grammar-templates';
 import {
   generateNextQuestion,
   getWrongOrDueWordIds,
+  stripJsonCodeFence,
   updateWordMastery,
   validateQuestionPack,
 } from '../question-engine';
@@ -85,6 +86,11 @@ describe('QuestionEngine', () => {
     const bad = validateQuestionPack({ name: '', entries: [] });
     expect(bad.ok).toBe(false);
     expect(bad.errors.length).toBeGreaterThan(0);
+
+    // 驗證能正確剝除 LLM 常見的 ```json ... ``` 程式碼框與前後廢話
+    const fenced = '好的，以下是轉換後的 JSON：\n```json\n{"name":"Unit 1","levelTier":2,"entries":[{"word":"apple","answer":"蘋果"}]}\n```\n祝學習順利！';
+    const parsed = JSON.parse(stripJsonCodeFence(fenced));
+    expect(validateQuestionPack(parsed).ok).toBe(true);
   });
 
   it('prioritizes custom packs when provided', () => {

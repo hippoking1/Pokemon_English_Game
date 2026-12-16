@@ -255,14 +255,27 @@ export class FirebaseAdapter implements DataRepository {
   }
 
   async listLeaderboard(limitCount: number = 25): Promise<PublicTrainerSummary[]> {
-    const q = query(
-      collection(this.db!, 'publicProfiles'),
-      orderBy('level', 'desc'),
-      orderBy('pvpWins', 'desc'),
-      limit(limitCount),
+    const colRef = collection(this.db!, 'publicProfiles');
+    let docs: PublicTrainerSummary[] = [];
+
+    try {
+      // 僅使用單欄位 orderBy，避免 Firestore 要求手動建立 Composite Index 導致查詢失敗
+      const q = query(colRef, orderBy('level', 'desc'), limit(Math.max(limitCount, 50)));
+      const snap = await getDocs(q);
+      docs = snap.docs.map((d) => d.data() as PublicTrainerSummary);
+    } catch (err) {
+      console.warn('[Firestore] Indexed leaderboard query fallback:', err);
+      const snap = await getDocs(query(colRef, limit(50)));
+      docs = snap.docs.map((d) => d.data() as PublicTrainerSummary);
+    }
+
+    docs.sort(
+      (a, b) =>
+        (b.level ?? 0) - (a.level ?? 0) ||
+        (b.pvpWins ?? 0) - (a.pvpWins ?? 0) ||
+        (b.capturedUnique ?? 0) - (a.capturedUnique ?? 0),
     );
-    const snap = await getDocs(q);
-    return snap.docs.map((d) => d.data() as PublicTrainerSummary);
+    return docs.slice(0, limitCount);
   }
 
   async listOpponents(excludeUid: string): Promise<PublicTrainerSummary[]> {

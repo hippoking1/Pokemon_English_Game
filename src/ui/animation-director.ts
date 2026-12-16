@@ -2,13 +2,15 @@ import gsap from 'gsap';
 import type { ItemId } from '../types/domain';
 
 let reduceMotion = false;
-const mm = gsap.matchMedia();
-mm.add('(prefers-reduced-motion: reduce)', () => {
-  reduceMotion = true;
-  return () => {
-    reduceMotion = false;
-  };
-});
+if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+  const mm = gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: reduce)', () => {
+    reduceMotion = true;
+    return () => {
+      reduceMotion = false;
+    };
+  });
+}
 
 export interface StageElements {
   stage: HTMLElement;

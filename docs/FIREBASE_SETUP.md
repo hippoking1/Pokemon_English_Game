@@ -22,7 +22,7 @@ PokeEnglish v2.0 內建雙儲存層架構：
 
 1. 前往 **Build → Firestore Database → 建立資料庫**（建議選擇 `asia-east1` 台灣機房）。
 2. 切換到 **Rules（規則）** 分頁，完整貼入本專案根目錄的 [`firestore.rules`](../firestore.rules) 並點選 **發佈**。
-3. **建立排行榜複合索引**：首次開啟競技場排行榜時，若瀏覽器 Console 出現 Firestore composite index 連結，點擊一次即可自動建立 `publicProfiles (level DESC, pvpWins DESC)` 索引。
+3. 排行榜僅使用單欄位索引，**無需手動建立任何複合索引**。
 
 ## 步驟 4：本機與 GitHub Pages 環境變數
 

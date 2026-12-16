@@ -2,7 +2,10 @@ import {
   BUILTIN_QUESTION_PACKS,
   SAMPLE_CUSTOM_PACK_TEMPLATE,
 } from '../../data/packs';
-import { validateQuestionPack } from '../../engine/question-engine';
+import {
+  stripJsonCodeFence,
+  validateQuestionPack,
+} from '../../engine/question-engine';
 import type { QuestionPack, VocabEntry } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
 import type { AppContext } from '../app-context';
@@ -14,6 +17,66 @@ import {
   showToast,
 } from '../feedback';
 
+export const LLM_CONVERSION_PROMPT = `請閱讀我上傳的英語學習檔案（PDF、Word、圖片或文字檔），擷取其中的英語單字，並嚴格轉換為下方 PokeEnglish 題庫包 JSON 格式。
+
+【輸出規則】
+1. 只輸出合法的純 JSON，不要加任何前言、結語、說明或註解。
+2. 欄位規格：
+   - name: 題庫名稱（例如「五上期中考 Unit 1-3」）
+   - description: 一句話簡述題庫來源與範圍
+   - levelTier: 1 到 10 的整數難度（1-3 國小基礎、4-6 國小進階/國中初階、7-8 國中進階、9-10 高中以上）
+   - entries: 單字物件陣列，每筆包含：
+     - word: 英文單字（單一單字或常見片語，小寫為主，專有名詞首字大寫）
+     - phonetic: 美式 IPA 音標（例如 "/ˈnoʊt.bʊk/"）
+     - partOfSpeech: 詞性縮寫（如 "n.", "v.", "adj.", "adv.", "prep."）
+     - translation: 完整繁體中文解釋
+     - answer: 適合按鈕顯示的精簡繁體中文（2~8 字，不含括號與多餘標點）
+     - example: 自然實用的英文例句，**必須完整包含 word 原字**（系統會自動挖空作為填空題）
+     - exampleTranslation: 該例句的繁體中文翻譯
+     - distractors: 3 個與 answer 詞性相近但不重複的錯誤繁體中文干擾選項陣列
+     - tags: 1~2 個英文主題標籤（如 ["school"]）
+3. 自動跳過頁碼、題號、姓名欄位與非單字內容，並去除重複單字。
+
+【JSON 格式範例】
+{
+  "name": "範例單元 Unit 1",
+  "description": "從講義匯出的核心單字",
+  "levelTier": 4,
+  "entries": [
+    {
+      "word": "notebook",
+      "phonetic": "/ˈnoʊt.bʊk/",
+      "partOfSpeech": "n.",
+      "translation": "筆記本",
+      "answer": "筆記本",
+      "example": "Write the new words in your notebook.",
+      "exampleTranslation": "把新單字寫在你的筆記本裡。",
+      "distractors": ["課本", "字典", "鉛筆盒"],
+      "tags": ["school"]
+    }
+  ]
+}`;
+
+async function copyTextToClipboard(text: string): Promise<boolean> {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      // fall through to legacy textarea copy
+    }
+  }
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  const ok = document.execCommand('copy');
+  ta.remove();
+  return ok;
+}
+
 export function renderStudioScreen(container: HTMLElement, ctx: AppContext): void {
   const profile = ctx.getProfile();
   const customPacks = ctx.getCustomPacks();
@@ -24,11 +87,37 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
     openModalDialog(
       '匯入 JSON 自訂題庫包',
       `
-        <div style="display:flex;flex-direction:column;gap:12px;">
-          <p style="font-size:0.85rem;color:var(--text-secondary);">
-            貼上符合格式的 JSON，或直接修改下方範例。系統會自動為每個單字衍生出英選中、中選英、聽力、拼字與例句挖空題型。
-          </p>
-          <textarea id="import-json-input" class="textarea" rows="12">${escapeHtml(sampleJson)}</textarea>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div class="card card-compact" style="background:var(--bg-raised);display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
+              <span style="display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:0.875rem;">
+                ${iconMarkup('bot')}
+                <span>用 AI 將 PDF / Word / 考卷照片轉成 JSON</span>
+              </span>
+              <button type="button" id="btn-copy-llm-prompt" class="btn btn-dark btn-sm">
+                ${iconMarkup('copy')}
+                <span>一鍵複製 Prompt</span>
+              </button>
+            </div>
+            <p style="font-size:0.8125rem;color:var(--text-secondary);">
+              複製下方 Prompt 貼給 ChatGPT、Gemini 或 Claude，同時上傳你的 PDF、Word 檔或課本照片，再把 AI 產出的結果直接貼進下方輸入框即可（會自動清除 \`\`\`json 標記）。
+            </p>
+            <details>
+              <summary style="cursor:pointer;font-size:0.8125rem;color:var(--text-secondary);font-weight:500;">預覽完整 AI 轉換 Prompt</summary>
+              <textarea id="llm-prompt-preview" class="textarea" rows="8" readonly style="margin-top:8px;font-size:0.75rem;">${escapeHtml(LLM_CONVERSION_PROMPT)}</textarea>
+            </details>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <label class="field-label" for="import-json-input" style="margin:0;">貼上 JSON 內容或載入 .json 檔案</label>
+            <label class="btn btn-sm" style="cursor:pointer;">
+              ${iconMarkup('file-json')}
+              <span>選擇 .json 檔</span>
+              <input type="file" id="import-json-file" accept=".json,application/json" style="display:none;" />
+            </label>
+          </div>
+
+          <textarea id="import-json-input" class="textarea" rows="10">${escapeHtml(sampleJson)}</textarea>
           <div id="import-error" style="font-size:0.8125rem;color:var(--danger);"></div>
           <div class="dialog-actions">
             <form method="dialog"><button type="submit" value="cancel" class="btn">取消</button></form>
@@ -40,9 +129,34 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
         onMount: (dialog) => {
           const input = dialog.querySelector<HTMLTextAreaElement>('#import-json-input')!;
           const errEl = dialog.querySelector<HTMLElement>('#import-error')!;
+
+          dialog.querySelector('#btn-copy-llm-prompt')?.addEventListener('click', async () => {
+            const ok = await copyTextToClipboard(LLM_CONVERSION_PROMPT);
+            showToast(
+              ok
+                ? '已複製 AI 轉檔 Prompt，貼給 ChatGPT / Gemini / Claude 並附上檔案即可'
+                : '複製失敗，請展開預覽框手動複製',
+              ok ? 'ok' : 'warn',
+              3400,
+            );
+          });
+
+          dialog.querySelector<HTMLInputElement>('#import-json-file')?.addEventListener('change', async (e) => {
+            const file = (e.target as HTMLInputElement).files?.[0];
+            if (!file) return;
+            try {
+              input.value = await file.text();
+              errEl.textContent = '';
+              showToast(`已載入檔案：${file.name}`, 'ok');
+            } catch {
+              errEl.textContent = '讀取檔案失敗，請確認檔案為 UTF-8 編碼的 JSON。';
+            }
+          });
+
           dialog.querySelector('#btn-confirm-import')?.addEventListener('click', async () => {
             try {
-              const parsed = JSON.parse(input.value) as unknown;
+              const cleaned = stripJsonCodeFence(input.value);
+              const parsed = JSON.parse(cleaned) as unknown;
               const result = validateQuestionPack(parsed);
               if (!result.ok || !result.pack) {
                 errEl.textContent = result.errors.join(' ');
@@ -58,7 +172,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
               showToast(`已匯入「${result.pack.name}」（${result.pack.entries.length} 題）`, 'ok');
               renderStudioScreen(container, ctx);
             } catch {
-              errEl.textContent = 'JSON 語法解析失敗，請檢查括號與逗號格式。';
+              errEl.textContent = 'JSON 語法解析失敗，請確認貼上的內容為完整 JSON。';
             }
           });
         },
@@ -185,7 +299,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
     <div class="page-header">
       <div>
         <h1 class="page-title">題庫工作坊</h1>
-        <p class="page-subtitle">自由擴充老師指定單字、匯入 JSON 題庫包，系統自動生成 6 種互動題型</p>
+        <p class="page-subtitle">自由擴充老師指定單字、透過 AI 將 PDF/Word 轉為 JSON 題庫包，自動生成 6 種互動題型</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" id="btn-quick-create-pack" class="btn btn-primary btn-sm">
@@ -194,7 +308,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
         </button>
         <button type="button" id="btn-import-json" class="btn btn-sm">
           ${iconMarkup('upload')}
-          <span>匯入 JSON</span>
+          <span>匯入 JSON / AI 轉檔</span>
         </button>
       </div>
     </div>
@@ -203,7 +317,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
       <h2 class="section-title">我的自訂題庫（${customPacks.length}）</h2>
       ${
         customPacks.length === 0
-          ? `<div class="card" style="color:var(--text-secondary);">尚未建立自訂題庫。可點擊右上方「快速建立單字集」或「匯入 JSON」擴充專屬考題。</div>`
+          ? `<div class="card" style="color:var(--text-secondary);">尚未建立自訂題庫。點擊右上方「匯入 JSON / AI 轉檔」可複製專屬 Prompt，讓 AI 把 PDF 或 Word 單字表一鍵轉成可匯入題庫。</div>`
           : `<div class="list-stack">${customPacks.map(renderPackRow).join('')}</div>`
       }
     </section>
@@ -231,7 +345,6 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
       if (curr.has(id)) curr.delete(id);
       else curr.add(id);
 
-      // 確保至少保留一個啟用題庫
       const remainingActive = allPacks.filter((p) => !curr.has(p.id));
       if (remainingActive.length === 0) {
         showToast('至少需要保留一個啟用的題庫包', 'warn');

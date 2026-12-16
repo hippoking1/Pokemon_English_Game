@@ -1,4 +1,6 @@
+import { BUILTIN_NPC_OPPONENTS } from '../../data/npc-opponents';
 import { TYPE_META, getPokemonById } from '../../data/pokemon';
+import { toPublicSummary } from '../../engine/progression-engine';
 import type { PublicTrainerSummary } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
 import type { AppContext } from '../app-context';
@@ -9,51 +11,71 @@ export function renderArenaScreen(container: HTMLElement, ctx: AppContext): void
   let tab: 'opponents' | 'leaderboard' | 'history' = 'opponents';
   let leaderboard: PublicTrainerSummary[] = [];
   let loading = true;
+  let loadError: string | null = null;
 
   const render = () => {
     const activeSpecies =
       getPokemonById(profile.activePokemonId) ?? getPokemonById(profile.starterId)!;
-    const opponents = leaderboard.filter((t) => t.uid !== profile.uid);
+    const realOpponents = leaderboard.filter((t) => t.uid !== profile.uid);
+    // 若雲端尚無其他真人訓練家（或不足 3 人），自動補上內建模擬對手確保隨時能開打
+    const existingUids = new Set(realOpponents.map((o) => o.uid));
+    const opponents: PublicTrainerSummary[] =
+      realOpponents.length >= 3
+        ? realOpponents
+        : [
+            ...realOpponents,
+            ...BUILTIN_NPC_OPPONENTS.filter((npc) => !existingUids.has(npc.uid)),
+          ];
 
     let tabContent = '';
     if (loading) {
       tabContent = `<div class="card" style="color:var(--text-secondary);">正在載入訓練家名冊…</div>`;
     } else if (tab === 'opponents') {
-      tabContent =
-        opponents.length === 0
-          ? `<div class="card" style="color:var(--text-secondary);">目前尚無其他可挑戰訓練家，邀請夥伴註冊後即可於此切磋。</div>`
-          : `<div class="list-stack">
-              ${opponents
-                .map((opp) => {
-                  const ace = getPokemonById(opp.acePokemonId) ?? getPokemonById('pkmn-025')!;
-                  const tMeta = TYPE_META[ace.type];
-                  return `
-                    <div class="list-row">
-                      <div style="display:flex;align-items:center;gap:12px;">
-                        <img src="${ace.sprite}" alt="${ace.name}" style="width:48px;height:48px;object-fit:contain;" loading="lazy" />
-                        <div>
-                          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                            <span style="font-weight:500;">${escapeHtml(opp.username)}</span>
-                            <span class="dex-stamp">Lv.${opp.level}</span>
-                            <span class="type-badge" style="color:${tMeta.color};background:${tMeta.softBg};">${ace.name}</span>
-                          </div>
-                          <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:2px;" class="mono">
-                            圖鑑 ${opp.capturedUnique} 種 · 戰績 ${opp.pvpWins} 勝 ${opp.pvpLosses} 敗 · 徽章 ${opp.badgesCount}
-                          </div>
-                        </div>
+      tabContent = `
+        ${
+          loadError
+            ? `<div class="card card-compact" style="margin-bottom:12px;border-color:var(--warn);background:var(--warn-soft);font-size:0.85rem;">
+                 ${escapeHtml(loadError)}（目前顯示系統模擬對手供練習）
+               </div>`
+            : ''
+        }
+        <div class="list-stack">
+          ${opponents
+            .map((opp) => {
+              const ace = getPokemonById(opp.acePokemonId) ?? getPokemonById('pkmn-025')!;
+              const tMeta = TYPE_META[ace.type];
+              const isNpc = opp.uid.startsWith('npc-');
+              return `
+                <div class="list-row">
+                  <div style="display:flex;align-items:center;gap:12px;">
+                    <img src="${ace.sprite}" alt="${ace.name}" style="width:48px;height:48px;object-fit:contain;" loading="lazy" />
+                    <div>
+                      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                        <span style="font-weight:500;">${escapeHtml(opp.username)}</span>
+                        <span class="dex-stamp">Lv.${opp.level}</span>
+                        <span class="type-badge" style="color:${tMeta.color};background:${tMeta.softBg};">${ace.name}</span>
+                        ${isNpc ? '<span class="dex-stamp">系統模擬</span>' : ''}
                       </div>
-                      <button type="button" class="btn btn-primary btn-sm" data-challenge-uid="${opp.uid}">
-                        ${iconMarkup('swords')}
-                        <span>發起挑戰</span>
-                      </button>
+                      <div style="font-size:0.8rem;color:var(--text-secondary);margin-top:2px;" class="mono">
+                        圖鑑 ${opp.capturedUnique} 種 · 戰績 ${opp.pvpWins} 勝 ${opp.pvpLosses} 敗 · 徽章 ${opp.badgesCount}
+                      </div>
                     </div>
-                  `;
-                })
-                .join('')}
-            </div>`;
+                  </div>
+                  <button type="button" class="btn btn-primary btn-sm" data-challenge-uid="${opp.uid}">
+                    ${iconMarkup('swords')}
+                    <span>發起挑戰</span>
+                  </button>
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
     } else if (tab === 'leaderboard') {
+      const boardList =
+        leaderboard.length > 0 ? leaderboard : [toPublicSummary(profile), ...BUILTIN_NPC_OPPONENTS];
       tabContent = `<div class="list-stack">
-        ${leaderboard
+        ${boardList
           .map((t, idx) => {
             const ace = getPokemonById(t.acePokemonId) ?? getPokemonById('pkmn-025')!;
             const isSelf = t.uid === profile.uid;
@@ -146,11 +168,23 @@ export function renderArenaScreen(container: HTMLElement, ctx: AppContext): void
 
   const fetchData = async () => {
     loading = true;
+    loadError = null;
     render();
     try {
+      // 先確保本人公開檔案已同步，避免剛註冊進競技場查無本人
+      await ctx.persistProfile(true);
       leaderboard = await ctx.repo.listLeaderboard(30);
-    } catch {
-      showToast('讀取排行榜失敗，請確認網路狀態', 'warn');
+    } catch (err) {
+      const code =
+        typeof err === 'object' && err !== null && 'code' in err
+          ? String((err as { code?: unknown }).code)
+          : '';
+      console.error('[Arena] Failed to load leaderboard:', err);
+      loadError =
+        code === 'permission-denied'
+          ? 'Firestore 安全規則尚未允許讀取 publicProfiles（請確認已發佈 firestore.rules）'
+          : `讀取雲端排行榜失敗${code ? ` (${code})` : ''}`;
+      showToast(loadError, 'warn', 3600);
     } finally {
       loading = false;
       render();
