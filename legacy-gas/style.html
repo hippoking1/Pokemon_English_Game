@@ -1,0 +1,1748 @@
+<style>
+/* ================= 基礎變數與重設 ================= */
+:root {
+  --poke-yellow: #FFCC00;
+  --poke-yellow-dark: #D5A100;
+  --poke-blue: #0A2E5C;
+  --poke-blue-light: #3B4CCA;
+  --poke-red: #FF1C1C;
+  --poke-red-dark: #CC0000;
+  --bg-gradient: linear-gradient(135deg, #8bc34a 0%, #4caf50 50%, #009688 100%);
+  --glass-bg: rgba(255, 255, 255, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --text-dark: #1E293B;
+  --text-light: #F8FAFC;
+  --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans TC', 'Helvetica Neue', sans-serif;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* ================= 遊戲主容器 ================= */
+.game-container {
+  width: 100%;
+  max-width: 600px;
+  height: 95vh;
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  border: 4px solid var(--poke-blue);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ================= 畫面控制 (SPA) ================= */
+.screen {
+  display: none;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  flex-direction: column;
+  overflow-y: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.screen.active {
+  display: flex;
+  animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ================= Glassmorphism 玻璃磨登感 ================= */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* ================= 遊戲標題與排版 ================= */
+.text-center {
+  text-align: center;
+}
+
+.game-title {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2rem;
+  color: var(--poke-yellow);
+  text-shadow: 4px 4px 0px var(--poke-blue);
+  margin-top: 20px;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+}
+
+.game-title span {
+  color: #FFFFFF;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  font-weight: 900;
+  color: var(--text-light);
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  margin-bottom: 30px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--text-light);
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.5);
+}
+
+.divider span {
+  padding: 0 10px;
+}
+
+/* ================= 按鈕設計 (寶可夢風格) ================= */
+.poke-btn {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-weight: 900;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+  border: 3px solid var(--poke-blue);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 0px var(--poke-blue);
+  position: relative;
+  text-decoration: none;
+  text-align: center;
+}
+
+.poke-btn:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.red-btn {
+  background-color: var(--poke-red);
+  color: white;
+}
+.red-btn:hover {
+  background-color: var(--poke-red-dark);
+}
+
+.blue-btn {
+  background-color: var(--poke-blue-light);
+  color: white;
+}
+.blue-btn:hover {
+  background-color: var(--poke-blue);
+}
+
+.yellow-btn {
+  background-color: var(--poke-yellow);
+  color: var(--poke-blue);
+}
+.yellow-btn:hover {
+  background-color: var(--poke-yellow-dark);
+}
+
+.text-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  box-shadow: none;
+}
+.text-btn:active {
+  transform: scale(0.95);
+}
+
+.small-btn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-width: 2px;
+  box-shadow: 0 2px 0px var(--poke-blue);
+}
+
+.large-btn {
+  font-size: 1.25rem;
+  padding: 16px 32px;
+  width: 100%;
+}
+
+/* 精靈球圖標按鈕 */
+.ball-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.ball-icon::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--poke-blue);
+  background: linear-gradient(to bottom, var(--poke-red) 50%, white 50%);
+  position: relative;
+}
+
+.btn-ball-center {
+  position: absolute;
+  left: calc(24px - 1px); /* 調整位置 */
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid var(--poke-blue);
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: none; /* 使用 CSS 模擬時，精靈球按鈕圖示內部裝飾 */
+}
+
+/* ================= 登入與角色建立頁面 ================= */
+.login-card {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  padding: 22px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  flex-shrink: 0;
+}
+
+.login-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 4px;
+  border-radius: 14px;
+  border: 2px solid var(--poke-blue);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.login-tab-btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 12px;
+  font-family: 'Noto Sans TC', sans-serif;
+  font-weight: 900;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  text-align: center;
+  outline: none;
+  user-select: none;
+}
+
+.login-tab-btn.active {
+  background: white;
+  color: var(--poke-blue);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#login-screen .glass-panel {
+  height: auto;
+  min-height: 100%;
+  justify-content: flex-start;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.input-label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.input-help-text {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+.box-title {
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.question-translation {
+  text-align: center;
+  font-size: 1rem;
+  color: #c0392b;
+  font-weight: bold;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 8px 12px;
+  border-radius: 10px;
+  border-left: 4px solid var(--poke-red);
+  line-height: 1.4;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* 密碼欄位 Wrapper 與眼睛按鈕 */
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding: 12px;
+  padding-right: 45px;
+  border: 2px solid var(--poke-blue);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--poke-blue);
+  background: white;
+  outline: none;
+}
+
+.password-input-wrapper input:focus {
+  border-color: var(--poke-red);
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  color: var(--poke-blue);
+  user-select: none;
+}
+
+/* 時間設定步進器 Stepper */
+.number-stepper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 2px solid var(--poke-blue);
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+}
+
+.number-stepper input[type="number"] {
+  flex: 1;
+  text-align: center;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: var(--poke-blue);
+  padding: 10px;
+  width: 100%;
+  margin: 0;
+  background: white;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.number-stepper input[type="number"]::-webkit-outer-spin-button,
+.number-stepper input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.stepper-btn {
+  background: #e2e8f0;
+  color: var(--poke-blue);
+  border: none;
+  width: 55px;
+  height: 44px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+  outline: none;
+  user-select: none;
+}
+
+.stepper-btn:hover {
+  background: #cbd5e1;
+}
+
+.stepper-btn:active {
+  background: #94a3b8;
+}
+
+.login-card h3 {
+  color: white;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 4px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 8px;
+}
+
+select, input[type="text"], input[type="url"] {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--poke-blue);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--poke-blue);
+  background: white;
+  outline: none;
+}
+
+select:focus, input[type="text"]:focus, input[type="url"]:focus {
+  border-color: var(--poke-red);
+}
+
+.avatar-picker-title {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-align: left;
+  margin-top: 5px;
+}
+
+.avatar-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.avatar-opt {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 6px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1.6rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.avatar-opt:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.avatar-opt.active {
+  background: white;
+  border-color: var(--poke-yellow);
+  color: var(--poke-blue);
+  transform: translateY(-4px) scale(1.06);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-name {
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-top: 6px;
+  opacity: 0.9;
+}
+
+/* ================= 主選單頁面 ================= */
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: white;
+}
+
+.user-avatar {
+  font-size: 2.5rem;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  display: inline-block;
+  line-height: 1;
+}
+
+.user-info h2 {
+  font-size: 1.4rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.user-level-badge {
+  display: inline-block;
+  background: var(--poke-yellow);
+  color: var(--poke-blue);
+  font-weight: 900;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  border: 1.5px solid var(--poke-blue);
+  margin-top: 4px;
+}
+
+.xp-bar-container {
+  margin-bottom: 24px;
+}
+
+.xp-bar-label {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.xp-bar-outer {
+  width: 100%;
+  height: 14px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 7px;
+  overflow: hidden;
+  border: 1.5px solid white;
+}
+
+.xp-bar-inner {
+  height: 100%;
+  background: linear-gradient(to right, #4caf50, #8bc34a);
+  border-radius: 5px;
+  width: 0%;
+  transition: width 0.5s ease-out;
+}
+
+.energy-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.energy-title {
+  color: white;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.energy-timer {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2.2rem;
+  color: var(--poke-yellow);
+  text-shadow: 2px 2px 0 var(--poke-blue);
+  margin: 10px 0;
+}
+
+.energy-desc {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+.menu-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-sub-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ================= 冒險對戰頁面 ================= */
+.battle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 45px;
+  margin-bottom: 10px;
+}
+
+.battle-timer {
+  color: white;
+  font-weight: bold;
+  font-size: 0.95rem;
+  background: rgba(0,0,0,0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.difficulty-badge {
+  background: var(--poke-yellow);
+  color: var(--poke-blue);
+  font-weight: bold;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  border: 1.5px solid var(--poke-blue);
+}
+
+.battle-arena {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background: radial-gradient(circle, #e2f5d3 0%, #b2e396 70%, #6ab04c 100%);
+  border-radius: 20px;
+  border: 3px solid var(--poke-blue);
+  padding: 15px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.15);
+  min-height: 250px;
+  margin-bottom: 15px;
+}
+
+/* 戰鬥平台效果 */
+.battle-arena::before {
+  content: '';
+  position: absolute;
+  width: 140px;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+  top: 105px;
+  right: 25px;
+  z-index: 1;
+}
+
+.battle-arena::after {
+  content: '';
+  position: absolute;
+  width: 160px;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+  bottom: 10px;
+  left: 20px;
+  z-index: 1;
+}
+
+/* 寶可夢對戰單位排版 */
+.pokemon-slot {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  z-index: 2;
+  position: relative;
+}
+
+.enemy-slot {
+  flex-direction: row;
+  justify-content: flex-end;
+  padding-right: 10px;
+}
+
+.player-slot {
+  flex-direction: row;
+  justify-content: flex-start;
+  padding-left: 10px;
+  margin-top: -10px;
+}
+
+.pokemon-status-panel {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--poke-blue);
+  border-radius: 12px 4px 12px 4px;
+  padding: 8px 12px;
+  width: 180px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.pokemon-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.pkmn-name {
+  font-weight: 900;
+  font-size: 0.85rem;
+  color: var(--poke-blue);
+}
+
+.pkmn-level {
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.hp-bar-outer {
+  width: 100%;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #aaa;
+  margin-bottom: 2px;
+}
+
+.hp-bar-inner {
+  height: 100%;
+  width: 100%;
+  transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+.hp-green { background-color: #4caf50; }
+.hp-orange { background-color: #ff9800; }
+.hp-red { background-color: #f44336; }
+
+.hp-text {
+  font-size: 0.65rem;
+  text-align: right;
+  font-weight: bold;
+  color: #333;
+}
+
+.pokemon-image-container {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.pokemon-sprite {
+  font-size: 4rem;
+  line-height: 1;
+  transition: all 0.3s ease;
+  user-select: none;
+  filter: drop-shadow(2px 4px 4px rgba(0,0,0,0.25));
+  animation: float-sprite 3s ease-in-out infinite;
+}
+
+@keyframes float-sprite {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.player-sprite-img {
+  font-size: 4.5rem;
+}
+
+/* ================= 動畫特效 ================= */
+/* 晃動動畫 */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-15px) rotate(-5deg); }
+  30% { transform: translateX(12px) rotate(4deg); }
+  45% { transform: translateX(-10px) rotate(-3deg); }
+  60% { transform: translateX(8px) rotate(2deg); }
+  75% { transform: translateX(-4px) rotate(-1deg); }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* 捕捉中寶可夢淡出吸入動畫 */
+@keyframes capture-fade {
+  0% { transform: scale(1) translateY(0); opacity: 1; filter: sepia(1) saturate(10) hue-rotate(320deg) brightness(1.2); }
+  50% { transform: scale(0.5) translateY(-30px); opacity: 0.5; }
+  100% { transform: scale(0) translateY(-60px); opacity: 0; filter: sepia(1) saturate(10) hue-rotate(320deg) brightness(1.2); }
+}
+
+.captured-fading {
+  animation: capture-fade 0.8s ease-in-out forwards;
+}
+
+/* 精靈球丟擲軌跡 */
+@keyframes throw-ball {
+  0% { transform: translate(-180px, 120px) rotate(0deg) scale(0.5); opacity: 0; }
+  15% { opacity: 1; }
+  50% { transform: translate(-80px, -60px) rotate(180deg) scale(1.3); }
+  100% { transform: translate(0px, 0px) rotate(360deg) scale(1); }
+}
+
+/* 精靈球落地搖晃 */
+@keyframes ball-wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  10%, 30%, 50% { transform: rotate(-15deg); }
+  20%, 40%, 60% { transform: rotate(15deg); }
+  70% { transform: scale(1); }
+  80% { transform: scale(1.1); box-shadow: 0 0 15px #FFCC00; }
+  90% { transform: scale(1); }
+}
+
+.pokeball-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  margin-top: -20px;
+  margin-left: -20px;
+  z-index: 10;
+}
+
+.pokeball-sprite {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--poke-blue);
+  background: linear-gradient(to bottom, var(--poke-red) 50%, white 50%);
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.pokeball-sprite::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--poke-blue);
+  margin-top: -2px;
+}
+
+.pokeball-sprite::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  border: 3px solid var(--poke-blue);
+  margin-top: -6px;
+  margin-left: -6px;
+  z-index: 2;
+  box-shadow: 0 0 0 2px white;
+}
+
+/* 啟動丟擲動畫 */
+.throwing {
+  animation: throw-ball 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+/* 啟動搖晃判定動畫 */
+.wiggling {
+  animation: ball-wiggle 2.2s ease-in-out forwards;
+}
+
+/* 捕獲成功發光 */
+.capture-success::after {
+  background: #4caf50 !important;
+  box-shadow: 0 0 12px #4caf50;
+}
+
+/* 捕獲失敗爆開 */
+@keyframes ball-break {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.5; filter: brightness(1.5); }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+.ball-broken {
+  animation: ball-break 0.4s ease-out forwards;
+}
+
+/* ================= 答題操作面板 ================= */
+.battle-action-panel {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.question-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.word-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 8px;
+}
+
+#question-word {
+  font-size: 1.8rem;
+  color: var(--poke-blue);
+  font-weight: 900;
+  text-shadow: 1px 1px 0px white;
+  letter-spacing: 0.5px;
+}
+
+.audio-btn {
+  background: white;
+  border: 1.5px solid var(--poke-blue);
+  border-radius: 16px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--poke-blue);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.audio-btn:hover {
+  background: #f0f0f0;
+}
+
+.question-prompt {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.option-btn {
+  background: white;
+  border: 2px solid var(--poke-blue);
+  border-radius: 10px;
+  padding: 12px 8px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 3px 0px var(--poke-blue);
+}
+
+.option-btn:hover {
+  background: #fdfefe;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0px var(--poke-blue);
+}
+
+.option-btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+/* 答題回饋 */
+.option-correct {
+  background-color: #c8e6c9 !important;
+  border-color: #2e7d32 !important;
+  color: #1b5e20 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.option-incorrect {
+  background-color: #ffcdd2 !important;
+  border-color: #c62828 !important;
+  color: #b71c1c !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* 捕捉面板 */
+.capture-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.capture-container h3 {
+  color: var(--poke-red);
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-shadow: 1px 1px 0px white;
+}
+
+.capture-container p {
+  color: #333;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* 閃爍動畫 */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); box-shadow: 0 0 15px rgba(255, 28, 28, 0.4); }
+}
+
+.animate-pulse {
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+/* ================= 戰鬥消息對話框 ================= */
+.battle-message {
+  background: #1e293b;
+  color: white;
+  border: 3px solid var(--poke-yellow);
+  border-radius: 12px;
+  padding: 10px 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: bold;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  animation: fadeIn 0.2s ease-out;
+  flex-shrink: 0;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ================= 今日進度與圖鑑 ================= */
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.screen-header h2 {
+  color: white;
+  font-size: 1.3rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.stats-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tab-btn {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: white;
+  color: var(--poke-blue);
+  border-color: var(--poke-yellow);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tab-content {
+  display: none;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.tab-content.active-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stats-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  border: 2px solid var(--poke-blue);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.stats-num {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1.2rem;
+  color: var(--poke-blue-light);
+  margin-bottom: 5px;
+}
+
+.stats-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #666;
+}
+
+.difficulty-progress-bar {
+  width: 100%;
+  height: 16px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1.5px solid white;
+  margin: 12px 0 6px 0;
+}
+
+.difficulty-fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--poke-blue-light), var(--poke-red));
+  border-radius: 6px;
+  transition: width 0.5s ease-out;
+}
+
+.difficulty-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: white;
+  font-weight: bold;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.chart-desc {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* 圖鑑排版 */
+.pokedex-summary {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  text-align: right;
+}
+
+.pokedex-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding-bottom: 20px;
+}
+
+.pokedex-item {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--poke-blue);
+  border-radius: 12px;
+  padding: 10px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.pokedex-item.locked {
+  background: rgba(0, 0, 0, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.pokedex-item.locked .pokedex-sprite {
+  filter: brightness(0) invert(0.9);
+  opacity: 0.25;
+}
+
+.pokedex-no {
+  font-size: 0.65rem;
+  font-weight: bold;
+  color: #888;
+  position: absolute;
+  top: 5px;
+  left: 8px;
+}
+
+.pokedex-item.locked .pokedex-no {
+  color: rgba(255,255,255,0.4);
+}
+
+.pokedex-item .pokedex-sprite {
+  font-size: 2.2rem;
+  margin: 10px 0 5px 0;
+}
+
+.pokedex-name {
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: var(--poke-blue);
+  text-align: center;
+}
+
+.pokedex-item.locked .pokedex-name {
+  color: rgba(255,255,255,0.4);
+}
+
+.pokedex-count-badge {
+  background: var(--poke-red);
+  color: white;
+  font-size: 0.6rem;
+  font-weight: bold;
+  padding: 1px 6px;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+
+/* ================= 設定頁面 ================= */
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.settings-intro {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: white;
+  font-weight: bold;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: white;
+  font-size: 0.85rem;
+}
+
+.sync-status-panel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0,0,0,0.2);
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f44336; /* 預設紅色 (未連接) */
+  display: inline-block;
+}
+
+.status-dot.online {
+  background: #4caf50;
+  box-shadow: 0 0 8px #4caf50;
+}
+
+.status-dot.pending {
+  background: #ff9800;
+  box-shadow: 0 0 8px #ff9800;
+}
+
+.settings-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.instructions-card h3 {
+  font-size: 0.95rem;
+  color: var(--poke-blue);
+  margin-bottom: 8px;
+  font-weight: 900;
+}
+
+.instructions-card ol {
+  padding-left: 18px;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #333;
+  font-weight: bold;
+}
+
+.instructions-card li {
+  margin-bottom: 5px;
+}
+
+/* ================= 訓練家競技場 PvP 樣式 ================= */
+.opponent-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.opponent-card:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.opponent-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.opponent-avatar {
+  font-size: 2rem;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 4px;
+  border-radius: 50%;
+  border: 1.5px solid white;
+}
+
+.opponent-details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.opponent-name {
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+.opponent-sub {
+  font-size: 0.75rem;
+  font-weight: bold;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.opponent-record {
+  color: var(--poke-yellow);
+}
+
+/* 競技場戰鬥場地渲染 (紅藍競技場) */
+.arena-mode-bg {
+  background: radial-gradient(circle, #f9d5d5 0%, #df9999 50%, #c0392b 100%) !important;
+}
+
+.link-highlight {
+  color: var(--poke-blue-light);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ================= 手機端 RWD 響應式優化 ================= */
+@media (max-width: 600px) {
+  body {
+    align-items: flex-start;
+    padding: 0;
+  }
+
+  .game-container {
+    max-width: 100%;
+    width: 100%;
+    height: 100vh;
+    max-height: 100%;
+    border-radius: 0;
+    border: none;
+  }
+
+  .screen {
+    padding: 12px;
+  }
+
+  .glass-panel {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  #login-screen .glass-panel {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .login-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .login-tabs {
+    margin-bottom: 12px;
+  }
+
+  .login-tab-btn {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .game-title {
+    font-size: 1.6rem;
+    margin-top: 10px;
+    margin-bottom: 2px;
+  }
+
+  .subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+  }
+
+  /* 登入畫面 */
+  .avatar-options {
+    gap: 8px;
+  }
+  
+  .avatar-opt {
+    padding: 10px 4px;
+    font-size: 1.4rem;
+  }
+  
+  .avatar-name {
+    font-size: 0.7rem;
+  }
+
+  /* 主選單 */
+  .energy-summary {
+    padding: 12px;
+    margin-bottom: 15px;
+  }
+
+  .energy-timer {
+    font-size: 1.8rem;
+    margin: 5px 0;
+  }
+
+  .user-avatar {
+    font-size: 2rem;
+    padding: 6px;
+  }
+
+  .user-info h2 {
+    font-size: 1.2rem;
+  }
+
+  .large-btn {
+    font-size: 1.1rem;
+    padding: 12px 20px;
+  }
+
+  /* 戰鬥對戰畫面 */
+  #adventure-screen > * {
+    flex-shrink: 0;
+  }
+
+  .battle-header {
+    height: auto;
+    margin-bottom: 8px;
+    gap: 5px;
+  }
+
+  .battle-arena {
+    padding: 8px;
+    min-height: 200px;
+    margin-bottom: 8px;
+  }
+
+  /* 調整平台寬度以防重合 */
+  .battle-arena::before {
+    width: 110px;
+    height: 45px;
+    top: 75px;
+    right: 15px;
+  }
+
+  .battle-arena::after {
+    width: 120px;
+    height: 50px;
+    bottom: 5px;
+    left: 15px;
+  }
+
+  .pokemon-status-panel {
+    width: 140px;
+    padding: 6px 8px;
+  }
+
+  .pkmn-name {
+    font-size: 0.75rem;
+  }
+
+  .pkmn-level {
+    font-size: 0.65rem;
+  }
+
+  .pokemon-image-container {
+    width: 80px;
+    height: 80px;
+  }
+
+  .pokemon-sprite {
+    font-size: 2.8rem;
+  }
+
+  .player-sprite-img {
+    font-size: 3.2rem;
+  }
+
+  .battle-action-panel {
+    padding: 12px;
+    margin-bottom: 8px;
+  }
+
+  #question-word {
+    font-size: 1.5rem;
+  }
+
+  /* 答題選項在手機端改為單欄，防止中文翻譯太長時折行重疊破圖 */
+  .options-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .option-btn {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    text-align: left;
+    display: flex;
+    align-items: center;
+  }
+
+  .battle-message {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+  }
+
+  /* 圖鑑排版 */
+  .pokedex-grid {
+    grid-template-columns: repeat(2, 1fr); /* 手機端改為 2 欄，更易閱讀且不擠壓 */
+    gap: 8px;
+  }
+
+  .pokedex-item {
+    padding: 8px 4px;
+  }
+
+  .pokedex-item .pokedex-sprite {
+    font-size: 1.8rem;
+    margin: 8px 0 4px 0;
+  }
+
+  .pokedex-name {
+    font-size: 0.7rem;
+  }
+
+  /* 訓練家對戰競技場 */
+  .opponent-card {
+    padding: 10px 12px;
+  }
+
+  .opponent-avatar {
+    font-size: 1.6rem;
+    padding: 2px;
+  }
+
+  .opponent-name {
+    font-size: 0.9rem;
+  }
+
+  .opponent-sub {
+    font-size: 0.7rem;
+  }
+  
+  .challenge-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+/* 針對超窄螢幕手機的極端適應 */
+@media (max-width: 360px) {
+  .pokemon-status-panel {
+    width: 120px;
+  }
+  
+  .pokemon-image-container {
+    width: 70px;
+    height: 70px;
+  }
+
+  .pokemon-sprite {
+    font-size: 2.4rem;
+  }
+
+  .player-sprite-img {
+    font-size: 2.8rem;
+  }
+}
+
+/* 進化特效相關 CSS */
+@keyframes evolution-glow {
+  0% {
+    transform: scale(1) rotate(0deg);
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+  20% {
+    transform: scale(1.1) rotate(5deg);
+    filter: brightness(1.8) drop-shadow(0 0 15px rgba(255, 255, 255, 0.8));
+  }
+  40% {
+    transform: scale(0.9) rotate(-5deg);
+    filter: brightness(1.2) drop-shadow(0 0 8px rgba(255, 255, 255, 0.6));
+  }
+  60% {
+    transform: scale(1.3) rotate(10deg);
+    filter: brightness(2.5) drop-shadow(0 0 25px rgba(255, 255, 255, 1));
+  }
+  80% {
+    transform: scale(0.8) rotate(-10deg);
+    filter: brightness(0.6) drop-shadow(0 0 3px rgba(255, 255, 255, 0.3));
+  }
+  100% {
+    transform: scale(1.5) rotate(0deg);
+    filter: brightness(3.5) drop-shadow(0 0 40px rgba(255, 255, 255, 1));
+    opacity: 0;
+  }
+}
+
+.evolution-active {
+  animation: evolution-glow 3.0s cubic-bezier(.25,.8,.25,1) forwards;
+}
+
+/* 進化面板樣式 */
+.evolution-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.evolution-title {
+  font-weight: bold;
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  color: var(--poke-yellow);
+  text-shadow: 0 0 5px rgba(255, 204, 0, 0.4);
+  letter-spacing: 1px;
+}
+
+.evolution-desc {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.evolution-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  margin-bottom: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+}
+
+</style>

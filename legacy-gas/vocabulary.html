@@ -1,0 +1,997 @@
+<script>
+const VOCABULARY_DATA = {
+  "lv1": [
+    {
+      "type": "vocabulary",
+      "word": "red",
+      "phonetic": "/red/",
+      "partOfSpeech": "n./adj.",
+      "translation": "紅色(的)",
+      "options": ["綠色", "藍色", "黃色", "紅色"],
+      "answer": "紅色",
+      "example": "My favorite color is red.",
+      "exampleTranslation": "我最喜歡的顏色是紅色。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "dog",
+      "phonetic": "/dɔːɡ/",
+      "partOfSpeech": "n.",
+      "translation": "狗",
+      "options": ["貓", "狗", "鳥", "兔子"],
+      "answer": "狗",
+      "example": "The dog is barking at the cat.",
+      "exampleTranslation": "那隻狗正在對貓叫。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "three",
+      "phonetic": "/θriː/",
+      "partOfSpeech": "num.",
+      "translation": "三",
+      "options": ["二", "三", "四", "五"],
+      "answer": "三",
+      "example": "I have three pencils.",
+      "exampleTranslation": "我有三枝鉛筆。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "mother",
+      "phonetic": "/ˈmʌð.ɚ/",
+      "partOfSpeech": "n.",
+      "translation": "母親;媽媽",
+      "options": ["父親", "母親", "姐姐", "哥哥"],
+      "answer": "母親",
+      "example": "My mother cooks delicious dinner.",
+      "exampleTranslation": "我媽媽煮了美味的晚餐。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "partOfSpeech": "n.",
+      "translation": "貓",
+      "options": ["狗", "老鼠", "貓", "猴子"],
+      "answer": "貓",
+      "example": "The cat is sleeping on the sofa.",
+      "exampleTranslation": "貓咪正在沙發上睡覺。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "partOfSpeech": "n./adj.",
+      "translation": "藍色(的)",
+      "options": ["紅色", "藍色", "黑色", "白色"],
+      "answer": "藍色",
+      "example": "The sky is blue today.",
+      "exampleTranslation": "今天的天空是藍色的。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "partOfSpeech": "n.",
+      "translation": "牛奶",
+      "options": ["果汁", "水", "茶", "牛奶"],
+      "answer": "牛奶",
+      "example": "I drink milk every morning.",
+      "exampleTranslation": "我每天早上喝牛奶。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "eye",
+      "phonetic": "/aɪ/",
+      "partOfSpeech": "n.",
+      "translation": "眼睛",
+      "options": ["耳朵", "鼻子", "嘴巴", "眼睛"],
+      "answer": "眼睛",
+      "example": "She has big eyes.",
+      "exampleTranslation": "她有一雙大眼睛。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sister",
+      "phonetic": "/ˈsɪs.tɚ/",
+      "partOfSpeech": "n.",
+      "translation": "姊姊;妹妹",
+      "options": ["姊姊;妹妹", "哥哥;弟弟", "爸爸", "媽媽"],
+      "answer": "姊姊;妹妹",
+      "example": "My sister is playing with her doll.",
+      "exampleTranslation": "我妹妹正在玩她的洋娃娃。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "ten",
+      "phonetic": "/ten/",
+      "partOfSpeech": "num.",
+      "translation": "十",
+      "options": ["五", "八", "十", "十二"],
+      "answer": "十",
+      "example": "There are ten apples on the tree.",
+      "exampleTranslation": "樹上有十個蘋果。"
+    }
+  ],
+  "lv2": [
+    {
+      "type": "vocabulary",
+      "word": "banana",
+      "phonetic": "/bəˈnæn.ə/",
+      "partOfSpeech": "n.",
+      "translation": "香蕉",
+      "options": ["蘋果", "香蕉", "西瓜", "木瓜"],
+      "answer": "香蕉",
+      "example": "Monkeys like to eat bananas.",
+      "exampleTranslation": "猴子喜歡吃香蕉。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "nose",
+      "phonetic": "/noʊz/",
+      "partOfSpeech": "n.",
+      "translation": "鼻子",
+      "options": ["眼睛", "耳朵", "嘴巴", "鼻子"],
+      "answer": "鼻子",
+      "example": "Touch your nose with your finger.",
+      "exampleTranslation": "用你的手指碰你的鼻子。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "water",
+      "phonetic": "/ˈwɑː.t̬ɚ/",
+      "partOfSpeech": "n.",
+      "translation": "水",
+      "options": ["牛奶", "茶", "水", "可樂"],
+      "answer": "水",
+      "example": "Please give me a glass of water.",
+      "exampleTranslation": "請給我一杯水。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "partOfSpeech": "n.",
+      "translation": "手",
+      "options": ["手", "腳", "頭", "肩膀"],
+      "answer": "手",
+      "example": "Wash your hands before eating.",
+      "exampleTranslation": "吃飯前請洗手。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "rice",
+      "phonetic": "/raɪs/",
+      "partOfSpeech": "n.",
+      "translation": "米飯;稻米",
+      "options": ["麵包", "米飯", "麵條", "餃子"],
+      "answer": "米飯",
+      "example": "We usually eat rice for dinner.",
+      "exampleTranslation": "我們晚餐通常吃米飯。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sunny",
+      "phonetic": "/ˈsʌn.i/",
+      "partOfSpeech": "adj.",
+      "translation": "晴朗的",
+      "options": ["下雨的", "多雲的", "晴朗的", "起霧的"],
+      "answer": "晴朗的",
+      "example": "It is a sunny day, so we can play outside.",
+      "exampleTranslation": "今天是個晴朗的日子，所以我們可以去外面玩。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "cloudy",
+      "phonetic": "/ˈklaʊ.di/",
+      "partOfSpeech": "adj.",
+      "translation": "多雲的;陰天的",
+      "options": ["晴朗的", "多雲的", "下雪的", "有風的"],
+      "answer": "多雲的",
+      "example": "It is cloudy, and it might rain later.",
+      "exampleTranslation": "現在是陰天，等一下可能會下雨。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "rain",
+      "phonetic": "/reɪn/",
+      "partOfSpeech": "n./v.",
+      "translation": "雨;下雨",
+      "options": ["風", "雪", "雨", "雲"],
+      "answer": "雨",
+      "example": "I like the sound of rain.",
+      "exampleTranslation": "我喜歡下雨的聲音。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "foot",
+      "phonetic": "/fʊt/",
+      "partOfSpeech": "n.",
+      "translation": "腳(單數)",
+      "options": ["手", "手指", "腳", "膝蓋"],
+      "answer": "腳",
+      "example": "He hurt his left foot.",
+      "exampleTranslation": "他的左腳受傷了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "bread",
+      "phonetic": "/bred/",
+      "partOfSpeech": "n.",
+      "translation": "麵包",
+      "options": ["麵包", "蛋糕", "餅乾", "派"],
+      "answer": "麵包",
+      "example": "I bought some bread from the bakery.",
+      "exampleTranslation": "我從麵包店買了一些麵包。"
+    },
+    {
+      "type": "dialogue",
+      "question": "A: How are you?\nB: ________________",
+      "options": ["I'm nine years old.", "I'm fine, thank you.", "My name is Lily.", "Nice to meet you."],
+      "answer": "I'm fine, thank you.",
+      "translation": "A: 你好嗎？\nB: 我很好，謝謝你。",
+      "explanation": "問 'How are you?' 時，最常用的標準回覆是 'I'm fine, thank you.'"
+    },
+    {
+      "type": "dialogue",
+      "question": "A: Nice to meet you.\nB: ________________",
+      "options": ["Nice to meet you, too.", "Goodbye.", "Thank you very much.", "You are welcome."],
+      "answer": "Nice to meet you, too.",
+      "translation": "A: 很高興認識你。\nB: 我也很高興認識你。",
+      "explanation": "初次見面對方說 'Nice to meet you.' 時，應回答 'Nice to meet you, too.'"
+    }
+  ],
+  "lv3": [
+    {
+      "type": "vocabulary",
+      "word": "apple",
+      "phonetic": "/ˈæp.əl/",
+      "partOfSpeech": "n.",
+      "translation": "蘋果",
+      "options": ["香蕉", "葡萄", "蘋果", "草莓"],
+      "answer": "蘋果",
+      "example": "I eat an apple every day.",
+      "exampleTranslation": "我每天吃一個蘋果。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "bear",
+      "phonetic": "/ber/",
+      "partOfSpeech": "n.",
+      "translation": "熊",
+      "options": ["獅子", "老虎", "熊", "大象"],
+      "answer": "熊",
+      "example": "The bear lives in the forest.",
+      "exampleTranslation": "熊生活在森林裡。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "partOfSpeech": "n.",
+      "translation": "魚",
+      "options": ["魚", "鳥", "烏龜", "青蛙"],
+      "answer": "魚",
+      "example": "The fish is swimming in the water.",
+      "exampleTranslation": "魚正在水裡游。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "green",
+      "phonetic": "/ɡriːn/",
+      "partOfSpeech": "n./adj.",
+      "translation": "綠色(的)",
+      "options": ["紅色", "藍色", "黃色", "綠色"],
+      "answer": "綠色",
+      "example": "The grass is very green.",
+      "exampleTranslation": "草地非常綠。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "pencil",
+      "phonetic": "/ˈpen.səl/",
+      "partOfSpeech": "n.",
+      "translation": "鉛筆",
+      "options": ["原子筆", "鉛筆", "尺", "橡皮擦"],
+      "answer": "鉛筆",
+      "example": "I write with a pencil.",
+      "exampleTranslation": "我用鉛筆寫字。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "happy",
+      "phonetic": "/ˈhæp.i/",
+      "partOfSpeech": "adj.",
+      "translation": "快樂的",
+      "options": ["傷心的", "生氣的", "快樂的", "害怕的"],
+      "answer": "快樂的",
+      "example": "She is very happy today.",
+      "exampleTranslation": "她今天非常快樂。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "partOfSpeech": "n.",
+      "translation": "書;書籍",
+      "options": ["紙", "筆", "書;書籍", "筆記本"],
+      "answer": "書;書籍",
+      "example": "I like to read this book.",
+      "exampleTranslation": "我喜歡讀這本書。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "pen",
+      "phonetic": "/pen/",
+      "partOfSpeech": "n.",
+      "translation": "筆;原子筆",
+      "options": ["鉛筆", "筆;原子筆", "尺", "書"],
+      "answer": "筆;原子筆",
+      "example": "Please lend me a pen.",
+      "exampleTranslation": "請借我一枝原子筆。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "chair",
+      "phonetic": "/tʃer/",
+      "partOfSpeech": "n.",
+      "translation": "椅子",
+      "options": ["桌子", "椅子", "床", "窗戶"],
+      "answer": "椅子",
+      "example": "Please sit on the chair.",
+      "exampleTranslation": "請坐在椅子上。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "partOfSpeech": "n.",
+      "translation": "帽子",
+      "options": ["鞋子", "帽子", "衣服", "褲子"],
+      "answer": "帽子",
+      "example": "Put on your hat before going out.",
+      "exampleTranslation": "出門前戴上你的帽子。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "partOfSpeech": "n.",
+      "translation": "太陽",
+      "options": ["月亮", "星星", "太陽", "白雲"],
+      "answer": "太陽",
+      "example": "The sun is hot today.",
+      "exampleTranslation": "今天的太陽很熱。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "star",
+      "phonetic": "/stɑːr/",
+      "partOfSpeech": "n.",
+      "translation": "星星",
+      "options": ["月亮", "星星", "太陽", "白雲"],
+      "answer": "星星",
+      "example": "We can see stars at night.",
+      "exampleTranslation": "我們晚上可以看到星星。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "moon",
+      "phonetic": "/muːn/",
+      "partOfSpeech": "n.",
+      "translation": "月亮",
+      "options": ["月亮", "星星", "太陽", "地球"],
+      "answer": "月亮",
+      "example": "The moon shines in the dark sky.",
+      "exampleTranslation": "月亮在漆黑的天空中閃耀。"
+    }
+  ],
+  "lv4": [
+    {
+      "type": "vocabulary",
+      "word": "eraser",
+      "phonetic": "/ɪˈreɪ.sɚ/",
+      "partOfSpeech": "n.",
+      "translation": "橡皮擦",
+      "options": ["尺", "鉛筆", "橡皮擦", "剪刀"],
+      "answer": "橡皮擦",
+      "example": "Can I borrow your eraser?",
+      "exampleTranslation": "我可以借你的橡皮擦嗎？"
+    },
+    {
+      "type": "vocabulary",
+      "word": "ruler",
+      "phonetic": "/ˈruː.lɚ/",
+      "partOfSpeech": "n.",
+      "translation": "尺",
+      "options": ["尺", "書", "筆記本", "背包"],
+      "answer": "尺",
+      "example": "Use a ruler to draw a straight line.",
+      "exampleTranslation": "用尺畫一條直線。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "backpack",
+      "phonetic": "/ˈbæk.pæk/",
+      "partOfSpeech": "n.",
+      "translation": "背包;書包",
+      "options": ["皮夾", "手提包", "背包;書包", "行李箱"],
+      "answer": "背包;書包",
+      "example": "My backpack is very heavy today.",
+      "exampleTranslation": "我的書包今天很重。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "window",
+      "phonetic": "/ˈwɪn.doʊ/",
+      "partOfSpeech": "n.",
+      "translation": "窗戶",
+      "options": ["門", "窗戶", "牆壁", "地板"],
+      "answer": "窗戶",
+      "example": "Please close the window.",
+      "exampleTranslation": "請關上窗戶。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "door",
+      "phonetic": "/dɔːr/",
+      "partOfSpeech": "n.",
+      "translation": "門",
+      "options": ["窗戶", "門", "天花板", "牆壁"],
+      "answer": "門",
+      "example": "Open the door, please.",
+      "exampleTranslation": "請開門。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "teacher",
+      "phonetic": "/ˈtiː.tʃɚ/",
+      "partOfSpeech": "n.",
+      "translation": "教師;老師",
+      "options": ["學生", "教師;老師", "醫生", "警察"],
+      "answer": "教師;老師",
+      "example": "Our English teacher is very kind.",
+      "exampleTranslation": "我們的英文老師人很好。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "student",
+      "phonetic": "/ˈstuː.dənt/",
+      "partOfSpeech": "n.",
+      "translation": "學生",
+      "options": ["老師", "學生", "司機", "廚師"],
+      "answer": "學生",
+      "example": "The student is reading a book.",
+      "exampleTranslation": "那個學生正在讀書。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "partOfSpeech": "n.",
+      "translation": "學校",
+      "options": ["學校", "公園", "醫院", "超市"],
+      "answer": "學校",
+      "example": "I go to school by bus.",
+      "exampleTranslation": "我搭公車上學。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "class",
+      "phonetic": "/klæs/",
+      "partOfSpeech": "n.",
+      "translation": "班級;課堂",
+      "options": ["遊戲", "辦公室", "班級;課堂", "操場"],
+      "answer": "班級;課堂",
+      "example": "We have English class at ten.",
+      "exampleTranslation": "我們十點有英文課。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "morning",
+      "phonetic": "/ˈmɔːr.nɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "早上;上午",
+      "options": ["下午", "早上;上午", "晚上", "半夜"],
+      "answer": "早上;上午",
+      "example": "Good morning, everyone.",
+      "exampleTranslation": "大家早安。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "night",
+      "phonetic": "/naɪt/",
+      "partOfSpeech": "n.",
+      "translation": "夜晚;晚上",
+      "options": ["早上", "中午", "下午", "夜晚;晚上"],
+      "answer": "夜晚;晚上",
+      "example": "I sleep at night.",
+      "exampleTranslation": "我晚上睡壓。"
+    }
+  ],
+  "lv5": [
+    {
+      "type": "vocabulary",
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "partOfSpeech": "v.",
+      "translation": "游泳",
+      "options": ["跑步", "游泳", "跳舞", "唱歌"],
+      "answer": "游泳",
+      "example": "Fish can swim.",
+      "exampleTranslation": "魚會游泳。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "read",
+      "phonetic": "/riːd/",
+      "partOfSpeech": "v.",
+      "translation": "閱讀;讀",
+      "options": ["寫", "讀", "畫", "聽"],
+      "answer": "讀",
+      "example": "I read books every night.",
+      "exampleTranslation": "我每天晚上讀書。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "partOfSpeech": "v.",
+      "translation": "寫字;寫",
+      "options": ["讀", "寫", "唱", "跳"],
+      "answer": "寫",
+      "example": "Write your name here.",
+      "exampleTranslation": "在這裡寫下你的名字。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "partOfSpeech": "v.",
+      "translation": "唱歌",
+      "options": ["跳舞", "唱歌", "畫畫", "說話"],
+      "answer": "唱歌",
+      "example": "She likes to sing songs.",
+      "exampleTranslation": "她喜歡唱歌。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "dance",
+      "phonetic": "/dæns/",
+      "partOfSpeech": "v.",
+      "translation": "跳舞",
+      "options": ["跑步", "游泳", "唱歌", "跳舞"],
+      "answer": "跳舞",
+      "example": "They are dancing together.",
+      "exampleTranslation": "他們正在一起跳舞。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "partOfSpeech": "v.",
+      "translation": "跑步;跑",
+      "options": ["跑", "走", "坐", "站"],
+      "answer": "跑",
+      "example": "The boy runs very fast.",
+      "exampleTranslation": "那個男孩跑得很快。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "partOfSpeech": "v.",
+      "translation": "跳躍;跳",
+      "options": ["跳", "跑", "游", "飛"],
+      "answer": "跳",
+      "example": "Frogs can jump high.",
+      "exampleTranslation": "青蛙可以跳很高。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "fly",
+      "phonetic": "/flaɪ/",
+      "partOfSpeech": "v.",
+      "translation": "飛行;飛",
+      "options": ["爬", "飛", "跑", "游"],
+      "answer": "飛",
+      "example": "Birds can fly in the sky.",
+      "exampleTranslation": "鳥可以在天空飛。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "cook",
+      "phonetic": "/kʊk/",
+      "partOfSpeech": "v.",
+      "translation": "烹調;煮飯",
+      "options": ["吃", "買", "煮飯", "洗"],
+      "answer": "煮飯",
+      "example": "My dad cooks on weekends.",
+      "exampleTranslation": "我爸爸週末煮飯。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "wash",
+      "phonetic": "/wɑːʃ/",
+      "partOfSpeech": "v.",
+      "translation": "洗滌;洗",
+      "options": ["洗", "弄髒", "擦乾", "收納"],
+      "answer": "洗",
+      "example": "Wash your hands before eating.",
+      "exampleTranslation": "吃飯前要洗手。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "partOfSpeech": "v.",
+      "translation": "睡覺",
+      "options": ["起床", "睡覺", "作夢", "休息"],
+      "answer": "睡覺",
+      "example": "Go to sleep early.",
+      "exampleTranslation": "早點去睡覺。"
+    }
+  ],
+  "lv6": [
+    {
+      "type": "vocabulary",
+      "word": "family",
+      "phonetic": "/ˈfæm.əl.i/",
+      "partOfSpeech": "n.",
+      "translation": "家庭;家人",
+      "options": ["朋友", "家庭;家人", "鄰居", "同事"],
+      "answer": "家庭;家人",
+      "example": "I love my family.",
+      "exampleTranslation": "我愛我的家人。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "friend",
+      "phonetic": "/frend/",
+      "partOfSpeech": "n.",
+      "translation": "朋友",
+      "options": ["敵人", "朋友", "同學", "親戚"],
+      "answer": "朋友",
+      "example": "She is my best friend.",
+      "exampleTranslation": "她是我最好的朋友。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "house",
+      "phonetic": "/haʊs/",
+      "partOfSpeech": "n.",
+      "translation": "房屋;房子",
+      "options": ["房屋;房子", "商店", "工廠", "帳篷"],
+      "answer": "房屋;房子",
+      "example": "They bought a new house.",
+      "exampleTranslation": "他們買了一棟新房子。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "garden",
+      "phonetic": "/ˈɡɑːr.dən/",
+      "partOfSpeech": "n.",
+      "translation": "花園;菜園",
+      "options": ["客廳", "花園;菜園", "車庫", "陽台"],
+      "answer": "花園;菜園",
+      "example": "There are flowers in the garden.",
+      "exampleTranslation": "花園裡有花。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "kitchen",
+      "phonetic": "/ˈkɪtʃ.ən/",
+      "partOfSpeech": "n.",
+      "translation": "廚房",
+      "options": ["臥室", "浴室", "廚房", "客廳"],
+      "answer": "廚房",
+      "example": "Mom is cooking in the kitchen.",
+      "exampleTranslation": "媽媽正在廚房煮飯。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "bedroom",
+      "phonetic": "/ˈbed.ruːm/",
+      "partOfSpeech": "n.",
+      "translation": "臥室;睡房",
+      "options": ["客廳", "臥室;睡房", "書房", "浴室"],
+      "answer": "臥室;睡房",
+      "example": "My bedroom has a small desk.",
+      "exampleTranslation": "我的臥室有一張小書桌。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "clock",
+      "phonetic": "/klɑːk/",
+      "partOfSpeech": "n.",
+      "translation": "時鐘;鐘",
+      "options": ["手錶", "時鐘;鐘", "日曆", "鏡子"],
+      "answer": "時鐘;鐘",
+      "example": "The clock on the wall shows ten o'clock.",
+      "exampleTranslation": "牆上的鐘顯示十點。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "watch",
+      "phonetic": "/wɑːtʃ/",
+      "partOfSpeech": "n./v.",
+      "translation": "手錶;觀看",
+      "options": ["手錶", "時鐘", "眼鏡", "相機"],
+      "answer": "手錶",
+      "example": "He wears a digital watch.",
+      "exampleTranslation": "他戴著一只數位手錶。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "phone",
+      "phonetic": "/foʊn/",
+      "partOfSpeech": "n.",
+      "translation": "電話;手機",
+      "options": ["電腦", "電視", "電話;手機", "收音機"],
+      "answer": "電話;手機",
+      "example": "Please answer the phone.",
+      "exampleTranslation": "請接電話。"
+    }
+  ],
+  "lv7": [
+    {
+      "type": "vocabulary",
+      "word": "yesterday",
+      "phonetic": "/ˈjes.tɚ.deɪ/",
+      "partOfSpeech": "n./adv.",
+      "translation": "昨天",
+      "options": ["明天", "今天", "昨天", "前天"],
+      "answer": "昨天",
+      "example": "It rained yesterday.",
+      "exampleTranslation": "昨天下午下雨了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "last night",
+      "phonetic": "/læst naɪt/",
+      "partOfSpeech": "phrase",
+      "translation": "昨晚",
+      "options": ["今晚", "昨晚", "明晚", "前晚"],
+      "answer": "昨晚",
+      "example": "I watched a movie last night.",
+      "exampleTranslation": "我昨晚看了一部電影。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "afternoon",
+      "phonetic": "/ˌæf.tɚˈnuːn/",
+      "partOfSpeech": "n.",
+      "translation": "下午",
+      "options": ["早上", "中午", "下午", "晚上"],
+      "answer": "下午",
+      "example": "We play soccer in the afternoon.",
+      "exampleTranslation": "我們下午踢足球。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "evening",
+      "phonetic": "/ˈiːv.nɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "傍晚;晚上",
+      "options": ["早上", "下午", "傍晚;晚上", "半夜"],
+      "answer": "傍晚;晚上",
+      "example": "He eats dinner in the evening.",
+      "exampleTranslation": "他在晚上吃晚餐。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "play",
+      "phonetic": "/pleɪ/",
+      "partOfSpeech": "v.",
+      "translation": "玩耍;播放;彈奏",
+      "options": ["玩耍", "工作", "睡覺", "學習"],
+      "answer": "玩耍",
+      "example": "Children love to play games.",
+      "exampleTranslation": "孩子們喜歡玩遊戲。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "listen",
+      "phonetic": "/ˈlɪs.ən/",
+      "partOfSpeech": "v.",
+      "translation": "聽;聆聽",
+      "options": ["看", "說", "聽", "寫"],
+      "answer": "聽",
+      "example": "Listen to the music.",
+      "exampleTranslation": "聽音樂。"
+    }
+  ],
+  "lv8": [
+    {
+      "type": "vocabulary",
+      "word": "behind",
+      "phonetic": "/bɪˈhaɪnd/",
+      "partOfSpeech": "prep.",
+      "translation": "在...後面",
+      "options": ["在...前面", "在...後面", "在...上面", "在...下面"],
+      "answer": "在...後面",
+      "example": "The cat is hiding behind the door.",
+      "exampleTranslation": "貓咪正躲在門後面。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "under",
+      "phonetic": "/ˈʌn.dɚ/",
+      "partOfSpeech": "prep.",
+      "translation": "在...正下方;在...之處",
+      "options": ["在...上面", "在...正下方", "在...旁邊", "在...裡面"],
+      "answer": "在...正下方",
+      "example": "The key is under the rug.",
+      "exampleTranslation": "鑰匙在地毯下面。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "near",
+      "phonetic": "/nɪr/",
+      "partOfSpeech": "prep./adj.",
+      "translation": "在...附近;近的",
+      "options": ["遠的", "附近的", "在...附近;近的", "旁邊的"],
+      "answer": "在...附近;近的",
+      "example": "The school is near my house.",
+      "exampleTranslation": "學校在我家附近。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "between",
+      "phonetic": "/bɪˈtwiːn/",
+      "partOfSpeech": "prep.",
+      "translation": "在...二者之間",
+      "options": ["在...之中(多個)", "在...二者之間", "在...上面", "在...下面"],
+      "answer": "在...二者之間",
+      "example": "The bank is between the school and the library.",
+      "exampleTranslation": "銀行在學校和圖書館之間。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "next to",
+      "phonetic": "/nekst tuː/",
+      "partOfSpeech": "prep.",
+      "translation": "在...隔壁;在...旁邊",
+      "options": ["在...隔壁;在...旁邊", "在...上面", "在...後面", "在...前面"],
+      "answer": "在...隔壁;在...旁邊",
+      "example": "He sits next to me in class.",
+      "exampleTranslation": "他在班上坐在我隔壁。"
+    }
+  ],
+  "lv9": [
+    {
+      "type": "vocabulary",
+      "word": "already",
+      "phonetic": "/ɑːlˈred.i/",
+      "partOfSpeech": "adv.",
+      "translation": "已經",
+      "options": ["尚未", "已經", "曾經", "剛才"],
+      "answer": "已經",
+      "example": "I have already eaten dinner.",
+      "exampleTranslation": "我已經吃過晚餐了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "ever",
+      "phonetic": "/ˈev.ɚ/",
+      "partOfSpeech": "adv.",
+      "translation": "曾經;在任何時候",
+      "options": ["從不", "曾經;在任何時候", "剛好", "時常"],
+      "answer": "曾經;在任何時候",
+      "example": "Have you ever been to Japan?",
+      "exampleTranslation": "你曾經去過日本嗎？"
+    },
+    {
+      "type": "vocabulary",
+      "word": "never",
+      "phonetic": "/ˈnev.ɚ/",
+      "partOfSpeech": "adv.",
+      "translation": "從未;從不",
+      "options": ["曾經", "總是", "有時", "從未;從不"],
+      "answer": "從未;從不",
+      "example": "I have never seen snow.",
+      "exampleTranslation": "我從未見過雪。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "just",
+      "phonetic": "/dʒʌst/",
+      "partOfSpeech": "adv.",
+      "translation": "剛才;僅僅",
+      "options": ["很久以前", "剛才;僅僅", "已經", "尚未"],
+      "answer": "剛才;僅僅",
+      "example": "They have just arrived.",
+      "exampleTranslation": "他們剛到。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "since",
+      "phonetic": "/sɪns/",
+      "partOfSpeech": "prep./conj.",
+      "translation": "自從;從...以來",
+      "options": ["在...之前", "自從;從...以來", "直到", "因為"],
+      "answer": "自從;從...以來",
+      "example": "I have lived here since 2018.",
+      "exampleTranslation": "我自從 2018 年就住在這裡了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "yet",
+      "phonetic": "/jet/",
+      "partOfSpeech": "adv.",
+      "translation": "尚(未);還(沒)",
+      "options": ["已經", "尚未", "尚(未);還(沒)", "曾經"],
+      "answer": "尚(未);還(沒)",
+      "example": "Have you finished your homework yet?",
+      "exampleTranslation": "你做完功課了嗎？"
+    }
+  ],
+  "lv10": [
+    {
+      "type": "vocabulary",
+      "word": "communicate",
+      "phonetic": "/kəˈmjuː.nə.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "溝通;交流",
+      "options": ["隱瞞", "溝通;交流", "爭吵", "分離"],
+      "answer": "溝通;交流",
+      "example": "Languages help us communicate with others.",
+      "exampleTranslation": "語言幫助我們與他人溝通。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "environment",
+      "phonetic": "/ɪnˈvaɪ.rən.mənt/",
+      "partOfSpeech": "n.",
+      "translation": "環境;自然環境",
+      "options": ["環境;自然環境", "政府", "科技", "經濟"],
+      "answer": "環境;自然環境",
+      "example": "We must protect the forest environment.",
+      "exampleTranslation": "我們必須保護森林環境。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "responsibility",
+      "phonetic": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/",
+      "partOfSpeech": "n.",
+      "translation": "責任;職責",
+      "options": ["權利", "興趣", "責任;職責", "機會"],
+      "answer": "責任;職責",
+      "example": "It is our responsibility to keep the school clean.",
+      "exampleTranslation": "保持學校整潔是我們的責任。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "challenge",
+      "phonetic": "/ˈtʃæl.ɪndʒ/",
+      "partOfSpeech": "n./v.",
+      "translation": "挑戰",
+      "options": ["成功", "安全", "挑戰", "失敗"],
+      "answer": "挑戰",
+      "example": "Learning a new language is a great challenge.",
+      "exampleTranslation": "學習一門新語言是一大挑戰。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "necessary",
+      "phonetic": "/ˈnes.ə.ser.i/",
+      "partOfSpeech": "adj.",
+      "translation": "必要的;必需的",
+      "options": ["選配的", "必要的;必需的", "不重要的", "浪費的"],
+      "answer": "必要的;必需的",
+      "example": "It is necessary to wear a mask in the hospital.",
+      "exampleTranslation": "在醫院戴口罩是必要的。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "successful",
+      "phonetic": "/səkˈses.fəl/",
+      "partOfSpeech": "adj.",
+      "translation": "成功的",
+      "options": ["失敗的", "成功的", "簡單的", "倒楣的"],
+      "answer": "成功的",
+      "example": "He is a successful businessman.",
+      "exampleTranslation": "他是一位成功的商人。"
+    }
+  ]
+};
+</script>

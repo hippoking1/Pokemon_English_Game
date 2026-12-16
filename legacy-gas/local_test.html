@@ -1,0 +1,6353 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>寶可夢英語冒險世界 PokeEnglish</title>
+  <style>
+/* ================= 基礎變數與重設 ================= */
+:root {
+  --poke-yellow: #FFCC00;
+  --poke-yellow-dark: #D5A100;
+  --poke-blue: #0A2E5C;
+  --poke-blue-light: #3B4CCA;
+  --poke-red: #FF1C1C;
+  --poke-red-dark: #CC0000;
+  --bg-gradient: linear-gradient(135deg, #8bc34a 0%, #4caf50 50%, #009688 100%);
+  --glass-bg: rgba(255, 255, 255, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --text-dark: #1E293B;
+  --text-light: #F8FAFC;
+  --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans TC', 'Helvetica Neue', sans-serif;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* ================= 遊戲主容器 ================= */
+.game-container {
+  width: 100%;
+  max-width: 600px;
+  height: 95vh;
+  max-height: 850px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  border: 4px solid var(--poke-blue);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ================= 畫面控制 (SPA) ================= */
+.screen {
+  display: none;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  flex-direction: column;
+  overflow-y: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.screen.active {
+  display: flex;
+  animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ================= Glassmorphism 玻璃磨登感 ================= */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* ================= 遊戲標題與排版 ================= */
+.text-center {
+  text-align: center;
+}
+
+.game-title {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2rem;
+  color: var(--poke-yellow);
+  text-shadow: 4px 4px 0px var(--poke-blue);
+  margin-top: 20px;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+}
+
+.game-title span {
+  color: #FFFFFF;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  font-weight: 900;
+  color: var(--text-light);
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  margin-bottom: 30px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--text-light);
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.5);
+}
+
+.divider span {
+  padding: 0 10px;
+}
+
+/* ================= 按鈕設計 (寶可夢風格) ================= */
+.poke-btn {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-weight: 900;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+  border: 3px solid var(--poke-blue);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 0px var(--poke-blue);
+  position: relative;
+  text-decoration: none;
+  text-align: center;
+}
+
+.poke-btn:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.red-btn {
+  background-color: var(--poke-red);
+  color: white;
+}
+.red-btn:hover {
+  background-color: var(--poke-red-dark);
+}
+
+.blue-btn {
+  background-color: var(--poke-blue-light);
+  color: white;
+}
+.blue-btn:hover {
+  background-color: var(--poke-blue);
+}
+
+.yellow-btn {
+  background-color: var(--poke-yellow);
+  color: var(--poke-blue);
+}
+.yellow-btn:hover {
+  background-color: var(--poke-yellow-dark);
+}
+
+.text-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  box-shadow: none;
+}
+.text-btn:active {
+  transform: scale(0.95);
+}
+
+.small-btn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-width: 2px;
+  box-shadow: 0 2px 0px var(--poke-blue);
+}
+
+.large-btn {
+  font-size: 1.25rem;
+  padding: 16px 32px;
+  width: 100%;
+}
+
+/* 精靈球圖標按鈕 */
+.ball-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.ball-icon::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--poke-blue);
+  background: linear-gradient(to bottom, var(--poke-red) 50%, white 50%);
+  position: relative;
+}
+
+.btn-ball-center {
+  position: absolute;
+  left: calc(24px - 1px); /* 調整位置 */
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid var(--poke-blue);
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: none; /* 使用 CSS 模擬時，精靈球按鈕圖示內部裝飾 */
+}
+
+/* ================= 登入與角色建立頁面 ================= */
+.login-card {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  padding: 22px;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  flex-shrink: 0;
+}
+
+.login-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 4px;
+  border-radius: 14px;
+  border: 2px solid var(--poke-blue);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.login-tab-btn {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 12px;
+  font-family: 'Noto Sans TC', sans-serif;
+  font-weight: 900;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  text-align: center;
+  outline: none;
+  user-select: none;
+}
+
+.login-tab-btn.active {
+  background: white;
+  color: var(--poke-blue);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#login-screen .glass-panel {
+  height: auto;
+  min-height: 100%;
+  justify-content: flex-start;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.input-label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.input-help-text {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+.box-title {
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.question-translation {
+  text-align: center;
+  font-size: 1rem;
+  color: #c0392b;
+  font-weight: bold;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.55);
+  padding: 8px 12px;
+  border-radius: 10px;
+  border-left: 4px solid var(--poke-red);
+  line-height: 1.4;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* 密碼欄位 Wrapper 與眼睛按鈕 */
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding: 12px;
+  padding-right: 45px;
+  border: 2px solid var(--poke-blue);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--poke-blue);
+  background: white;
+  outline: none;
+}
+
+.password-input-wrapper input:focus {
+  border-color: var(--poke-red);
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  color: var(--poke-blue);
+  user-select: none;
+}
+
+/* 時間設定步進器 Stepper */
+.number-stepper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 2px solid var(--poke-blue);
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+}
+
+.number-stepper input[type="number"] {
+  flex: 1;
+  text-align: center;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: var(--poke-blue);
+  padding: 10px;
+  width: 100%;
+  margin: 0;
+  background: white;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.number-stepper input[type="number"]::-webkit-outer-spin-button,
+.number-stepper input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.stepper-btn {
+  background: #e2e8f0;
+  color: var(--poke-blue);
+  border: none;
+  width: 55px;
+  height: 44px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+  outline: none;
+  user-select: none;
+}
+
+.stepper-btn:hover {
+  background: #cbd5e1;
+}
+
+.stepper-btn:active {
+  background: #94a3b8;
+}
+
+.login-card h3 {
+  color: white;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 4px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 8px;
+}
+
+select, input[type="text"], input[type="url"] {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--poke-blue);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--poke-blue);
+  background: white;
+  outline: none;
+}
+
+select:focus, input[type="text"]:focus, input[type="url"]:focus {
+  border-color: var(--poke-red);
+}
+
+.avatar-picker-title {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-align: left;
+  margin-top: 5px;
+}
+
+.avatar-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.avatar-opt {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 6px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1.6rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.avatar-opt:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.avatar-opt.active {
+  background: white;
+  border-color: var(--poke-yellow);
+  color: var(--poke-blue);
+  transform: translateY(-4px) scale(1.06);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-name {
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-top: 6px;
+  opacity: 0.9;
+}
+
+/* ================= 主選單頁面 ================= */
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: white;
+}
+
+.user-avatar {
+  font-size: 2.5rem;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  display: inline-block;
+  line-height: 1;
+}
+
+.user-info h2 {
+  font-size: 1.4rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.user-level-badge {
+  display: inline-block;
+  background: var(--poke-yellow);
+  color: var(--poke-blue);
+  font-weight: 900;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  border: 1.5px solid var(--poke-blue);
+  margin-top: 4px;
+}
+
+.xp-bar-container {
+  margin-bottom: 24px;
+}
+
+.xp-bar-label {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.xp-bar-outer {
+  width: 100%;
+  height: 14px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 7px;
+  overflow: hidden;
+  border: 1.5px solid white;
+}
+
+.xp-bar-inner {
+  height: 100%;
+  background: linear-gradient(to right, #4caf50, #8bc34a);
+  border-radius: 5px;
+  width: 0%;
+  transition: width 0.5s ease-out;
+}
+
+.energy-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.energy-title {
+  color: white;
+  font-weight: bold;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.energy-timer {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 2.2rem;
+  color: var(--poke-yellow);
+  text-shadow: 2px 2px 0 var(--poke-blue);
+  margin: 10px 0;
+}
+
+.energy-desc {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+.menu-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-sub-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ================= 冒險對戰頁面 ================= */
+.battle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 45px;
+  margin-bottom: 10px;
+}
+
+.battle-timer {
+  color: white;
+  font-weight: bold;
+  font-size: 0.95rem;
+  background: rgba(0,0,0,0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.difficulty-badge {
+  background: var(--poke-yellow);
+  color: var(--poke-blue);
+  font-weight: bold;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  border: 1.5px solid var(--poke-blue);
+}
+
+.battle-arena {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background: radial-gradient(circle, #e2f5d3 0%, #b2e396 70%, #6ab04c 100%);
+  border-radius: 20px;
+  border: 3px solid var(--poke-blue);
+  padding: 15px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.15);
+  min-height: 250px;
+  margin-bottom: 15px;
+}
+
+/* 戰鬥平台效果 */
+.battle-arena::before {
+  content: '';
+  position: absolute;
+  width: 140px;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+  top: 105px;
+  right: 25px;
+  z-index: 1;
+}
+
+.battle-arena::after {
+  content: '';
+  position: absolute;
+  width: 160px;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+  bottom: 10px;
+  left: 20px;
+  z-index: 1;
+}
+
+/* 寶可夢對戰單位排版 */
+.pokemon-slot {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  z-index: 2;
+  position: relative;
+}
+
+.enemy-slot {
+  flex-direction: row;
+  justify-content: flex-end;
+  padding-right: 10px;
+}
+
+.player-slot {
+  flex-direction: row;
+  justify-content: flex-start;
+  padding-left: 10px;
+  margin-top: -10px;
+}
+
+.pokemon-status-panel {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--poke-blue);
+  border-radius: 12px 4px 12px 4px;
+  padding: 8px 12px;
+  width: 180px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.pokemon-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.pkmn-name {
+  font-weight: 900;
+  font-size: 0.85rem;
+  color: var(--poke-blue);
+}
+
+.pkmn-level {
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.hp-bar-outer {
+  width: 100%;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #aaa;
+  margin-bottom: 2px;
+}
+
+.hp-bar-inner {
+  height: 100%;
+  width: 100%;
+  transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+.hp-green { background-color: #4caf50; }
+.hp-orange { background-color: #ff9800; }
+.hp-red { background-color: #f44336; }
+
+.hp-text {
+  font-size: 0.65rem;
+  text-align: right;
+  font-weight: bold;
+  color: #333;
+}
+
+.pokemon-image-container {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.pokemon-sprite {
+  font-size: 4rem;
+  line-height: 1;
+  transition: all 0.3s ease;
+  user-select: none;
+  filter: drop-shadow(2px 4px 4px rgba(0,0,0,0.25));
+  animation: float-sprite 3s ease-in-out infinite;
+}
+
+@keyframes float-sprite {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.player-sprite-img {
+  font-size: 4.5rem;
+}
+
+/* ================= 動畫特效 ================= */
+/* 晃動動畫 */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-15px) rotate(-5deg); }
+  30% { transform: translateX(12px) rotate(4deg); }
+  45% { transform: translateX(-10px) rotate(-3deg); }
+  60% { transform: translateX(8px) rotate(2deg); }
+  75% { transform: translateX(-4px) rotate(-1deg); }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* 捕捉中寶可夢淡出吸入動畫 */
+@keyframes capture-fade {
+  0% { transform: scale(1) translateY(0); opacity: 1; filter: sepia(1) saturate(10) hue-rotate(320deg) brightness(1.2); }
+  50% { transform: scale(0.5) translateY(-30px); opacity: 0.5; }
+  100% { transform: scale(0) translateY(-60px); opacity: 0; filter: sepia(1) saturate(10) hue-rotate(320deg) brightness(1.2); }
+}
+
+.captured-fading {
+  animation: capture-fade 0.8s ease-in-out forwards;
+}
+
+/* 精靈球丟擲軌跡 */
+@keyframes throw-ball {
+  0% { transform: translate(-180px, 120px) rotate(0deg) scale(0.5); opacity: 0; }
+  15% { opacity: 1; }
+  50% { transform: translate(-80px, -60px) rotate(180deg) scale(1.3); }
+  100% { transform: translate(0px, 0px) rotate(360deg) scale(1); }
+}
+
+/* 精靈球落地搖晃 */
+@keyframes ball-wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  10%, 30%, 50% { transform: rotate(-15deg); }
+  20%, 40%, 60% { transform: rotate(15deg); }
+  70% { transform: scale(1); }
+  80% { transform: scale(1.1); box-shadow: 0 0 15px #FFCC00; }
+  90% { transform: scale(1); }
+}
+
+.pokeball-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  margin-top: -20px;
+  margin-left: -20px;
+  z-index: 10;
+}
+
+.pokeball-sprite {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--poke-blue);
+  background: linear-gradient(to bottom, var(--poke-red) 50%, white 50%);
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.pokeball-sprite::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--poke-blue);
+  margin-top: -2px;
+}
+
+.pokeball-sprite::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: white;
+  border: 3px solid var(--poke-blue);
+  margin-top: -6px;
+  margin-left: -6px;
+  z-index: 2;
+  box-shadow: 0 0 0 2px white;
+}
+
+/* 啟動丟擲動畫 */
+.throwing {
+  animation: throw-ball 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+/* 啟動搖晃判定動畫 */
+.wiggling {
+  animation: ball-wiggle 2.2s ease-in-out forwards;
+}
+
+/* 捕獲成功發光 */
+.capture-success::after {
+  background: #4caf50 !important;
+  box-shadow: 0 0 12px #4caf50;
+}
+
+/* 捕獲失敗爆開 */
+@keyframes ball-break {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.5; filter: brightness(1.5); }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+.ball-broken {
+  animation: ball-break 0.4s ease-out forwards;
+}
+
+/* ================= 答題操作面板 ================= */
+.battle-action-panel {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.question-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.word-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 8px;
+}
+
+#question-word {
+  font-size: 1.8rem;
+  color: var(--poke-blue);
+  font-weight: 900;
+  text-shadow: 1px 1px 0px white;
+  letter-spacing: 0.5px;
+}
+
+.audio-btn {
+  background: white;
+  border: 1.5px solid var(--poke-blue);
+  border-radius: 16px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: var(--poke-blue);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.audio-btn:hover {
+  background: #f0f0f0;
+}
+
+.question-prompt {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.option-btn {
+  background: white;
+  border: 2px solid var(--poke-blue);
+  border-radius: 10px;
+  padding: 12px 8px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 3px 0px var(--poke-blue);
+}
+
+.option-btn:hover {
+  background: #fdfefe;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0px var(--poke-blue);
+}
+
+.option-btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+/* 答題回饋 */
+.option-correct {
+  background-color: #c8e6c9 !important;
+  border-color: #2e7d32 !important;
+  color: #1b5e20 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.option-incorrect {
+  background-color: #ffcdd2 !important;
+  border-color: #c62828 !important;
+  color: #b71c1c !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* 捕捉面板 */
+.capture-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.capture-container h3 {
+  color: var(--poke-red);
+  font-size: 1.3rem;
+  font-weight: 900;
+  text-shadow: 1px 1px 0px white;
+}
+
+.capture-container p {
+  color: #333;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* 閃爍動畫 */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); box-shadow: 0 0 15px rgba(255, 28, 28, 0.4); }
+}
+
+.animate-pulse {
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+/* ================= 戰鬥消息對話框 ================= */
+.battle-message {
+  background: #1e293b;
+  color: white;
+  border: 3px solid var(--poke-yellow);
+  border-radius: 12px;
+  padding: 10px 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: bold;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  animation: fadeIn 0.2s ease-out;
+  flex-shrink: 0;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ================= 今日進度與圖鑑 ================= */
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.screen-header h2 {
+  color: white;
+  font-size: 1.3rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.stats-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tab-btn {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: white;
+  color: var(--poke-blue);
+  border-color: var(--poke-yellow);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.tab-content {
+  display: none;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.tab-content.active-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stats-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  border: 2px solid var(--poke-blue);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.stats-num {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 1.2rem;
+  color: var(--poke-blue-light);
+  margin-bottom: 5px;
+}
+
+.stats-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #666;
+}
+
+.difficulty-progress-bar {
+  width: 100%;
+  height: 16px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1.5px solid white;
+  margin: 12px 0 6px 0;
+}
+
+.difficulty-fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--poke-blue-light), var(--poke-red));
+  border-radius: 6px;
+  transition: width 0.5s ease-out;
+}
+
+.difficulty-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: white;
+  font-weight: bold;
+  opacity: 0.9;
+  margin-bottom: 10px;
+}
+
+.chart-desc {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* 圖鑑排版 */
+.pokedex-summary {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  text-align: right;
+}
+
+.pokedex-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding-bottom: 20px;
+}
+
+.pokedex-item {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid var(--poke-blue);
+  border-radius: 12px;
+  padding: 10px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.pokedex-item.locked {
+  background: rgba(0, 0, 0, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.pokedex-item.locked .pokedex-sprite {
+  filter: brightness(0) invert(0.9);
+  opacity: 0.25;
+}
+
+.pokedex-no {
+  font-size: 0.65rem;
+  font-weight: bold;
+  color: #888;
+  position: absolute;
+  top: 5px;
+  left: 8px;
+}
+
+.pokedex-item.locked .pokedex-no {
+  color: rgba(255,255,255,0.4);
+}
+
+.pokedex-item .pokedex-sprite {
+  font-size: 2.2rem;
+  margin: 10px 0 5px 0;
+}
+
+.pokedex-name {
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: var(--poke-blue);
+  text-align: center;
+}
+
+.pokedex-item.locked .pokedex-name {
+  color: rgba(255,255,255,0.4);
+}
+
+.pokedex-count-badge {
+  background: var(--poke-red);
+  color: white;
+  font-size: 0.6rem;
+  font-weight: bold;
+  padding: 1px 6px;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+
+/* ================= 設定頁面 ================= */
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.settings-intro {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: white;
+  font-weight: bold;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: white;
+  font-size: 0.85rem;
+}
+
+.sync-status-panel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0,0,0,0.2);
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f44336; /* 預設紅色 (未連接) */
+  display: inline-block;
+}
+
+.status-dot.online {
+  background: #4caf50;
+  box-shadow: 0 0 8px #4caf50;
+}
+
+.status-dot.pending {
+  background: #ff9800;
+  box-shadow: 0 0 8px #ff9800;
+}
+
+.settings-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.instructions-card h3 {
+  font-size: 0.95rem;
+  color: var(--poke-blue);
+  margin-bottom: 8px;
+  font-weight: 900;
+}
+
+.instructions-card ol {
+  padding-left: 18px;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #333;
+  font-weight: bold;
+}
+
+.instructions-card li {
+  margin-bottom: 5px;
+}
+
+/* ================= 訓練家競技場 PvP 樣式 ================= */
+.opponent-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.opponent-card:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.opponent-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+}
+
+.opponent-avatar {
+  font-size: 2rem;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 4px;
+  border-radius: 50%;
+  border: 1.5px solid white;
+}
+
+.opponent-details {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.opponent-name {
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+.opponent-sub {
+  font-size: 0.75rem;
+  font-weight: bold;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.opponent-record {
+  color: var(--poke-yellow);
+}
+
+/* 競技場戰鬥場地渲染 (紅藍競技場) */
+.arena-mode-bg {
+  background: radial-gradient(circle, #f9d5d5 0%, #df9999 50%, #c0392b 100%) !important;
+}
+
+.link-highlight {
+  color: var(--poke-blue-light);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ================= 手機端 RWD 響應式優化 ================= */
+@media (max-width: 600px) {
+  body {
+    align-items: flex-start;
+    padding: 0;
+  }
+
+  .game-container {
+    max-width: 100%;
+    width: 100%;
+    height: 100vh;
+    max-height: 100%;
+    border-radius: 0;
+    border: none;
+  }
+
+  .screen {
+    padding: 12px;
+  }
+
+  .glass-panel {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  #login-screen .glass-panel {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .login-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .login-tabs {
+    margin-bottom: 12px;
+  }
+
+  .login-tab-btn {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .game-title {
+    font-size: 1.6rem;
+    margin-top: 10px;
+    margin-bottom: 2px;
+  }
+
+  .subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+  }
+
+  /* 登入畫面 */
+  .avatar-options {
+    gap: 8px;
+  }
+  
+  .avatar-opt {
+    padding: 10px 4px;
+    font-size: 1.4rem;
+  }
+  
+  .avatar-name {
+    font-size: 0.7rem;
+  }
+
+  /* 主選單 */
+  .energy-summary {
+    padding: 12px;
+    margin-bottom: 15px;
+  }
+
+  .energy-timer {
+    font-size: 1.8rem;
+    margin: 5px 0;
+  }
+
+  .user-avatar {
+    font-size: 2rem;
+    padding: 6px;
+  }
+
+  .user-info h2 {
+    font-size: 1.2rem;
+  }
+
+  .large-btn {
+    font-size: 1.1rem;
+    padding: 12px 20px;
+  }
+
+  /* 戰鬥對戰畫面 */
+  #adventure-screen > * {
+    flex-shrink: 0;
+  }
+
+  .battle-header {
+    height: auto;
+    margin-bottom: 8px;
+    gap: 5px;
+  }
+
+  .battle-arena {
+    padding: 8px;
+    min-height: 200px;
+    margin-bottom: 8px;
+  }
+
+  /* 調整平台寬度以防重合 */
+  .battle-arena::before {
+    width: 110px;
+    height: 45px;
+    top: 75px;
+    right: 15px;
+  }
+
+  .battle-arena::after {
+    width: 120px;
+    height: 50px;
+    bottom: 5px;
+    left: 15px;
+  }
+
+  .pokemon-status-panel {
+    width: 140px;
+    padding: 6px 8px;
+  }
+
+  .pkmn-name {
+    font-size: 0.75rem;
+  }
+
+  .pkmn-level {
+    font-size: 0.65rem;
+  }
+
+  .pokemon-image-container {
+    width: 80px;
+    height: 80px;
+  }
+
+  .pokemon-sprite {
+    font-size: 2.8rem;
+  }
+
+  .player-sprite-img {
+    font-size: 3.2rem;
+  }
+
+  .battle-action-panel {
+    padding: 12px;
+    margin-bottom: 8px;
+  }
+
+  #question-word {
+    font-size: 1.5rem;
+  }
+
+  /* 答題選項在手機端改為單欄，防止中文翻譯太長時折行重疊破圖 */
+  .options-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .option-btn {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    text-align: left;
+    display: flex;
+    align-items: center;
+  }
+
+  .battle-message {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+  }
+
+  /* 圖鑑排版 */
+  .pokedex-grid {
+    grid-template-columns: repeat(2, 1fr); /* 手機端改為 2 欄，更易閱讀且不擠壓 */
+    gap: 8px;
+  }
+
+  .pokedex-item {
+    padding: 8px 4px;
+  }
+
+  .pokedex-item .pokedex-sprite {
+    font-size: 1.8rem;
+    margin: 8px 0 4px 0;
+  }
+
+  .pokedex-name {
+    font-size: 0.7rem;
+  }
+
+  /* 訓練家對戰競技場 */
+  .opponent-card {
+    padding: 10px 12px;
+  }
+
+  .opponent-avatar {
+    font-size: 1.6rem;
+    padding: 2px;
+  }
+
+  .opponent-name {
+    font-size: 0.9rem;
+  }
+
+  .opponent-sub {
+    font-size: 0.7rem;
+  }
+  
+  .challenge-btn {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+/* 針對超窄螢幕手機的極端適應 */
+@media (max-width: 360px) {
+  .pokemon-status-panel {
+    width: 120px;
+  }
+  
+  .pokemon-image-container {
+    width: 70px;
+    height: 70px;
+  }
+
+  .pokemon-sprite {
+    font-size: 2.4rem;
+  }
+
+  .player-sprite-img {
+    font-size: 2.8rem;
+  }
+}
+
+/* 進化特效相關 CSS */
+@keyframes evolution-glow {
+  0% {
+    transform: scale(1) rotate(0deg);
+    filter: brightness(1) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+  }
+  20% {
+    transform: scale(1.1) rotate(5deg);
+    filter: brightness(1.8) drop-shadow(0 0 15px rgba(255, 255, 255, 0.8));
+  }
+  40% {
+    transform: scale(0.9) rotate(-5deg);
+    filter: brightness(1.2) drop-shadow(0 0 8px rgba(255, 255, 255, 0.6));
+  }
+  60% {
+    transform: scale(1.3) rotate(10deg);
+    filter: brightness(2.5) drop-shadow(0 0 25px rgba(255, 255, 255, 1));
+  }
+  80% {
+    transform: scale(0.8) rotate(-10deg);
+    filter: brightness(0.6) drop-shadow(0 0 3px rgba(255, 255, 255, 0.3));
+  }
+  100% {
+    transform: scale(1.5) rotate(0deg);
+    filter: brightness(3.5) drop-shadow(0 0 40px rgba(255, 255, 255, 1));
+    opacity: 0;
+  }
+}
+
+.evolution-active {
+  animation: evolution-glow 3.0s cubic-bezier(.25,.8,.25,1) forwards;
+}
+
+/* 進化面板樣式 */
+.evolution-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.evolution-title {
+  font-weight: bold;
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  color: var(--poke-yellow);
+  text-shadow: 0 0 5px rgba(255, 204, 0, 0.4);
+  letter-spacing: 1px;
+}
+
+.evolution-desc {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.evolution-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 6px;
+  font-size: 0.75rem;
+  margin-bottom: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+}
+
+</style>
+  <!-- 引入 Google Fonts 增加遊戲風格感 -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="game-container">
+    
+    <!-- ================= 登入與角色管理畫面 ================= -->
+    <section id="login-screen" class="screen active">
+      <div class="glass-panel text-center">
+        <h1 class="game-title">Poke<span>English</span></h1>
+        <p class="subtitle">寶可夢英語冒險學習世界</p>
+        
+        <div class="login-tabs">
+          <button id="tab-login" class="login-tab-btn active">訓練家登入</button>
+          <button id="tab-register" class="login-tab-btn">建立新玩家</button>
+        </div>
+        
+        <div id="login-box" class="login-card">
+          <h3 class="box-title">👤 選擇現有角色</h3>
+          <select id="user-select">
+            <option value="">-- 請選擇角色 --</option>
+          </select>
+          <div class="password-input-wrapper">
+            <input type="password" id="login-password" placeholder="請輸入密碼..." maxlength="6">
+            <button type="button" id="btn-toggle-password" class="toggle-password-btn" aria-label="顯示密碼">👁️</button>
+          </div>
+          <button id="btn-login" class="poke-btn blue-btn">開始冒險</button>
+        </div>
+        
+        <div id="create-box" class="login-card hidden">
+          <h3 class="box-title">🆕 建立新訓練家</h3>
+          
+          <div class="input-group">
+            <label for="new-username" class="input-label">👤 訓練家名稱</label>
+            <input type="text" id="new-username" placeholder="請輸入訓練家名稱 (最多 12 字)" maxlength="12">
+          </div>
+          
+          <div class="input-group">
+            <label for="new-user-password" class="input-label">🔑 設定登入密碼</label>
+            <div class="password-input-wrapper">
+              <input type="password" id="new-user-password" placeholder="請設定 4-6 位數密碼" maxlength="6">
+              <button type="button" id="btn-toggle-new-password" class="toggle-password-btn" aria-label="顯示密碼">👁️</button>
+            </div>
+            <span class="input-help-text">⚠️ 密碼可用於防止他人誤登你的帳號，請務必記住！</span>
+          </div>
+          
+          <div class="avatar-picker-title">選擇你的夥伴頭像</div>
+          <div class="avatar-options">
+            <div class="avatar-opt active" data-avatar="🐹">🐹 <span class="avatar-name">電鼠</span></div>
+            <div class="avatar-opt" data-avatar="🦊">🦊 <span class="avatar-name">火狐</span></div>
+            <div class="avatar-opt" data-avatar="🐸">🐸 <span class="avatar-name">草蛙</span></div>
+            <div class="avatar-opt" data-avatar="🐢">🐢 <span class="avatar-name">水龜</span></div>
+          </div>
+          
+          <button id="btn-create-user" class="poke-btn red-btn">建立並登入</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 主選單畫面 ================= -->
+    <section id="menu-screen" class="screen">
+      <div class="glass-panel">
+        <div class="user-header">
+          <div class="user-info">
+            <span id="menu-user-avatar" class="user-avatar">🐹</span>
+            <div>
+              <h2 id="menu-user-name">訓練家</h2>
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 4px;">
+                <div class="user-level-badge" style="margin: 0;">Lv.<span id="menu-user-level">1</span></div>
+                <span style="color: #ffd700; font-weight: bold; font-size: 0.95rem;">🪙 <span id="menu-coins">0</span></span>
+              </div>
+            </div>
+          </div>
+          <button id="btn-logout" class="poke-btn text-btn">登出</button>
+        </div>
+
+        <!-- 玩家經驗值條 -->
+        <div class="xp-bar-container">
+          <div class="xp-bar-label">經驗值: <span id="menu-xp-text">0/100</span></div>
+          <div class="xp-bar-outer">
+            <div id="menu-xp-inner" class="xp-bar-inner" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <!-- 每日能量與進度摘要 -->
+        <div class="energy-summary glass-card">
+          <div class="energy-title">🕒 今日剩餘學習能量</div>
+          <div class="energy-timer" id="menu-timer">15:00</div>
+          <p class="energy-desc">完成對戰可消耗能量進行學習。</p>
+          <button id="btn-buy-energy" class="poke-btn small-btn green-btn" style="margin-top: 8px; font-size: 0.85rem; padding: 6px 12px; width: 100%;">🏥 前往寶可夢中心 (🪙 50 買能量飲料 +5分)</button>
+        </div>
+
+        <!-- 主選單按鈕 -->
+        <div class="menu-actions">
+          <button id="btn-go-adventure" class="poke-btn large-btn red-btn ball-icon">
+            <span class="btn-ball-center"></span>
+            開始野外冒險 (尋找寶可夢)
+          </button>
+          
+          <div class="menu-sub-actions">
+            <button id="btn-go-stats" class="poke-btn blue-btn">今日進度 & 圖鑑</button>
+            <button id="btn-go-settings" class="poke-btn yellow-btn">同步設定</button>
+          </div>
+          <button id="btn-go-arena" class="poke-btn large-btn yellow-btn" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">⚔️ 進入訓練家對戰競技場</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 冒險對戰畫面 ================= -->
+    <section id="adventure-screen" class="screen">
+      <!-- 戰鬥頂部狀態列 -->
+      <div class="battle-header">
+        <button id="btn-escape" class="poke-btn small-btn text-btn">🏃 逃跑</button>
+        <div class="battle-timer">🕒 能量: <span id="battle-timer-text">15:00</span></div>
+        <div class="difficulty-badge">難度: <span id="difficulty-level-text">Lv.1</span></div>
+      </div>
+
+      <!-- 對戰場景區 -->
+      <div class="battle-arena">
+        <!-- 野生寶可夢 (右上) -->
+        <div class="pokemon-slot enemy-slot" id="enemy-pokemon-card">
+          <div class="pokemon-status-panel">
+            <div class="pokemon-meta">
+              <span id="enemy-name" class="pkmn-name">野生皮卡丘</span>
+              <span id="enemy-level" class="pkmn-level">Lv.5</span>
+            </div>
+            <div class="hp-bar-outer">
+              <div id="enemy-hp-inner" class="hp-bar-inner hp-green" style="width: 100%;"></div>
+            </div>
+            <div class="hp-text"><span id="enemy-hp-num">100</span>/100 HP</div>
+          </div>
+          <div class="pokemon-image-container">
+            <div id="enemy-sprite" class="pokemon-sprite">⚡</div>
+            <div id="pokeball-capture-container" class="pokeball-container hidden">
+              <div class="pokeball-sprite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 玩家寶可夢 (左下) -->
+        <div class="pokemon-slot player-slot" id="player-pokemon-card">
+          <div class="pokemon-image-container">
+            <div id="player-sprite" class="pokemon-sprite player-sprite-img">🐹</div>
+          </div>
+          <div class="pokemon-status-panel">
+            <div class="pokemon-meta">
+              <span id="player-name" class="pkmn-name">你的夥伴</span>
+              <span id="player-level" class="pkmn-level">Lv.1</span>
+            </div>
+            <div class="hp-bar-outer">
+              <div id="player-hp-inner" class="hp-bar-inner hp-green" style="width: 100%;"></div>
+            </div>
+            <div class="hp-text"><span id="player-hp-num">100</span>/100 HP</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 答題與對戰操作區 -->
+      <div class="battle-action-panel glass-card">
+        <!-- 題目顯示區 -->
+        <div id="question-area" class="question-container">
+          <div class="word-header">
+            <h2 id="question-word">EnglishWord</h2>
+            <button id="btn-speak" class="audio-btn" title="發音">🔊 <span id="question-phonetics">/phonetics/</span></button>
+          </div>
+          <p id="question-translation" class="question-translation hidden"></p>
+          <p class="question-prompt" id="question-prompt">請選擇正確的中文意思：</p>
+          <div class="options-grid" id="options-container">
+            <button class="option-btn">選項 A</button>
+            <button class="option-btn">選項 B</button>
+            <button class="option-btn">選項 C</button>
+            <button class="option-btn">選項 D</button>
+          </div>
+        </div>
+
+        <!-- 捕捉寶可夢操作區 (HP=0時顯示) -->
+        <div id="capture-area" class="capture-container hidden">
+          <h3>💥 野生寶可夢已無力反擊！</h3>
+          <p>丟出精靈球將牠收服吧！</p>
+          <button id="btn-throw-ball" class="poke-btn large-btn red-btn ball-icon animate-pulse">
+            <span class="btn-ball-center"></span>
+            投擲精靈球！
+          </button>
+        </div>
+      </div>
+
+      <!-- 戰鬥回饋對話框 -->
+      <div id="battle-message-box" class="battle-message hidden" style="flex-direction: column; gap: 10px;">
+        <p id="battle-message-text">發生了什麼事...</p>
+        <button id="btn-confirm-message" class="poke-btn small-btn blue-btn" style="width: 100%; display: none;">我懂了！</button>
+      </div>
+    </section>
+
+    <!-- ================= 今日進度與寶可夢圖鑑畫面 ================= -->
+    <section id="stats-screen" class="screen">
+      <div class="glass-panel">
+        <div class="screen-header">
+          <h2>今日進度與圖鑑</h2>
+          <button id="btn-stats-back" class="poke-btn small-btn blue-btn">返回主選單</button>
+        </div>
+
+        <div class="stats-tabs">
+          <button id="tab-btn-progress" class="tab-btn active">今日學習進度</button>
+          <button id="tab-btn-pokedex" class="tab-btn">寶可夢圖鑑</button>
+          <button id="tab-btn-training" class="tab-btn">夥伴訓練</button>
+        </div>
+
+        <!-- 標籤頁：進度 -->
+        <div id="tab-content-progress" class="tab-content active-content">
+          <div class="stats-grid">
+            <div class="stats-card">
+              <div class="stats-num" id="stats-today-time">0 分</div>
+              <div class="stats-label">今日學習時間</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-num" id="stats-correct-count">0</div>
+              <div class="stats-label">答對題數</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-num" id="stats-accuracy">0%</div>
+              <div class="stats-label">答題正確率</div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-num" id="stats-captured-count">0</div>
+              <div class="stats-label">累計收服數量</div>
+            </div>
+          </div>
+          
+          <div class="progress-chart-container glass-card">
+            <h3>📈 學習成效難度分數</h3>
+            <div class="difficulty-progress-bar">
+              <div id="difficulty-score-fill" class="difficulty-fill" style="width: 50%;"></div>
+            </div>
+            <div class="difficulty-labels">
+              <span>初學者 (Lv.1)</span>
+              <span>適應中</span>
+              <span>大師 (Lv.6)</span>
+            </div>
+            <p class="chart-desc">系統會根據你的答題正確率自動調整難度。答對越多，遇到的寶可夢越稀有！</p>
+          </div>
+        </div>
+
+        <!-- 標籤頁：圖鑑 -->
+        <div id="tab-content-pokedex" class="tab-content">
+          <p class="pokedex-summary">已解鎖寶可夢: <span id="pokedex-count">0/12</span> 種</p>
+          <div class="pokedex-grid" id="pokedex-grid-container">
+            <!-- 動態生成圖鑑項目 -->
+          </div>
+        </div>
+
+        <!-- 標籤頁：夥伴訓練 -->
+        <div id="tab-content-training" class="tab-content">
+          <div class="glass-card" style="padding: 20px; color: white;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">
+              <h3 style="margin: 0; font-size: 1.25rem;">🪙 我的金幣: <span id="training-coins" style="color: #ffd700;">0</span></h3>
+              <select id="training-pkm-select" style="padding: 6px 12px; border-radius: 8px; background: rgba(0,0,0,0.5); color: white; border: 1px solid rgba(255,255,255,0.2); outline: none;">
+                <option value="">-- 選擇要訓練的寶可夢 --</option>
+              </select>
+            </div>
+            
+            <div id="training-detail-area" class="hidden">
+              <div style="display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center;">
+                <div id="training-pkm-sprite" style="font-size: 5rem; width: 140px; height: 140px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.1); border-radius: 16px; border: 2px solid rgba(255,255,255,0.15); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);">🐹</div>
+                <div style="flex: 1; width: 100%;">
+                  <h3 id="training-pkm-name" style="margin: 0 0 15px 0; font-size: 1.6rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.6); text-align: center;">寶可夢名稱</h3>
+                  
+                  <div style="display: flex; flex-direction: column; gap: 12px;">
+                    <!-- HP -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.05); padding: 10px 15px; border-radius: 10px;">
+                       <div>
+                         <span style="font-weight: bold;">❤️ 生命值 (HP)</span>
+                         <div style="font-size: 0.85rem; opacity: 0.8; margin-top: 2px;">加成: +<span id="train-hp-val">0</span> HP (Lv.<span id="train-hp-lv">0</span>)</div>
+                       </div>
+                       <button id="btn-train-hp" class="poke-btn small-btn red-btn" style="min-width: 120px;">訓練 (🪙 <span id="cost-hp">10</span>)</button>
+                    </div>
+                    
+                    <!-- ATK -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.05); padding: 10px 15px; border-radius: 10px;">
+                       <div>
+                         <span style="font-weight: bold;">⚔️ 攻擊力 (ATK)</span>
+                         <div style="font-size: 0.85rem; opacity: 0.8; margin-top: 2px;">加成: +<span id="train-atk-val">0</span> ATK (Lv.<span id="train-atk-lv">0</span>)</div>
+                       </div>
+                       <button id="btn-train-atk" class="poke-btn small-btn blue-btn" style="min-width: 120px;">訓練 (🪙 <span id="cost-atk">10</span>)</button>
+                    </div>
+                    
+                    <!-- DEF -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.05); padding: 10px 15px; border-radius: 10px;">
+                       <div>
+                         <span style="font-weight: bold;">🛡️ 防禦力 (DEF)</span>
+                         <div style="font-size: 0.85rem; opacity: 0.8; margin-top: 2px;">加成: -<span id="train-def-val">0</span> 傷害 (Lv.<span id="train-def-lv">0</span>)</div>
+                       </div>
+                        <button id="btn-train-def" class="poke-btn small-btn yellow-btn" style="min-width: 120px;">訓練 (🪙 <span id="cost-def">10</span>)</button>
+                    </div>
+                  </div>
+                  
+                  <!-- 進化面板 -->
+                  <div id="evolution-panel" class="evolution-panel" style="margin-top: 15px;">
+                    <div class="evolution-title">✨ 寶可夢進化 ✨</div>
+                    <div class="evolution-badge" id="evolution-target-preview">即將進化成更高強的寶可夢</div>
+                    <div class="evolution-desc" id="evolution-requirements">
+                      進化條件：HP、ATK、DEF 訓練等級總合達 Lv.5 以上<br>
+                      (目前總合: <span id="evolution-current-total">0</span>/5)
+                    </div>
+                    <button id="btn-start-evolution" class="poke-btn green-btn" style="width: 100%; max-width: 250px;">發起進化試煉 (🪙 150)</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div id="training-empty-msg" style="text-align: center; opacity: 0.7; padding: 40px 0; font-size: 1.1rem;">
+              請在上方下拉選單選擇一隻已收服的寶可夢開始訓練！
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 遊戲設定畫面 ================= -->
+    <section id="settings-screen" class="screen">
+      <div class="glass-panel">
+        <div class="screen-header">
+          <h2>Google 試算表同步設定</h2>
+          <button id="btn-settings-back" class="poke-btn small-btn blue-btn">返回主選單</button>
+        </div>
+
+        <div class="glass-card settings-form">
+          <p class="settings-intro">
+            你可以將學習進度與捕獲的寶可夢同步到 Google 試算表中，在不同裝置上繼續遊玩。
+          </p>
+          
+          <div class="form-group">
+            <label for="input-web-app-url">Google Apps Script Web App URL</label>
+            <input type="url" id="input-web-app-url" placeholder="https://script.google.com/macros/s/.../exec">
+          </div>
+
+          <div class="form-group" style="margin-top: 15px;">
+            <label for="input-play-time-limit" style="margin-bottom: 4px;">每日學習能量限制 (分鐘)</label>
+            <div class="number-stepper">
+              <button type="button" id="btn-stepper-minus" class="stepper-btn">−</button>
+              <input type="number" id="input-play-time-limit" min="5" max="180" value="15" placeholder="例如: 15">
+              <button type="button" id="btn-stepper-plus" class="stepper-btn">+</button>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-top: 15px; display: flex; align-items: center; gap: 10px;">
+            <input type="checkbox" id="chk-sound-enabled" checked style="width: 20px; height: 20px; cursor: pointer;">
+            <label for="chk-sound-enabled" style="margin: 0; cursor: pointer; font-weight: bold; color: white;">啟用遊戲 8-bit 音效</label>
+          </div>
+
+          <div class="sync-status-panel">
+            <span class="status-dot" id="sync-status-dot"></span>
+            <span id="sync-status-text">未設定雲端同步</span>
+          </div>
+
+          <div class="settings-actions">
+            <button id="btn-save-settings" class="poke-btn red-btn">儲存設定</button>
+            <button id="btn-force-sync" class="poke-btn yellow-btn">立即雙向同步</button>
+          </div>
+        </div>
+
+        <div class="glass-card instructions-card">
+          <h3>💡 如何取得 URL？</h3>
+          <ol>
+            <li>點擊此處複製 <a href="google_apps_script.js" target="_blank" class="link-highlight">google_apps_script.js</a> 的程式碼。</li>
+            <li>在你的 Google 雲端硬碟建立一個試算表。</li>
+            <li>開啟試算表，點選選單的 <strong>擴充功能 -> Apps Script</strong>。</li>
+            <li>將複製的程式碼貼入編輯器中，點選儲存。</li>
+            <li>點選右上角的 <strong>部署 -> 新部署</strong>。</li>
+            <li>選取類型為 <strong>網頁應用程式</strong>，並將「誰有權限存取」改為 <strong>任何人</strong>。</li>
+            <li>部署後複製產生的<strong>網頁應用程式網址</strong>，填入上方輸入框即可！</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 訓練家對戰競技場畫面 ================= -->
+    <section id="arena-screen" class="screen">
+      <div class="glass-panel">
+        <div class="screen-header">
+          <h2>訓練家對戰競技場</h2>
+          <button id="btn-arena-back" class="poke-btn small-btn blue-btn">返回主選單</button>
+        </div>
+
+        <!-- 選擇出戰寶可夢 & 顯示玩家當前戰績 -->
+        <div class="glass-card battle-prep" style="margin-bottom: 15px; text-align: left;">
+          <div class="prep-header" style="display: flex; justify-content: space-between; font-weight: bold; color: white;">
+            <span>🎒 選擇出戰夥伴</span>
+            <span id="player-record-text" style="color: var(--poke-yellow);">戰績: 0 勝 / 0 敗</span>
+          </div>
+          <select id="出戰-pokemon-select" style="margin-top: 8px;">
+            <option value="default">預設初始夥伴</option>
+          </select>
+        </div>
+
+        <!-- 📜 最近對戰紀錄 -->
+        <div id="battle-history-panel" class="glass-card" style="margin-bottom: 15px; text-align: left; display: none;">
+          <div style="font-weight: bold; color: white; margin-bottom: 8px;">📜 最近對戰紀錄</div>
+          <div id="battle-history-list" style="display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; color: white;">
+            <!-- 由 JavaScript 動態生成 -->
+          </div>
+        </div>
+
+        <!-- 可挑戰對手列表 -->
+        <div class="opponents-container" style="flex: 1; display: flex; flex-direction: column; min-height: 250px;">
+          <h3 style="color: white; text-align: left; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">⚔️ 選擇挑戰的對手</h3>
+          <div id="opponents-list" class="opponents-list-grid" style="margin-top: 10px; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; flex: 1; padding-bottom: 20px;">
+            <!-- 對手項目會由 JavaScript 動態生成 -->
+            <p class="no-opponents" style="color: white; opacity: 0.8; margin-top: 20px;">載入中或目前無其他挑戰者...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 引入題庫與核心 JavaScript 邏輯 (GAS 模組) -->
+  <script>
+const VOCABULARY_DATA = {
+  "lv1": [
+    {
+      "type": "vocabulary",
+      "word": "red",
+      "phonetic": "/red/",
+      "partOfSpeech": "n./adj.",
+      "translation": "紅色(的)",
+      "options": ["綠色", "藍色", "黃色", "紅色"],
+      "answer": "紅色",
+      "example": "My favorite color is red.",
+      "exampleTranslation": "我最喜歡的顏色是紅色。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "dog",
+      "phonetic": "/dɔːɡ/",
+      "partOfSpeech": "n.",
+      "translation": "狗",
+      "options": ["貓", "狗", "鳥", "兔子"],
+      "answer": "狗",
+      "example": "The dog is barking at the cat.",
+      "exampleTranslation": "那隻狗正在對貓叫。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "three",
+      "phonetic": "/θriː/",
+      "partOfSpeech": "num.",
+      "translation": "三",
+      "options": ["二", "三", "四", "五"],
+      "answer": "三",
+      "example": "I have three pencils.",
+      "exampleTranslation": "我有三枝鉛筆。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "mother",
+      "phonetic": "/ˈmʌð.ɚ/",
+      "partOfSpeech": "n.",
+      "translation": "母親;媽媽",
+      "options": ["父親", "母親", "姐姐", "哥哥"],
+      "answer": "母親",
+      "example": "My mother cooks delicious dinner.",
+      "exampleTranslation": "我媽媽煮了美味的晚餐。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "partOfSpeech": "n.",
+      "translation": "貓",
+      "options": ["狗", "老鼠", "貓", "猴子"],
+      "answer": "貓",
+      "example": "The cat is sleeping on the sofa.",
+      "exampleTranslation": "貓咪正在沙發上睡覺。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "partOfSpeech": "n./adj.",
+      "translation": "藍色(的)",
+      "options": ["紅色", "藍色", "黑色", "白色"],
+      "answer": "藍色",
+      "example": "The sky is blue today.",
+      "exampleTranslation": "今天的天空是藍色的。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "partOfSpeech": "n.",
+      "translation": "牛奶",
+      "options": ["果汁", "水", "茶", "牛奶"],
+      "answer": "牛奶",
+      "example": "I drink milk every morning.",
+      "exampleTranslation": "我每天早上喝牛奶。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "eye",
+      "phonetic": "/aɪ/",
+      "partOfSpeech": "n.",
+      "translation": "眼睛",
+      "options": ["耳朵", "鼻子", "嘴巴", "眼睛"],
+      "answer": "眼睛",
+      "example": "She has big eyes.",
+      "exampleTranslation": "她有一雙大眼睛。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sister",
+      "phonetic": "/ˈsɪs.tɚ/",
+      "partOfSpeech": "n.",
+      "translation": "姊姊;妹妹",
+      "options": ["姊姊;妹妹", "哥哥;弟弟", "爸爸", "媽媽"],
+      "answer": "姊姊;妹妹",
+      "example": "My sister is playing with her doll.",
+      "exampleTranslation": "我妹妹正在玩她的洋娃娃。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "ten",
+      "phonetic": "/ten/",
+      "partOfSpeech": "num.",
+      "translation": "十",
+      "options": ["五", "八", "十", "十二"],
+      "answer": "十",
+      "example": "There are ten apples on the tree.",
+      "exampleTranslation": "樹上有十個蘋果。"
+    }
+  ],
+  "lv2": [
+    {
+      "type": "vocabulary",
+      "word": "banana",
+      "phonetic": "/bəˈnæn.ə/",
+      "partOfSpeech": "n.",
+      "translation": "香蕉",
+      "options": ["蘋果", "香蕉", "西瓜", "木瓜"],
+      "answer": "香蕉",
+      "example": "Monkeys like to eat bananas.",
+      "exampleTranslation": "猴子喜歡吃香蕉。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "nose",
+      "phonetic": "/noʊz/",
+      "partOfSpeech": "n.",
+      "translation": "鼻子",
+      "options": ["眼睛", "耳朵", "嘴巴", "鼻子"],
+      "answer": "鼻子",
+      "example": "Touch your nose with your finger.",
+      "exampleTranslation": "用你的手指碰你的鼻子。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "water",
+      "phonetic": "/ˈwɑː.t̬ɚ/",
+      "partOfSpeech": "n.",
+      "translation": "水",
+      "options": ["牛奶", "茶", "水", "可樂"],
+      "answer": "水",
+      "example": "Please give me a glass of water.",
+      "exampleTranslation": "請給我一杯水。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "partOfSpeech": "n.",
+      "translation": "手",
+      "options": ["手", "腳", "頭", "肩膀"],
+      "answer": "手",
+      "example": "Wash your hands before eating.",
+      "exampleTranslation": "吃飯前請洗手。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "rice",
+      "phonetic": "/raɪs/",
+      "partOfSpeech": "n.",
+      "translation": "米飯;稻米",
+      "options": ["麵包", "米飯", "麵條", "餃子"],
+      "answer": "米飯",
+      "example": "We usually eat rice for dinner.",
+      "exampleTranslation": "我們晚餐通常吃米飯。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sunny",
+      "phonetic": "/ˈsʌn.i/",
+      "partOfSpeech": "adj.",
+      "translation": "晴朗的",
+      "options": ["下雨的", "多雲的", "晴朗的", "起霧的"],
+      "answer": "晴朗的",
+      "example": "It is a sunny day, so we can play outside.",
+      "exampleTranslation": "今天是個晴朗的日子，所以我們可以去外面玩。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "cloudy",
+      "phonetic": "/ˈklaʊ.di/",
+      "partOfSpeech": "adj.",
+      "translation": "多雲的;陰天的",
+      "options": ["晴朗的", "多雲的", "下雪的", "有風的"],
+      "answer": "多雲的",
+      "example": "It is cloudy, and it might rain later.",
+      "exampleTranslation": "現在是陰天，等一下可能會下雨。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "rain",
+      "phonetic": "/reɪn/",
+      "partOfSpeech": "n./v.",
+      "translation": "雨;下雨",
+      "options": ["風", "雪", "雨", "雲"],
+      "answer": "雨",
+      "example": "I like the sound of rain.",
+      "exampleTranslation": "我喜歡下雨的聲音。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "foot",
+      "phonetic": "/fʊt/",
+      "partOfSpeech": "n.",
+      "translation": "腳(單數)",
+      "options": ["手", "手指", "腳", "膝蓋"],
+      "answer": "腳",
+      "example": "He hurt his left foot.",
+      "exampleTranslation": "他的左腳受傷了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "bread",
+      "phonetic": "/bred/",
+      "partOfSpeech": "n.",
+      "translation": "麵包",
+      "options": ["麵包", "蛋糕", "餅乾", "派"],
+      "answer": "麵包",
+      "example": "I bought some bread from the bakery.",
+      "exampleTranslation": "我從麵包店買了一些麵包。"
+    },
+    {
+      "type": "dialogue",
+      "question": "A: How are you?
+B: ________________",
+      "options": ["I'm nine years old.", "I'm fine, thank you.", "My name is Lily.", "Nice to meet you."],
+      "answer": "I'm fine, thank you.",
+      "translation": "A: 你好嗎？
+B: 我很好，謝謝你。",
+      "explanation": "問 'How are you?' 時，最常用的標準回覆是 'I'm fine, thank you.'"
+    },
+    {
+      "type": "dialogue",
+      "question": "A: Nice to meet you.
+B: ________________",
+      "options": ["Nice to meet you, too.", "Goodbye.", "Thank you very much.", "You are welcome."],
+      "answer": "Nice to meet you, too.",
+      "translation": "A: 很高興認識你。
+B: 我也很高興認識你。",
+      "explanation": "初次見面對方說 'Nice to meet you.' 時，應回答 'Nice to meet you, too.'"
+    }
+  ],
+  "lv3": [
+    {
+      "type": "vocabulary",
+      "word": "apple",
+      "phonetic": "/ˈæp.əl/",
+      "partOfSpeech": "n.",
+      "translation": "蘋果",
+      "options": ["香蕉", "葡萄", "蘋果", "草莓"],
+      "answer": "蘋果",
+      "example": "I eat an apple every day.",
+      "exampleTranslation": "我每天吃一個蘋果。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "bear",
+      "phonetic": "/ber/",
+      "partOfSpeech": "n.",
+      "translation": "熊",
+      "options": ["獅子", "老虎", "熊", "大象"],
+      "answer": "熊",
+      "example": "The bear lives in the forest.",
+      "exampleTranslation": "熊生活在森林裡。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "partOfSpeech": "n.",
+      "translation": "魚",
+      "options": ["魚", "鳥", "烏龜", "青蛙"],
+      "answer": "魚",
+      "example": "The fish is swimming in the water.",
+      "exampleTranslation": "魚正在水裡游。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "green",
+      "phonetic": "/ɡriːn/",
+      "partOfSpeech": "n./adj.",
+      "translation": "綠色(的)",
+      "options": ["紅色", "藍色", "黃色", "綠色"],
+      "answer": "綠色",
+      "example": "The grass is very green.",
+      "exampleTranslation": "草地非常綠。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "pencil",
+      "phonetic": "/ˈpen.səl/",
+      "partOfSpeech": "n.",
+      "translation": "鉛筆",
+      "options": ["原子筆", "鉛筆", "尺", "橡皮擦"],
+      "answer": "鉛筆",
+      "example": "I write with a pencil.",
+      "exampleTranslation": "我用鉛筆寫字。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "happy",
+      "phonetic": "/ˈhæp.i/",
+      "partOfSpeech": "adj.",
+      "translation": "快樂的",
+      "options": ["傷心的", "生氣的", "快樂的", "害怕的"],
+      "answer": "快樂的",
+      "example": "She is very happy today.",
+      "exampleTranslation": "她今天非常快樂。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "partOfSpeech": "n.",
+      "translation": "書;書籍",
+      "options": ["紙", "筆", "書;書籍", "筆記本"],
+      "answer": "書;書籍",
+      "example": "I like to read this book.",
+      "exampleTranslation": "我喜歡讀這本書。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "pen",
+      "phonetic": "/pen/",
+      "partOfSpeech": "n.",
+      "translation": "筆;原子筆",
+      "options": ["鉛筆", "筆;原子筆", "尺", "書"],
+      "answer": "筆;原子筆",
+      "example": "Please lend me a pen.",
+      "exampleTranslation": "請借我一枝原子筆。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "chair",
+      "phonetic": "/tʃer/",
+      "partOfSpeech": "n.",
+      "translation": "椅子",
+      "options": ["桌子", "椅子", "床", "窗戶"],
+      "answer": "椅子",
+      "example": "Please sit on the chair.",
+      "exampleTranslation": "請坐在椅子上。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "partOfSpeech": "n.",
+      "translation": "帽子",
+      "options": ["鞋子", "帽子", "衣服", "褲子"],
+      "answer": "帽子",
+      "example": "Put on your hat before going out.",
+      "exampleTranslation": "出門前戴上你的帽子。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "partOfSpeech": "n.",
+      "translation": "太陽",
+      "options": ["月亮", "星星", "太陽", "白雲"],
+      "answer": "太陽",
+      "example": "The sun is hot today.",
+      "exampleTranslation": "今天的太陽很熱。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "star",
+      "phonetic": "/stɑːr/",
+      "partOfSpeech": "n.",
+      "translation": "星星",
+      "options": ["月亮", "星星", "太陽", "白雲"],
+      "answer": "星星",
+      "example": "We can see stars at night.",
+      "exampleTranslation": "我們晚上可以看到星星。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "moon",
+      "phonetic": "/muːn/",
+      "partOfSpeech": "n.",
+      "translation": "月亮",
+      "options": ["月亮", "星星", "太陽", "地球"],
+      "answer": "月亮",
+      "example": "The moon shines in the dark sky.",
+      "exampleTranslation": "月亮在漆黑的天空中閃耀。"
+    }
+  ],
+  "lv4": [
+    {
+      "type": "vocabulary",
+      "word": "eraser",
+      "phonetic": "/ɪˈreɪ.sɚ/",
+      "partOfSpeech": "n.",
+      "translation": "橡皮擦",
+      "options": ["尺", "鉛筆", "橡皮擦", "剪刀"],
+      "answer": "橡皮擦",
+      "example": "Can I borrow your eraser?",
+      "exampleTranslation": "我可以借你的橡皮擦嗎？"
+    },
+    {
+      "type": "vocabulary",
+      "word": "ruler",
+      "phonetic": "/ˈruː.lɚ/",
+      "partOfSpeech": "n.",
+      "translation": "尺",
+      "options": ["尺", "書", "筆記本", "背包"],
+      "answer": "尺",
+      "example": "Use a ruler to draw a straight line.",
+      "exampleTranslation": "用尺畫一條直線。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "backpack",
+      "phonetic": "/ˈbæk.pæk/",
+      "partOfSpeech": "n.",
+      "translation": "背包;書包",
+      "options": ["皮夾", "手提包", "背包;書包", "行李箱"],
+      "answer": "背包;書包",
+      "example": "My backpack is very heavy today.",
+      "exampleTranslation": "我的書包今天很重。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "window",
+      "phonetic": "/ˈwɪn.doʊ/",
+      "partOfSpeech": "n.",
+      "translation": "窗戶",
+      "options": ["門", "窗戶", "牆壁", "地板"],
+      "answer": "窗戶",
+      "example": "Please close the window.",
+      "exampleTranslation": "請關上窗戶。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "door",
+      "phonetic": "/dɔːr/",
+      "partOfSpeech": "n.",
+      "translation": "門",
+      "options": ["窗戶", "門", "天花板", "牆壁"],
+      "answer": "門",
+      "example": "Open the door, please.",
+      "exampleTranslation": "請開門。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "teacher",
+      "phonetic": "/ˈtiː.tʃɚ/",
+      "partOfSpeech": "n.",
+      "translation": "教師;老師",
+      "options": ["學生", "教師;老師", "醫生", "警察"],
+      "answer": "教師;老師",
+      "example": "Our English teacher is very kind.",
+      "exampleTranslation": "我們的英文老師人很好。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "student",
+      "phonetic": "/ˈstuː.dənt/",
+      "partOfSpeech": "n.",
+      "translation": "學生",
+      "options": ["老師", "學生", "司機", "廚師"],
+      "answer": "學生",
+      "example": "The student is reading a book.",
+      "exampleTranslation": "那個學生正在讀書。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "partOfSpeech": "n.",
+      "translation": "學校",
+      "options": ["學校", "公園", "醫院", "超市"],
+      "answer": "學校",
+      "example": "I go to school by bus.",
+      "exampleTranslation": "我搭公車上學。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "class",
+      "phonetic": "/klæs/",
+      "partOfSpeech": "n.",
+      "translation": "班級;課堂",
+      "options": ["遊戲", "辦公室", "班級;課堂", "操場"],
+      "answer": "班級;課堂",
+      "example": "We have English class at ten.",
+      "exampleTranslation": "我們十點有英文課。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "morning",
+      "phonetic": "/ˈmɔːr.nɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "早上;上午",
+      "options": ["下午", "早上;上午", "晚上", "半夜"],
+      "answer": "早上;上午",
+      "example": "Good morning, everyone.",
+      "exampleTranslation": "大家早安。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "night",
+      "phonetic": "/naɪt/",
+      "partOfSpeech": "n.",
+      "translation": "夜晚;晚上",
+      "options": ["早上", "中午", "下午", "夜晚;晚上"],
+      "answer": "夜晚;晚上",
+      "example": "I sleep at night.",
+      "exampleTranslation": "我晚上睡壓。"
+    }
+  ],
+  "lv5": [
+    {
+      "type": "vocabulary",
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "partOfSpeech": "v.",
+      "translation": "游泳",
+      "options": ["跑步", "游泳", "跳舞", "唱歌"],
+      "answer": "游泳",
+      "example": "Fish can swim.",
+      "exampleTranslation": "魚會游泳。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "read",
+      "phonetic": "/riːd/",
+      "partOfSpeech": "v.",
+      "translation": "閱讀;讀",
+      "options": ["寫", "讀", "畫", "聽"],
+      "answer": "讀",
+      "example": "I read books every night.",
+      "exampleTranslation": "我每天晚上讀書。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "partOfSpeech": "v.",
+      "translation": "寫字;寫",
+      "options": ["讀", "寫", "唱", "跳"],
+      "answer": "寫",
+      "example": "Write your name here.",
+      "exampleTranslation": "在這裡寫下你的名字。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "partOfSpeech": "v.",
+      "translation": "唱歌",
+      "options": ["跳舞", "唱歌", "畫畫", "說話"],
+      "answer": "唱歌",
+      "example": "She likes to sing songs.",
+      "exampleTranslation": "她喜歡唱歌。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "dance",
+      "phonetic": "/dæns/",
+      "partOfSpeech": "v.",
+      "translation": "跳舞",
+      "options": ["跑步", "游泳", "唱歌", "跳舞"],
+      "answer": "跳舞",
+      "example": "They are dancing together.",
+      "exampleTranslation": "他們正在一起跳舞。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "partOfSpeech": "v.",
+      "translation": "跑步;跑",
+      "options": ["跑", "走", "坐", "站"],
+      "answer": "跑",
+      "example": "The boy runs very fast.",
+      "exampleTranslation": "那個男孩跑得很快。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "partOfSpeech": "v.",
+      "translation": "跳躍;跳",
+      "options": ["跳", "跑", "游", "飛"],
+      "answer": "跳",
+      "example": "Frogs can jump high.",
+      "exampleTranslation": "青蛙可以跳很高。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "fly",
+      "phonetic": "/flaɪ/",
+      "partOfSpeech": "v.",
+      "translation": "飛行;飛",
+      "options": ["爬", "飛", "跑", "游"],
+      "answer": "飛",
+      "example": "Birds can fly in the sky.",
+      "exampleTranslation": "鳥可以在天空飛。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "cook",
+      "phonetic": "/kʊk/",
+      "partOfSpeech": "v.",
+      "translation": "烹調;煮飯",
+      "options": ["吃", "買", "煮飯", "洗"],
+      "answer": "煮飯",
+      "example": "My dad cooks on weekends.",
+      "exampleTranslation": "我爸爸週末煮飯。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "wash",
+      "phonetic": "/wɑːʃ/",
+      "partOfSpeech": "v.",
+      "translation": "洗滌;洗",
+      "options": ["洗", "弄髒", "擦乾", "收納"],
+      "answer": "洗",
+      "example": "Wash your hands before eating.",
+      "exampleTranslation": "吃飯前要洗手。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "partOfSpeech": "v.",
+      "translation": "睡覺",
+      "options": ["起床", "睡覺", "作夢", "休息"],
+      "answer": "睡覺",
+      "example": "Go to sleep early.",
+      "exampleTranslation": "早點去睡覺。"
+    }
+  ],
+  "lv6": [
+    {
+      "type": "vocabulary",
+      "word": "family",
+      "phonetic": "/ˈfæm.əl.i/",
+      "partOfSpeech": "n.",
+      "translation": "家庭;家人",
+      "options": ["朋友", "家庭;家人", "鄰居", "同事"],
+      "answer": "家庭;家人",
+      "example": "I love my family.",
+      "exampleTranslation": "我愛我的家人。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "friend",
+      "phonetic": "/frend/",
+      "partOfSpeech": "n.",
+      "translation": "朋友",
+      "options": ["敵人", "朋友", "同學", "親戚"],
+      "answer": "朋友",
+      "example": "She is my best friend.",
+      "exampleTranslation": "她是我最好的朋友。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "house",
+      "phonetic": "/haʊs/",
+      "partOfSpeech": "n.",
+      "translation": "房屋;房子",
+      "options": ["房屋;房子", "商店", "工廠", "帳篷"],
+      "answer": "房屋;房子",
+      "example": "They bought a new house.",
+      "exampleTranslation": "他們買了一棟新房子。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "garden",
+      "phonetic": "/ˈɡɑːr.dən/",
+      "partOfSpeech": "n.",
+      "translation": "花園;菜園",
+      "options": ["客廳", "花園;菜園", "車庫", "陽台"],
+      "answer": "花園;菜園",
+      "example": "There are flowers in the garden.",
+      "exampleTranslation": "花園裡有花。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "kitchen",
+      "phonetic": "/ˈkɪtʃ.ən/",
+      "partOfSpeech": "n.",
+      "translation": "廚房",
+      "options": ["臥室", "浴室", "廚房", "客廳"],
+      "answer": "廚房",
+      "example": "Mom is cooking in the kitchen.",
+      "exampleTranslation": "媽媽正在廚房煮飯。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "bedroom",
+      "phonetic": "/ˈbed.ruːm/",
+      "partOfSpeech": "n.",
+      "translation": "臥室;睡房",
+      "options": ["客廳", "臥室;睡房", "書房", "浴室"],
+      "answer": "臥室;睡房",
+      "example": "My bedroom has a small desk.",
+      "exampleTranslation": "我的臥室有一張小書桌。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "clock",
+      "phonetic": "/klɑːk/",
+      "partOfSpeech": "n.",
+      "translation": "時鐘;鐘",
+      "options": ["手錶", "時鐘;鐘", "日曆", "鏡子"],
+      "answer": "時鐘;鐘",
+      "example": "The clock on the wall shows ten o'clock.",
+      "exampleTranslation": "牆上的鐘顯示十點。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "watch",
+      "phonetic": "/wɑːtʃ/",
+      "partOfSpeech": "n./v.",
+      "translation": "手錶;觀看",
+      "options": ["手錶", "時鐘", "眼鏡", "相機"],
+      "answer": "手錶",
+      "example": "He wears a digital watch.",
+      "exampleTranslation": "他戴著一只數位手錶。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "phone",
+      "phonetic": "/foʊn/",
+      "partOfSpeech": "n.",
+      "translation": "電話;手機",
+      "options": ["電腦", "電視", "電話;手機", "收音機"],
+      "answer": "電話;手機",
+      "example": "Please answer the phone.",
+      "exampleTranslation": "請接電話。"
+    }
+  ],
+  "lv7": [
+    {
+      "type": "vocabulary",
+      "word": "yesterday",
+      "phonetic": "/ˈjes.tɚ.deɪ/",
+      "partOfSpeech": "n./adv.",
+      "translation": "昨天",
+      "options": ["明天", "今天", "昨天", "前天"],
+      "answer": "昨天",
+      "example": "It rained yesterday.",
+      "exampleTranslation": "昨天下午下雨了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "last night",
+      "phonetic": "/læst naɪt/",
+      "partOfSpeech": "phrase",
+      "translation": "昨晚",
+      "options": ["今晚", "昨晚", "明晚", "前晚"],
+      "answer": "昨晚",
+      "example": "I watched a movie last night.",
+      "exampleTranslation": "我昨晚看了一部電影。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "afternoon",
+      "phonetic": "/ˌæf.tɚˈnuːn/",
+      "partOfSpeech": "n.",
+      "translation": "下午",
+      "options": ["早上", "中午", "下午", "晚上"],
+      "answer": "下午",
+      "example": "We play soccer in the afternoon.",
+      "exampleTranslation": "我們下午踢足球。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "evening",
+      "phonetic": "/ˈiːv.nɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "傍晚;晚上",
+      "options": ["早上", "下午", "傍晚;晚上", "半夜"],
+      "answer": "傍晚;晚上",
+      "example": "He eats dinner in the evening.",
+      "exampleTranslation": "他在晚上吃晚餐。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "play",
+      "phonetic": "/pleɪ/",
+      "partOfSpeech": "v.",
+      "translation": "玩耍;播放;彈奏",
+      "options": ["玩耍", "工作", "睡覺", "學習"],
+      "answer": "玩耍",
+      "example": "Children love to play games.",
+      "exampleTranslation": "孩子們喜歡玩遊戲。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "listen",
+      "phonetic": "/ˈlɪs.ən/",
+      "partOfSpeech": "v.",
+      "translation": "聽;聆聽",
+      "options": ["看", "說", "聽", "寫"],
+      "answer": "聽",
+      "example": "Listen to the music.",
+      "exampleTranslation": "聽音樂。"
+    }
+  ],
+  "lv8": [
+    {
+      "type": "vocabulary",
+      "word": "behind",
+      "phonetic": "/bɪˈhaɪnd/",
+      "partOfSpeech": "prep.",
+      "translation": "在...後面",
+      "options": ["在...前面", "在...後面", "在...上面", "在...下面"],
+      "answer": "在...後面",
+      "example": "The cat is hiding behind the door.",
+      "exampleTranslation": "貓咪正躲在門後面。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "under",
+      "phonetic": "/ˈʌn.dɚ/",
+      "partOfSpeech": "prep.",
+      "translation": "在...正下方;在...之處",
+      "options": ["在...上面", "在...正下方", "在...旁邊", "在...裡面"],
+      "answer": "在...正下方",
+      "example": "The key is under the rug.",
+      "exampleTranslation": "鑰匙在地毯下面。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "near",
+      "phonetic": "/nɪr/",
+      "partOfSpeech": "prep./adj.",
+      "translation": "在...附近;近的",
+      "options": ["遠的", "附近的", "在...附近;近的", "旁邊的"],
+      "answer": "在...附近;近的",
+      "example": "The school is near my house.",
+      "exampleTranslation": "學校在我家附近。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "between",
+      "phonetic": "/bɪˈtwiːn/",
+      "partOfSpeech": "prep.",
+      "translation": "在...二者之間",
+      "options": ["在...之中(多個)", "在...二者之間", "在...上面", "在...下面"],
+      "answer": "在...二者之間",
+      "example": "The bank is between the school and the library.",
+      "exampleTranslation": "銀行在學校和圖書館之間。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "next to",
+      "phonetic": "/nekst tuː/",
+      "partOfSpeech": "prep.",
+      "translation": "在...隔壁;在...旁邊",
+      "options": ["在...隔壁;在...旁邊", "在...上面", "在...後面", "在...前面"],
+      "answer": "在...隔壁;在...旁邊",
+      "example": "He sits next to me in class.",
+      "exampleTranslation": "他在班上坐在我隔壁。"
+    }
+  ],
+  "lv9": [
+    {
+      "type": "vocabulary",
+      "word": "already",
+      "phonetic": "/ɑːlˈred.i/",
+      "partOfSpeech": "adv.",
+      "translation": "已經",
+      "options": ["尚未", "已經", "曾經", "剛才"],
+      "answer": "已經",
+      "example": "I have already eaten dinner.",
+      "exampleTranslation": "我已經吃過晚餐了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "ever",
+      "phonetic": "/ˈev.ɚ/",
+      "partOfSpeech": "adv.",
+      "translation": "曾經;在任何時候",
+      "options": ["從不", "曾經;在任何時候", "剛好", "時常"],
+      "answer": "曾經;在任何時候",
+      "example": "Have you ever been to Japan?",
+      "exampleTranslation": "你曾經去過日本嗎？"
+    },
+    {
+      "type": "vocabulary",
+      "word": "never",
+      "phonetic": "/ˈnev.ɚ/",
+      "partOfSpeech": "adv.",
+      "translation": "從未;從不",
+      "options": ["曾經", "總是", "有時", "從未;從不"],
+      "answer": "從未;從不",
+      "example": "I have never seen snow.",
+      "exampleTranslation": "我從未見過雪。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "just",
+      "phonetic": "/dʒʌst/",
+      "partOfSpeech": "adv.",
+      "translation": "剛才;僅僅",
+      "options": ["很久以前", "剛才;僅僅", "已經", "尚未"],
+      "answer": "剛才;僅僅",
+      "example": "They have just arrived.",
+      "exampleTranslation": "他們剛到。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "since",
+      "phonetic": "/sɪns/",
+      "partOfSpeech": "prep./conj.",
+      "translation": "自從;從...以來",
+      "options": ["在...之前", "自從;從...以來", "直到", "因為"],
+      "answer": "自從;從...以來",
+      "example": "I have lived here since 2018.",
+      "exampleTranslation": "我自從 2018 年就住在這裡了。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "yet",
+      "phonetic": "/jet/",
+      "partOfSpeech": "adv.",
+      "translation": "尚(未);還(沒)",
+      "options": ["已經", "尚未", "尚(未);還(沒)", "曾經"],
+      "answer": "尚(未);還(沒)",
+      "example": "Have you finished your homework yet?",
+      "exampleTranslation": "你做完功課了嗎？"
+    }
+  ],
+  "lv10": [
+    {
+      "type": "vocabulary",
+      "word": "communicate",
+      "phonetic": "/kəˈmjuː.nə.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "溝通;交流",
+      "options": ["隱瞞", "溝通;交流", "爭吵", "分離"],
+      "answer": "溝通;交流",
+      "example": "Languages help us communicate with others.",
+      "exampleTranslation": "語言幫助我們與他人溝通。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "environment",
+      "phonetic": "/ɪnˈvaɪ.rən.mənt/",
+      "partOfSpeech": "n.",
+      "translation": "環境;自然環境",
+      "options": ["環境;自然環境", "政府", "科技", "經濟"],
+      "answer": "環境;自然環境",
+      "example": "We must protect the forest environment.",
+      "exampleTranslation": "我們必須保護森林環境。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "responsibility",
+      "phonetic": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/",
+      "partOfSpeech": "n.",
+      "translation": "責任;職責",
+      "options": ["權利", "興趣", "責任;職責", "機會"],
+      "answer": "責任;職責",
+      "example": "It is our responsibility to keep the school clean.",
+      "exampleTranslation": "保持學校整潔是我們的責任。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "challenge",
+      "phonetic": "/ˈtʃæl.ɪndʒ/",
+      "partOfSpeech": "n./v.",
+      "translation": "挑戰",
+      "options": ["成功", "安全", "挑戰", "失敗"],
+      "answer": "挑戰",
+      "example": "Learning a new language is a great challenge.",
+      "exampleTranslation": "學習一門新語言是一大挑戰。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "necessary",
+      "phonetic": "/ˈnes.ə.ser.i/",
+      "partOfSpeech": "adj.",
+      "translation": "必要的;必需的",
+      "options": ["選配的", "必要的;必需的", "不重要的", "浪費的"],
+      "answer": "必要的;必需的",
+      "example": "It is necessary to wear a mask in the hospital.",
+      "exampleTranslation": "在醫院戴口罩是必要的。"
+    },
+    {
+      "type": "vocabulary",
+      "word": "successful",
+      "phonetic": "/səkˈses.fəl/",
+      "partOfSpeech": "adj.",
+      "translation": "成功的",
+      "options": ["失敗的", "成功的", "簡單的", "倒楣的"],
+      "answer": "成功的",
+      "example": "He is a successful businessman.",
+      "exampleTranslation": "他是一位成功的商人。"
+    }
+  ]
+};
+</script>
+  <script>
+// ================= PokeEnglish 核心 JavaScript 邏輯 =================
+
+let VOCABULARY_DB = {};
+
+const OPTION_TRANSLATION_MAP = {
+  "Am": "是",
+  "Are": "是",
+  "Do": "助動詞",
+  "Does": "助動詞",
+  "Good morning.": "早安。",
+  "Goodbye.": "再見。",
+  "Happy birthday.": "生日快樂。",
+  "He is my brother.": "他是我的哥哥/弟弟。",
+  "How": "如何",
+  "I am eight years old.": "我八歲。",
+  "I am fine.": "我很好。",
+  "I'm eight years old.": "我八歲。",
+  "I'm fine, thank you.": "我很好，謝謝你。",
+  "I'm nine years old.": "我九歲。",
+  "I'm sorry.": "我很抱歉。",
+  "Is": "是",
+  "It is in the kitchen.": "它在廚房裡。",
+  "It's over there.": "它在那邊。",
+  "It's sunny today.": "今天天氣晴朗。",
+  "It's ten o'clock.": "現在十點鐘。",
+  "My name is Leo.": "我的名字是 Leo。",
+  "My name is Lily.": "我的名字是 Lily。",
+  "My name is Mary.": "我的名字是 Mary。",
+  "Nice to meet you, too.": "我也很高興認識你。",
+  "Nice to meet you.": "很高興認識你。",
+  "No, I am not.": "不，我不是。",
+  "Thank you very much.": "非常謝謝你。",
+  "Thank you.": "謝謝你。",
+  "This is a book.": "這是一本書。",
+  "What": "什麼",
+  "Where": "哪裡",
+  "Who": "誰",
+  "Yes, I am.": "是的，我是。",
+  "You are welcome.": "不客氣。",
+  "You're welcome.": "不客氣。",
+  "according to": "根據",
+  "already": "已經",
+  "also": "也;而且",
+  "although": "雖然",
+  "am": "是",
+  "am going to": "即將要;準備去",
+  "am living": "正居住",
+  "any": "任何的;一些",
+  "are": "是",
+  "are going": "即將去;準備去",
+  "are going to": "即將要;準備去",
+  "aren't": "不是",
+  "be": "是 (原型)",
+  "because": "因為",
+  "because of": "因為",
+  "built": "建造 (過去式)",
+  "but": "但是",
+  "call": "打電話;呼叫 (原型)",
+  "called": "打電話;呼叫 (過去式)",
+  "calling": "打電話;呼叫 (現在分詞)",
+  "clean": "打掃 (原型)",
+  "cleaned": "打掃 (過去式)",
+  "cleaning": "打掃 (現在分詞)",
+  "cleans": "打掃 (單數現在式)",
+  "come": "來 (原型)",
+  "comes": "來 (單數現在式)",
+  "coming": "來 (現在分詞)",
+  "do": "做;助動詞",
+  "does": "做;助動詞 (單數現在式)",
+  "don't": "不;不要",
+  "either": "也不 (用於否定)",
+  "ever": "曾經",
+  "few": "極少的 (修飾可數)",
+  "get up": "起床",
+  "getting along with": "與...相處得好",
+  "getting up": "起床 (現在分詞)",
+  "give up": "放棄",
+  "give up on": "對...放棄",
+  "go": "去 (原型)",
+  "goes": "去 (單數現在式)",
+  "goes to": "去到... (單數現在式)",
+  "going": "去 (現在分詞)",
+  "gone": "已去 (過去分詞)",
+  "had put": "已經放了 (過去完成式)",
+  "has": "有 (單數現在式)",
+  "has built": "已經建造 (現在完成式)",
+  "have": "有 (原型)",
+  "have lived": "已經住了 (現在完成式)",
+  "have put": "已經放了 (現在完成式)",
+  "having": "有 (現在分詞)",
+  "in front of": "在...前面",
+  "instead of": "而不是;代替",
+  "interesting": "有趣的",
+  "interestinger": "較有趣的 (文法錯誤選項)",
+  "is": "是",
+  "is building": "正在建造",
+  "is going to": "即將要;準備去",
+  "is sleeping": "正在睡覺",
+  "isn't": "不是",
+  "live": "居住",
+  "lived": "居住 (過去式)",
+  "look forward to": "期待",
+  "look up to": "敬佩;仰慕",
+  "looking forward to": "期待",
+  "make up her mind": "她下定決心",
+  "make up my mind": "我下定決心",
+  "many": "許多的 (修飾可數)",
+  "more interesting": "更有趣的",
+  "more tall": "較高的 (文法錯誤選項)",
+  "most interesting": "最有趣的",
+  "much": "許多/非常",
+  "never": "從不",
+  "not": "不",
+  "our": "我們的",
+  "ours": "我們的東西",
+  "put": "放 (過去式/原型)",
+  "rain": "下雨",
+  "rained": "下雨 (過去式)",
+  "rains": "下雨 (單數現在式)",
+  "run away": "逃跑",
+  "run out": "用光;耗盡",
+  "run out of": "用完;耗盡",
+  "running out of": "用完;耗盡",
+  "saw": "看見 (過去式)",
+  "see": "看見",
+  "seeing": "看見 (現在分詞)",
+  "seen": "看見 (過去分詞)",
+  "sleep": "睡覺",
+  "sleeping": "睡覺 (現在分詞)",
+  "sleeps": "睡覺 (單數現在式)",
+  "so": "所以",
+  "some": "一些 (修飾肯定句)",
+  "take care of": "照顧",
+  "taking care of": "照顧",
+  "tall": "高",
+  "taller": "較高的",
+  "tallest": "最高的",
+  "that": "關係代名詞",
+  "too": "也;太",
+  "us": "我們 (受格)",
+  "visit": "拜訪",
+  "visited": "拜訪 (過去式)",
+  "visiting": "拜訪 (現在分詞)",
+  "visits": "拜訪 (單數現在式)",
+  "was built": "被建造 (過去被動)",
+  "was calling": "當時正在打電話 (過去進行)",
+  "was putting": "當時正在放 (過去進行)",
+  "watch": "觀看",
+  "watched": "觀看 (過去式)",
+  "watches": "觀看 (單數現在式)",
+  "watching": "觀看 (現在分詞)",
+  "we": "我們",
+  "went": "去了 (過去式)",
+  "what": "什麼",
+  "which": "關係代名詞 (物)",
+  "who": "關係代名詞 (人)",
+  "whom": "關係代名詞 (受格)",
+  "whose": "關係代名詞 (誰的)",
+  "will come": "將會來",
+  "will rain": "將會下雨",
+  "yet": "尚(未)"
+};
+
+const POKEMON_NAMES = [
+  "妙蛙種子", "妙蛙草", "妙蛙花", "小火龍", "火恐龍", "噴火龍", "傑尼龜", "卡咪龜", "水箭龜",
+  "綠毛蟲", "鐵甲蛹", "巴大蝶", "獨角蟲", "鐵殼蛹", "大針蜂", "波波", "比比鳥", "大比鳥",
+  "小拉達", "拉達", "烈雀", "大嘴雀", "阿柏蛇", "阿柏怪", "皮卡丘", "雷丘", "穿山鼠",
+  "穿山王", "尼多蘭", "尼多娜", "尼多后", "尼多朗", "尼多力諾", "尼多王", "皮皮", "皮可西",
+  "六尾", "九尾", "胖丁", "胖可丁", "超音蝠", "大嘴蝠", "走路草", "臭臭花", "霸王花",
+  "派拉斯", "派拉斯特", "毛球", "摩魯蛾", "地鼠", "三地鼠", "喵喵", "貓老大", "可達鴨",
+  "哥達鴨", "猴怪", "火暴猴", "卡蒂狗", "風速狗", "蚊香蝌蚪", "蚊香君", "蚊香泳士", "凱西",
+  "勇基拉", "胡地", "腕力", "豪力", "怪力", "喇叭芽", "口呆花", "大食花", "瑪瑙水母",
+  "毒刺水母", "小拳石", "隆隆石", "隆隆岩", "小火馬", "烈焰馬", "呆呆獸", "呆殼獸", "小磁怪",
+  "三合一磁怪", "大蔥鴨", "嘟嘟", "嘟嘟利", "小海獅", "白海獅", "臭泥", "臭臭泥", "大舌貝",
+  "刺甲貝", "鬼斯", "鬼斯通", "耿鬼", "大岩蛇", "催眠貘", "引夢貘人", "大鉗蟹", "巨鉗蟹",
+  "霹靂電球", "頑皮雷彈", "蛋蛋", "椰蛋樹", "可拉可拉", "嘎啦嘎啦", "飛腿郎", "快拳郎", "大舌頭",
+  "瓦斯彈", "雙彈瓦斯", "獨角犀牛", "鑽角犀獸", "吉利蛋", "蔓藤怪", "袋獸", "墨海馬", "海刺龍",
+  "角金魚", "金魚王", "海星星", "寶石海星", "魔牆人偶", "飛天螳螂", "迷唇姐", "電擊獸", "鴨嘴火獸",
+  "凱羅斯", "肯泰羅", "鯉魚王", "暴鯉龍", "拉普拉斯", "百變怪", "伊布", "水伊布", "雷伊布",
+  "火伊布", "多邊獸", "菊石獸", "多刺菊石獸", "化石盔", "鐮刀盔", "化石翼龍", "卡比獸", "急凍鳥",
+  "閃電鳥", "火焰鳥", "迷你龍", "哈克龍", "快龍", "超夢"
+];
+
+const POKEMON_DB = { 1: [], 2: [], 3: [], 4: [], 5: [], 6: [], 7: [], 8: [], 9: [], 10: [] };
+POKEMON_NAMES.forEach((name, index) => {
+  const num = index + 1;
+  const level = Math.min(10, Math.floor(index / 15) + 1);
+  const padNum = String(num).padStart(2, '0');
+  POKEMON_DB[level].push({
+    id: "pkmn-" + padNum,
+    name: name,
+    sprite: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/" + num + ".png"
+  });
+}); 
+
+const EVOLUTION_MAP = {
+  // 初始頭像
+  "default_🐹": "pkmn-25", // 電鼠 -> 皮卡丘
+  "default_🦊": "pkmn-04", // 火狐 -> 小火龍
+  "default_🐸": "pkmn-01", // 草蛙 -> 妙蛙種子
+  "default_🐢": "pkmn-07", // 水龜 -> 傑尼龜
+  
+  // 妙蛙種子家族
+  "pkmn-01": "pkmn-02", "pkmn-02": "pkmn-03",
+  // 小火龍家族
+  "pkmn-04": "pkmn-05", "pkmn-05": "pkmn-06",
+  // 傑尼龜家族
+  "pkmn-07": "pkmn-08", "pkmn-08": "pkmn-09",
+  // 綠毛蟲家族
+  "pkmn-10": "pkmn-11", "pkmn-11": "pkmn-12",
+  // 獨角蟲家族
+  "pkmn-13": "pkmn-14", "pkmn-14": "pkmn-15",
+  // 波波家族
+  "pkmn-16": "pkmn-17", "pkmn-17": "pkmn-18",
+  // 小拉達家族
+  "pkmn-19": "pkmn-20",
+  // 烈雀家族
+  "pkmn-21": "pkmn-22",
+  // 阿柏蛇家族
+  "pkmn-23": "pkmn-24",
+  // 皮卡丘家族
+  "pkmn-25": "pkmn-26",
+  // 穿山鼠家族
+  "pkmn-27": "pkmn-28",
+  // 尼多蘭家族
+  "pkmn-29": "pkmn-30", "pkmn-30": "pkmn-31",
+  // 尼多朗家族
+  "pkmn-32": "pkmn-33", "pkmn-33": "pkmn-34",
+  // 皮皮家族
+  "pkmn-35": "pkmn-36",
+  // 六尾家族
+  "pkmn-37": "pkmn-38",
+  // 胖丁家族
+  "pkmn-39": "pkmn-40",
+  // 超音蝠家族
+  "pkmn-41": "pkmn-42",
+  // 走路草家族
+  "pkmn-43": "pkmn-44", "pkmn-44": "pkmn-45",
+  // 派拉斯家族
+  "pkmn-46": "pkmn-47",
+  // 毛球家族
+  "pkmn-48": "pkmn-49",
+  // 地鼠家族
+  "pkmn-50": "pkmn-51",
+  // 喵喵家族
+  "pkmn-52": "pkmn-53",
+  // 可達鴨家族
+  "pkmn-54": "pkmn-55",
+  // 猴怪家族
+  "pkmn-56": "pkmn-57",
+  // 卡蒂狗家族
+  "pkmn-58": "pkmn-59",
+  // 蚊香蝌蚪家族
+  "pkmn-60": "pkmn-61", "pkmn-61": "pkmn-62",
+  // 凱西家族
+  "pkmn-63": "pkmn-64", "pkmn-64": "pkmn-65",
+  // 腕力家族
+  "pkmn-66": "pkmn-67", "pkmn-67": "pkmn-68",
+  // 喇叭芽家族
+  "pkmn-69": "pkmn-70", "pkmn-70": "pkmn-71",
+  // 瑪瑙水母家族
+  "pkmn-72": "pkmn-73",
+  // 小拳石家族
+  "pkmn-74": "pkmn-75", "pkmn-75": "pkmn-76",
+  // 小火馬家族
+  "pkmn-77": "pkmn-78",
+  // 呆呆獸家族
+  "pkmn-79": "pkmn-80",
+  // 小磁怪家族
+  "pkmn-81": "pkmn-82",
+  // 嘟嘟家族
+  "pkmn-84": "pkmn-85",
+  // 小海獅家族
+  "pkmn-86": "pkmn-87",
+  // 臭泥家族
+  "pkmn-88": "pkmn-89",
+  // 大舌貝家族
+  "pkmn-90": "pkmn-91",
+  // 鬼斯家族
+  "pkmn-92": "pkmn-93", "pkmn-93": "pkmn-94",
+  // 催眠貘家族
+  "pkmn-96": "pkmn-97",
+  // 大鉗蟹家族
+  "pkmn-98": "pkmn-99",
+  // 霹靂電球家族
+  "pkmn-100": "pkmn-101",
+  // 蛋蛋家族
+  "pkmn-102": "pkmn-103",
+  // 可拉可拉家族
+  "pkmn-104": "pkmn-105",
+  // 瓦斯彈家族
+  "pkmn-109": "pkmn-110",
+  // 獨角犀牛家族
+  "pkmn-111": "pkmn-112",
+  // 墨海馬家族
+  "pkmn-116": "pkmn-117",
+  // 角金魚家族
+  "pkmn-118": "pkmn-119",
+  // 海星星家族
+  "pkmn-120": "pkmn-121",
+  // 鯉魚王家族
+  "pkmn-129": "pkmn-130",
+  // 伊布家族 (伊布 -> 雷伊布/水伊布/火伊布隨機之一)
+  "pkmn-133": "random_eevee",
+  // 菊石獸家族
+  "pkmn-138": "pkmn-139",
+  // 化石盔家族
+  "pkmn-140": "pkmn-141",
+  // 迷你龍家族
+  "pkmn-147": "pkmn-148", "pkmn-148": "pkmn-149"
+};
+
+function getEvolutionTargetId(sourceId, avatar) {
+  if (sourceId === "default") {
+    const key = `default_${avatar || "🐹"}`;
+    return EVOLUTION_MAP[key] || "pkmn-25";
+  }
+  
+  const target = EVOLUTION_MAP[sourceId];
+  if (target === "random_eevee") {
+    const eevees = ["pkmn-134", "pkmn-135", "pkmn-136"];
+    return eevees[Math.floor(Math.random() * eevees.length)];
+  }
+  return target || null;
+}
+
+// 2. 全局遊戲狀態
+let users = [];
+let currentUser = null;
+let activeScreen = "login-screen";
+let syncUrl = localStorage.getItem("pokemon_english_sync_url") || "";
+
+let battleState = {
+  timerInterval: null,
+  enemy: null,
+  enemyHp: 100,
+  playerHp: 100,
+  currentQuestion: null,
+  correctStreak: 0,
+  todayCorrect: 0,
+  todayTotal: 0,
+  mode: "adventure", // "adventure" 或 "arena"
+  opponent: null     // 競技場模式下的對手資料
+};
+
+// DOM 元素引用
+const DOM = {
+  screens: {
+    login: document.getElementById("login-screen"),
+    menu: document.getElementById("menu-screen"),
+    adventure: document.getElementById("adventure-screen"),
+    stats: document.getElementById("stats-screen"),
+    settings: document.getElementById("settings-screen"),
+    arena: document.getElementById("arena-screen")
+  },
+  userSelect: document.getElementById("user-select"),
+  loginPassword: document.getElementById("login-password"),
+  btnLogin: document.getElementById("btn-login"),
+  newUsername: document.getElementById("new-username"),
+  newPassword: document.getElementById("new-user-password"),
+  btnCreateUser: document.getElementById("btn-create-user"),
+  avatarOpts: document.querySelectorAll(".avatar-opt"),
+  
+  // 主選單
+  menuUserAvatar: document.getElementById("menu-user-avatar"),
+  menuUserName: document.getElementById("menu-user-name"),
+  menuUserLevel: document.getElementById("menu-user-level"),
+  menuXpText: document.getElementById("menu-xp-text"),
+  menuXpInner: document.getElementById("menu-xp-inner"),
+  menuTimer: document.getElementById("menu-timer"),
+  btnLogout: document.getElementById("btn-logout"),
+  btnBuyEnergy: document.getElementById("btn-buy-energy"),
+  btnGoAdventure: document.getElementById("btn-go-adventure"),
+  btnGoStats: document.getElementById("btn-go-stats"),
+  btnGoSettings: document.getElementById("btn-go-settings"),
+
+  // 冒險對戰
+  btnEscape: document.getElementById("btn-escape"),
+  battleTimerText: document.getElementById("battle-timer-text"),
+  difficultyLevelText: document.getElementById("difficulty-level-text"),
+  enemyName: document.getElementById("enemy-name"),
+  enemyLevel: document.getElementById("enemy-level"),
+  enemyHpInner: document.getElementById("enemy-hp-inner"),
+  enemyHpNum: document.getElementById("enemy-hp-num"),
+  enemySprite: document.getElementById("enemy-sprite"),
+  playerHpInner: document.getElementById("player-hp-inner"),
+  playerHpNum: document.getElementById("player-hp-num"),
+  playerSprite: document.getElementById("player-sprite"),
+  playerLevel: document.getElementById("player-level"),
+  questionArea: document.getElementById("question-area"),
+  questionWord: document.getElementById("question-word"),
+  btnSpeak: document.getElementById("btn-speak"),
+  questionPhonetics: document.getElementById("question-phonetics"),
+  optionsContainer: document.getElementById("options-container"),
+  captureArea: document.getElementById("capture-area"),
+  btnThrowBall: document.getElementById("btn-throw-ball"),
+  pokeballCaptureContainer: document.getElementById("pokeball-capture-container"),
+  battleMessageBox: document.getElementById("battle-message-box"),
+  battleMessageText: document.getElementById("battle-message-text"),
+
+  // 今日進度與圖鑑
+  btnStatsBack: document.getElementById("btn-stats-back"),
+  tabBtnProgress: document.getElementById("tab-btn-progress"),
+  tabBtnPokedex: document.getElementById("tab-btn-pokedex"),
+  tabContentProgress: document.getElementById("tab-content-progress"),
+  tabContentPokedex: document.getElementById("tab-content-pokedex"),
+  statsTodayTime: document.getElementById("stats-today-time"),
+  statsCorrectCount: document.getElementById("stats-correct-count"),
+  statsAccuracy: document.getElementById("stats-accuracy"),
+  statsCapturedCount: document.getElementById("stats-captured-count"),
+  difficultyScoreFill: document.getElementById("difficulty-score-fill"),
+  pokedexCount: document.getElementById("pokedex-count"),
+  pokedexGridContainer: document.getElementById("pokedex-grid-container"),
+
+  // 設定
+  btnSettingsBack: document.getElementById("btn-settings-back"),
+  inputWebAppUrl: document.getElementById("input-web-app-url"),
+  syncStatusDot: document.getElementById("sync-status-dot"),
+  syncStatusText: document.getElementById("sync-status-text"),
+  btnSaveSettings: document.getElementById("btn-save-settings"),
+  btnForceSync: document.getElementById("btn-force-sync"),
+  
+  // 競技場
+  btnGoArena: document.getElementById("btn-go-arena"),
+  btnArenaBack: document.getElementById("btn-arena-back"),
+  playerRecordText: document.getElementById("player-record-text"),
+  opponentsList: document.getElementById("opponents-list"),
+  pkmSelect: document.getElementById("出戰-pokemon-select"),
+  battleHistoryPanel: document.getElementById("battle-history-panel"),
+  battleHistoryList: document.getElementById("battle-history-list"),
+  menuCoins: document.getElementById("menu-coins"),
+  trainingCoins: document.getElementById("training-coins"),
+  tabBtnTraining: document.getElementById("tab-btn-training"),
+  tabContentTraining: document.getElementById("tab-content-training"),
+  trainingPkmSelect: document.getElementById("training-pkm-select"),
+  trainingDetailArea: document.getElementById("training-detail-area"),
+  trainingEmptyMsg: document.getElementById("training-empty-msg"),
+  trainingPkmSprite: document.getElementById("training-pkm-sprite"),
+  trainingPkmName: document.getElementById("training-pkm-name"),
+  trainHpVal: document.getElementById("train-hp-val"),
+  trainHpLv: document.getElementById("train-hp-lv"),
+  costHp: document.getElementById("cost-hp"),
+  btnTrainHp: document.getElementById("btn-train-hp"),
+  trainAtkVal: document.getElementById("train-atk-val"),
+  trainAtkLv: document.getElementById("train-atk-lv"),
+  costAtk: document.getElementById("cost-atk"),
+  btnTrainAtk: document.getElementById("btn-train-atk"),
+  trainDefVal: document.getElementById("train-def-val"),
+  trainDefLv: document.getElementById("train-def-lv"),
+  costDef: document.getElementById("cost-def"),
+  btnTrainDef: document.getElementById("btn-train-def"),
+  inputPlayTimeLimit: document.getElementById("input-play-time-limit"),
+  chkSoundEnabled: document.getElementById("chk-sound-enabled"),
+  btnTogglePassword: document.getElementById("btn-toggle-password"),
+  btnStepperMinus: document.getElementById("btn-stepper-minus"),
+  btnStepperPlus: document.getElementById("btn-stepper-plus"),
+  btnConfirmMessage: document.getElementById("btn-confirm-message"),
+  evolutionPanel: document.getElementById("evolution-panel"),
+  evolutionRequirements: document.getElementById("evolution-requirements"),
+  btnStartEvolution: document.getElementById("btn-start-evolution"),
+  evolutionCurrentTotal: document.getElementById("evolution-current-total"),
+  evolutionTargetPreview: document.getElementById("evolution-target-preview"),
+  
+  // 新增
+  questionTranslation: document.getElementById("question-translation"),
+  questionPrompt: document.getElementById("question-prompt"),
+  btnToggleNewPassword: document.getElementById("btn-toggle-new-password"),
+  tabLogin: document.getElementById("tab-login"),
+  tabRegister: document.getElementById("tab-register"),
+  loginCardBox: document.getElementById("login-box"),
+  createCardBox: document.getElementById("create-box")
+};
+
+// ================= 3. 初始化與路由切換 =================
+
+window.addEventListener("DOMContentLoaded", () => {
+  // 檢查全域變數是否已從 vocabulary.js 載入
+  if (typeof VOCABULARY_DATA !== "undefined") {
+    // 將資料映射到 VOCABULARY_DB 中
+    VOCABULARY_DB[1] = VOCABULARY_DATA.lv1;
+    VOCABULARY_DB[2] = VOCABULARY_DATA.lv2;
+    VOCABULARY_DB[3] = VOCABULARY_DATA.lv3;
+    VOCABULARY_DB[4] = VOCABULARY_DATA.lv4;
+    VOCABULARY_DB[5] = VOCABULARY_DATA.lv5;
+    VOCABULARY_DB[6] = VOCABULARY_DATA.lv6;
+    VOCABULARY_DB[7] = VOCABULARY_DATA.lv7;
+    VOCABULARY_DB[8] = VOCABULARY_DATA.lv8;
+    VOCABULARY_DB[9] = VOCABULARY_DATA.lv9;
+    VOCABULARY_DB[10] = VOCABULARY_DATA.lv10;
+    
+    // 初始化 UI 與帳號
+    loadLocalUsers();
+    initUIEvents();
+    
+    switchScreen("login-screen");
+    
+    if (syncUrl || isGasEnvironment()) {
+      if (syncUrl) {
+        DOM.inputWebAppUrl.value = syncUrl;
+      }
+      testAndSyncWithCloud(false); // 靜默背景同步
+    }
+  } else {
+    console.error("無法載入單字庫：VOCABULARY_DATA 未定義。");
+    alert("載入單字庫失敗，請確認 vocabulary.js 存在於專案根目錄且已被載入。");
+  }
+});
+
+function switchScreen(screenId) {
+  Object.keys(DOM.screens).forEach(key => {
+    DOM.screens[key].classList.remove("active");
+  });
+  
+  const targetKey = screenId.replace("-screen", "");
+  if (DOM.screens[targetKey]) {
+    DOM.screens[targetKey].classList.add("active");
+    activeScreen = screenId;
+    
+    // 進入登入畫面時，重設為預設的「訓練家登入」頁籤
+    if (screenId === "login-screen" && DOM.tabLogin) {
+      DOM.tabLogin.click();
+    }
+    
+    // 進入主選單時，全域自動更新主選單 UI，確保金幣、等級與能量狀態永遠為最新
+    if (screenId === "menu-screen") {
+      updateMenuUI();
+    }
+  }
+}
+
+// 載入本地儲存的角色列表 (改為直接從雲端拉取，本地不作緩存以防不同步)
+function loadLocalUsers() {
+  users = [];
+  const localData = localStorage.getItem("pokemon_english_users");
+  if (localData) {
+    try {
+      users = JSON.parse(localData) || [];
+    } catch (e) {
+      console.error("解析本地角色資料失敗:", e);
+      users = [];
+    }
+  }
+  updateUserDropdown();
+  
+  // 嘗試恢復上次選擇的用戶
+  const lastUser = localStorage.getItem("pokemon_english_current_user");
+  if (lastUser && users.some(u => u.Username === lastUser)) {
+    DOM.userSelect.value = lastUser;
+  }
+}
+
+// 更新下拉選單
+function updateUserDropdown() {
+  DOM.userSelect.innerHTML = '<option value="">-- 請選擇角色 --</option>';
+  users.forEach(user => {
+    const opt = document.createElement("option");
+    opt.value = user.Username;
+    opt.textContent = `${user.Avatar} ${user.Username} (Lv.${user.Level})`;
+    DOM.userSelect.appendChild(opt);
+  });
+}
+
+// ================= 4. 角色與帳號管理 =================
+
+function initUIEvents() {
+  // 頁籤切換
+  if (DOM.tabLogin && DOM.tabRegister) {
+    DOM.tabLogin.addEventListener("click", () => {
+      DOM.tabLogin.classList.add("active");
+      DOM.tabRegister.classList.remove("active");
+      if (DOM.loginCardBox) DOM.loginCardBox.classList.remove("hidden");
+      if (DOM.createCardBox) DOM.createCardBox.classList.add("hidden");
+    });
+    DOM.tabRegister.addEventListener("click", () => {
+      DOM.tabRegister.classList.add("active");
+      DOM.tabLogin.classList.remove("active");
+      if (DOM.createCardBox) DOM.createCardBox.classList.remove("hidden");
+      if (DOM.loginCardBox) DOM.loginCardBox.classList.add("hidden");
+    });
+  }
+
+  // 頭像選擇
+  DOM.avatarOpts.forEach(opt => {
+    opt.addEventListener("click", () => {
+      DOM.avatarOpts.forEach(o => o.classList.remove("active"));
+      opt.classList.add("active");
+    });
+  });
+
+  // 登入按鈕
+  DOM.btnLogin.addEventListener("click", () => {
+    const username = DOM.userSelect.value;
+    const inputPass = DOM.loginPassword.value;
+    
+    if (!username) {
+      alert("請選擇一個訓練家角色！");
+      return;
+    }
+    
+    const targetUser = users.find(u => u.Username === username);
+    if (!targetUser) {
+      alert("找不到該角色！");
+      return;
+    }
+    
+    // 如果角色設定了密碼，必須正確輸入才能登入
+    const correctPass = String(targetUser.Password || "");
+    if (correctPass && inputPass !== correctPass) {
+      alert("密碼不正確！請重新輸入。");
+      return;
+    }
+    
+    login(username);
+    DOM.loginPassword.value = ""; // 清空密碼框
+  });
+
+  // 建立新訓練家按鈕
+  DOM.btnCreateUser.addEventListener("click", () => {
+    const username = DOM.newUsername.value.trim();
+    const password = DOM.newPassword.value;
+    
+    if (!username) {
+      alert("請輸入訓練家名字！");
+      return;
+    }
+    if (!password || password.length < 4) {
+      alert("請設定至少 4 ~ 6 位數的密碼！");
+      return;
+    }
+    if (users.some(u => u.Username.toLowerCase() === username.toLowerCase())) {
+      alert("此名字已被使用！");
+      return;
+    }
+
+    const activeAvatarOpt = document.querySelector(".avatar-opt.active");
+    const avatar = activeAvatarOpt ? activeAvatarOpt.getAttribute("data-avatar") : "🐹";
+
+    const newUser = {
+      Username: username,
+      Avatar: avatar,
+      Level: 1,
+      XP: 0,
+      CapturedPokemons: {},
+      LastPlayed: getTodayDateString(),
+      TodayPlayTime: 0,
+      EnergyLeft: 900, // 15 分鐘
+      difficultyScore: 50,
+      difficultyLevel: 1,
+      PvPWins: 0,
+      PvPLosses: 0,
+      Password: password,
+      Coins: 0,
+      PokemonTraining: {},
+      PlayTimeLimit: 15,
+      SoundEnabled: true
+    };
+
+    users.push(newUser);
+    saveUsersToLocal();
+    updateUserDropdown();
+    login(username);
+    DOM.newUsername.value = "";
+    DOM.newPassword.value = ""; // 清空密碼框
+    DOM.newPassword.type = "password";
+    if (DOM.btnToggleNewPassword) {
+      DOM.btnToggleNewPassword.textContent = "👁️";
+    }
+  });
+
+  // 登出按鈕
+  DOM.btnLogout.addEventListener("click", () => {
+    localStorage.removeItem("pokemon_english_current_user");
+    currentUser = null;
+    DOM.loginPassword.type = "password";
+    if (DOM.btnTogglePassword) {
+      DOM.btnTogglePassword.textContent = "👁️";
+    }
+    DOM.newPassword.type = "password";
+    if (DOM.btnToggleNewPassword) {
+      DOM.btnToggleNewPassword.textContent = "👁️";
+    }
+    updateUserDropdown();
+    switchScreen("login-screen");
+  });
+
+  // 登出按鈕
+
+  // 設定畫面導向
+  DOM.btnGoSettings.addEventListener("click", () => switchScreen("settings-screen"));
+  DOM.btnSettingsBack.addEventListener("click", () => {
+    if (currentUser) {
+      switchScreen("menu-screen");
+    } else {
+      switchScreen("login-screen");
+    }
+  });
+
+  // 儲存設定按鈕
+  DOM.btnSaveSettings.addEventListener("click", () => {
+    const url = DOM.inputWebAppUrl.value.trim();
+    localStorage.setItem("pokemon_english_sync_url", url);
+    syncUrl = url;
+    
+    if (currentUser) {
+      const newLimit = parseInt(DOM.inputPlayTimeLimit.value, 10);
+      if (isNaN(newLimit) || newLimit < 5 || newLimit > 180) {
+        alert("每日時間限制請輸入 5 ~ 180 分鐘之間的數字！");
+        return;
+      }
+      currentUser.PlayTimeLimit = newLimit;
+      currentUser.EnergyLeft = Math.max(0, (newLimit * 60) - (currentUser.TodayPlayTime || 0));
+      currentUser.SoundEnabled = DOM.chkSoundEnabled ? DOM.chkSoundEnabled.checked : true;
+      saveUsersToLocal();
+      updateMenuUI();
+    }
+    
+    alert("設定已儲存！");
+    testAndSyncWithCloud(true);
+  });
+
+  // 強制手動同步按鈕
+  DOM.btnForceSync.addEventListener("click", () => {
+    if (!syncUrl) {
+      alert("請先填入 Google Apps Script URL！");
+      return;
+    }
+    testAndSyncWithCloud(true);
+  });
+
+  // 進度與圖鑑畫面導向
+  DOM.btnGoStats.addEventListener("click", () => {
+    switchScreen("stats-screen");
+    renderStats();
+  });
+  DOM.btnStatsBack.addEventListener("click", () => switchScreen("menu-screen"));
+
+  // 圖鑑頁籤切換
+  DOM.tabBtnProgress.addEventListener("click", () => {
+    DOM.tabBtnProgress.classList.add("active");
+    DOM.tabBtnPokedex.classList.remove("active");
+    DOM.tabBtnTraining.classList.remove("active");
+    DOM.tabContentProgress.classList.add("active-content");
+    DOM.tabContentPokedex.classList.remove("active-content");
+    DOM.tabContentTraining.classList.remove("active-content");
+  });
+  DOM.tabBtnPokedex.addEventListener("click", () => {
+    DOM.tabBtnPokedex.classList.add("active");
+    DOM.tabBtnProgress.classList.remove("active");
+    DOM.tabBtnTraining.classList.remove("active");
+    DOM.tabContentPokedex.classList.add("active-content");
+    DOM.tabContentProgress.classList.remove("active-content");
+    DOM.tabContentTraining.classList.remove("active-content");
+    renderPokedex();
+  });
+  DOM.tabBtnTraining.addEventListener("click", () => {
+    DOM.tabBtnTraining.classList.add("active");
+    DOM.tabBtnProgress.classList.remove("active");
+    DOM.tabBtnPokedex.classList.remove("active");
+    DOM.tabContentTraining.classList.add("active-content");
+    DOM.tabContentProgress.classList.remove("active-content");
+    DOM.tabContentPokedex.classList.remove("active-content");
+    renderTrainingScreen();
+  });
+
+  // 冒險對戰畫面導向
+  DOM.btnGoAdventure.addEventListener("click", () => {
+    if (currentUser.EnergyLeft <= 0) {
+      alert("今日的學習能量已耗盡！請前往寶可夢中心休息。");
+      return;
+    }
+    startAdventure();
+  });
+
+  // 競技場畫面導向
+  DOM.btnGoArena.addEventListener("click", () => {
+    switchScreen("arena-screen");
+    renderArenaScreen();
+  });
+  DOM.btnArenaBack.addEventListener("click", () => switchScreen("menu-screen"));
+
+  // 逃跑按鈕
+  DOM.btnEscape.addEventListener("click", () => {
+    stopBattleTimer();
+    switchScreen("menu-screen");
+    updateMenuUI();
+  });
+
+  // 發音按鈕
+  DOM.btnSpeak.addEventListener("click", () => {
+    if (battleState.currentQuestion) {
+      speakWord(battleState.currentQuestion.word);
+    }
+  });
+
+  // 捕捉按鈕
+  DOM.btnThrowBall.addEventListener("click", throwPokeBall);
+
+  // 夥伴訓練下拉選單變更
+  DOM.trainingPkmSelect.addEventListener("change", () => {
+    renderTrainingDetail(DOM.trainingPkmSelect.value);
+  });
+
+  // 三個訓練屬性按鈕
+  DOM.btnTrainHp.addEventListener("click", () => {
+    trainPokemon(DOM.trainingPkmSelect.value, "hp");
+  });
+  DOM.btnTrainAtk.addEventListener("click", () => {
+    trainPokemon(DOM.trainingPkmSelect.value, "atk");
+  });
+  DOM.btnTrainDef.addEventListener("click", () => {
+    trainPokemon(DOM.trainingPkmSelect.value, "def");
+  });
+
+  // 發起進化挑戰按鈕
+  DOM.btnStartEvolution.addEventListener("click", () => {
+    startEvolutionChallenge(DOM.trainingPkmSelect.value);
+  });
+
+  // 顯示/隱藏密碼按鈕
+  if (DOM.btnTogglePassword) {
+    DOM.btnTogglePassword.addEventListener("click", () => {
+      const isPassword = DOM.loginPassword.type === "password";
+      DOM.loginPassword.type = isPassword ? "text" : "password";
+      DOM.btnTogglePassword.textContent = isPassword ? "🙈" : "👁️";
+    });
+  }
+
+  // 顯示/隱藏新密碼按鈕
+  if (DOM.btnToggleNewPassword) {
+    DOM.btnToggleNewPassword.addEventListener("click", () => {
+      const isPassword = DOM.newPassword.type === "password";
+      DOM.newPassword.type = isPassword ? "text" : "password";
+      DOM.btnToggleNewPassword.textContent = isPassword ? "🙈" : "👁️";
+    });
+  }
+
+  // 時間設定 Stepper
+  if (DOM.btnStepperMinus && DOM.btnStepperPlus) {
+    DOM.btnStepperMinus.addEventListener("click", () => {
+      let currentVal = parseInt(DOM.inputPlayTimeLimit.value, 10) || 15;
+      currentVal = Math.max(5, currentVal - 5);
+      DOM.inputPlayTimeLimit.value = currentVal;
+    });
+
+    DOM.btnStepperPlus.addEventListener("click", () => {
+      let currentVal = parseInt(DOM.inputPlayTimeLimit.value, 10) || 15;
+      currentVal = Math.min(180, currentVal + 5);
+      DOM.inputPlayTimeLimit.value = currentVal;
+    });
+  }
+
+  // 購買能量飲料
+  if (DOM.btnBuyEnergy) {
+    DOM.btnBuyEnergy.addEventListener("click", () => {
+      if (!currentUser) return;
+      const cost = 50;
+      const playerCoins = currentUser.Coins || 0;
+      if (playerCoins < cost) {
+        alert("🪙 你的金幣不足！購買能量飲料需要 50 金幣。");
+        return;
+      }
+      
+      currentUser.Coins = playerCoins - cost;
+      currentUser.EnergyLeft = (currentUser.EnergyLeft || 0) + 300;
+      
+      saveUsersToLocal();
+      syncSingleUserToCloud(currentUser);
+      updateMenuUI();
+      
+      SoundEffects.playCorrect();
+      alert("🏥 恢復成功！喝下能量飲料，今日學習能量增加 5 分鐘！");
+    });
+  }
+}
+
+// 登入角色
+function login(username) {
+  currentUser = users.find(u => u.Username === username);
+  if (!currentUser) return;
+
+  localStorage.setItem("pokemon_english_current_user", username);
+
+  // 登入後重設密碼框與眼睛狀態
+  DOM.loginPassword.type = "password";
+  if (DOM.btnTogglePassword) {
+    DOM.btnTogglePassword.textContent = "👁️";
+  }
+  DOM.newPassword.type = "password";
+  if (DOM.btnToggleNewPassword) {
+    DOM.btnToggleNewPassword.textContent = "👁️";
+  }
+  
+  if (DOM.inputPlayTimeLimit) {
+    DOM.inputPlayTimeLimit.value = currentUser.PlayTimeLimit || 15;
+  }
+  if (DOM.chkSoundEnabled) {
+    DOM.chkSoundEnabled.checked = currentUser.SoundEnabled !== undefined ? currentUser.SoundEnabled : true;
+  }
+  
+  // 檢查跨日重置
+  checkDailyReset();
+  
+  updateMenuUI();
+  switchScreen("menu-screen");
+  
+  // 嘗試將本機進度同步至雲端
+  syncSingleUserToCloud(currentUser);
+}
+
+// 檢查每日學習時間重置
+function checkDailyReset() {
+  const today = getTodayDateString();
+  if (currentUser.LastPlayed !== today) {
+    currentUser.LastPlayed = today;
+    currentUser.TodayPlayTime = 0;
+    currentUser.EnergyLeft = (currentUser.PlayTimeLimit || 15) * 60; // 動態重置為設定的每日時間限制
+    
+    // 難度隨著玩家等級重新設定，而不是每次都從 1 開始
+    currentUser.difficultyLevel = Math.min(10, Math.max(1, currentUser.Level || 1));
+    currentUser.difficultyScore = 50; // 重設自適應分數為基準值 50
+    
+    saveUsersToLocal();
+  }
+}
+
+// 儲存所有使用者到 localStorage
+function saveUsersToLocal() {
+  localStorage.setItem("pokemon_english_users", JSON.stringify(users));
+}
+
+// 更新主選單 UI
+function updateMenuUI() {
+  if (!currentUser) return;
+  
+  DOM.menuUserAvatar.textContent = currentUser.Avatar;
+  DOM.menuUserName.textContent = currentUser.Username;
+  DOM.menuUserLevel.textContent = currentUser.Level;
+  DOM.menuXpText.textContent = `${currentUser.XP}/100`;
+  DOM.menuXpInner.style.width = `${currentUser.XP}%`;
+  
+  DOM.menuTimer.textContent = formatTime(currentUser.EnergyLeft);
+  if (DOM.menuCoins) {
+    DOM.menuCoins.textContent = currentUser.Coins || 0;
+  }
+  
+  if (currentUser.EnergyLeft <= 0) {
+    DOM.btnGoAdventure.classList.add("disabled");
+    DOM.btnGoAdventure.disabled = true;
+    DOM.btnGoAdventure.style.opacity = "0.5";
+  } else {
+    DOM.btnGoAdventure.classList.remove("disabled");
+    DOM.btnGoAdventure.disabled = false;
+    DOM.btnGoAdventure.style.opacity = "1";
+  }
+}
+
+// ================= 5. 冒險與對戰系統 =================
+
+function getPokemonLevelById(pkmId) {
+  if (pkmId === "default") return 1;
+  let foundLevel = 1;
+  Object.keys(POKEMON_DB).forEach(lvl => {
+    const match = POKEMON_DB[lvl].find(p => p.id === pkmId);
+    if (match) foundLevel = parseInt(lvl);
+  });
+  return foundLevel;
+}
+
+function startEvolutionChallenge(sourceId) {
+  if (!currentUser) return;
+  if (!sourceId) return;
+  
+  const playerCoins = currentUser.Coins || 0;
+  const cost = 150;
+  
+  if (playerCoins < cost) {
+    alert("🪙 金幣不足，無法發起進化挑戰！");
+    return;
+  }
+  
+  const targetId = getEvolutionTargetId(sourceId, currentUser.Avatar);
+  if (!targetId) {
+    alert("該寶可夢已是最終形態，無法進化！");
+    return;
+  }
+  
+  let randomTarget = null;
+  let targetLevel = 1;
+  Object.keys(POKEMON_DB).forEach(lvl => {
+    const match = POKEMON_DB[lvl].find(p => p.id === targetId);
+    if (match) {
+      randomTarget = match;
+      targetLevel = parseInt(lvl);
+    }
+  });
+  
+  if (!randomTarget) {
+    alert("進化數據錯誤！");
+    return;
+  }
+  
+  currentUser.Coins = playerCoins - cost;
+  saveUsersToLocal();
+  syncSingleUserToCloud(currentUser);
+  
+  switchScreen("adventure-screen");
+  
+  const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining[sourceId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+  const playerMaxHp = 100 + (trainingStats.hp || 0) * 10;
+  
+  battleState.mode = "evolution";
+  battleState.opponent = null;
+  battleState.evolutionSourceId = sourceId;
+  battleState.evolutionTargetId = randomTarget.id;
+  battleState.enemyHp = 100;
+  battleState.playerHp = playerMaxHp;
+  battleState.playerMaxHp = playerMaxHp;
+  battleState.correctStreak = 0;
+  battleState.askedQuestions = [];
+  
+  DOM.screens.adventure.querySelector(".battle-arena").classList.add("arena-mode-bg");
+  DOM.btnEscape.style.display = "none";
+  
+  battleState.enemy = { ...randomTarget, maxHp: 100, currentHp: 100, level: (targetLevel - 1) * 10 + 5 };
+  
+  let sourcePkmName = "初始夥伴";
+  if (sourceId !== "default") {
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === sourceId);
+      if (match) sourcePkmName = match.name;
+    });
+  } else {
+    if (currentUser.Avatar === "🐹") sourcePkmName = "電鼠";
+    else if (currentUser.Avatar === "🦊") sourcePkmName = "火狐";
+    else if (currentUser.Avatar === "🐸") sourcePkmName = "草蛙";
+    else if (currentUser.Avatar === "🐢") sourcePkmName = "水龜";
+  }
+  
+  DOM.enemyName.textContent = `進化守護獸 ${battleState.enemy.name}`;
+  DOM.enemyLevel.textContent = `Lv.${battleState.enemy.level}`;
+  if (battleState.enemy.sprite.startsWith("http")) {
+    DOM.enemySprite.innerHTML = `<img src="${battleState.enemy.sprite}" alt="${battleState.enemy.name}" style="width: 100px; height: 100px; object-fit: contain;" onerror="this.outerHTML='💥'" />`;
+  } else {
+    DOM.enemySprite.textContent = battleState.enemy.sprite;
+  }
+  DOM.enemySprite.className = "pokemon-sprite";
+  DOM.enemyHpInner.style.width = "100%";
+  DOM.enemyHpInner.className = "hp-bar-inner hp-green";
+  DOM.enemyHpNum.textContent = "100";
+  
+  if (sourceId === "default") {
+    DOM.playerSprite.textContent = currentUser.Avatar;
+  } else {
+    let foundSource = null;
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === sourceId);
+      if (match) foundSource = match;
+    });
+    if (foundSource && foundSource.sprite.startsWith("http")) {
+      DOM.playerSprite.innerHTML = `<img src="${foundSource.sprite}" alt="${foundSource.name}" style="width: 100px; height: 100px; object-fit: contain;" onerror="this.outerHTML='🐹'" />`;
+    } else {
+      DOM.playerSprite.textContent = foundSource ? foundSource.name.substring(0, 1) : "🐹";
+    }
+  }
+  DOM.playerSprite.className = "pokemon-sprite player-sprite-img";
+  DOM.playerLevel.textContent = `Lv.${currentUser.Level}`;
+  DOM.playerHpInner.style.width = "100%";
+  DOM.playerHpInner.className = "hp-bar-inner hp-green";
+  DOM.playerHpNum.textContent = playerMaxHp;
+  
+  DOM.difficultyLevelText.textContent = `試煉 Lv.${targetLevel}`;
+  DOM.battleTimerText.textContent = formatTime(currentUser.EnergyLeft);
+  
+  DOM.questionArea.classList.remove("hidden");
+  DOM.captureArea.classList.add("hidden");
+  DOM.pokeballCaptureContainer.classList.add("hidden");
+  hideBattleMessage();
+  
+  SoundEffects.playEvolutionStart();
+  
+  showBattleMessage(`⚡ 正在進行 ${sourcePkmName} 的進化試煉！擊敗守護獸 ${battleState.enemy.name} 即可進化！`);
+  setTimeout(() => {
+    hideBattleMessage();
+    startBattleTimer();
+    loadNewQuestion();
+  }, 3500);
+}
+
+function handleEvolutionSuccess() {
+  stopBattleTimer();
+  
+  const sourceId = battleState.evolutionSourceId;
+  const targetId = battleState.evolutionTargetId;
+  
+  let sourceName = "寶可夢";
+  let targetName = "新寶可夢";
+  
+  if (sourceId === "default") {
+    if (currentUser.Avatar === "🐹") sourceName = "電鼠";
+    else if (currentUser.Avatar === "🦊") sourceName = "火狐";
+    else if (currentUser.Avatar === "🐸") sourceName = "草蛙";
+    else if (currentUser.Avatar === "🐢") sourceName = "水龜";
+  } else {
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === sourceId);
+      if (match) sourceName = match.name;
+    });
+  }
+  
+  Object.keys(POKEMON_DB).forEach(lvl => {
+    const match = POKEMON_DB[lvl].find(p => p.id === targetId);
+    if (match) targetName = match.name;
+  });
+  
+  DOM.enemySprite.classList.add("evolution-active");
+  SoundEffects.playEvolutionSuccess();
+  
+  if (sourceId !== "default") {
+    if (currentUser.CapturedPokemons[sourceId] > 0) {
+      currentUser.CapturedPokemons[sourceId]--;
+      if (currentUser.CapturedPokemons[sourceId] <= 0) {
+        delete currentUser.CapturedPokemons[sourceId];
+      }
+    }
+  }
+  
+  currentUser.CapturedPokemons[targetId] = (currentUser.CapturedPokemons[targetId] || 0) + 1;
+  
+  if (!currentUser.PokemonTraining) currentUser.PokemonTraining = {};
+  const oldTraining = currentUser.PokemonTraining[sourceId] || { hp: 0, atk: 0, def: 0 };
+  const newTraining = currentUser.PokemonTraining[targetId] || { hp: 0, atk: 0, def: 0 };
+  
+  currentUser.PokemonTraining[targetId] = {
+    hp: Math.max(oldTraining.hp || 0, newTraining.hp || 0),
+    atk: Math.max(oldTraining.atk || 0, newTraining.atk || 0),
+    def: Math.max(oldTraining.def || 0, newTraining.def || 0)
+  };
+  
+  if (sourceId !== "default") {
+    delete currentUser.PokemonTraining[sourceId];
+  }
+  
+  saveUsersToLocal();
+  syncSingleUserToCloud(currentUser);
+  
+  showBattleMessage(`🎉 恭喜！你的 ${sourceName} 成功進化成了 ${targetName}！
+屬性訓練加成已完美繼承！`);
+  
+  setTimeout(() => {
+    DOM.enemySprite.classList.remove("evolution-active");
+    switchScreen("stats-screen");
+    DOM.tabBtnTraining.click(); 
+    renderTrainingScreen();
+    DOM.trainingPkmSelect.value = targetId;
+    renderTrainingDetail(targetId);
+  }, 4000);
+}
+
+function handleEvolutionFailure() {
+  stopBattleTimer();
+  SoundEffects.playCaptureFail();
+  showBattleMessage("😢 試煉失敗！守護獸擊敗了你。多加練習英文，下次再來挑戰吧！");
+  setTimeout(() => {
+    switchScreen("menu-screen");
+    updateMenuUI();
+  }, 3000);
+}
+
+function startAdventure() {
+  switchScreen("adventure-screen");
+  
+  // 1. 初始化戰鬥狀態
+  const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining["default"] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+  const playerMaxHp = 100 + (trainingStats.hp || 0) * 10;
+  
+  battleState.mode = "adventure";
+  battleState.opponent = null;
+  battleState.enemyHp = 100;
+  battleState.playerHp = playerMaxHp;
+  battleState.playerMaxHp = playerMaxHp;
+  battleState.correctStreak = 0;
+  battleState.askedQuestions = []; // 同一場戰鬥不重複出題
+  
+  // 重置為野外背景，顯示逃跑按鈕
+  DOM.screens.adventure.querySelector(".battle-arena").classList.remove("arena-mode-bg");
+  DOM.btnEscape.style.display = "inline-block";
+  
+  // 2. 獲取對應玩家難度等級的野生寶可夢
+  const level = currentUser.difficultyLevel || 1;
+  const pokemonList = POKEMON_DB[level];
+  const randomPokemon = pokemonList[Math.floor(Math.random() * pokemonList.length)];
+  
+  battleState.enemy = { ...randomPokemon, maxHp: 100, currentHp: 100, level: Math.floor(Math.random() * 3) + (level - 1) * 5 + 1 };
+  
+  // 3. 更新戰鬥畫面 UI
+  DOM.enemyName.textContent = `野生 ${battleState.enemy.name}`;
+  DOM.enemyLevel.textContent = `Lv.${battleState.enemy.level}`;
+  if (battleState.enemy.sprite.startsWith("http")) {
+    DOM.enemySprite.innerHTML = `<img src="${battleState.enemy.sprite}" alt="${battleState.enemy.name}" style="width: 100px; height: 100px; object-fit: contain;" onerror="this.outerHTML='⚡'" />`;
+  } else {
+    DOM.enemySprite.textContent = battleState.enemy.sprite;
+  }
+  DOM.enemySprite.className = "pokemon-sprite"; // 重置 Class
+  DOM.enemyHpInner.style.width = "100%";
+  DOM.enemyHpInner.className = "hp-bar-inner hp-green";
+  DOM.enemyHpNum.textContent = "100";
+  
+  DOM.playerSprite.textContent = currentUser.Avatar;
+  DOM.playerSprite.className = "pokemon-sprite player-sprite-img";
+  DOM.playerLevel.textContent = `Lv.${currentUser.Level}`;
+  DOM.playerHpInner.style.width = "100%";
+  DOM.playerHpInner.className = "hp-bar-inner hp-green";
+  DOM.playerHpNum.textContent = playerMaxHp;
+  
+  DOM.difficultyLevelText.textContent = `Lv.${level}`;
+  DOM.battleTimerText.textContent = formatTime(currentUser.EnergyLeft);
+  
+  // 顯示問題區，隱藏捕捉與訊息區
+  DOM.questionArea.classList.remove("hidden");
+  DOM.captureArea.classList.add("hidden");
+  DOM.pokeballCaptureContainer.classList.add("hidden");
+  hideBattleMessage();
+  
+  // 4. 啟動計時器
+  startBattleTimer();
+  
+  // 5. 載入題目
+  loadNewQuestion();
+}
+
+// 戰鬥計時器
+function startBattleTimer() {
+  stopBattleTimer();
+  
+  battleState.timerInterval = setInterval(() => {
+    if (currentUser.EnergyLeft > 0) {
+      currentUser.EnergyLeft--;
+      currentUser.TodayPlayTime++;
+      
+      DOM.battleTimerText.textContent = formatTime(currentUser.EnergyLeft);
+      
+      // 每 10 秒往本地儲存一次，防閃退
+      if (currentUser.EnergyLeft % 10 === 0) {
+        saveUsersToLocal();
+      }
+    } else {
+      // 能量耗盡，強制退出
+      stopBattleTimer();
+      alert("今天的學習能量已耗盡！請前往寶可夢中心休息。");
+      saveUsersToLocal();
+      syncSingleUserToCloud(currentUser);
+      switchScreen("menu-screen");
+      updateMenuUI();
+    }
+  }, 1000);
+}
+
+function stopBattleTimer() {
+  if (battleState.timerInterval) {
+    clearInterval(battleState.timerInterval);
+    battleState.timerInterval = null;
+  }
+}
+
+// ================= 動態文法題模板引擎 =================
+
+const GRAMMAR_TEMPLATES = {
+  // Lv3: be 動詞
+  3: [
+    {
+      id: "be_verb",
+      generate: () => {
+        const items = [
+          { subj: "He", be: "is", pred: "a student", zh: "他是一名學生。" },
+          { subj: "She", be: "is", pred: "my teacher", zh: "她是我的老師。" },
+          { subj: "It", be: "is", pred: "a big dog", zh: "牠是一隻大狗。" },
+          { subj: "They", be: "are", pred: "happy", zh: "他們很快樂。" },
+          { subj: "We", be: "are", pred: "students", zh: "我們是學生。" },
+          { subj: "I", be: "am", pred: "nine years old", zh: "我九歲了。" },
+          { subj: "Tom", be: "is", pred: "kind", zh: "Tom 人很善良。" },
+          { subj: "My mother", be: "is", pred: "a nurse", zh: "我的媽媽是護士。" },
+          { subj: "The cats", be: "are", pred: "cute", zh: "那些貓咪很可愛。" },
+          { subj: "You", be: "are", pred: "my best friend", zh: "你是我最好的朋友。" },
+          { subj: "Mr. Lin", be: "is", pred: "our teacher", zh: "林先生是我們的老師。" },
+          { subj: "My brothers", be: "are", pred: "tall", zh: "我的兄弟們很高。" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        return {
+          type: "grammar",
+          question: `${item.subj} _____ ${item.pred}.`,
+          options: ["am", "is", "are", "be"],
+          answer: item.be,
+          translation: item.zh,
+          explanation: `主詞「${item.subj}」搭配的 be 動詞現在式為「${item.be}」。`
+        };
+      }
+    }
+  ],
+  // Lv4: wh- 疑問詞
+  4: [
+    {
+      id: "wh_word",
+      generate: () => {
+        const items = [
+          { q: "_____ is your name?", a: "What", zh: "你叫什麼名字？", exp: "詢問「什麼」用 What。" },
+          { q: "_____ are you from?", a: "Where", zh: "你從哪裡來？", exp: "詢問「哪裡」用 Where。" },
+          { q: "_____ is that girl?", a: "Who", zh: "那個女孩是誰？", exp: "詢問「誰」用 Who。" },
+          { q: "_____ old are you?", a: "How", zh: "你幾歲？", exp: "詢問「如何/多少」用 How。" },
+          { q: "_____ is your birthday?", a: "When", zh: "你的生日是什麼時候？", exp: "詢問「什麼時候」用 When。" },
+          { q: "_____ do you like this book?", a: "Why", zh: "你為什麼喜歡這本書？", exp: "詢問「為什麼」用 Why。" },
+          { q: "_____ color do you like?", a: "What", zh: "你喜歡什麼顏色？", exp: "詢問「什麼」用 What。" },
+          { q: "_____ is the library?", a: "Where", zh: "圖書館在哪裡？", exp: "詢問「哪裡」用 Where。" },
+          { q: "_____ is your teacher?", a: "Who", zh: "誰是你的老師？", exp: "詢問「誰」用 Who。" },
+          { q: "_____ many books do you have?", a: "How", zh: "你有幾本書？", exp: "詢問「多少」用 How。" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        return {
+          type: "grammar",
+          question: item.q,
+          options: ["What", "Where", "Who", "How"],
+          answer: item.a,
+          translation: item.zh,
+          explanation: item.exp
+        };
+      }
+    }
+  ],
+  // Lv5: 現在式第三人稱單數動詞加 -s/-es
+  5: [
+    {
+      id: "third_person_s",
+      generate: () => {
+        const verbs = [
+          { base: "go", s: "goes", zh_base: "去", past: "went" },
+          { base: "play", s: "plays", zh_base: "玩", past: "played" },
+          { base: "eat", s: "eats", zh_base: "吃", past: "ate" },
+          { base: "like", s: "likes", zh_base: "喜歡", past: "liked" },
+          { base: "read", s: "reads", zh_base: "讀", past: "read" },
+          { base: "watch", s: "watches", zh_base: "看", past: "watched" },
+          { base: "study", s: "studies", zh_base: "學習", past: "studied" },
+          { base: "wash", s: "washes", zh_base: "洗", past: "washed" },
+          { base: "walk", s: "walks", zh_base: "走路", past: "walked" },
+          { base: "drink", s: "drinks", zh_base: "喝", past: "drank" }
+        ];
+        const subjects = [
+          { en: "She", zh: "她" },
+          { en: "He", zh: "他" },
+          { en: "My sister", zh: "我妹妹" },
+          { en: "Tom", zh: "Tom" },
+          { en: "The dog", zh: "那隻狗" },
+          { en: "My father", zh: "我爸爸" }
+        ];
+        const objects = [
+          "to school every day", "TV after dinner", "books in the library",
+          "milk every morning", "basketball after school", "her hands before eating"
+        ];
+        const verb = verbs[Math.floor(Math.random() * verbs.length)];
+        const subj = subjects[Math.floor(Math.random() * subjects.length)];
+        const obj = objects[Math.floor(Math.random() * objects.length)];
+        return {
+          type: "grammar",
+          question: `${subj.en} _____ ${obj}.`,
+          options: [verb.base, verb.s, verb.past, verb.base + "ing"],
+          answer: verb.s,
+          translation: `${subj.zh}每天${verb.zh_base}。`,
+          explanation: `主詞「${subj.en}」是第三人稱單數，現在式動詞要加 -s/-es，所以用「${verb.s}」。`
+        };
+      }
+    }
+  ],
+  // Lv6: 助動詞 do/does
+  6: [
+    {
+      id: "do_does",
+      generate: () => {
+        const items = [
+          { subj: "you", aux: "Do", verb: "like", obj: "apples", zh: "你喜歡蘋果嗎？" },
+          { subj: "she", aux: "Does", verb: "play", obj: "the piano", zh: "她會彈鋼琴嗎？" },
+          { subj: "they", aux: "Do", verb: "have", obj: "a pet", zh: "他們有寵物嗎？" },
+          { subj: "he", aux: "Does", verb: "go", obj: "to school by bus", zh: "他搭公車上學嗎？" },
+          { subj: "your mother", aux: "Does", verb: "cook", obj: "dinner every day", zh: "你媽媽每天煮晚餐嗎？" },
+          { subj: "we", aux: "Do", verb: "need", obj: "more time", zh: "我們需要更多時間嗎？" },
+          { subj: "Tom and Mary", aux: "Do", verb: "study", obj: "together", zh: "Tom 和 Mary 一起讀書嗎？" },
+          { subj: "it", aux: "Does", verb: "rain", obj: "a lot here", zh: "這裡常下雨嗎？" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        return {
+          type: "grammar",
+          question: `_____ ${item.subj} ${item.verb} ${item.obj}?`,
+          options: ["Do", "Does", "Is", "Are"],
+          answer: item.aux,
+          translation: item.zh,
+          explanation: `主詞「${item.subj}」${item.aux === "Does" ? "是第三人稱單數，助動詞用 Does" : "不是第三人稱單數，助動詞用 Do"}。`
+        };
+      }
+    }
+  ],
+  // Lv7: 過去式時態
+  7: [
+    {
+      id: "tense_past",
+      generate: () => {
+        const items = [
+          { q: "She _____ a book yesterday.", opts: ["reads", "read", "reading", "is reading"], a: "read", zh: "她昨天讀了一本書。", exp: "yesterday 表示過去式，用 read（過去式）。" },
+          { q: "They _____ to the park last Sunday.", opts: ["go", "goes", "went", "going"], a: "went", zh: "他們上個星期日去了公園。", exp: "last Sunday 表示過去式，go 的過去式是 went。" },
+          { q: "I _____ my homework after dinner.", opts: ["do", "did", "does", "doing"], a: "did", zh: "我晚餐後做了功課。", exp: "after dinner 暗示已完成的過去動作，用 did。" },
+          { q: "He _____ soccer with his friends yesterday.", opts: ["play", "plays", "played", "playing"], a: "played", zh: "他昨天和朋友踢足球。", exp: "yesterday 表示過去式，play 加 -ed 變 played。" },
+          { q: "We _____ a movie last night.", opts: ["watch", "watched", "watches", "watching"], a: "watched", zh: "我們昨晚看了一部電影。", exp: "last night 表示過去式，watch 加 -ed 變 watched。" },
+          { q: "My mother _____ a cake for me last week.", opts: ["make", "makes", "made", "making"], a: "made", zh: "我媽媽上禮拜做了一個蛋糕給我。", exp: "last week 表示過去式，make 的過去式 is made。" },
+          { q: "The students _____ English songs at the party.", opts: ["sing", "sang", "sings", "singing"], a: "sang", zh: "學生們在派對上唱了英文歌。", exp: "at the party 暗示過去事件，sing 的過去式是 sang。" },
+          { q: "She _____ to Taipei by train last month.", opts: ["go", "goes", "went", "gone"], a: "went", zh: "她上個月搭火車去了台北。", exp: "last month 表示過去式，go 的過去式是 went。" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        return { type: "grammar", question: item.q, options: item.opts, answer: item.a, translation: item.zh, explanation: item.exp };
+      }
+    }
+  ],
+  // Lv8: 介系詞
+  8: [
+    {
+      id: "preposition",
+      generate: () => {
+        const items = [
+          { q: "The book is _____ the table.", a: "on", zh: "書在桌子上面。", exp: "在...上面用 on。" },
+          { q: "She is sitting _____ the chair.", a: "on", zh: "她坐在椅子上。", exp: "坐在...上面用 on。" },
+          { q: "The cat is _____ the box.", a: "in", zh: "貓在箱子裡面。", exp: "在...裡面用 in。" },
+          { q: "He is standing _____ the door.", a: "behind", zh: "他站在門後面。", exp: "在...後面用 behind。" },
+          { q: "The park is _____ the school.", a: "near", zh: "公園在學校附近。", exp: "在...附近用 near。" },
+          { q: "We eat lunch _____ noon.", a: "at", zh: "我們中午吃午餐。", exp: "在特定時刻用 at。" },
+          { q: "She goes to school _____ bus.", a: "by", zh: "她搭公車去學校。", exp: "搭乘交通工具用 by。" },
+          { q: "The picture is _____ the wall.", a: "on", zh: "圖畫在牆上。", exp: "在牆上（接觸表面）用 on。" },
+          { q: "My birthday is _____ July.", a: "in", zh: "我的生日在七月。", exp: "在月份前面用 in。" },
+          { q: "I play basketball _____ school.", a: "after", zh: "我放學後打籃球。", exp: "在...之後用 after。" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        const allPreps = ["in", "on", "at", "by", "near", "behind", "under", "after", "before"];
+        const opts = [item.a];
+        const others = allPreps.filter(p => p !== item.a);
+        while (opts.length < 4) {
+          const idx = Math.floor(Math.random() * others.length);
+          opts.push(others.splice(idx, 1)[0]);
+        }
+        opts.sort(() => Math.random() - 0.5);
+        return { type: "grammar", question: item.q, options: opts, answer: item.a, translation: item.zh, explanation: item.exp };
+      }
+    }
+  ],
+  // Lv9: 現在完成式
+  9: [
+    {
+      id: "present_perfect",
+      generate: () => {
+        const items = [
+          { q: "She _____ in Taipei for five years.", opts: ["lives", "lived", "has lived", "is living"], a: "has lived", zh: "她已經在台北住了五年。", exp: "for five years 表持續到現在，用現在完成式 has lived。" },
+          { q: "I _____ this movie before.", opts: ["see", "saw", "have seen", "seeing"], a: "have seen", zh: "我之前看過這部電影。", exp: "before 暗示經驗，用現在完成式 have seen。" },
+          { q: "He _____ already finished his homework.", opts: ["is", "was", "has", "have"], a: "has", zh: "他已經完成功課了。", exp: "already 搭配現在完成式，主詞 He 用 has。" },
+          { q: "They _____ never been to Japan.", opts: ["are", "were", "has", "have"], a: "have", zh: "他們從未去過日本。", exp: "never been 是現在完成式結構，主詞 They 用 have。" },
+          { q: "We _____ known each other since 2020.", opts: ["know", "knew", "have known", "are knowing"], a: "have known", zh: "我們從 2020 年就認識了。", exp: "since 2020 表從過去持續到現在，用 have known。" },
+          { q: "My father _____ just come home.", opts: ["is", "was", "has", "have"], a: "has", zh: "我爸爸剛到家。", exp: "just 表「剛剛」，搭配現在完成式，主詞 My father 用 has。" },
+          { q: "_____ you ever visited Tainan?", opts: ["Do", "Did", "Have", "Are"], a: "Have", zh: "你曾經去過台南嗎？", exp: "ever 表「曾經」，搭配現在完成式 Have...visited。" },
+          { q: "She _____ lost her key. She can't find it.", opts: ["is", "was", "has", "have"], a: "has", zh: "她弄丟了鑰匙，找不到了。", exp: "弄丟鑰匙的影響持續到現在，用 has lost。" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        return { type: "grammar", question: item.q, options: item.opts, answer: item.a, translation: item.zh, explanation: item.exp };
+      }
+    }
+  ],
+  // Lv10: 關係代名詞
+  10: [
+    {
+      id: "relative_pronoun",
+      generate: () => {
+        const items = [
+          { q: "The boy _____ is playing basketball is my brother.", a: "who", zh: "那個在打籃球的男孩是我哥哥。", exp: "先行詞是人 (boy)，用 who。" },
+          { q: "The book _____ I bought yesterday is very interesting.", a: "which", zh: "我昨天買的那本書很有趣。", exp: "先行詞是物 (book)，用 which 或 that。" },
+          { q: "I have a friend _____ can speak three languages.", a: "who", zh: "我有一個會說三種語言的朋友。", exp: "先行詞是人 (friend)，用 who。" },
+          { q: "The movie _____ we watched last night was exciting.", a: "that", zh: "我們昨晚看的那部電影很刺激。", exp: "先行詞是物 (movie)，可用 that 或 which。" },
+          { q: "The girl _____ sits next to me is very kind.", a: "who", zh: "坐在我旁邊的女孩很善良。", exp: "先行詞是人 (girl)，用 who。" },
+          { q: "This is the house _____ my grandfather built.", a: "that", zh: "這是我祖父蓋 of 房子。", exp: "先行詞是物 (house)，可用 that 或 which。" },
+          { q: "The teacher _____ helped me is Ms. Chen.", a: "who", zh: "幫助我的老師是陳老師。", exp: "先行詞是人 (teacher)，用 who。" },
+          { q: "I like the song _____ you sang at the party.", a: "that", zh: "我喜歡你在派對上唱的那首歌。", exp: "先行詞是物 (song)，可用 that 或 which。" }
+        ];
+        const item = items[Math.floor(Math.random() * items.length)];
+        return {
+          type: "grammar",
+          question: item.q,
+          options: ["who", "which", "that", "whose"],
+          answer: item.a,
+          translation: item.zh,
+          explanation: item.exp
+        };
+      }
+    }
+  ]
+};
+
+/**
+ * 動態生成文法題
+ * @param {number} level - 難度等級 (1-10)
+ * @returns {object|null} 文法題物件，若該等級無模板則回傳 null
+ */
+function generateDynamicGrammarQuestion(level) {
+  const templates = GRAMMAR_TEMPLATES[level];
+  if (!templates || templates.length === 0) return null;
+  
+  const template = templates[Math.floor(Math.random() * templates.length)];
+  return template.generate();
+}
+
+// ================= 跨等級混合題庫建構 =================
+
+/**
+ * 建構混合題庫：60% 當前等級 + 25% 前一等級(複習) + 15% 後一等級(預習)
+ * @param {number} level - 當前難度等級
+ * @returns {Array} 混合後的題目陣列
+ */
+function buildMixedQuestionPool(level) {
+  const currentQuestions = VOCABULARY_DB[level] || [];
+  const prevQuestions = level > 1 ? (VOCABULARY_DB[level - 1] || []) : [];
+  const nextQuestions = level < 10 ? (VOCABULARY_DB[level + 1] || []) : [];
+  
+  // 將所有題目加上來源等級標記（用於生成干擾選項時辨別）
+  const taggedCurrent = currentQuestions.map(q => ({ ...q, _sourceLevel: level }));
+  const taggedPrev = prevQuestions.map(q => ({ ...q, _sourceLevel: level - 1 }));
+  const taggedNext = nextQuestions.map(q => ({ ...q, _sourceLevel: level + 1 }));
+  
+  // 合併（去重：同 word/question 只保留當前等級版本）
+  const seen = new Set();
+  const pool = [];
+  
+  // 優先加入當前等級
+  taggedCurrent.forEach(q => {
+    const id = q.word || q.question;
+    if (!seen.has(id)) {
+      seen.add(id);
+      pool.push(q);
+    }
+  });
+  
+  // 加入前一等級（複習）
+  taggedPrev.forEach(q => {
+    const id = q.word || q.question;
+    if (!seen.has(id)) {
+      seen.add(id);
+      pool.push(q);
+    }
+  });
+  
+  // 加入後一等級（預習）
+  taggedNext.forEach(q => {
+    const id = q.word || q.question;
+    if (!seen.has(id)) {
+      seen.add(id);
+      pool.push(q);
+    }
+  });
+  
+  return pool;
+}
+
+// 載入新題目
+function loadNewQuestion() {
+  const level = (battleState.mode === "evolution" && battleState.evolutionSourceId)
+    ? Math.min(10, getPokemonLevelById(battleState.evolutionSourceId) + 1)
+    : (currentUser.difficultyLevel || 1);
+  
+  // 使用跨等級混合題庫
+  const questions = buildMixedQuestionPool(level);
+  
+  if (!battleState.askedQuestions) {
+    battleState.askedQuestions = [];
+  }
+  
+  // 若所有題目（含混合）都出過，則重置，避免死循環
+  if (battleState.askedQuestions.length >= questions.length) {
+    battleState.askedQuestions = [];
+  }
+  
+  const getQuestionId = (q) => (q.word || q.question) + "_" + (q._sourceLevel || "");
+  
+  // 30% 機率在 lv3+ 動態生成文法題（不受題庫限制的無限題源）
+  let randomQ = null;
+  if (level >= 3 && Math.random() < 0.3) {
+    const dynamicQ = generateDynamicGrammarQuestion(level);
+    if (dynamicQ) {
+      // 動態題不計入 askedQuestions（因為每次都不同）
+      randomQ = dynamicQ;
+    }
+  }
+  
+  // 若未生成動態題，則從靜態混合題庫中選取
+  if (!randomQ) {
+    const availableQuestions = questions.filter(q => !battleState.askedQuestions.includes(getQuestionId(q)));
+    
+    if (availableQuestions.length === 0) {
+      battleState.askedQuestions = [];
+      randomQ = questions[Math.floor(Math.random() * questions.length)];
+    } else {
+      randomQ = availableQuestions[Math.floor(Math.random() * availableQuestions.length)];
+    }
+    battleState.askedQuestions.push(getQuestionId(randomQ));
+  }
+  
+  battleState.currentQuestion = randomQ;
+  
+  if (randomQ.type === "vocabulary") {
+    DOM.questionWord.textContent = randomQ.word;
+    DOM.questionPhonetics.textContent = randomQ.phonetic || "";
+    DOM.btnSpeak.style.display = "inline-block";
+    if (DOM.questionTranslation) {
+      DOM.questionTranslation.classList.add("hidden");
+      DOM.questionTranslation.innerHTML = "";
+    }
+    if (DOM.questionPrompt) {
+      DOM.questionPrompt.textContent = "請選擇正確的中文意思：";
+    }
+    // 朗讀單字
+    speakWord(randomQ.word);
+  } else {
+    // grammar 或 dialogue 或 phrase
+    DOM.questionWord.textContent = randomQ.question;
+    DOM.questionPhonetics.textContent = "";
+    DOM.btnSpeak.style.display = "none";
+    if (DOM.questionTranslation) {
+      DOM.questionTranslation.innerHTML = randomQ.translation ? randomQ.translation.replace(/
+/g, "<br>") : "";
+      DOM.questionTranslation.classList.remove("hidden");
+    }
+    if (DOM.questionPrompt) {
+      DOM.questionPrompt.textContent = "請選擇正確的答案填空：";
+    }
+  }
+  
+  // 渲染選項
+  DOM.optionsContainer.innerHTML = "";
+  let options = [];
+  
+  if (randomQ.type === "vocabulary") {
+    // 動態生成單字題的 3 個干擾選項（從混合題庫中取更多候選翻譯）
+    const correctAnswer = randomQ.answer;
+    const allOtherTranslations = questions
+      .filter(q => q.type === "vocabulary" && q.answer !== correctAnswer)
+      .map(q => q.answer);
+    
+    // 濾除重複的中文翻譯
+    const uniqueOtherTranslations = [...new Set(allOtherTranslations)];
+    
+    const distractors = [];
+    while (distractors.length < 3 && uniqueOtherTranslations.length > 0) {
+      const randomIndex = Math.floor(Math.random() * uniqueOtherTranslations.length);
+      distractors.push(uniqueOtherTranslations.splice(randomIndex, 1)[0]);
+    }
+    
+    // 若其他單字數量不夠湊滿三個選項，則用原選項補齊
+    while (distractors.length < 3) {
+      const fallback = randomQ.options.find(opt => opt !== correctAnswer && !distractors.includes(opt));
+      if (fallback) {
+        distractors.push(fallback);
+      } else {
+        distractors.push("其他"); // 最壞打算的備用選項
+      }
+    }
+    
+    options = [correctAnswer, ...distractors];
+  } else {
+    // 文法與對話則採用其自定義選項
+    options = [...randomQ.options];
+  }
+  
+  // 隨機打亂選項順序，增加練習挑戰性
+  options.sort(() => Math.random() - 0.5);
+  battleState.currentOptions = options;
+  
+  options.forEach((opt, index) => {
+    const btn = document.createElement("button");
+    btn.className = "option-btn";
+    // 當難度為 6 以上 (中高級) 時，不出現中文翻譯提示
+    const zhHint = (level < 6) ? OPTION_TRANSLATION_MAP[opt] : null;
+    btn.textContent = zhHint ? `${opt} (${zhHint})` : opt;
+    btn.addEventListener("click", () => handleAnswer(index));
+    DOM.optionsContainer.appendChild(btn);
+  });
+}
+
+// 朗讀英文
+function speakWord(word) {
+  if ('speechSynthesis' in window) {
+    // 先取消之前的所有發音
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(word);
+    utterance.lang = 'en-US';
+    utterance.rate = 0.85; // 稍微慢一點讓學習者聽清楚
+    window.speechSynthesis.speak(utterance);
+  }
+}
+
+// 答題判定
+function handleAnswer(selectedIndex) {
+  const q = battleState.currentQuestion;
+  const optionBtns = DOM.optionsContainer.querySelectorAll(".option-btn");
+  
+  // 禁用所有按鈕防止重複點擊
+  optionBtns.forEach(btn => btn.disabled = true);
+  
+  battleState.todayTotal++;
+  
+  // 使用動態生成/打亂後的選項清單進行判定
+  const currentOptions = battleState.currentOptions || q.options;
+  const isCorrect = currentOptions[selectedIndex] === q.answer;
+  const correctIndex = currentOptions.indexOf(q.answer);
+  
+  const isPvP = battleState.mode === "arena";
+  
+  if (isCorrect) {
+    // 答對了！
+    battleState.todayCorrect++;
+    battleState.correctStreak++;
+    
+    // 播放答對音效
+    SoundEffects.playCorrect();
+    
+    // 標記正確按鈕
+    optionBtns[selectedIndex].classList.add("option-correct");
+    
+    // 根據養成計算傷害
+    let damage = 25;
+    if (isPvP) {
+      const selectedPkmId = DOM.pkmSelect.value;
+      const activePkmId = selectedPkmId === "default" ? "default" : selectedPkmId;
+      const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining[activePkmId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+      const playerAtk = trainingStats.atk || 0;
+      
+      const enemyPkmId = battleState.enemy.id === "default" ? "default" : battleState.enemy.id;
+      const enemyTrainingStats = battleState.opponent.PokemonTraining ? (battleState.opponent.PokemonTraining[enemyPkmId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+      const enemyDef = enemyTrainingStats.def || 0;
+      
+      damage = Math.max(15, (30 + playerAtk * 4) - enemyDef * 2);
+    } else {
+      const activeSourceId = (battleState.mode === "evolution") ? battleState.evolutionSourceId : "default";
+      const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining[activeSourceId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+      const playerAtk = trainingStats.atk || 0;
+      damage = 25 + playerAtk * 2;
+    }
+    
+    battleState.enemyHp = Math.max(0, battleState.enemyHp - damage);
+    if (isPvP) {
+      const enemyHpPercentage = Math.round((battleState.enemyHp / battleState.enemy.maxHp) * 100);
+      updateHpBar("enemy", enemyHpPercentage);
+      DOM.enemyHpNum.textContent = battleState.enemyHp;
+    } else {
+      updateHpBar("enemy", battleState.enemyHp);
+      DOM.enemyHpNum.textContent = battleState.enemyHp;
+    }
+    
+    // 對手播放受傷震動
+    DOM.enemySprite.classList.add("shake");
+    setTimeout(() => DOM.enemySprite.classList.remove("shake"), 500);
+    
+    // 獲得金幣與經驗值
+    currentUser.Coins = (currentUser.Coins || 0) + (isPvP ? 2 : 1);
+    gainXP(isPvP ? 10 : 15);
+    
+    // 冒險模式與 PvP 模式皆調整自適應難度分數 (+5)
+    adjustDifficultyScore(5);
+    
+    // 顯示詳細學習訊息
+    let detailMsg = "";
+    if (q.type === "vocabulary") {
+      detailMsg = `「${q.word}」的意思是「${q.translation}」。
+例句：${q.example}
+(${q.exampleTranslation})`;
+    } else {
+      detailMsg = `解析：${q.explanation || q.translation}`;
+    }
+    
+    const successHeader = isPvP ? "答對了！你的寶可夢發動了強力攻擊！" : "答對了！對野生寶可夢造成傷害！";
+    showBattleMessage(successHeader + "
+
+" + detailMsg, () => {
+      if (battleState.enemyHp <= 0) {
+        if (isPvP) {
+          handlePvPWin();
+        } else if (battleState.mode === "evolution") {
+          handleEvolutionSuccess();
+        } else {
+          // 野生寶可夢 HP 歸 0，進入捕捉階段
+          enterCaptureStage();
+        }
+      } else {
+        if (isPvP) {
+          opponentTurn();
+        } else {
+          loadNewQuestion();
+        }
+      }
+    });
+    
+  } else {
+    // 答錯了！
+    battleState.correctStreak = 0;
+    
+    // 播放答錯音效
+    SoundEffects.playWrong();
+    
+    // 標記答案
+    optionBtns[selectedIndex].classList.add("option-incorrect");
+    if (correctIndex !== -1) {
+      optionBtns[correctIndex].classList.add("option-correct");
+    }
+    
+    if (!isPvP) {
+      // 冒險與進化模式：玩家立刻受傷 (防禦減傷)
+      const activeSourceId = (battleState.mode === "evolution") ? battleState.evolutionSourceId : "default";
+      const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining[activeSourceId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+      const playerDef = trainingStats.def || 0;
+      const damage = Math.max(10, 25 - playerDef * 2);
+      
+      battleState.playerHp = Math.max(0, battleState.playerHp - damage);
+      const playerHpPercentage = Math.round((battleState.playerHp / battleState.playerMaxHp) * 100);
+      updateHpBar("player", playerHpPercentage);
+      DOM.playerHpNum.textContent = battleState.playerHp;
+      
+      // 玩家頭像播放受傷震動
+      DOM.playerSprite.classList.add("shake");
+      setTimeout(() => DOM.playerSprite.classList.remove("shake"), 500);
+    }
+    
+    // 冒險模式與 PvP 模式皆調整自適應難度分數 (-10)
+    adjustDifficultyScore(-10);
+    
+    // 顯示詳細學習訊息
+    let detailMsg = "";
+    if (q.type === "vocabulary") {
+      detailMsg = `「${q.word}」的意思是「${q.translation}」。
+例句：${q.example}
+(${q.exampleTranslation})`;
+    } else {
+      detailMsg = `解析：${q.explanation || q.translation}`;
+    }
+    
+    const failHeader = isPvP ? "答錯了... 寶可夢攻擊失敗了！" : "答錯了... 你受到了野生寶可夢的攻擊！";
+    showBattleMessage(failHeader + "
+正確答案是「" + q.answer + "」。
+
+" + detailMsg, () => {
+      if (isPvP) {
+        // PvP 模式：答錯了直接進入對手回合（由對手發動攻擊）
+        opponentTurn();
+      } else {
+        // 冒險與進化模式：玩家 HP 歸零判定
+        if (battleState.playerHp <= 0) {
+          if (battleState.mode === "evolution") {
+            handleEvolutionFailure();
+          } else {
+            SoundEffects.playCaptureFail(); // 播放氣餒/戰敗音效
+            showBattleMessage("你的寶可夢受傷太重了，眼前一片漆黑... 逃回了寶可夢中心。");
+            setTimeout(() => {
+              stopBattleTimer();
+              saveUsersToLocal();
+              syncSingleUserToCloud(currentUser);
+              switchScreen("menu-screen");
+              updateMenuUI();
+            }, 2500);
+          }
+        } else {
+          loadNewQuestion();
+        }
+      }
+    });
+  }
+}
+
+// 自適應難度調整
+function adjustDifficultyScore(amount) {
+  let score = currentUser.difficultyScore || 50;
+  let level = currentUser.difficultyLevel || 1;
+  
+  score += amount;
+  
+  if (score >= 80) {
+    if (level < 10) {
+      level++;
+      score = 50; // 重置為適配中間分數
+      showBattleMessage(`🌟 難度提升！你在學習大師的路上更近一步，迎來了等級 ${level} 的單字與更強的寶可夢！`);
+    } else {
+      score = 100;
+    }
+  } else if (score <= 20) {
+    if (level > 1) {
+      level--;
+      score = 50;
+      
+      let msg = `⚠️ 難度調降。別氣餒！先溫習等級 ${level} 的基礎單字吧。`;
+      showBattleMessage(msg);
+    } else {
+      score = 0;
+    }
+  }
+  
+  currentUser.difficultyScore = score;
+  currentUser.difficultyLevel = level;
+  saveUsersToLocal();
+}
+
+// 經驗值獲取與等級提升
+function gainXP(amount) {
+  currentUser.XP += amount;
+  if (currentUser.XP >= 100) {
+    currentUser.Level++;
+    currentUser.XP -= 100;
+    
+    // 升級時自動依據新等級調整初始難度
+    currentUser.difficultyLevel = Math.min(10, Math.max(1, currentUser.Level));
+    currentUser.difficultyScore = 50; // 重置為自適應分數的基準值
+    
+    // UI 等級更新
+    DOM.playerLevel.textContent = `Lv.${currentUser.Level}`;
+    showBattleMessage(`🎉 恭喜訓練家等級提升至 Lv.${currentUser.Level}！`);
+  }
+  saveUsersToLocal();
+}
+
+// 更新 HP Bar UI
+function updateHpBar(entity, hpPercentage) {
+  const bar = entity === "enemy" ? DOM.enemyHpInner : DOM.playerHpInner;
+  const label = entity === "enemy" ? DOM.enemyHpNum : DOM.playerHpNum;
+  
+  bar.style.width = `${hpPercentage}%`;
+  label.textContent = hpPercentage;
+  
+  // 改變 HP 條顏色
+  if (hpPercentage > 50) {
+    bar.className = "hp-bar-inner hp-green";
+  } else if (hpPercentage > 20) {
+    bar.className = "hp-bar-inner hp-orange";
+  } else {
+    bar.className = "hp-bar-inner hp-red";
+  }
+}
+
+// 顯示/隱藏戰鬥對話
+function showBattleMessage(text, onConfirmCallback = null) {
+  DOM.battleMessageText.innerHTML = text.replace(/
+/g, "<br>");
+  DOM.battleMessageBox.classList.remove("hidden");
+  
+  if (DOM.btnConfirmMessage) {
+    if (onConfirmCallback) {
+      DOM.btnConfirmMessage.style.display = "block";
+      
+      // 清除舊的監聽器
+      const newConfirmBtn = DOM.btnConfirmMessage.cloneNode(true);
+      DOM.btnConfirmMessage.parentNode.replaceChild(newConfirmBtn, DOM.btnConfirmMessage);
+      DOM.btnConfirmMessage = newConfirmBtn;
+      
+      DOM.btnConfirmMessage.addEventListener("click", () => {
+        hideBattleMessage();
+        onConfirmCallback();
+      });
+    } else {
+      DOM.btnConfirmMessage.style.display = "none";
+    }
+  }
+}
+
+function hideBattleMessage() {
+  DOM.battleMessageBox.classList.add("hidden");
+  if (DOM.btnConfirmMessage) {
+    DOM.btnConfirmMessage.style.display = "none";
+  }
+}
+
+// ================= 6. 捕捉系統 =================
+
+function enterCaptureStage() {
+  DOM.questionArea.classList.add("hidden");
+  DOM.captureArea.classList.remove("hidden");
+  DOM.btnThrowBall.disabled = false; // 恢復啟用捕捉按鈕，修復第二輪遊玩無法點擊的 bug
+  showBattleMessage(`💥 ${battleState.enemy.name} 倒下了！快丟出精靈球收服吧！`);
+}
+
+function throwPokeBall() {
+  DOM.btnThrowBall.disabled = true;
+  hideBattleMessage();
+  
+  // 1. 啟動精靈球與野生寶可夢吸入動畫
+  DOM.pokeballCaptureContainer.className = "pokeball-container"; // 移除 hidden
+  const pokeball = DOM.pokeballCaptureContainer.querySelector(".pokeball-sprite");
+  
+  // 重置精靈球動畫 class
+  pokeball.className = "pokeball-sprite";
+  void pokeball.offsetWidth; // 觸發 reflow
+  
+  // 精靈球投擲動畫
+  pokeball.classList.add("throwing");
+  
+  // 野生寶可夢被吸入
+  DOM.enemySprite.classList.add("captured-fading");
+  
+  // 2. 投擲動畫結束後，開始搖晃判定
+  setTimeout(() => {
+    pokeball.classList.remove("throwing");
+    pokeball.classList.add("wiggling");
+    
+    // 播放精靈球落地的搖晃音效 (搖晃 3 次)
+    SoundEffects.playWiggle();
+    setTimeout(() => SoundEffects.playWiggle(), 600);
+    setTimeout(() => SoundEffects.playWiggle(), 1200);
+    
+    // 3. 搖晃一段時間後，判定捕捉結果
+    setTimeout(() => {
+      const captureRate = 0.85; // 野生 HP 歸 0 後的極高捕獲率
+      const isSuccess = Math.random() < captureRate;
+      
+      pokeball.classList.remove("wiggling");
+      
+      if (isSuccess) {
+        // 捕獲成功！
+        pokeball.classList.add("capture-success");
+        SoundEffects.playCaptureSuccess(); // 播放成功收服音效
+        
+        // 獲得金幣
+        currentUser.Coins = (currentUser.Coins || 0) + 15;
+        
+        showBattleMessage("🎉 成功收服了野生 " + battleState.enemy.name + "！獲得金幣 🪙 15！");
+        
+        // 存入玩家圖鑑
+        const enemyId = battleState.enemy.id;
+        currentUser.CapturedPokemons[enemyId] = (currentUser.CapturedPokemons[enemyId] || 0) + 1;
+        saveUsersToLocal();
+        syncSingleUserToCloud(currentUser);
+        
+        // 戰鬥結束，返回主畫面
+        setTimeout(() => {
+          stopBattleTimer();
+          switchScreen("menu-screen");
+          updateMenuUI();
+        }, 2500);
+      } else {
+        // 捕獲失敗！
+        pokeball.classList.add("ball-broken");
+        SoundEffects.playCaptureFail(); // 播放掙脫失敗音效
+        showBattleMessage("😢 哎呀！野生 " + battleState.enemy.name + " 掙脫了！");
+        
+        setTimeout(() => {
+          // 精靈球隱藏，野生寶可夢恢復 50% 生命值，可以繼續回答題目
+          DOM.pokeballCaptureContainer.classList.add("hidden");
+          DOM.enemySprite.classList.remove("captured-fading");
+          
+          battleState.enemyHp = 50;
+          updateHpBar("enemy", battleState.enemyHp);
+          
+          DOM.captureArea.classList.add("hidden");
+          DOM.questionArea.classList.remove("hidden");
+          DOM.btnThrowBall.disabled = false;
+          
+          loadNewQuestion();
+        }, 2000);
+      }
+      
+    }, 2200); // wiggling 動畫長度
+  }, 800); // throwing 動畫長度
+}
+
+// ================= 7. 進度與圖鑑渲染 =================
+
+function renderStats() {
+  if (!currentUser) return;
+  
+  // 今日學習時間 (分)
+  const minutes = Math.floor(currentUser.TodayPlayTime / 60);
+  DOM.statsTodayTime.textContent = `${minutes} 分`;
+  
+  // 答對題數
+  DOM.statsCorrectCount.textContent = battleState.todayCorrect;
+  
+  // 正確比率
+  const accuracy = battleState.todayTotal > 0 ? Math.round((battleState.todayCorrect / battleState.todayTotal) * 100) : 0;
+  DOM.statsAccuracy.textContent = `${accuracy}%`;
+  
+  // 累計收服寶可夢數量
+  let totalCaptured = 0;
+  Object.values(currentUser.CapturedPokemons).forEach(count => {
+    totalCaptured += count;
+  });
+  DOM.statsCapturedCount.textContent = totalCaptured;
+  
+  // 難度分數條
+  DOM.difficultyScoreFill.style.width = `${currentUser.difficultyScore}%`;
+}
+
+function renderPokedex() {
+  DOM.pokedexGridContainer.innerHTML = "";
+  
+  // 統計已解鎖種類
+  let unlockedCount = 0;
+  let totalCount = 0;
+  
+  // 遍歷所有寶可夢
+  Object.keys(POKEMON_DB).forEach(level => {
+    POKEMON_DB[level].forEach(pkmn => {
+      totalCount++;
+      const isCaptured = currentUser.CapturedPokemons[pkmn.id] > 0;
+      if (isCaptured) unlockedCount++;
+      
+      const itemDiv = document.createElement("div");
+      itemDiv.className = `pokedex-item ${isCaptured ? '' : 'locked'}`;
+      
+      // 序號 (如 #001)
+      const noSpan = document.createElement("span");
+      noSpan.className = "pokedex-no";
+      noSpan.textContent = `#${pkmn.id.replace("pkmn-", "")}`;
+      itemDiv.appendChild(noSpan);
+      
+      // 圖案 (Emoji)
+      const spriteDiv = document.createElement("div");
+      spriteDiv.className = "pokedex-sprite";
+      if (isCaptured) {
+        if (pkmn.sprite.startsWith("http")) {
+          spriteDiv.innerHTML = `<img src="${pkmn.sprite}" alt="${pkmn.name}" style="width: 50px; height: 50px; object-fit: contain;" onerror="this.outerHTML='${pkmn.name.substring(0, 1)}'" />`;
+        } else {
+          spriteDiv.textContent = pkmn.sprite;
+        }
+      } else {
+        spriteDiv.textContent = "❓";
+      }
+      itemDiv.appendChild(spriteDiv);
+      
+      // 名字
+      const nameDiv = document.createElement("div");
+      nameDiv.className = "pokedex-name";
+      nameDiv.textContent = isCaptured ? pkmn.name : "未知生物";
+      itemDiv.appendChild(nameDiv);
+      
+      // 捕捉數量徽章
+      if (isCaptured) {
+        const countSpan = document.createElement("span");
+        countSpan.className = "pokedex-count-badge";
+        countSpan.textContent = `收服 ×${currentUser.CapturedPokemons[pkmn.id]}`;
+        itemDiv.appendChild(countSpan);
+        
+        // 顯示可進化提示
+        if (parseInt(level) < 6) {
+          const evoSpan = document.createElement("span");
+          evoSpan.style.fontSize = "0.7rem";
+          evoSpan.style.color = "#FFCC00";
+          evoSpan.style.background = "rgba(0,0,0,0.4)";
+          evoSpan.style.padding = "2px 6px";
+          evoSpan.style.borderRadius = "4px";
+          evoSpan.style.marginTop = "4px";
+          evoSpan.style.border = "1px solid rgba(255, 204, 0, 0.3)";
+          evoSpan.textContent = "可進化 ➡️";
+          itemDiv.appendChild(evoSpan);
+        }
+      }
+      
+      DOM.pokedexGridContainer.appendChild(itemDiv);
+    });
+  });
+  
+  DOM.pokedexCount.textContent = `${unlockedCount}/${totalCount}`;
+}
+
+// ================= 7.5. 夥伴訓練養成系統 =================
+
+function renderTrainingScreen() {
+  if (!currentUser) return;
+  
+  // 更新訓練金幣顯示
+  DOM.trainingCoins.textContent = currentUser.Coins || 0;
+  
+  // 保留選中狀態
+  const prevSelectedValue = DOM.trainingPkmSelect.value;
+  
+  // 重建下拉選單
+  DOM.trainingPkmSelect.innerHTML = '<option value="">-- 選擇要訓練的寶可夢 --</option>';
+  
+  // 1. 預設初始夥伴
+  let initialPkmName = "初始夥伴";
+  let initialPkmSprite = "🐹";
+  if (currentUser.Avatar === "🦊") { initialPkmName = "小火狐"; initialPkmSprite = "🦊"; }
+  else if (currentUser.Avatar === "🐸") { initialPkmName = "妙蛙蛙"; initialPkmSprite = "🐸"; }
+  else if (currentUser.Avatar === "🐢") { initialPkmName = "水傑龜"; initialPkmSprite = "🐢"; }
+  
+  const optDefault = document.createElement("option");
+  optDefault.value = "default";
+  optDefault.textContent = initialPkmSprite + " " + initialPkmName + " (初始夥伴)";
+  DOM.trainingPkmSelect.appendChild(optDefault);
+  
+  // 2. 遍歷已收服寶可夢
+  Object.keys(POKEMON_DB).forEach(lvl => {
+    POKEMON_DB[lvl].forEach(pkmn => {
+      const count = currentUser.CapturedPokemons[pkmn.id] || 0;
+      if (count > 0) {
+        const opt = document.createElement("option");
+        opt.value = pkmn.id;
+        opt.textContent = pkmn.name + " (收服 ×" + count + ")";
+        DOM.trainingPkmSelect.appendChild(opt);
+      }
+    });
+  });
+  
+  // 恢復選中狀態
+  if (prevSelectedValue && Array.from(DOM.trainingPkmSelect.options).some(o => o.value === prevSelectedValue)) {
+    DOM.trainingPkmSelect.value = prevSelectedValue;
+    renderTrainingDetail(prevSelectedValue);
+  } else {
+    DOM.trainingDetailArea.classList.add("hidden");
+    DOM.trainingEmptyMsg.classList.remove("hidden");
+  }
+}
+
+function getPokemonLevelById(pkmId) {
+  if (pkmId === "default") return 1;
+  let foundLevel = 1;
+  Object.keys(POKEMON_DB).forEach(lvl => {
+    const match = POKEMON_DB[lvl].find(p => p.id === pkmId);
+    if (match) foundLevel = parseInt(lvl);
+  });
+  return foundLevel;
+}
+
+function renderTrainingDetail(pkmId) {
+  if (!pkmId) {
+    DOM.trainingDetailArea.classList.add("hidden");
+    DOM.trainingEmptyMsg.classList.remove("hidden");
+    return;
+  }
+  
+  DOM.trainingDetailArea.classList.remove("hidden");
+  DOM.trainingEmptyMsg.classList.add("hidden");
+  
+  // 獲取養成數據
+  if (!currentUser.PokemonTraining) currentUser.PokemonTraining = {};
+  const stats = currentUser.PokemonTraining[pkmId] || { hp: 0, atk: 0, def: 0 };
+  
+  // 初始夥伴名稱/頭像
+  let initialPkmName = "初始夥伴";
+  let initialPkmSprite = "🐹";
+  if (currentUser.Avatar === "🦊") { initialPkmName = "小火狐"; initialPkmSprite = "🦊"; }
+  else if (currentUser.Avatar === "🐸") { initialPkmName = "妙蛙蛙"; initialPkmSprite = "🐸"; }
+  else if (currentUser.Avatar === "🐢") { initialPkmName = "水傑龜"; initialPkmSprite = "🐢"; }
+  
+  // 渲染頭像與名字
+  if (pkmId === "default") {
+    DOM.trainingPkmName.textContent = initialPkmName;
+    DOM.trainingPkmSprite.innerHTML = "";
+    DOM.trainingPkmSprite.textContent = initialPkmSprite;
+  } else {
+    let foundPkm = null;
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === pkmId);
+      if (match) foundPkm = match;
+    });
+    
+    if (foundPkm) {
+      DOM.trainingPkmName.textContent = foundPkm.name;
+      if (foundPkm.sprite.startsWith("http")) {
+        DOM.trainingPkmSprite.innerHTML = "<img src='" + foundPkm.sprite + "' style='width: 100px; height: 100px; object-fit: contain;' onerror='this.outerHTML=\"❓\"' />";
+      } else {
+        DOM.trainingPkmSprite.innerHTML = "";
+        DOM.trainingPkmSprite.textContent = foundPkm.sprite;
+      }
+    }
+  }
+  
+  // 計算數值加成與等級顯示
+  const hpLv = stats.hp || 0;
+  const atkLv = stats.atk || 0;
+  const defLv = stats.def || 0;
+  
+  DOM.trainHpLv.textContent = hpLv;
+  DOM.trainHpVal.textContent = hpLv * 10;
+  DOM.costHp.textContent = hpLv * 10 + 10;
+  
+  DOM.trainAtkLv.textContent = atkLv;
+  DOM.trainAtkVal.textContent = atkLv * 2;
+  DOM.costAtk.textContent = atkLv * 10 + 10;
+  
+  DOM.trainDefLv.textContent = defLv;
+  DOM.trainDefVal.textContent = defLv * 2;
+  DOM.costDef.textContent = defLv * 10 + 10;
+  
+  DOM.trainingCoins.textContent = currentUser.Coins || 0;
+
+  // 渲染進化面板
+  const totalLv = hpLv + atkLv + defLv;
+  const targetId = getEvolutionTargetId(pkmId, currentUser.Avatar);
+  
+  if (!targetId) {
+    DOM.evolutionCurrentTotal.textContent = totalLv;
+    DOM.evolutionTargetPreview.textContent = "✨ 已達最終形態 (傳說級別) ✨";
+    DOM.evolutionRequirements.innerHTML = "此寶可夢已是最高階形態，無法再進化！";
+    DOM.btnStartEvolution.disabled = true;
+    DOM.btnStartEvolution.style.opacity = "0.5";
+    DOM.btnStartEvolution.textContent = "已是最終形態";
+  } else {
+    let targetName = "新寶可夢";
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === targetId);
+      if (match) targetName = match.name;
+    });
+    
+    DOM.evolutionCurrentTotal.textContent = totalLv;
+    DOM.evolutionTargetPreview.textContent = `即將進化成：${targetName}`;
+    
+    if (totalLv >= 5) {
+      DOM.evolutionRequirements.innerHTML = `進化條件已達成！<br>(目前訓練總合: Lv.${totalLv}/5)`;
+      DOM.btnStartEvolution.disabled = false;
+      DOM.btnStartEvolution.style.opacity = "1";
+      DOM.btnStartEvolution.textContent = "發起進化試煉 (🪙 150)";
+    } else {
+      DOM.evolutionRequirements.innerHTML = `進化條件：HP、ATK、DEF 訓練等級總合達 Lv.5 以上<br>(目前訓練總合: Lv.${totalLv}/5)`;
+      DOM.btnStartEvolution.disabled = true;
+      DOM.btnStartEvolution.style.opacity = "0.5";
+      DOM.btnStartEvolution.textContent = "訓練等級不足";
+    }
+  }
+}
+
+function trainPokemon(pkmId, statType) {
+  if (!currentUser) return;
+  if (!pkmId) return;
+  
+  if (!currentUser.PokemonTraining) currentUser.PokemonTraining = {};
+  if (!currentUser.PokemonTraining[pkmId]) {
+    currentUser.PokemonTraining[pkmId] = { hp: 0, atk: 0, def: 0 };
+  }
+  
+  const stats = currentUser.PokemonTraining[pkmId];
+  const currentLv = stats[statType] || 0;
+  const cost = currentLv * 10 + 10;
+  const playerCoins = currentUser.Coins || 0;
+  
+  if (playerCoins < cost) {
+    alert("🪙 訓練金幣不足！快去野外冒險答題，或是參加對戰賺取金幣吧！");
+    return;
+  }
+  
+  // 扣除金幣並升級屬性
+  currentUser.Coins = playerCoins - cost;
+  stats[statType] = currentLv + 1;
+  
+  saveUsersToLocal();
+  syncSingleUserToCloud(currentUser);
+  
+  // 更新介面
+  updateMenuUI();
+  renderTrainingDetail(pkmId);
+  
+  // 顯示成功效果
+  const pkmSpriteDiv = DOM.trainingPkmSprite;
+  pkmSpriteDiv.classList.add("shake");
+  setTimeout(() => pkmSpriteDiv.classList.remove("shake"), 500);
+}
+
+// ================= 8. Google Sheets 雲端雙向同步 =================
+
+// 判斷是否處於 Google Apps Script 雲端環境
+function isGasEnvironment() {
+  return typeof google !== "undefined" && google.script && google.script.run;
+}
+
+// 背景將單一角色資料推送至試算表
+function syncSingleUserToCloud(user) {
+  const payload = {
+    Username: user.Username,
+    Avatar: user.Avatar,
+    Level: user.Level,
+    XP: user.XP,
+    CapturedPokemons: user.CapturedPokemons,
+    LastPlayed: user.LastPlayed,
+    TodayPlayTime: user.TodayPlayTime,
+    EnergyLeft: user.EnergyLeft,
+    PvPWins: user.PvPWins || 0,
+    PvPLosses: user.PvPLosses || 0,
+    Password: user.Password || "",
+    BattleHistory: user.BattleHistory || [],
+    DifficultyLevel: user.difficultyLevel,
+    DifficultyScore: user.difficultyScore,
+    Coins: user.Coins || 0,
+    PokemonTraining: user.PokemonTraining || {},
+    PlayTimeLimit: user.PlayTimeLimit || 15,
+    SoundEnabled: user.SoundEnabled !== undefined ? user.SoundEnabled : true
+  };
+
+  updateSyncStatus("pending", "同步中...");
+  
+  if (isGasEnvironment()) {
+    // 處於 GAS 環境：直接調用雲端 saveSingleUser 函數
+    google.script.run
+      .withSuccessHandler(data => {
+        if (data && data.status === "success") {
+          updateSyncStatus("online", "雲端已自動同步");
+        } else {
+          updateSyncStatus("offline", "雲端同步失敗: " + (data ? data.message : "未知錯誤"));
+        }
+      })
+      .withFailureHandler(err => {
+        updateSyncStatus("offline", "GAS 連線失敗: " + err.toString());
+      })
+      .saveSingleUser(payload);
+  } else {
+    // 處於本地/一般 Web 環境：使用原本的 HTTP fetch POST
+    if (!syncUrl) return;
+    
+    fetch(syncUrl, {
+      method: "POST",
+      mode: "cors",
+      headers: {
+        "Content-Type": "text/plain"
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(res => res.json())
+    .then(data => {
+      if (data.status === "success") {
+        updateSyncStatus("online", "雲端已同步");
+      } else {
+        updateSyncStatus("offline", "同步出錯: " + data.message);
+      }
+    })
+    .catch(err => {
+      updateSyncStatus("offline", "離線狀態（有網時將自動同步）");
+      savePendingSync(payload);
+    });
+  }
+}
+
+// 測試連線並進行雙向同步
+function testAndSyncWithCloud(showNotifications = true) {
+  updateSyncStatus("pending", "正在連接雲端...");
+  
+  // 如果本地沒有帳號，顯示連線載入狀態
+  if (users.length === 0) {
+    DOM.userSelect.innerHTML = '<option value="">-- 正在連線雲端載入角色... --</option>';
+  }
+  
+  // 設置 10 秒超時保護，避免因不可預期錯誤卡死在載入狀態
+  let resolved = false;
+  const timeoutId = setTimeout(() => {
+    if (!resolved && users.length === 0) {
+      DOM.userSelect.innerHTML = '<option value="">-- 連線超時，請確認試算表或重新整理網頁 --</option>';
+      updateSyncStatus("offline", "連線超時");
+    }
+  }, 10000);
+  
+  const requester = currentUser ? currentUser.Username : "";
+  
+  if (isGasEnvironment()) {
+    // 處於 GAS 環境：直接調用雲端 getCloudUsers 函數，傳入當前使用者防範密碼洩漏
+    google.script.run
+      .withSuccessHandler(cloudUsers => {
+        resolved = true;
+        clearTimeout(timeoutId);
+        performDualSync(cloudUsers, showNotifications);
+      })
+      .withFailureHandler(err => {
+        resolved = true;
+        clearTimeout(timeoutId);
+        console.error(err);
+        updateSyncStatus("offline", "雲端連線失敗，目前為離線遊玩");
+        if (users.length === 0) {
+          DOM.userSelect.innerHTML = '<option value="">-- 連線失敗，目前為離線模式 --</option>';
+        }
+        if (showNotifications) alert("雲端連線失敗。原因：" + err.toString());
+      })
+      .getCloudUsers(requester);
+  } else {
+    // 處於本地/一般 Web 環境：使用原本的 HTTP fetch GET
+    if (!syncUrl) {
+      resolved = true;
+      clearTimeout(timeoutId);
+      if (users.length === 0) {
+        DOM.userSelect.innerHTML = '<option value="">-- 請選擇角色 (請先設定同步 URL) --</option>';
+      }
+      if (showNotifications) alert("請先填入 URL 網址！");
+      return;
+    }
+    
+    // 安全過濾：將當前登入者作為參數傳入 URL，讓後端能過濾他人密碼
+    let fetchUrl = syncUrl;
+    if (requester) {
+      const separator = fetchUrl.includes("?") ? "&" : "?";
+      fetchUrl = `${fetchUrl}${separator}username=${encodeURIComponent(requester)}`;
+    }
+    
+    fetch(fetchUrl)
+      .then(res => res.json())
+      .then(cloudUsers => {
+        resolved = true;
+        clearTimeout(timeoutId);
+        performDualSync(cloudUsers, showNotifications);
+      })
+      .catch(err => {
+        resolved = true;
+        clearTimeout(timeoutId);
+        console.error(err);
+        updateSyncStatus("offline", "雲端連線失敗，目前為離線遊玩");
+        if (users.length === 0) {
+          DOM.userSelect.innerHTML = '<option value="">-- 連線失敗，目前為離線模式 --</option>';
+        }
+        if (showNotifications) alert("雲端連線失敗。請確認 URL 是否正確，或目前是否有網際網路連線。");
+      });
+  }
+}
+
+// 執行雙向同步合併邏輯
+function performDualSync(cloudUsers, showNotifications) {
+  let updated = false;
+  
+  cloudUsers.forEach(cloudUser => {
+    const localIndex = users.findIndex(u => u.Username === cloudUser.Username);
+    
+    if (localIndex !== -1) {
+      const localUser = users[localIndex];
+      
+      // 雲端如果存在密碼，本地必須同步雲端密碼（防跨裝置密碼衝突）
+      if (cloudUser.Password) {
+        localUser.Password = String(cloudUser.Password || "");
+      }
+      
+      // 比較誰的進度比較新 (以 Level 與 XP 為依據，或 CapturedPokemons 的總量)
+      const cloudSum = Object.values(cloudUser.CapturedPokemons || {}).reduce((a,b)=>a+b, 0);
+      const localSum = Object.values(localUser.CapturedPokemons || {}).reduce((a,b)=>a+b, 0);
+      
+      const isCloudNewer = (cloudUser.Level > localUser.Level) || 
+                           (cloudUser.Level === localUser.Level && cloudUser.XP > localUser.XP) ||
+                           (cloudSum > localSum);
+                           
+      if (isCloudNewer) {
+        users[localIndex] = {
+          ...localUser,
+          Avatar: cloudUser.Avatar,
+          Level: Number(cloudUser.Level),
+          XP: Number(cloudUser.XP),
+          CapturedPokemons: cloudUser.CapturedPokemons,
+          TodayPlayTime: Number(cloudUser.TodayPlayTime),
+          EnergyLeft: Number(cloudUser.EnergyLeft),
+          LastPlayed: cloudUser.LastPlayed,
+          PvPWins: Number(cloudUser.PvPWins) || 0,
+          PvPLosses: Number(cloudUser.PvPLosses) || 0,
+          Password: String(cloudUser.Password || localUser.Password || ""), // 優先使用雲端密碼
+          BattleHistory: cloudUser.BattleHistory || localUser.BattleHistory || [],
+          difficultyLevel: Number(cloudUser.DifficultyLevel) || Math.min(6, Math.max(1, Number(cloudUser.Level) || 1)),
+          difficultyScore: Number(cloudUser.DifficultyScore) || 50,
+          Coins: Number(cloudUser.Coins) || 0,
+          PokemonTraining: cloudUser.PokemonTraining || {},
+          PlayTimeLimit: Number(cloudUser.PlayTimeLimit) || 15,
+          SoundEnabled: cloudUser.SoundEnabled !== undefined ? (String(cloudUser.SoundEnabled).toLowerCase() === "true" || cloudUser.SoundEnabled === true) : true
+        };
+        updated = true;
+      } else {
+        // 本地較新，推送給雲端（此時 localUser 密碼已同步雲端，可安全推送）
+        syncSingleUserToCloud(localUser);
+      }
+    } else {
+      // 本地沒有，把雲端的拉過來
+      users.push({
+        Username: cloudUser.Username,
+        Avatar: cloudUser.Avatar || "🐹",
+        Level: Number(cloudUser.Level) || 1,
+        XP: Number(cloudUser.XP) || 0,
+        CapturedPokemons: cloudUser.CapturedPokemons || {},
+        LastPlayed: cloudUser.LastPlayed || getTodayDateString(),
+        TodayPlayTime: Number(cloudUser.TodayPlayTime) || 0,
+        EnergyLeft: cloudUser.EnergyLeft !== undefined ? Number(cloudUser.EnergyLeft) : 900,
+        difficultyLevel: Number(cloudUser.DifficultyLevel) || Math.min(6, Math.max(1, Number(cloudUser.Level) || 1)),
+        difficultyScore: Number(cloudUser.DifficultyScore) || 50,
+        Coins: Number(cloudUser.Coins) || 0,
+        PokemonTraining: cloudUser.PokemonTraining || {},
+        PlayTimeLimit: Number(cloudUser.PlayTimeLimit) || 15,
+        SoundEnabled: cloudUser.SoundEnabled !== undefined ? (String(cloudUser.SoundEnabled).toLowerCase() === "true" || cloudUser.SoundEnabled === true) : true,
+        PvPWins: Number(cloudUser.PvPWins) || 0,
+        PvPLosses: Number(cloudUser.PvPLosses) || 0,
+        Password: String(cloudUser.Password || ""), // 拉取密碼
+        BattleHistory: cloudUser.BattleHistory || [] // 拉取歷史
+      });
+      updated = true;
+    }
+  });
+  
+  // 檢查是否有本地帳號是雲端所沒有的
+  users.forEach(localUser => {
+    const inCloud = cloudUsers.some(cu => cu.Username === localUser.Username);
+    if (!inCloud) {
+      syncSingleUserToCloud(localUser);
+    }
+  });
+  
+  // 無論資料有無異動，一律存檔並重置登入下拉選單，以解決新裝置時序載入問題
+  saveUsersToLocal();
+  updateUserDropdown();
+  
+  if (currentUser) {
+    currentUser = users.find(u => u.Username === currentUser.Username);
+    updateMenuUI();
+  }
+  
+  const statusMsg = isGasEnvironment() ? "雲端已自動同步" : "雲端雙向同步成功";
+  updateSyncStatus("online", statusMsg);
+  if (showNotifications) alert("雲端雙向同步成功！");
+}
+
+function updateSyncStatus(status, text) {
+  DOM.syncStatusDot.className = "status-dot";
+  if (status === "online") {
+    DOM.syncStatusDot.classList.add("online");
+  } else if (status === "pending") {
+    DOM.syncStatusDot.classList.add("pending");
+  } else {
+    // offline
+  }
+  DOM.syncStatusText.textContent = text;
+}
+
+// 暫存同步失敗的紀錄
+function savePendingSync(payload) {
+  localStorage.setItem("pokemon_english_pending_sync", JSON.stringify(payload));
+}
+
+// ================= 8.5. 8-Bit 寶可夢音效合成器 =================
+const SoundEffects = {
+  ctx: null,
+  
+  init() {
+    if (!this.ctx) {
+      this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+    if (this.ctx && this.ctx.state === "suspended") {
+      this.ctx.resume();
+    }
+  },
+  
+  isSoundEnabled() {
+    if (!currentUser) return true;
+    return currentUser.SoundEnabled !== false;
+  },
+
+  playTone(freq, type, duration, gainValue, startTimeOffset = 0, frequencyRampTo = null) {
+    if (!this.isSoundEnabled()) return;
+    
+    try {
+      this.init();
+      const ctx = this.ctx;
+      if (!ctx) return;
+
+      const osc = ctx.createOscillator();
+      const gainNode = ctx.createGain();
+      
+      osc.type = type || 'square';
+      osc.frequency.setValueAtTime(freq, ctx.currentTime + startTimeOffset);
+      
+      if (frequencyRampTo) {
+        osc.frequency.exponentialRampToValueAtTime(frequencyRampTo, ctx.currentTime + startTimeOffset + duration);
+      }
+      
+      gainNode.gain.setValueAtTime(gainValue || 0.1, ctx.currentTime + startTimeOffset);
+      gainNode.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + startTimeOffset + duration);
+      
+      osc.connect(gainNode);
+      gainNode.connect(ctx.destination);
+      
+      osc.start(ctx.currentTime + startTimeOffset);
+      osc.stop(ctx.currentTime + startTimeOffset + duration);
+    } catch (e) {
+      console.warn("Web Audio API 播放音效失敗:", e);
+    }
+  },
+
+  playCorrect() {
+    const tones = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+    const noteDuration = 0.08;
+    tones.forEach((freq, idx) => {
+      this.playTone(freq, 'square', 0.15, 0.08, idx * noteDuration);
+    });
+  },
+
+  playWrong() {
+    this.playTone(174.61, 'sawtooth', 0.25, 0.1, 0, 123.47);
+  },
+
+  playWiggle() {
+    this.playTone(150, 'triangle', 0.12, 0.12, 0, 80);
+  },
+
+  playCaptureSuccess() {
+    const notes = [
+      { f: 523.25, d: 0.1, t: 0.0 }, // C5
+      { f: 587.33, d: 0.1, t: 0.08 }, // D5
+      { f: 659.25, d: 0.1, t: 0.16 }, // E5
+      { f: 698.46, d: 0.1, t: 0.24 }, // F5
+      { f: 783.99, d: 0.18, t: 0.32 }, // G5
+      { f: 783.99, d: 0.1, t: 0.52 }, // G5
+      { f: 1046.50, d: 0.4, t: 0.60 }  // C6
+    ];
+    notes.forEach(n => {
+      this.playTone(n.f, 'square', n.d, 0.08, n.t);
+    });
+  },
+
+  playCaptureFail() {
+    this.playTone(440, 'sine', 0.3, 0.12, 0, 150);
+  },
+
+  playVictory() {
+    const notes = [
+      { f: 523.25, d: 0.15, t: 0.0 },
+      { f: 523.25, d: 0.15, t: 0.15 },
+      { f: 523.25, d: 0.15, t: 0.30 },
+      { f: 523.25, d: 0.3, t: 0.45 },
+      { f: 415.30, d: 0.3, t: 0.75 }, // G#4
+      { f: 466.16, d: 0.3, t: 1.05 }, // A#4
+      { f: 523.25, d: 0.6, t: 1.35 }  // C5
+    ];
+    notes.forEach(n => {
+      this.playTone(n.f, 'square', n.d, 0.08, n.t);
+    });
+  },
+
+  playEvolutionStart() {
+    for (let i = 0; i < 8; i++) {
+      const freq = 400 + i * 150;
+      this.playTone(freq, 'sine', 0.08, 0.08, i * 0.08);
+    }
+  },
+
+  playEvolutionSuccess() {
+    const notes = [
+      { f: 523.25, d: 0.08, t: 0.0 },
+      { f: 587.33, d: 0.08, t: 0.06 },
+      { f: 659.25, d: 0.08, t: 0.12 },
+      { f: 698.46, d: 0.08, t: 0.18 },
+      { f: 783.99, d: 0.08, t: 0.24 },
+      { f: 880.00, d: 0.08, t: 0.30 },
+      { f: 987.77, d: 0.08, t: 0.36 },
+      { f: 1046.50, d: 0.2, t: 0.42 },
+      { f: 1174.66, d: 0.15, t: 0.58 },
+      { f: 1318.51, d: 0.4, t: 0.70 }
+    ];
+    notes.forEach(n => {
+      this.playTone(n.f, 'square', n.d, 0.08, n.t);
+    });
+  }
+};
+
+// ================= 9. 輔助函數 =================
+
+function getTodayDateString() {
+  const d = new Date();
+  const year = d.getFullYear();
+  const month = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+function formatTime(totalSeconds) {
+  const mins = Math.floor(totalSeconds / 60);
+  const secs = totalSeconds % 60;
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
+
+// ==========================================
+// ⚔️ 訓練家競技場 PvP 對戰系統函數
+// ==========================================
+
+/**
+ * 渲染訓練家對戰選擇畫面
+ */
+function renderArenaScreen() {
+  if (!currentUser) return;
+  
+  // 1. 更新戰績顯示
+  DOM.playerRecordText.textContent = `戰績: ${currentUser.PvPWins || 0} 勝 / ${currentUser.PvPLosses || 0} 敗`;
+  
+  // 1.5 渲染最近對戰紀錄
+  const history = currentUser.BattleHistory || [];
+  if (history.length > 0) {
+    DOM.battleHistoryPanel.style.display = "block";
+    DOM.battleHistoryList.innerHTML = "";
+    
+    history.forEach(item => {
+      const itemDiv = document.createElement("div");
+      itemDiv.style.display = "flex";
+      itemDiv.style.justifyContent = "space-between";
+      itemDiv.style.alignItems = "center";
+      itemDiv.style.padding = "6px 10px";
+      itemDiv.style.background = "rgba(255,255,255,0.1)";
+      itemDiv.style.borderRadius = "8px";
+      itemDiv.style.borderLeft = item.result === "win" ? "4px solid #4caf50" : "4px solid #f44336";
+      
+      const badge = item.result === "win" ? "<span style='color: #4caf50; font-weight: bold;'>🏆 勝</span>" : "<span style='color: #ff5252; font-weight: bold;'>💀 敗</span>";
+      
+      itemDiv.innerHTML = `
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <span>${badge}</span>
+          <span>vs <b>${item.opponent}</b> <span class="user-level-badge" style="font-size: 0.65rem; padding: 1px 6px; margin: 0;">Lv.${item.opponentLevel || 1}</span></span>
+        </div>
+        <span style="opacity: 0.7; font-size: 0.8rem;">${item.date}</span>
+      `;
+      DOM.battleHistoryList.appendChild(itemDiv);
+    });
+  } else {
+    DOM.battleHistoryPanel.style.display = "none";
+  }
+  
+  // 2. 載入已收服寶可夢清單到出戰選單
+  DOM.pkmSelect.innerHTML = "";
+  
+  // 初始夥伴選項 (頭像對應)
+  let initialPkmName = "初始夥伴";
+  let initialPkmSprite = "🐹";
+  if (currentUser.Avatar === "🦊") { initialPkmName = "小火狐"; initialPkmSprite = "🦊"; }
+  else if (currentUser.Avatar === "🐸") { initialPkmName = "妙蛙蛙"; initialPkmSprite = "🐸"; }
+  else if (currentUser.Avatar === "🐢") { initialPkmName = "水傑龜"; initialPkmSprite = "🐢"; }
+  
+  const optDefault = document.createElement("option");
+  optDefault.value = "default";
+  optDefault.textContent = `${initialPkmSprite} ${initialPkmName} (初始夥伴)`;
+  DOM.pkmSelect.appendChild(optDefault);
+  
+  // 遍歷所有已捕獲寶可夢
+  let hasCaptured = false;
+  Object.keys(POKEMON_DB).forEach(lvl => {
+    POKEMON_DB[lvl].forEach(pkmn => {
+      const count = currentUser.CapturedPokemons[pkmn.id] || 0;
+      if (count > 0) {
+        hasCaptured = true;
+        const opt = document.createElement("option");
+        opt.value = pkmn.id;
+        // 收服次數越多，熟練度(血量加成)越高
+        opt.textContent = `${pkmn.name} (熟練度: ${count} 級)`;
+        DOM.pkmSelect.appendChild(opt);
+      }
+    });
+  });
+  
+  // 3. 渲染對手挑戰名單 (從試算表 users 中拉取，排除自己)
+  DOM.opponentsList.innerHTML = "";
+  
+  const opponents = users.filter(u => u.Username !== currentUser.Username);
+  
+  if (opponents.length === 0) {
+    DOM.opponentsList.innerHTML = `
+      <p class="no-opponents" style="color: white; opacity: 0.8; margin-top: 20px; text-align: center;">
+        目前試算表中沒有其他訓練家... 快去邀請同學創立帳號吧！
+      </p>
+    `;
+    return;
+  }
+  
+  opponents.forEach(opp => {
+    const card = document.createElement("div");
+    card.className = "opponent-card";
+    
+    // 計算對手的寶可夢數量
+    const oppPkmCount = Object.values(opp.CapturedPokemons || {}).reduce((a,b) => a+b, 0);
+    
+    card.innerHTML = `
+      <div class="opponent-info">
+        <span class="opponent-avatar">${opp.Avatar || "🐹"}</span>
+        <div class="opponent-details">
+          <span class="opponent-name">${opp.Username} <span class="user-level-badge">Lv.${opp.Level}</span></span>
+          <span class="opponent-sub">
+            🎒 收服: ${oppPkmCount} 隻 | 
+            <span class="opponent-record">戰績: ${opp.PvPWins || 0} 勝 / ${opp.PvPLosses || 0} 敗</span>
+          </span>
+        </div>
+      </div>
+      <button class="poke-btn small-btn red-btn challenge-btn">⚔️ 挑戰</button>
+    `;
+    
+    // 綁定挑戰點擊事件
+    card.querySelector(".challenge-btn").addEventListener("click", () => {
+      if (currentUser.EnergyLeft <= 0) {
+        alert("今日的學習能量已耗盡！請前往寶可夢中心休息。");
+        return;
+      }
+      startPvPBattle(opp);
+    });
+    
+    DOM.opponentsList.appendChild(card);
+  });
+}
+
+/**
+ * 啟動與對手訓練家的對戰 (非同步 AI)
+ */
+function startPvPBattle(opponentUser) {
+  switchScreen("adventure-screen");
+  
+  // 1. 初始化戰鬥狀態
+  battleState.mode = "arena";
+  battleState.opponent = opponentUser;
+  battleState.correctStreak = 0;
+  battleState.askedQuestions = []; // 同一場 PvP 對戰不重複出題
+  
+  // 渲染為紅藍競技場背景，隱藏逃跑按鈕
+  DOM.screens.adventure.querySelector(".battle-arena").classList.add("arena-mode-bg");
+  DOM.btnEscape.style.display = "none"; // 競技場中無法逃跑！
+  
+  // 2. 設定玩家出戰寶可夢
+  const selectedPkmId = DOM.pkmSelect.value;
+  const activePkmId = selectedPkmId === "default" ? "default" : selectedPkmId;
+  const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining[activePkmId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+  
+  let playerMaxHp = 100 + currentUser.Level * 10 + (trainingStats.hp || 0) * 10;
+  let playerSpriteContent = currentUser.Avatar;
+  let playerNameText = "初始夥伴";
+  if (selectedPkmId !== "default") {
+    // 尋找選取的寶可夢
+    let foundPkm = null;
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === selectedPkmId);
+      if (match) foundPkm = match;
+    });
+    
+    if (foundPkm) {
+      playerNameText = foundPkm.name;
+      playerSpriteContent = foundPkm.sprite;
+      // 熟練度加成：收服次數越多 HP 越厚
+      const expBonus = (currentUser.CapturedPokemons[selectedPkmId] || 1) * 5;
+      playerMaxHp += expBonus;
+    }
+  }
+  
+  battleState.playerHp = playerMaxHp;
+  battleState.playerMaxHp = playerMaxHp; // 記錄最大血量
+  
+  // 渲染玩家 UI
+  if (typeof playerSpriteContent === "string" && playerSpriteContent.startsWith("http")) {
+    DOM.playerSprite.innerHTML = `<img src="${playerSpriteContent}" alt="${playerNameText}" style="width: 100px; height: 100px; object-fit: contain;" onerror="this.outerHTML='🐹'" />`;
+  } else {
+    DOM.playerSprite.textContent = playerSpriteContent;
+  }
+  DOM.playerSprite.className = "pokemon-sprite player-sprite-img";
+  DOM.playerLevel.textContent = `Lv.${currentUser.Level}`;
+  DOM.playerHpInner.style.width = "100%";
+  DOM.playerHpInner.className = "hp-bar-inner hp-green";
+  DOM.playerHpNum.textContent = playerMaxHp;
+  DOM.playerSprite.classList.remove("shake");
+  
+  // 3. 設定對手出戰寶可夢 (對手所收服中最強的一隻，或預設初始夥伴)
+  let enemyPkm = null;
+  let enemyMaxHp = 100 + opponentUser.Level * 10;
+  let enemyNameText = "初始精靈";
+  let enemySpriteContent = opponentUser.Avatar;
+  
+  // 挑選對手已捕獲中 ID 最大的（通常代表最新/最強）
+  let oppCapturedIds = Object.keys(opponentUser.CapturedPokemons || {}).filter(id => opponentUser.CapturedPokemons[id] > 0);
+  if (oppCapturedIds.length > 0) {
+    oppCapturedIds.sort((a,b) => b.localeCompare(a)); // 排序
+    const strongestId = oppCapturedIds[0];
+    
+    Object.keys(POKEMON_DB).forEach(lvl => {
+      const match = POKEMON_DB[lvl].find(p => p.id === strongestId);
+      if (match) enemyPkm = match;
+    });
+  }
+  
+  if (enemyPkm) {
+    enemyNameText = enemyPkm.name;
+    enemySpriteContent = enemyPkm.sprite;
+    const oppExpBonus = (opponentUser.CapturedPokemons[enemyPkm.id] || 1) * 5;
+    enemyMaxHp += oppExpBonus;
+  } else {
+    // 依頭像定預設名稱
+    if (opponentUser.Avatar === "🐹") enemyNameText = "電鼠";
+    else if (opponentUser.Avatar === "🦊") enemyNameText = "火狐";
+    else if (opponentUser.Avatar === "🐸") enemyNameText = "草蛙";
+    else if (opponentUser.Avatar === "🐢") enemyNameText = "水龜";
+  }
+  
+  battleState.enemy = { 
+    id: enemyPkm ? enemyPkm.id : "default", 
+    name: enemyNameText, 
+    sprite: enemySpriteContent, 
+    level: opponentUser.Level,
+    maxHp: enemyMaxHp
+  };
+  const targetEnemyId = enemyPkm ? enemyPkm.id : "default";
+  const enemyTrainingStats = opponentUser.PokemonTraining ? (opponentUser.PokemonTraining[targetEnemyId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+  enemyMaxHp += (enemyTrainingStats.hp || 0) * 10;
+  
+  battleState.enemy.maxHp = enemyMaxHp;
+  battleState.enemyHp = enemyMaxHp;
+  
+  // 渲染對手 UI
+  DOM.enemyName.textContent = `${opponentUser.Username} 的 ${enemyNameText}`;
+  DOM.enemyLevel.textContent = `Lv.${opponentUser.Level}`;
+  if (typeof enemySpriteContent === "string" && enemySpriteContent.startsWith("http")) {
+    DOM.enemySprite.innerHTML = `<img src="${enemySpriteContent}" alt="${enemyNameText}" style="width: 100px; height: 100px; object-fit: contain;" onerror="this.outerHTML='💥'" />`;
+  } else {
+    DOM.enemySprite.textContent = enemySpriteContent;
+  }
+  DOM.enemySprite.className = "pokemon-sprite";
+  DOM.enemyHpInner.style.width = "100%";
+  DOM.enemyHpInner.className = "hp-bar-inner hp-green";
+  DOM.enemyHpNum.textContent = enemyMaxHp;
+  DOM.enemySprite.classList.remove("shake");
+  
+  DOM.difficultyLevelText.textContent = `對戰 Lv.${currentUser.difficultyLevel || 1}`;
+  DOM.battleTimerText.textContent = formatTime(currentUser.EnergyLeft);
+  
+  // 顯示問題區
+  DOM.questionArea.classList.remove("hidden");
+  DOM.captureArea.classList.add("hidden");
+  DOM.pokeballCaptureContainer.classList.add("hidden");
+  hideBattleMessage();
+  
+  // 啟動能量消耗計時器
+  startBattleTimer();
+  
+  // 載入題目
+  loadNewQuestion();
+}
+
+/**
+ * 執行對手 (AI) 的攻擊回合
+ */
+function opponentTurn() {
+  stopBattleTimer(); // 先暫停倒數計時免得搶答影響
+
+  // 1. 顯示對手回合訊息
+  showBattleMessage(`換對手 ${battleState.opponent.Username} 的寶可夢發動回合攻擊了...`);
+  
+  // 隱藏選項防點擊
+  DOM.optionsContainer.innerHTML = "";
+  DOM.questionWord.textContent = "對手思考中...";
+  DOM.questionPhonetics.textContent = "";
+  DOM.btnSpeak.style.display = "none";
+  
+  setTimeout(() => {
+    // 2. 計算 AI 命中機率 (命中率與等級掛鉤：基礎 35% + 等級 * 4%)
+    const hitRate = 0.35 + battleState.opponent.Level * 0.04;
+    const isHit = Math.random() < Math.min(0.85, hitRate); // 最高 85% 命中
+    
+    if (isHit) {
+      // AI 命中！(考慮對手 ATK 與玩家 DEF)
+      const enemyPkmId = battleState.enemy.id === "default" ? "default" : battleState.enemy.id;
+      const enemyTrainingStats = battleState.opponent.PokemonTraining ? (battleState.opponent.PokemonTraining[enemyPkmId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+      const enemyAtk = enemyTrainingStats.atk || 0;
+      
+      const selectedPkmId = DOM.pkmSelect.value;
+      const activePkmId = selectedPkmId === "default" ? "default" : selectedPkmId;
+      const trainingStats = currentUser.PokemonTraining ? (currentUser.PokemonTraining[activePkmId] || {hp:0, atk:0, def:0}) : {hp:0, atk:0, def:0};
+      const playerDef = trainingStats.def || 0;
+      
+      const damage = Math.max(10, Math.ceil(battleState.playerMaxHp * 0.20) + enemyAtk * 3 - playerDef * 2);
+      battleState.playerHp = Math.max(0, battleState.playerHp - damage);
+      
+      // 更新 HP bar
+      const playerHpPercentage = Math.round((battleState.playerHp / battleState.playerMaxHp) * 100);
+      updateHpBar("player", playerHpPercentage);
+      DOM.playerHpNum.textContent = battleState.playerHp;
+      
+      // 玩家受傷震動
+      DOM.playerSprite.classList.add("shake");
+      setTimeout(() => DOM.playerSprite.classList.remove("shake"), 500);
+      
+      // 隨機選一個寶可夢招式名稱
+      const moves = ["撞擊", "電光一閃", "百萬噸重拳", "鐵尾", "猛撞", "影子分身"];
+      const randMove = moves[Math.floor(Math.random() * moves.length)];
+      
+      showBattleMessage(`💥 對手發動了「${randMove}」！
+你的寶可夢受到了 ${damage} 點傷害！`);
+      
+      setTimeout(() => {
+        if (battleState.playerHp <= 0) {
+          handlePvPLoss();
+        } else {
+          // 恢復計時並換玩家答題
+          startBattleTimer();
+          hideBattleMessage();
+          loadNewQuestion();
+        }
+      }, 2500);
+      
+    } else {
+      // AI 答錯/未命中！
+      showBattleMessage(`💨 對手寶可夢使出了招式，但你的寶可夢成功避開了！沒有受到任何傷害。`);
+      
+      setTimeout(() => {
+        // 恢復計時並換玩家答題
+        startBattleTimer();
+        hideBattleMessage();
+        loadNewQuestion();
+      }, 2500);
+    }
+  }, 1800);
+}
+
+/**
+ * 處理 PvP 獲勝
+ */
+function handlePvPWin() {
+  stopBattleTimer();
+  
+  SoundEffects.playVictory(); // 播放 PvP 勝利音樂
+  
+  currentUser.PvPWins = (currentUser.PvPWins || 0) + 1;
+  
+  // 金幣依據對手等級比例調整：打低等對手獎勵較少
+  const playerLv = currentUser.Level || 1;
+  const opponentLv = battleState.opponent.Level || 1;
+  const baseCoins = 30;
+  let earnedCoins = baseCoins;
+  let coinNote = "";
+  if (opponentLv < playerLv) {
+    const ratio = opponentLv / playerLv;
+    earnedCoins = Math.max(5, Math.round(baseCoins * ratio));
+    coinNote = ` (對手等級較低，金幣 ×${Math.round(ratio * 100)}%)`;
+  }
+  currentUser.Coins = (currentUser.Coins || 0) + earnedCoins;
+  
+  // 額外獎勵 40 點經驗值 (對戰獲勝大獎勵)
+  showBattleMessage(`👑 勝利！你成功擊敗了訓練家 ${battleState.opponent.Username} 的 ${battleState.enemy.name}！
+獲得對戰大獎勵 +40 XP 與金幣 🪙 ${earnedCoins}！${coinNote}`);
+  gainXP(40);
+  
+  // 記錄對戰歷史
+  const historyItem = {
+    opponent: battleState.opponent.Username,
+    opponentAvatar: battleState.opponent.Avatar || "🐹",
+    opponentLevel: battleState.opponent.Level,
+    result: "win",
+    date: getTodayDateString()
+  };
+  currentUser.BattleHistory = currentUser.BattleHistory || [];
+  currentUser.BattleHistory.unshift(historyItem);
+  if (currentUser.BattleHistory.length > 5) {
+    currentUser.BattleHistory.pop();
+  }
+  
+  saveUsersToLocal();
+  syncSingleUserToCloud(currentUser);
+  
+  setTimeout(() => {
+    switchScreen("arena-screen");
+    renderArenaScreen();
+  }, 3500);
+}
+
+/**
+ * 處理 PvP 戰敗
+ */
+function handlePvPLoss() {
+  stopBattleTimer();
+  
+  SoundEffects.playCaptureFail(); // 播放對戰戰敗音效
+  
+  currentUser.PvPLosses = (currentUser.PvPLosses || 0) + 1;
+  
+  showBattleMessage(`😢 戰敗！你的寶可夢體力耗盡倒下了。訓練家 ${battleState.opponent.Username} 贏得了這場比賽。`);
+  
+  // 記錄對戰歷史
+  const historyItem = {
+    opponent: battleState.opponent.Username,
+    opponentAvatar: battleState.opponent.Avatar || "🐹",
+    opponentLevel: battleState.opponent.Level,
+    result: "loss",
+    date: getTodayDateString()
+  };
+  currentUser.BattleHistory = currentUser.BattleHistory || [];
+  currentUser.BattleHistory.unshift(historyItem);
+  if (currentUser.BattleHistory.length > 5) {
+    currentUser.BattleHistory.pop();
+  }
+  
+  saveUsersToLocal();
+  syncSingleUserToCloud(currentUser);
+  
+  setTimeout(() => {
+    switchScreen("arena-screen");
+    renderArenaScreen();
+  }, 3500);
+}
+
+</script>
+</body>
+</html>
