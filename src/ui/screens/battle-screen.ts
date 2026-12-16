@@ -307,7 +307,14 @@ export function mountBattleScreen(
       </div>
 
       <div style="display:flex;flex-direction:column;gap:6px;">
-        <h2 class="question-headline">${escapeHtml(q.headline)}</h2>
+        ${
+          q.mode === 'listening' && q.speakText
+            ? `<button type="button" id="btn-q-listen-hero" class="listen-hero-btn">
+                 ${iconMarkup('volume-2')}
+                 <span>點擊播放英文發音</span>
+               </button>`
+            : `<h2 class="question-headline">${escapeHtml(q.headline)}</h2>`
+        }
         ${
           q.phonetic || q.subtext
             ? `<div class="question-subtext">
@@ -334,13 +341,30 @@ export function mountBattleScreen(
       AnimationDirector.animateQuestionSwap(questionPanel);
     }
 
+    const speakBtn = questionPanel.querySelector<HTMLButtonElement>('#btn-q-speak');
+    const listenHeroBtn = questionPanel.querySelector<HTMLButtonElement>('#btn-q-listen-hero');
+
+    const setSpeakingState = (speaking: boolean) => {
+      if (isUnmounted) return;
+      speakBtn?.classList.toggle('is-speaking', speaking);
+      listenHeroBtn?.classList.toggle('is-speaking', speaking);
+    };
+
+    const triggerSpeak = (userInitiated: boolean) => {
+      if (!q.speakText) return;
+      SoundEngine.speak(q.speakText, {
+        userInitiated,
+        onStart: () => setSpeakingState(true),
+        onEnd: () => setSpeakingState(false),
+      });
+    };
+
     if (q.speakText && (q.mode === 'en-to-zh' || q.mode === 'listening')) {
-      SoundEngine.speak(q.speakText);
+      triggerSpeak(false);
     }
 
-    questionPanel.querySelector('#btn-q-speak')?.addEventListener('click', () => {
-      if (q.speakText) SoundEngine.speak(q.speakText);
-    });
+    speakBtn?.addEventListener('click', () => triggerSpeak(true));
+    listenHeroBtn?.addEventListener('click', () => triggerSpeak(true));
 
     // 綁定選擇題
     questionPanel.querySelectorAll<HTMLButtonElement>('[data-opt-idx]').forEach((btn) => {
@@ -750,7 +774,7 @@ export function mountBattleScreen(
     }
     if (e.code === 'Space' && session.currentQuestion.speakText) {
       e.preventDefault();
-      SoundEngine.speak(session.currentQuestion.speakText);
+      SoundEngine.speak(session.currentQuestion.speakText, { userInitiated: true });
       return;
     }
     if (isBusy || session.stage !== 'question') return;
@@ -829,6 +853,7 @@ export function mountBattleScreen(
   return () => {
     isUnmounted = true;
     clearAutoTimer();
+    SoundEngine.stopSpeech();
     if (energyInterval) clearInterval(energyInterval);
     window.removeEventListener('keydown', onKeyDown);
     AnimationDirector.killStageAnimations(stageEls.stage);
