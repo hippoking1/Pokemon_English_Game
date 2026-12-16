@@ -20,6 +20,9 @@ export default defineConfig({
           if (id.includes('src/data/packs/moe-1200/')) {
             return 'moe-1200-vocab';
           }
+          if (id.includes('src/data/packs/advanced/')) {
+            return 'adv-lv7-10-vocab';
+          }
           return undefined;
         },
       },

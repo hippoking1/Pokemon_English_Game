@@ -1,0 +1,3247 @@
+{
+  "name": "Lv.10 冠軍大師級精選（高階擴充）",
+  "description": "多益 950+、IELTS/TOEFL/GRE 高階實戰精準詞彙與修辭表達",
+  "levelTier": 10,
+  "entries": [
+    {
+      "word": "gambit",
+      "phonetic": "/ˈɡæm.bɪt/",
+      "partOfSpeech": "n.",
+      "translation": "開局策略；試探性舉動；為取得優勢的計謀",
+      "answer": "試探性策略",
+      "example": "Offering a lower starting price was just an opening gambit in the salary negotiation.",
+      "exampleTranslation": "開出較低的起薪只是薪資談判中的初步試探性策略。",
+      "distractors": [
+        "強制性規定",
+        "長期性合約",
+        "例行性報告"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "gargantuan",
+      "phonetic": "/ɡɑːrˈɡæn.tʃu.ən/",
+      "partOfSpeech": "adj.",
+      "translation": "龐大的；極其巨大的",
+      "answer": "龐大無比的",
+      "example": "Cleaning up the gargantuan mess after the music festival took crews nearly a week.",
+      "exampleTranslation": "音樂祭過後清理那龐大無比的混亂場面，花了工作人員將近一週的時間。",
+      "distractors": [
+        "微不足道的",
+        "精巧細緻的",
+        "短暫即逝的"
+      ],
+      "tags": [
+        "master",
+        "academic"
+      ]
+    },
+    {
+      "word": "garish",
+      "phonetic": "/ˈɡer.ɪʃ/",
+      "partOfSpeech": "adj.",
+      "translation": "俗豔的；過於花俏刺眼的",
+      "answer": "俗豔刺眼的",
+      "example": "The hotel lobby was decorated with garish neon lights and oversized plastic chandeliers.",
+      "exampleTranslation": "飯店大廳裝飾著俗豔刺眼的霓虹燈和超大的塑膠吊燈。",
+      "distractors": [
+        "素雅低調的",
+        "破舊斑駁的",
+        "莊嚴肅穆的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "garrulous",
+      "phonetic": "/ˈɡær.ə.ləs/",
+      "partOfSpeech": "adj.",
+      "translation": "喋喋不休的；饒舌的；好扯閒話的",
+      "answer": "喋喋不休的",
+      "example": "Our garrulous neighbor kept us standing at the gate for an hour talking about his garden.",
+      "exampleTranslation": "我們那位喋喋不休的鄰居讓我們站在門口聽他聊了一小時他的花園。",
+      "distractors": [
+        "沉默寡言的",
+        "謹言慎行的",
+        "冷漠疏離的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "gauche",
+      "phonetic": "/ɡoʊʃ/",
+      "partOfSpeech": "adj.",
+      "translation": "笨拙失禮的；缺乏社交手腕的",
+      "answer": "笨拙失禮的",
+      "example": "It was rather gauche of him to ask the CEO about her personal income during dinner.",
+      "exampleTranslation": "他在晚餐時問執行長私人收入是多少，實在相當笨拙失禮。",
+      "distractors": [
+        "圓滑得體的",
+        "機智風趣的",
+        "謙虛有禮的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "glib",
+      "phonetic": "/ɡlɪb/",
+      "partOfSpeech": "adj.",
+      "translation": "油嘴滑舌的；流利卻膚淺敷衍的",
+      "answer": "油嘴滑舌的",
+      "example": "Voters grew skeptical of the politician's glib promises to solve inflation overnight.",
+      "exampleTranslation": "選民對這位政治人物聲稱能在一夜之間解決通膨的油嘴滑舌承諾感到懷疑。",
+      "distractors": [
+        "誠懇篤實的",
+        "結巴遲疑的",
+        "深思熟慮的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "grandiloquent",
+      "phonetic": "/ɡrænˈdɪl.ə.kwənt/",
+      "partOfSpeech": "adj.",
+      "translation": "詞藻浮誇的；大言不慚的",
+      "answer": "浮誇華麗的",
+      "example": "The startup founder's grandiloquent speech failed to hide the company's declining revenue.",
+      "exampleTranslation": "那位新創公司創辦人浮誇華麗的演說，掩蓋不了公司營收下滑的事實。",
+      "distractors": [
+        "平實簡樸的",
+        "含糊隱晦的",
+        "生硬笨拙的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "grandiose",
+      "phonetic": "/ˈɡræn.di.oʊs/",
+      "partOfSpeech": "adj.",
+      "translation": "宏偉壯觀的；不切實際而浮誇的",
+      "answer": "宏偉誇大的",
+      "example": "Despite his grandiose plans to build a floating city, he lacked basic funding.",
+      "exampleTranslation": "儘管他有著建造水上漂浮城市的宏偉誇大計畫，卻連基本資金都籌不到。",
+      "distractors": [
+        "務實低調的",
+        "狹隘短視的",
+        "零碎平庸的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "gratuitous",
+      "phonetic": "/ɡrəˈtuː.ə.təs/",
+      "partOfSpeech": "adj.",
+      "translation": "無故的；毫無必要的；免費的",
+      "answer": "毫無必要的",
+      "example": "Critics argued that the film relied too heavily on gratuitous violence rather than plot.",
+      "exampleTranslation": "影評人認為這部電影過度依賴毫無必要的暴力場面，而非劇情本身。",
+      "distractors": [
+        "不可或缺的",
+        "經過深思的",
+        "合情合理的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "gregarious",
+      "phonetic": "/ɡrɪˈɡer.i.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "愛交際的；合群的；群居的",
+      "answer": "愛交際的",
+      "example": "By nature, she is a gregarious host who makes every newcomer feel welcome at the party.",
+      "exampleTranslation": "她天性愛交際，總能讓每位剛到派對的新朋友都感到備受歡迎。",
+      "distractors": [
+        "孤僻內向的",
+        "多疑警戒的",
+        "刻板嚴肅的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "guile",
+      "phonetic": "/ɡaɪl/",
+      "partOfSpeech": "n.",
+      "translation": "狡猾；奸詐；詭計",
+      "answer": "狡猾詭計",
+      "example": "He used charm rather than guile to persuade the board to approve the risky merger.",
+      "exampleTranslation": "他是靠個人魅力而非狡猾詭計，說服董事會批准這項高風險併購案。",
+      "distractors": [
+        "坦誠正直",
+        "無私奉獻",
+        "謹慎小心"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "halcyon",
+      "phonetic": "/ˈhæl.si.ən/",
+      "partOfSpeech": "adj.",
+      "translation": "平靜美好的；繁榮安寧的",
+      "answer": "寧靜美好的",
+      "example": "Many retirees look back fondly on the halcyon days of their early twenties.",
+      "exampleTranslation": "許多退休人士都會懷念二十歲出頭那段寧靜美好的黃金歲月。",
+      "distractors": [
+        "動盪不安的",
+        "蕭條枯竭的",
+        "險惡嚴峻的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "hapless",
+      "phonetic": "/ˈhæp.ləs/",
+      "partOfSpeech": "adj.",
+      "translation": "不幸的；運氣不好的；倒楣的",
+      "answer": "不幸倒楣的",
+      "example": "The hapless traveler missed both connecting flights and lost his luggage in transit.",
+      "exampleTranslation": "那名不幸倒楣的旅客接連錯過兩班轉機，連行李也在轉運途中弄丟了。",
+      "distractors": [
+        "得天獨厚的",
+        "精明幹練的",
+        "從容自在的"
+      ],
+      "tags": [
+        "master",
+        "society"
+      ]
+    },
+    {
+      "word": "harangue",
+      "phonetic": "/həˈræŋ/",
+      "partOfSpeech": "n./v.",
+      "translation": "長篇大論地指責；激烈訓斥（或演說）",
+      "answer": "長篇訓斥",
+      "example": "The coach delivered a ten-minute harangue in the locker room after the careless defeat.",
+      "exampleTranslation": "球隊因大意輸球後，教練在休息室裡進行了長達十分鐘的長篇訓斥。",
+      "distractors": [
+        "誠摯致謝",
+        "私下協商",
+        "輕聲安撫"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "heinous",
+      "phonetic": "/ˈheɪ.nəs/",
+      "partOfSpeech": "adj.",
+      "translation": "極端惡劣的；十惡不赦的；令人髮指的",
+      "answer": "窮凶極惡的",
+      "example": "The court imposed the maximum sentence for such a heinous breach of public trust.",
+      "exampleTranslation": "法院針對這起窮凶極惡的背信案件判處了最高刑期。",
+      "distractors": [
+        "微不足道的",
+        "情有可原的",
+        "善良寬厚的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "hermetic",
+      "phonetic": "/hɜːrˈmet.ɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "密封隔絕的；不透氣的；深奧難解的",
+      "answer": "嚴密隔絕的",
+      "example": "Museum curators keep ancient manuscripts inside a hermetic glass case to prevent decay.",
+      "exampleTranslation": "博物館策展人將古手稿存放在嚴密隔絕的玻璃櫃中以防止腐朽。",
+      "distractors": [
+        "四處漏風的",
+        "公開透明的",
+        "隨意鬆散的"
+      ],
+      "tags": [
+        "science",
+        "master"
+      ]
+    },
+    {
+      "word": "heterodox",
+      "phonetic": "/ˈhet.ər.ə.dɑːks/",
+      "partOfSpeech": "adj.",
+      "translation": "非正統的；異端的；違背傳統觀念的",
+      "answer": "非正統的",
+      "example": "At the time, his heterodox economic theories were dismissed by mainstream professors.",
+      "exampleTranslation": "當時他那套非正統的經濟理論曾被主流學者嗤之以鼻。",
+      "distractors": [
+        "墨守成規的",
+        "舉世公認的",
+        "保守傳統的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "iconoclast",
+      "phonetic": "/aɪˈkɑː.nə.klæst/",
+      "partOfSpeech": "n.",
+      "translation": "打破傳統觀念者；反偶像崇拜者",
+      "answer": "打破傳統者",
+      "example": "Known as an architectural iconoclast, she rejected glass skyscrapers in favor of timber domes.",
+      "exampleTranslation": "身為建築界的打破傳統者，她捨棄玻璃摩天大樓，轉而打造木質圓頂建築。",
+      "distractors": [
+        "忠實追隨者",
+        "保守衛道士",
+        "旁觀評論家"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "ignominious",
+      "phonetic": "/ˌɪɡ.nəˈmɪn.i.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "恥辱的；不名譽的；丟臉的",
+      "answer": "屈辱丟臉的",
+      "example": "The defending champions suffered an ignominious exit in the very first round of the tournament.",
+      "exampleTranslation": "衛冕冠軍隊伍在錦標賽第一輪就遭遇了屈辱丟臉的淘汰出局。",
+      "distractors": [
+        "風光體面的",
+        "實至名歸的",
+        "無關緊要的"
+      ],
+      "tags": [
+        "master",
+        "society"
+      ]
+    },
+    {
+      "word": "immutable",
+      "phonetic": "/ɪˈmjuː.tə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "不可改變的；永恆不變的",
+      "answer": "不可改變的",
+      "example": "The laws of thermodynamics are treated as immutable principles across all branches of physics.",
+      "exampleTranslation": "熱力學定律在物理學的所有分支中都被視為不可改變的原則。",
+      "distractors": [
+        "朝令夕改的",
+        "暫時妥協的",
+        "隨機應變的"
+      ],
+      "tags": [
+        "science",
+        "master"
+      ]
+    },
+    {
+      "word": "impecunious",
+      "phonetic": "/ˌɪm.pɪˈkjuː.ni.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "貧窮的；手頭拮据的；身無分文的",
+      "answer": "身無分文的",
+      "example": "As an impecunious graduate student, he relied on campus stipends and cheap noodles.",
+      "exampleTranslation": "身為一名身無分文的研究生，他只能靠校內津貼和便宜的麵條度日。",
+      "distractors": [
+        "家財萬貫的",
+        "揮霍無度的",
+        "財務穩健的"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "impetuous",
+      "phonetic": "/ɪmˈpetʃ.u.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "衝動的；魯莽急躁的；猛烈的",
+      "answer": "衝動魯莽的",
+      "example": "An impetuous decision to quit without a backup offer left him stressed for months.",
+      "exampleTranslation": "在沒有備案的情況下衝動魯莽離職，讓他好幾個月都倍感壓力。",
+      "distractors": [
+        "深謀遠慮的",
+        "優柔寡斷的",
+        "老成持重的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "implacable",
+      "phonetic": "/ɪmˈplæk.ə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "無法安撫的；堅決不屈的；冷酷無情的",
+      "answer": "堅決不妥協的",
+      "example": "Despite repeated apologies, the regulator remained implacable and revoked the firm's license.",
+      "exampleTranslation": "儘管該公司一再致歉，監管機構依然堅決不妥協，直接撤銷了其執照。",
+      "distractors": [
+        "溫和易說服的",
+        "猶豫動搖的",
+        "寬容體諒的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "impunity",
+      "phonetic": "/ɪmˈpjuː.nə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "免受懲罰；不受追究；無後顧之憂",
+      "answer": "免受懲罰",
+      "example": "Strict auditing ensures that executives cannot manipulate financial records with impunity.",
+      "exampleTranslation": "嚴格的稽核能確保高階主管無法操縱財務報表卻免受懲罰。",
+      "distractors": [
+        "從嚴究責",
+        "公開道歉",
+        "連帶賠償"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "inane",
+      "phonetic": "/ɪˈneɪn/",
+      "partOfSpeech": "adj.",
+      "translation": "空洞無聊的；愚蠢荒唐的；缺乏意義的",
+      "answer": "空洞無聊的",
+      "example": "The talk show host filled the awkward silence with inane remarks about the weather.",
+      "exampleTranslation": "脫口秀主持人用關於天氣的空洞無聊話語填補尷尬的沉默。",
+      "distractors": [
+        "發人深省的",
+        "精闢獨到的",
+        "切中要害的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "inchoate",
+      "phonetic": "/ɪnˈkoʊ.ət/",
+      "partOfSpeech": "adj.",
+      "translation": "剛起步的；尚未成形的；處於雛形的",
+      "answer": "尚未成形的",
+      "example": "The committee rejected the proposal because the budget plan was still in an inchoate state.",
+      "exampleTranslation": "委員會駁回了這項提案，因為其預算規劃仍處於尚未成形的階段。",
+      "distractors": [
+        "成熟完備的",
+        "徹底瓦解的",
+        "一成不變的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "incorrigible",
+      "phonetic": "/ɪnˈkɔːr.ə.dʒə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "屢教不改的；無可救藥的；根深蒂固的",
+      "answer": "屢教不改的",
+      "example": "Even after three warnings from HR, the incorrigible prankster kept disrupting meetings.",
+      "exampleTranslation": "即便收到人資部門的三次警告，那個屢教不改的惡作劇者還是不斷干擾會議。",
+      "distractors": [
+        "知錯能改的",
+        "循規蹈矩的",
+        "膽小怕事的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "indefatigable",
+      "phonetic": "/ˌɪn.dɪˈfæt.ɪ.ɡə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "不知疲倦的；堅持不懈的；孜孜不倦的",
+      "answer": "不知疲倦的",
+      "example": "The rescue team's indefatigable efforts helped locate all five hikers before nightfall.",
+      "exampleTranslation": "搜救隊不知疲倦的努力，讓他們在天黑前順利找到了全部五名登山客。",
+      "distractors": [
+        "半途而廢的",
+        "敷衍了事的",
+        "體力透支的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "indolent",
+      "phonetic": "/ˈɪn.dəl.ənt/",
+      "partOfSpeech": "adj.",
+      "translation": "懶散的；好逸惡勞的；怠惰的",
+      "answer": "懶散怠惰的",
+      "example": "During the humid afternoon, even the usually energetic puppies became indolent and sleepy.",
+      "exampleTranslation": "在悶熱潮濕的午後，連平常精力充沛的小狗都變得懶散怠惰、昏昏欲睡。",
+      "distractors": [
+        "勤奮敬業的",
+        "精力充沛的",
+        "雷厲風行的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "ineffable",
+      "phonetic": "/ɪnˈef.ə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "難以言喻的；無法形容的；神聖不可言說的",
+      "answer": "難以言喻的",
+      "example": "Standing above the sea of clouds at sunrise brought a sense of ineffable calm.",
+      "exampleTranslation": "日出時分站在雲海之上，讓人感受到一種難以言喻的平靜。",
+      "distractors": [
+        "一目了然的",
+        "陳腔濫調的",
+        "平淡無奇的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "ingenuous",
+      "phonetic": "/ɪnˈdʒen.ju.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "天真純樸的；坦率真誠的；毫無城府的",
+      "answer": "天真坦率的",
+      "example": "Her ingenuous question about office politics made several senior managers smile awkwardly.",
+      "exampleTranslation": "她對辦公室政治提出的天真坦率問題，讓幾位資深主管尷尬地笑了起來。",
+      "distractors": [
+        "老謀深算的",
+        "虛偽做作的",
+        "世故圓滑的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "insipid",
+      "phonetic": "/ɪnˈsɪp.ɪd/",
+      "partOfSpeech": "adj.",
+      "translation": "索然無味的；平淡乏味的；缺乏活力的",
+      "answer": "平淡無味的",
+      "example": "Although the cinematography looked polished, the insipid dialogue ruined the drama.",
+      "exampleTranslation": "雖然攝影畫面看起來很精緻，但平淡無味的對白毀了整部戲。",
+      "distractors": [
+        "濃郁辛辣的",
+        "扣人心弦的",
+        "獨具匠心的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "intransigent",
+      "phonetic": "/ɪnˈtræn.zə.dʒənt/",
+      "partOfSpeech": "adj.",
+      "translation": "固執不讓步的；不妥協的；強硬的",
+      "answer": "固執不妥協的",
+      "example": "Both unions remained intransigent on overtime pay, stalling negotiations for three weeks.",
+      "exampleTranslation": "雙方工會在加班費議題上都固執不妥協，導致談判停滯了三個星期。",
+      "distractors": [
+        "隨和好相處的",
+        "見風轉舵的",
+        "樂意配合的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "intrepid",
+      "phonetic": "/ɪnˈtrep.ɪd/",
+      "partOfSpeech": "adj.",
+      "translation": "無畏的；英勇果敢的；大膽的",
+      "answer": "勇敢無畏的",
+      "example": "The intrepid journalist reported directly from the disaster zone despite severed communications.",
+      "exampleTranslation": "那位勇敢無畏的記者在通訊中斷的情況下，仍堅持從災區現場發回報導。",
+      "distractors": [
+        "膽怯退縮的",
+        "小心翼翼的",
+        "盲目樂觀的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "invective",
+      "phonetic": "/ɪnˈvek.tɪv/",
+      "partOfSpeech": "n.",
+      "translation": "猛烈抨擊；惡言謾罵；辱罵詞句",
+      "answer": "惡言抨擊",
+      "example": "Instead of offering constructive feedback, the reviewer resorted to bitter invective.",
+      "exampleTranslation": "那位評論者沒有提出建設性意見，反而訴諸尖刻的惡言抨擊。",
+      "distractors": [
+        "熱情讚美",
+        "客觀分析",
+        "誠懇勸告"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "jingoism",
+      "phonetic": "/ˈdʒɪŋ.ɡoʊ.ɪ.zəm/",
+      "partOfSpeech": "n.",
+      "translation": "沙文主義；好戰的極端愛國主義",
+      "answer": "好戰沙文主義",
+      "example": "Sensational headlines often fuel jingoism rather than encouraging calm diplomatic dialogue.",
+      "exampleTranslation": "煽動性的頭條新聞往往會助長好戰沙文主義，而非促進冷靜的外交對話。",
+      "distractors": [
+        "和平外交政策",
+        "多元文化主義",
+        "務實國際合作"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "jocular",
+      "phonetic": "/ˈdʒɑː.kjə.lər/",
+      "partOfSpeech": "adj.",
+      "translation": "愛開玩笑的；詼諧幽默的；打趣的",
+      "answer": "詼諧幽默的",
+      "example": "Her jocular tone helped ease the tension right before the difficult audit meeting began.",
+      "exampleTranslation": "她詼諧幽默的語氣，在艱難的稽核會議開始前成功緩和了緊張氣氛。",
+      "distractors": [
+        "嚴肅刻板的",
+        "陰沉憂鬱的",
+        "暴躁易怒的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "labyrinthine",
+      "phonetic": "/ˌlæb.əˈrɪn.θiːn/",
+      "partOfSpeech": "adj.",
+      "translation": "迷宮般的；錯綜複雜的；曲折難懂的",
+      "answer": "錯綜複雜的",
+      "example": "Applying for the grant required navigating a labyrinthine set of government regulations.",
+      "exampleTranslation": "申請這筆補助款必須摸透一套錯綜複雜的政府法規。",
+      "distractors": [
+        "一目了然的",
+        "筆直寬敞的",
+        "單純簡化的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "lackadaisical",
+      "phonetic": "/ˌlæk.əˈdeɪ.zɪ.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "懶洋洋的；缺乏熱情的；散漫敷衍的",
+      "answer": "散漫無力的",
+      "example": "His lackadaisical attitude toward deadlines eventually cost the team a major client.",
+      "exampleTranslation": "他對期限散漫無力的態度，最終讓團隊失去了一位重要客戶。",
+      "distractors": [
+        "一絲不苟的",
+        "熱血積極的",
+        "井然有序的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "laconic",
+      "phonetic": "/ləˈkɑː.nɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "簡潔的；言簡意賅的；惜字如金的",
+      "answer": "言簡意賅的",
+      "example": "True to his laconic style, the director summarized the entire strategy in two sentences.",
+      "exampleTranslation": "秉持他一貫言簡意賅的風格，總監只用了兩句話就總結了整套策略。",
+      "distractors": [
+        "冗長囉唆的",
+        "誇張渲染的",
+        "支吾其詞的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "lampoon",
+      "phonetic": "/læmˈpuːn/",
+      "partOfSpeech": "v./n.",
+      "translation": "辛辣諷刺；嘲弄（或諷刺文章）",
+      "answer": "辛辣諷刺",
+      "example": "Late-night comedians love to lampoon awkward corporate buzzwords in their sketches.",
+      "exampleTranslation": "深夜脫口秀喜劇演員很喜歡在短劇中辛辣諷刺尷尬的職場流行語。",
+      "distractors": [
+        "嚴肅悼念",
+        "大力表彰",
+        "忠實記錄"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "languid",
+      "phonetic": "/ˈlæŋ.ɡwɪd/",
+      "partOfSpeech": "adj.",
+      "translation": "慵懶無力的；緩慢沒精神的；柔弱的",
+      "answer": "慵懶無力的",
+      "example": "We spent a languid Sunday afternoon reading on the porch while watching the rain.",
+      "exampleTranslation": "我們在門廊上看書聽雨，度過了一個慵懶無力的週日下午。",
+      "distractors": [
+        "精神抖擻的",
+        "急促慌張的",
+        "生龍活虎的"
+      ],
+      "tags": [
+        "master",
+        "culture"
+      ]
+    },
+    {
+      "word": "languish",
+      "phonetic": "/ˈlæŋ.ɡwɪʃ/",
+      "partOfSpeech": "v.",
+      "translation": "衰退；萎靡不振；飽受煎熬",
+      "answer": "萎靡衰退",
+      "example": "Without fresh investment, the once-famous software brand continued to languish in obscurity.",
+      "exampleTranslation": "在沒有新資金挹注的情況下，這個曾紅極一時的軟體品牌持續在無人問津中萎靡衰退。",
+      "distractors": [
+        "蓬勃發展",
+        "迅速復甦",
+        "奮發振作"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "lassitude",
+      "phonetic": "/ˈlæs.ə.tuːd/",
+      "partOfSpeech": "n.",
+      "translation": "疲倦；精神萎靡；倦怠感",
+      "answer": "疲倦乏力",
+      "example": "A sudden wave of lassitude hit the hikers after climbing three steep ridges without rest.",
+      "exampleTranslation": "連續爬過三座陡峭山脊沒休息後，一陣疲倦乏力突然襲向登山客們。",
+      "distractors": [
+        "神采奕奕",
+        "高度警覺",
+        "幹勁十足"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "levity",
+      "phonetic": "/ˈlev.ə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "輕率；輕浮；不莊重的幽默感",
+      "answer": "輕浮態度",
+      "example": "The judge warned that such levity was inappropriate during a formal sentencing hearing.",
+      "exampleTranslation": "法官警告說，在正式的宣判聽證會上表現出如此輕浮態度並不恰當。",
+      "distractors": [
+        "莊嚴肅穆",
+        "悲痛哀悼",
+        "審慎敬畏"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "licentious",
+      "phonetic": "/laɪˈsen.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "放蕩的；縱慾的；不守道德規範的",
+      "answer": "放蕩不羈的",
+      "example": "The novel satirizes the licentious lifestyle of aristocrats in the eighteenth century.",
+      "exampleTranslation": "這部小說諷刺了十八世紀貴族放蕩不羈的生活方式。",
+      "distractors": [
+        "克己守禮的",
+        "嚴謹自律的",
+        "清心寡慾的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "limpid",
+      "phonetic": "/ˈlɪm.pɪd/",
+      "partOfSpeech": "adj.",
+      "translation": "清澈見底的；透明的；文筆清晰流暢的",
+      "answer": "清澈透明的",
+      "example": "Tourists could see colorful fish swimming at the bottom of the limpid mountain stream.",
+      "exampleTranslation": "遊客可以清楚看見五彩斑斕的魚兒在清澈透明的山間溪流底部游動。",
+      "distractors": [
+        "混濁不清的",
+        "晦澀難懂的",
+        "陰暗沉鬱的"
+      ],
+      "tags": [
+        "env",
+        "master"
+      ]
+    },
+    {
+      "word": "loquacious",
+      "phonetic": "/loʊˈkweɪ.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "健談的；多話的；愛說話的",
+      "answer": "健談多話的",
+      "example": "Normally reserved at work, Mark becomes surprisingly loquacious whenever astronomy comes up.",
+      "exampleTranslation": "馬克平常在公司很內斂，但只要聊到天文學就會變得意外地健談多話。",
+      "distractors": [
+        "惜字如金的",
+        "內斂沉靜的",
+        "木訥寡言的"
+      ],
+      "tags": [
+        "master",
+        "mindset"
+      ]
+    },
+    {
+      "word": "lugubrious",
+      "phonetic": "/ləˈɡuː.bri.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "悲傷陰鬱的；哀愁的；陰森憂鬱的",
+      "answer": "悲傷陰鬱的",
+      "example": "A lugubrious cello melody echoed through the theater as the final curtain fell.",
+      "exampleTranslation": "隨著最後一幕落幕，一段悲傷陰鬱的大提琴旋律在劇院中迴盪。",
+      "distractors": [
+        "歡欣鼓舞的",
+        "開朗樂觀的",
+        "輕快活潑的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "macabre",
+      "phonetic": "/məˈkɑː.brə/",
+      "partOfSpeech": "adj.",
+      "translation": "陰森可怕的；毛骨悚然的；以死亡為題材的",
+      "answer": "陰森駭人的",
+      "example": "The detective discovered a macabre collection of antique dolls locked in the basement.",
+      "exampleTranslation": "警探在鎖著的地下室裡發現了一批陰森駭人的古董娃娃收藏。",
+      "distractors": [
+        "溫馨感人的",
+        "滑稽逗趣的",
+        "陽光正向的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "magnanimous",
+      "phonetic": "/mæɡˈnæn.ə.məs/",
+      "partOfSpeech": "adj.",
+      "translation": "寬宏大量的；慷慨寬容的；高尚的",
+      "answer": "寬宏大量的",
+      "example": "In a magnanimous gesture, the winner praised her rival's courage after the match.",
+      "exampleTranslation": "獲勝者在賽後展現寬宏大量的風度，盛讚對手展現的勇氣。",
+      "distractors": [
+        "心胸狹窄的",
+        "斤斤計較的",
+        "睚眥必報的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "malfeasance",
+      "phonetic": "/mælˈfiː.zəns/",
+      "partOfSpeech": "n.",
+      "translation": "不法行為；公職人員瀆職舞弊",
+      "answer": "違法瀆職",
+      "example": "An independent investigation uncovered years of financial malfeasance inside the city council.",
+      "exampleTranslation": "一項獨立調查揭露了市議會內部多年來的財務違法瀆職行為。",
+      "distractors": [
+        "奉公守法",
+        "無私公益",
+        "正當程序"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "malinger",
+      "phonetic": "/məˈlɪŋ.ɡər/",
+      "partOfSpeech": "v.",
+      "translation": "裝病逃避工作；裝病怠工",
+      "answer": "裝病逃避",
+      "example": "Whenever inventory count day arrived, a few lazy staff members would try to malinger.",
+      "exampleTranslation": "每到盤點日，總會有幾個偷懶的員工試圖裝病逃避。",
+      "distractors": [
+        "帶病上陣",
+        "主動加班",
+        "全力衝刺"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "maudlin",
+      "phonetic": "/ˈmɔːd.lɪn/",
+      "partOfSpeech": "adj.",
+      "translation": "多愁善感的；過度傷感的；酒後愛哭的",
+      "answer": "過度傷感的",
+      "example": "After two glasses of wine, the reunion speeches turned overly maudlin and repetitive.",
+      "exampleTranslation": "喝了兩杯紅酒後，同學會上的致詞變得過度傷感又重複囉唆。",
+      "distractors": [
+        "冷靜客觀的",
+        "理性超然的",
+        "堅毅果決的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "maverick",
+      "phonetic": "/ˈmæv.ər.ɪk/",
+      "partOfSpeech": "n./adj.",
+      "translation": "特立獨行者；不循常規的人（或特立獨行的）",
+      "answer": "特立獨行者",
+      "example": "Known as an industry maverick, he built a zero-commission model that disrupted big banks.",
+      "exampleTranslation": "身為業界的特立獨行者，他打造了零手續費模式，顛覆了大型銀行的生態。",
+      "distractors": [
+        "循規蹈矩者",
+        "盲從附和者",
+        "保守傳統派"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "mellifluous",
+      "phonetic": "/məˈlɪf.lu.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "悅耳動聽的；流暢甜美的",
+      "answer": "悅耳動聽的",
+      "example": "Audiences love the narrator's mellifluous voice, which makes complex history documentaries soothing.",
+      "exampleTranslation": "觀眾很喜歡旁白人員悅耳動聽的嗓音，讓複雜的歷史紀錄片聽起來十分舒心。",
+      "distractors": [
+        "刺耳嘈雜的",
+        "嘶啞乾澀的",
+        "單調乏味的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "mendacious",
+      "phonetic": "/menˈdeɪ.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "虛假的；不實的；愛說謊的",
+      "answer": "虛偽說謊的",
+      "example": "Fact-checkers exposed the mendacious claims circulating across social media before the election.",
+      "exampleTranslation": "事實查核員揭穿了選前在社群媒體上流傳的虛偽說謊言論。",
+      "distractors": [
+        "誠實可靠的",
+        "真誠坦蕩的",
+        "據實以告的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "mercurial",
+      "phonetic": "/mɜːrˈkjʊr.i.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "善變的；情緒起伏不定的；機敏活潑的",
+      "answer": "反覆無常的",
+      "example": "Working under a mercurial manager makes it hard to predict which priorities matter today.",
+      "exampleTranslation": "在反覆無常的主管底下工作，很難預測今天究竟哪件事才是最優先事項。",
+      "distractors": [
+        "始終如一的",
+        "沉穩淡定的",
+        "堅定不移的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "meretricious",
+      "phonetic": "/ˌmer.əˈtrɪʃ.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "華而不實的；金玉其外敗絮其中的；俗豔媚俗的",
+      "answer": "華而不實的",
+      "example": "Beneath its meretricious gold packaging, the skincare cream contained mostly cheap water.",
+      "exampleTranslation": "在華而不實的金色包裝底下，這瓶保養乳霜其實主要成分都是廉價的水。",
+      "distractors": [
+        "真材實料的",
+        "樸實耐用的",
+        "典雅內斂的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "militate",
+      "phonetic": "/ˈmɪl.ɪ.teɪt/",
+      "partOfSpeech": "v.",
+      "translation": "產生不利影響；阻礙；妨礙（常與 against 連用）",
+      "answer": "產生阻礙",
+      "example": "High interest rates often militate against small businesses seeking affordable expansion loans.",
+      "exampleTranslation": "高利率往往會對想尋求低利擴張貸款的小型企業產生阻礙。",
+      "distractors": [
+        "大力促成",
+        "加速推進",
+        "提供保障"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "modicum",
+      "phonetic": "/ˈmɑː.dɪ.kəm/",
+      "partOfSpeech": "n.",
+      "translation": "少量；一點點；些許",
+      "answer": "少量",
+      "example": "Anyone with a modicum of common sense would know better than to invest in that scam.",
+      "exampleTranslation": "任何有一點點常識的人都會知道不該投資那場騙局。",
+      "distractors": [
+        "大量",
+        "極限",
+        "全部"
+      ],
+      "tags": [
+        "master",
+        "academic"
+      ]
+    },
+    {
+      "word": "mollify",
+      "phonetic": "/ˈmɑː.lə.faɪ/",
+      "partOfSpeech": "v.",
+      "translation": "安撫；平息怒氣；緩和",
+      "answer": "安撫平息",
+      "example": "The manager offered a full refund to mollify the angry customer.",
+      "exampleTranslation": "經理提出全額退款，以安撫憤怒的顧客。",
+      "distractors": [
+        "激怒挑釁",
+        "忽略迴避",
+        "指責批評"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "mordant",
+      "phonetic": "/ˈmɔːr.dənt/",
+      "partOfSpeech": "adj.",
+      "translation": "尖酸刻薄的；諷刺犀利的",
+      "answer": "尖酸刻薄的",
+      "example": "The critic's mordant wit made her column both feared and widely read.",
+      "exampleTranslation": "那位評論家尖酸犀利的機智使她的專欄既令人畏懼又廣受歡迎。",
+      "distractors": [
+        "溫和親切的",
+        "含糊不清的",
+        "盲目樂觀的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "moribund",
+      "phonetic": "/ˈmɔːr.ə.bʌnd/",
+      "partOfSpeech": "adj.",
+      "translation": "垂死的；停滯不前的；即將衰亡的",
+      "answer": "垂死衰亡的",
+      "example": "The new CEO was hired to revitalize a moribund manufacturing division.",
+      "exampleTranslation": "新任執行長受聘來重振一個瀕臨衰亡的製造部門。",
+      "distractors": [
+        "蓬勃發展的",
+        "剛起步的",
+        "穩固持久的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "morose",
+      "phonetic": "/məˈroʊs/",
+      "partOfSpeech": "adj.",
+      "translation": "悶悶不樂的；陰鬱乖戾的",
+      "answer": "陰鬱沮喪的",
+      "example": "He became morose and withdrawn after failing the licensing exam for the second time.",
+      "exampleTranslation": "他在第二次未通過執照考試後變得陰鬱且封閉自我。",
+      "distractors": [
+        "開朗健談的",
+        "冷靜客觀的",
+        "急躁衝動的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "munificent",
+      "phonetic": "/mjuːˈnɪf.ə.sənt/",
+      "partOfSpeech": "adj.",
+      "translation": "極度慷慨的；大方的；豐厚的",
+      "answer": "極為慷慨的",
+      "example": "The university library expanded rapidly thanks to a munificent donation from an alumnus.",
+      "exampleTranslation": "多虧一位校友極為慷慨的捐贈，大學圖書館得以迅速擴建。",
+      "distractors": [
+        "吝嗇小氣的",
+        "微不足道的",
+        "敷衍應付的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "nadir",
+      "phonetic": "/ˈneɪ.dɪr/",
+      "partOfSpeech": "n.",
+      "translation": "最低點；谷底；最衰敗的時期",
+      "answer": "最低谷底",
+      "example": "Public trust in the agency hit its nadir following the data breach scandal.",
+      "exampleTranslation": "在資料外洩醜聞發生後，公眾對該機構的信任度跌至谷底。",
+      "distractors": [
+        "最高巔峰",
+        "轉折起點",
+        "平均水準"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "nefarious",
+      "phonetic": "/nəˈfer.i.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "邪惡的；惡名昭彰的；不法的",
+      "answer": "邪惡不法的",
+      "example": "Investigators uncovered a nefarious scheme to launder money through shell companies.",
+      "exampleTranslation": "調查人員揭發了一項透過空殼公司洗錢的邪惡不法陰謀。",
+      "distractors": [
+        "高尚正直的",
+        "合法合規的",
+        "天真無害的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "neologism",
+      "phonetic": "/niˈɑː.lə.dʒɪ.zəm/",
+      "partOfSpeech": "n.",
+      "translation": "新創詞；新詞彙；新義",
+      "answer": "新創詞彙",
+      "example": "Each technological wave tends to introduce at least one neologism into everyday conversation.",
+      "exampleTranslation": "每一波科技浪潮往往都會把至少一個新創詞彙帶入日常對話中。",
+      "distractors": [
+        "古老諺語",
+        "外來借詞",
+        "文法錯誤"
+      ],
+      "tags": [
+        "culture",
+        "academic"
+      ]
+    },
+    {
+      "word": "neophyte",
+      "phonetic": "/ˈniː.ə.faɪt/",
+      "partOfSpeech": "n.",
+      "translation": "新手；初學者；新入行者",
+      "answer": "初學新手",
+      "example": "Though she was a neophyte in corporate finance, she mastered the budgeting software within weeks.",
+      "exampleTranslation": "雖然她在企業財務領域只是個新手，但她在幾週內就精通了預算軟體。",
+      "distractors": [
+        "資深專家",
+        "幕後推手",
+        "嚴格考官"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "nexus",
+      "phonetic": "/ˈnek.səs/",
+      "partOfSpeech": "n.",
+      "translation": "核心連結；交會點；關係網",
+      "answer": "核心連結",
+      "example": "The port city serves as a vital nexus between regional manufacturers and global shipping routes.",
+      "exampleTranslation": "這座港口城市是區域製造商與全球航運路線之間的重要核心連結。",
+      "distractors": [
+        "邊緣地帶",
+        "隔閡障礙",
+        "獨立個體"
+      ],
+      "tags": [
+        "econ",
+        "academic"
+      ]
+    },
+    {
+      "word": "nugatory",
+      "phonetic": "/ˈnuː.ɡə.tɔːr.i/",
+      "partOfSpeech": "adj.",
+      "translation": "無足輕重的；無效的；徒勞的",
+      "answer": "無效無用的",
+      "example": "Without strict enforcement, the new environmental regulations will remain largely nugatory.",
+      "exampleTranslation": "若沒有嚴格執法，新的環保法規在很大程度上將形同無效。",
+      "distractors": [
+        "至關重要的",
+        "切實有效的",
+        "強制執行的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "obdurate",
+      "phonetic": "/ˈɑːb.dʊr.ət/",
+      "partOfSpeech": "adj.",
+      "translation": "頑固不化的；執拗的；冷酷無情的",
+      "answer": "頑固不化的",
+      "example": "Despite compelling evidence, the committee remained obdurate in its refusal to revise the policy.",
+      "exampleTranslation": "儘管證據確鑿，委員會仍頑固地拒絕修改這項政策。",
+      "distractors": [
+        "通情達理的",
+        "容易妥協的",
+        "猶豫不決的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "obloquy",
+      "phonetic": "/ˈɑːb.lə.kwi/",
+      "partOfSpeech": "n.",
+      "translation": "嚴厲譴責；辱罵；惡名",
+      "answer": "公開譴責",
+      "example": "The senator faced widespread public obloquy after voting against disaster relief funding.",
+      "exampleTranslation": "那位參議員在投票反對救災經費後，面臨了廣泛的公眾譴責。",
+      "distractors": [
+        "一致讚譽",
+        "默默支持",
+        "正式豁免"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "obsequious",
+      "phonetic": "/əbˈsiː.kwi.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "巴結奉承的；卑躬屈膝的",
+      "answer": "卑躬奉承的",
+      "example": "His obsequious attitude toward senior executives annoyed his peers in the department.",
+      "exampleTranslation": "他對高階主管卑躬奉承的態度令部門裡的同事感到反感。",
+      "distractors": [
+        "傲慢無禮的",
+        "直言不諱的",
+        "冷漠疏離的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "obstreperous",
+      "phonetic": "/əbˈstrep.ər.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "喧鬧難管的；桀驁不馴的",
+      "answer": "喧鬧難管的",
+      "example": "Security staff had to escort the obstreperous guest out of the auditorium.",
+      "exampleTranslation": "保全人員不得不將那位喧鬧難管的賓客護送出禮堂。",
+      "distractors": [
+        "安靜守序的",
+        "順從配合的",
+        "膽怯退縮的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "obtuse",
+      "phonetic": "/əbˈtuːs/",
+      "partOfSpeech": "adj.",
+      "translation": "遲鈍的；不敏感的；鈍角的",
+      "answer": "遲鈍不敏銳的",
+      "example": "It is hard to tell whether he is genuinely obtuse or merely pretending not to understand the hint.",
+      "exampleTranslation": "很難分辨他是真的遲鈍，還是只是假裝沒聽懂這個暗示。",
+      "distractors": [
+        "敏銳機警的",
+        "深謀遠慮的",
+        "坦率直白的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "officious",
+      "phonetic": "/əˈfɪʃ.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "愛管閒事的；好發號施令的",
+      "answer": "愛管閒事的",
+      "example": "An officious clerk kept interrupting our conversation to dictate how we should fill out the form.",
+      "exampleTranslation": "一位愛管閒事的職員不斷打斷我們的對話，指手畫腳地教我們該怎麼填表格。",
+      "distractors": [
+        "盡忠職守的",
+        "袖手旁觀的",
+        "謙遜有禮的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "opprobrium",
+      "phonetic": "/əˈproʊ.bri.əm/",
+      "partOfSpeech": "n.",
+      "translation": "恥辱；公憤；嚴厲唾棄",
+      "answer": "恥辱唾棄",
+      "example": "Dumping toxic waste into the river brought lasting opprobrium upon the chemical firm.",
+      "exampleTranslation": "將有毒廢料排入河中，為該化工廠招致了持久的唾棄與惡名。",
+      "distractors": [
+        "崇高聲望",
+        "官方表揚",
+        "法律賠償"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "opulent",
+      "phonetic": "/ˈɑːp.jə.lənt/",
+      "partOfSpeech": "adj.",
+      "translation": "極為奢華的；富麗堂皇的",
+      "answer": "富麗奢華的",
+      "example": "The guests dined in an opulent ballroom adorned with crystal chandeliers and marble columns.",
+      "exampleTranslation": "賓客們在裝飾著水晶吊燈與大理石柱的富麗奢華宴會廳裡用餐。",
+      "distractors": [
+        "簡樸寒酸的",
+        "破敗荒廢的",
+        "實用單調的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "ostensible",
+      "phonetic": "/ɑːˈsten.sə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "表面上的；佯稱的；看似如此的",
+      "answer": "表面佯稱的",
+      "example": "The ostensible reason for the restructuring was efficiency, though cutting wages was the real goal.",
+      "exampleTranslation": "這次重組表面上的理由是提升效率，但削減薪資才是真正的目的。",
+      "distractors": [
+        "隱藏秘密的",
+        "根本核心的",
+        "無法否認的"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "ostentatious",
+      "phonetic": "/ˌɑː.stenˈteɪ.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "炫耀賣弄的；鋪張浮誇的",
+      "answer": "炫耀浮誇的",
+      "example": "Despite his immense wealth, the founder avoided ostentatious displays of luxury.",
+      "exampleTranslation": "儘管擁有巨額財富，這位創辦人仍避免炫耀浮誇的奢華排場。",
+      "distractors": [
+        "低調內斂的",
+        "節儉務實的",
+        "樸實無華的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "ostracize",
+      "phonetic": "/ˈɑː.strə.saɪz/",
+      "partOfSpeech": "v.",
+      "translation": "排擠；放逐；將某人排斥在外",
+      "answer": "排擠孤立",
+      "example": "Colleagues began to ostracize him after he blew the whistle on the accounting fraud.",
+      "exampleTranslation": "在他揭發會計舞弊後，同事們開始排擠孤立他。",
+      "distractors": [
+        "熱情接納",
+        "公開表揚",
+        "提拔重用"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "palliate",
+      "phonetic": "/ˈpæl.i.eɪt/",
+      "partOfSpeech": "v.",
+      "translation": "減輕病痛或嚴重性；緩解；掩飾",
+      "answer": "緩解減輕",
+      "example": "The medication can palliate the chronic pain, even though it cannot cure the underlying disease.",
+      "exampleTranslation": "這種藥物能緩解慢性疼痛，即使無法治癒根本疾病。",
+      "distractors": [
+        "惡化加劇",
+        "徹底根治",
+        "診斷查明"
+      ],
+      "tags": [
+        "science",
+        "master"
+      ]
+    },
+    {
+      "word": "panacea",
+      "phonetic": "/ˌpæn.əˈsiː.ə/",
+      "partOfSpeech": "n.",
+      "translation": "萬靈丹；解決所有問題的靈藥",
+      "answer": "萬靈丹",
+      "example": "Remote work offers many benefits, but it is no panacea for poor management.",
+      "exampleTranslation": "遠距工作帶來許多好處，但它並不是解決糟糕管理的萬靈丹。",
+      "distractors": [
+        "致命毒藥",
+        "潛在隱憂",
+        "次要因素"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "panache",
+      "phonetic": "/pəˈnæʃ/",
+      "partOfSpeech": "n.",
+      "translation": "神采奕奕；瀟灑自信的風範",
+      "answer": "瀟灑風采",
+      "example": "She handled the tough Q&A session with remarkable panache and composure.",
+      "exampleTranslation": "她以非凡的瀟灑風采與鎮定從容應對了棘手的問答環節。",
+      "distractors": [
+        "慌張失措",
+        "平庸無奇",
+        "謹慎保守"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "paragon",
+      "phonetic": "/ˈper.ə.ɡɑːn/",
+      "partOfSpeech": "n.",
+      "translation": "典範；模範；完美典型",
+      "answer": "完美典範",
+      "example": "For decades, the Swiss railway system has been hailed as a paragon of punctuality.",
+      "exampleTranslation": "數十年來，瑞士鐵路系統一直被譽為準點的完美典範。",
+      "distractors": [
+        "反面教材",
+        "例外特例",
+        "過時產物"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "pariah",
+      "phonetic": "/pəˈraɪ.ə/",
+      "partOfSpeech": "n.",
+      "translation": "被社會遺棄者；過街老鼠；遭排斥者",
+      "answer": "遭排斥者",
+      "example": "Once convicted of insider trading, the former financier became a pariah on Wall Street.",
+      "exampleTranslation": "一旦因內線交易被定罪，那位前金融家便成了華爾街人人避之唯恐不及的遭排斥者。",
+      "distractors": [
+        "風雲人物",
+        "幕後金主",
+        "開路先鋒"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "parochial",
+      "phonetic": "/pəˈroʊ.ki.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "狹隘的；地方性的；眼界短淺的",
+      "answer": "眼界狹隘的",
+      "example": "Global trade negotiations often stall because of parochial political interests.",
+      "exampleTranslation": "全球貿易談判常因狹隘的地方政治利益而陷入僵局。",
+      "distractors": [
+        "宏觀開闊的",
+        "無私奉獻的",
+        "前衛創新的"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "parsimonious",
+      "phonetic": "/ˌpɑːr.səˈmoʊ.ni.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "極度節儉的；吝嗇小氣的",
+      "answer": "吝嗇小氣的",
+      "example": "The parsimonious landlord refused to replace the broken heater until winter arrived.",
+      "exampleTranslation": "那位吝嗇的房東一直拖到冬天來臨才肯更換壞掉的暖氣機。",
+      "distractors": [
+        "揮霍無度的",
+        "大方慷慨的",
+        "粗心大意的"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "pastiche",
+      "phonetic": "/pæˈstiːʃ/",
+      "partOfSpeech": "n.",
+      "translation": "拼貼作品；仿作；雜燴風格",
+      "answer": "風格拼貼作",
+      "example": "The director's latest film is a clever pastiche of classic 1970s detective thrillers.",
+      "exampleTranslation": "這位導演的最新電影是對 1970 年代經典偵探驚悚片的巧妙風格拼貼作。",
+      "distractors": [
+        "原創鉅著",
+        "單一體裁",
+        "嚴謹論文"
+      ],
+      "tags": [
+        "culture",
+        "media"
+      ]
+    },
+    {
+      "word": "paucity",
+      "phonetic": "/ˈpɔː.sə.t̬i/",
+      "partOfSpeech": "n.",
+      "translation": "缺乏；稀少；不足",
+      "answer": "匱乏稀少",
+      "example": "Due to a paucity of reliable data, the researchers postponed publishing their conclusions.",
+      "exampleTranslation": "由於缺乏可靠數據，研究人員延後發表他們的結論。",
+      "distractors": [
+        "豐富充裕",
+        "過度膨脹",
+        "平均分配"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "pecuniary",
+      "phonetic": "/pɪˈkjuː.ni.er.i/",
+      "partOfSpeech": "adj.",
+      "translation": "金錢上的；財務的",
+      "answer": "金錢財務的",
+      "example": "Board members must disclose any pecuniary interest they hold in competing firms.",
+      "exampleTranslation": "董事會成員必須揭露他們在競爭公司中持有的任何金錢利益。",
+      "distractors": [
+        "道德倫理的",
+        "名義頭銜的",
+        "學術理論的"
+      ],
+      "tags": [
+        "econ",
+        "law"
+      ]
+    },
+    {
+      "word": "pedantic",
+      "phonetic": "/pəˈdæn.t̬ɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "迂腐賣弄學問的；拘泥細節的",
+      "answer": "迂腐拘泥的",
+      "example": "His pedantic obsession with minor punctuation errors distracted from the essay's main argument.",
+      "exampleTranslation": "他對微小標點錯誤迂腐拘泥的執著，反而分散了對文章主要論點的注意力。",
+      "distractors": [
+        "不拘小節的",
+        "淺顯易懂的",
+        "務實靈活的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "pejorative",
+      "phonetic": "/pɪˈdʒɔːr.ə.t̬ɪv/",
+      "partOfSpeech": "adj.",
+      "translation": "貶損的；輕蔑的；含貶義的",
+      "answer": "貶損輕蔑的",
+      "example": "The term started as a neutral description but gradually took on a pejorative connotation.",
+      "exampleTranslation": "這個詞最初是中性的描述，但逐漸帶上了貶損輕蔑的含義。",
+      "distractors": [
+        "褒獎讚美的",
+        "客觀中立的",
+        "幽默詼諧的"
+      ],
+      "tags": [
+        "culture",
+        "academic"
+      ]
+    },
+    {
+      "word": "penchant",
+      "phonetic": "/ˈpen.tʃənt/",
+      "partOfSpeech": "n.",
+      "translation": "強烈偏好；嗜好；傾向",
+      "answer": "強烈偏好",
+      "example": "She has a penchant for minimalist architecture and clean geometric lines.",
+      "exampleTranslation": "她對極簡主義建築和俐落的幾何線條有著強烈的偏好。",
+      "distractors": [
+        "極度厭惡",
+        "徹底無感",
+        "長期誤解"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "peremptory",
+      "phonetic": "/pəˈremp.tər.i/",
+      "partOfSpeech": "adj.",
+      "translation": "專橫的；不容置疑的；斷然的",
+      "answer": "專橫斷然的",
+      "example": "The judge issued a peremptory order barring any further delays in the trial.",
+      "exampleTranslation": "法官下達了一項不容置疑的斷然命令，禁止審判再有任何拖延。",
+      "distractors": [
+        "委婉商量的",
+        "猶豫反覆的",
+        "寬容隨和的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "perfidious",
+      "phonetic": "/pɚˈfɪd.i.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "背信棄義的；不忠的；狡詐的",
+      "answer": "背信棄義的",
+      "example": "Selling trade secrets to a rival was a perfidious betrayal of his teammates' trust.",
+      "exampleTranslation": "將商業機密賣給競爭對手，是對隊友信任的背信棄義之舉。",
+      "distractors": [
+        "忠貞不渝的",
+        "坦誠相見的",
+        "疏忽大意的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "perfunctory",
+      "phonetic": "/pɚˈfʌŋk.tər.i/",
+      "partOfSpeech": "adj.",
+      "translation": "敷衍了事的；草率應付的；例行公事的",
+      "answer": "敷衍草率的",
+      "example": "The inspector gave the safety log only a perfunctory glance before signing off.",
+      "exampleTranslation": "檢查員在簽核前，只敷衍草率地掃了一眼安全紀錄。",
+      "distractors": [
+        "一絲不苟的",
+        "熱情投入的",
+        "深思熟慮的"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "pernicious",
+      "phonetic": "/pɚˈnɪʃ.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "極為有害的；惡性的；漸進破壞的",
+      "answer": "極為有害的",
+      "example": "Misinformation has a pernicious effect on public health campaigns.",
+      "exampleTranslation": "錯誤資訊對公共衛生宣導有著極為有害的影響。",
+      "distractors": [
+        "有益無害的",
+        "立竿見影的",
+        "短暫輕微的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "perspicacious",
+      "phonetic": "/ˌpɝː.spəˈkeɪ.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "有洞察力的；敏銳睿智的",
+      "answer": "敏銳洞察的",
+      "example": "A perspicacious analyst noticed the cash-flow anomaly months before the company collapsed.",
+      "exampleTranslation": "一位敏銳洞察的分析師在公司倒閉前幾個月就注意到了現金流異常。",
+      "distractors": [
+        "目光短淺的",
+        "盲從跟風的",
+        "固執己見的"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "petulant",
+      "phonetic": "/ˈpetʃ.ə.lənt/",
+      "partOfSpeech": "adj.",
+      "translation": "易怒任性的；愛發脾氣的",
+      "answer": "任性易怒的",
+      "example": "The actor grew petulant whenever reporters asked about his recent box-office flop.",
+      "exampleTranslation": "每當記者問起他最近的票房失利時，這位演員就變得任性易怒。",
+      "distractors": [
+        "沉穩大度的",
+        "謙和溫順的",
+        "豁達樂觀的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "pithy",
+      "phonetic": "/ˈpɪθ.i/",
+      "partOfSpeech": "adj.",
+      "translation": "簡潔有力的；精闢的",
+      "answer": "簡潔精闢的",
+      "example": "Her pithy summary captured the entire 80-page report in three memorable sentences.",
+      "exampleTranslation": "她簡潔精闢的摘要用三句令人難忘的話概括了整份八十頁的報告。",
+      "distractors": [
+        "冗長乏味的",
+        "含糊空洞的",
+        "誇張煽情的"
+      ],
+      "tags": [
+        "media",
+        "academic"
+      ]
+    },
+    {
+      "word": "placate",
+      "phonetic": "/ˈpleɪ.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "安撫；平息憤怒；撫慰",
+      "answer": "安撫撫慰",
+      "example": "Management offered an extra holiday to placate workers upset about overtime shifts.",
+      "exampleTranslation": "管理層提供額外一天假，以安撫對加班輪班感到不滿的員工。",
+      "distractors": [
+        "煽動挑釁",
+        "懲處制裁",
+        "敷衍推託"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "platitude",
+      "phonetic": "/ˈplæt̬.ə.tuːd/",
+      "partOfSpeech": "n.",
+      "translation": "陳腔濫調；老生常談",
+      "answer": "陳腔濫調",
+      "example": "Graduates were hoping for practical advice rather than another predictable platitude.",
+      "exampleTranslation": "畢業生們期待的是實用的建議，而不是又一句可預見的陳腔濫調。",
+      "distractors": [
+        "真知灼見",
+        "前衛理論",
+        "機密情報"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "plethora",
+      "phonetic": "/ˈpleθ.ɚ.ə/",
+      "partOfSpeech": "n.",
+      "translation": "過多；過剩；大量",
+      "answer": "大量過剩",
+      "example": "Consumers today face a plethora of streaming subscriptions vying for their monthly budget.",
+      "exampleTranslation": "如今消費者面對大量過剩的串流訂閱服務，都在爭奪他們每月的預算。",
+      "distractors": [
+        "嚴重短缺",
+        "精挑細選",
+        "單一選項"
+      ],
+      "tags": [
+        "econ",
+        "academic"
+      ]
+    },
+    {
+      "word": "polemic",
+      "phonetic": "/pəˈlem.ɪk/",
+      "partOfSpeech": "n.",
+      "translation": "激烈論戰；抨擊性文章；爭論",
+      "answer": "激烈論戰",
+      "example": "His new book is less a neutral history than a fierce polemic against deregulation.",
+      "exampleTranslation": "他的新書與其說是中立的歷史著作，不如說是一場反對鬆綁管制的激烈論戰。",
+      "distractors": [
+        "和解協議",
+        "客觀紀錄",
+        "禮貌寒暄"
+      ],
+      "tags": [
+        "media",
+        "academic"
+      ]
+    },
+    {
+      "word": "preclude",
+      "phonetic": "/prɪˈkluːd/",
+      "partOfSpeech": "v.",
+      "translation": "排除；阻止；使無法發生",
+      "answer": "排除阻止",
+      "example": "A prior knee injury does not necessarily preclude you from finishing a half marathon.",
+      "exampleTranslation": "過去的膝蓋傷勢並不一定會阻止你完成半程馬拉松。",
+      "distractors": [
+        "促成推動",
+        "默許縱容",
+        "加速引爆"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "predilection",
+      "phonetic": "/ˌpred.əlˈek.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "偏愛；偏好；嗜好",
+      "answer": "特別偏愛",
+      "example": "Even as a child, he showed a strong predilection for dismantling clocks to see how they worked.",
+      "exampleTranslation": "甚至在童年時期，他就表現出拆解時鐘以探究其運作原理的特別偏愛。",
+      "distractors": [
+        "深切反感",
+        "客觀評估",
+        "被動服從"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "prescient",
+      "phonetic": "/ˈpreʃ.ənt/",
+      "partOfSpeech": "adj.",
+      "translation": "有先見之明的；能預知未來的",
+      "answer": "有先見之明的",
+      "example": "Her warning about supply-chain fragility proved remarkably prescient two years later.",
+      "exampleTranslation": "她對供應鏈脆弱性的警告在兩年後證明極具先見之明。",
+      "distractors": [
+        "事後諸葛的",
+        "盲目樂觀的",
+        "健忘疏忽的"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "prevaricate",
+      "phonetic": "/prɪˈver.ə.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "支吾其詞；閃爍其詞；迴避真相",
+      "answer": "支吾閃爍",
+      "example": "Instead of answering directly, the spokesperson continued to prevaricate under questioning.",
+      "exampleTranslation": "發言人沒有直接回答，而是在質詢下繼續支吾閃爍。",
+      "distractors": [
+        "直言不諱",
+        "當場坦承",
+        "仔細佐證"
+      ],
+      "tags": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "word": "probity",
+      "phonetic": "/ˈproʊ.bə.t̬i/",
+      "partOfSpeech": "n.",
+      "translation": "正直；誠實；廉潔",
+      "answer": "正直廉潔",
+      "example": "Public auditors must demonstrate unquestionable probity when reviewing government contracts.",
+      "exampleTranslation": "公共審計員在審查政府合約時，必須展現無可置疑的正直廉潔。",
+      "distractors": [
+        "貪腐舞弊",
+        "圓滑世故",
+        "優柔寡斷"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "proclivity",
+      "phonetic": "/prəˈklɪv.ə.t̬i/",
+      "partOfSpeech": "n.",
+      "translation": "傾向；癖好；習性",
+      "answer": "天然傾向",
+      "example": "Humans have a natural proclivity to seek patterns even in purely random events.",
+      "exampleTranslation": "人類有一種天然傾向，即使在純屬隨機的事件中也想尋找規律。",
+      "distractors": [
+        "本能抗拒",
+        "後天限制",
+        "偶發意外"
+      ],
+      "tags": [
+        "mindset",
+        "academic"
+      ]
+    },
+    {
+      "word": "profligate",
+      "phonetic": "/ˈprɑː.flɪ.ɡət/",
+      "partOfSpeech": "adj.",
+      "translation": "揮霍無度的；放蕩不羈的",
+      "answer": "揮霍放蕩的",
+      "example": "Years of profligate spending pushed the once-prosperous municipality toward bankruptcy.",
+      "exampleTranslation": "多年來揮霍無度的開支將這座曾經繁榮的城市推向破產邊緣。",
+      "distractors": [
+        "節衣縮食的",
+        "謹慎理財的",
+        "清心寡欲的"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "prolix",
+      "phonetic": "/proʊˈlɪks/",
+      "partOfSpeech": "adj.",
+      "translation": "冗長囉唆的；長篇大論的",
+      "answer": "冗長囉唆的",
+      "example": "The editorial team trimmed the prolix manuscript down to half its original length.",
+      "exampleTranslation": "編輯團隊將那份冗長囉唆的手稿刪減到原本長度的一半。",
+      "distractors": [
+        "精鍊簡短的",
+        "直擊要害的",
+        "生動有趣的"
+      ],
+      "tags": [
+        "academic",
+        "media"
+      ]
+    },
+    {
+      "word": "quagmire",
+      "phonetic": "/ˈkwæɡ.maɪr/",
+      "partOfSpeech": "n.",
+      "translation": "泥淖；棘手困境；進退兩難的處境",
+      "answer": "棘手泥淖",
+      "example": "What began as a minor licensing dispute turned into a costly legal quagmire.",
+      "exampleTranslation": "原本只是一場小規模的授權爭議，最後卻演變成代價高昂的法律泥淖。",
+      "distractors": [
+        "康莊大道",
+        "圓滿結局",
+        "意外驚喜"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "quandary",
+      "phonetic": "/ˈkwɑːn.dri/",
+      "partOfSpeech": "n.",
+      "translation": "進退兩難；困惑窘境",
+      "answer": "進退兩難",
+      "example": "Receiving two competing job offers on the same day left Maya in a pleasant quandary.",
+      "exampleTranslation": "同一天收到兩份互有競爭的工作錄取通知，讓瑪雅陷入了甜蜜的進退兩難。",
+      "distractors": [
+        "篤定決心",
+        "毫無懸念",
+        "豁然開朗"
+      ],
+      "tags": [
+        "mindset",
+        "toeic"
+      ]
+    },
+    {
+      "word": "quash",
+      "phonetic": "/kwɑːʃ/",
+      "partOfSpeech": "v.",
+      "translation": "撤銷判決；鎮壓；平息",
+      "answer": "撤銷平息",
+      "example": "The appellate court moved to quash the subpoena on procedural grounds.",
+      "exampleTranslation": "上訴法院以程序理由裁定撤銷該張傳票。",
+      "distractors": [
+        "核准執行",
+        "擴大推廣",
+        "重新提出"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "querulous",
+      "phonetic": "/ˈkwer.ə.ləs/",
+      "partOfSpeech": "adj.",
+      "translation": "愛抱怨的；發牢騷的；怨天尤人的",
+      "answer": "愛發牢騷的",
+      "example": "Travelers grew increasingly querulous after their flight was delayed for a fourth time.",
+      "exampleTranslation": "在班機第四度延誤後，旅客們變得越來越愛發牢騷。",
+      "distractors": [
+        "體諒包容的",
+        "心平氣和的",
+        "興高采烈的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "quibble",
+      "phonetic": "/ˈkwɪb.əl/",
+      "partOfSpeech": "v./n.",
+      "translation": "吹毛求疵；為小事爭執；微不足道的異議",
+      "answer": "吹毛求疵",
+      "example": "Let us not quibble over minor phrasing when we already agree on the core terms.",
+      "exampleTranslation": "既然我們已經在核心條款上達成共識，就別再為細微的措辭吹毛求疵了。",
+      "distractors": [
+        "全力支持",
+        "慷慨讓步",
+        "忽略不計"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "quiescent",
+      "phonetic": "/kwiˈes.ənt/",
+      "partOfSpeech": "adj.",
+      "translation": "靜止的；平靜的；處於休眠狀態的",
+      "answer": "靜止休眠的",
+      "example": "The volcano has remained quiescent for decades, though scientists still monitor it closely.",
+      "exampleTranslation": "這座火山數十年來一直處於休眠狀態，不過科學家仍密切監測它。",
+      "distractors": [
+        "躁動不安的",
+        "劇烈噴發的",
+        "喧囂吵雜的"
+      ],
+      "tags": [
+        "science",
+        "master"
+      ]
+    },
+    {
+      "word": "quixotic",
+      "phonetic": "/kwɪkˈsɑː.tɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "不切實際的；唐吉訶德式的；空想的",
+      "answer": "不切實際的",
+      "example": "Launching a luxury airline without venture backing seemed like a quixotic dream.",
+      "exampleTranslation": "在沒有創投支持的情況下創立奢華航空公司，看起來像是個不切實際的夢想。",
+      "distractors": [
+        "務實謹慎的",
+        "精打細算的",
+        "腳踏實地的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "quotidian",
+      "phonetic": "/kwoʊˈtɪd.i.ən/",
+      "partOfSpeech": "adj.",
+      "translation": "日常的；平凡無奇的；每日發生的",
+      "answer": "日常平凡的",
+      "example": "Her photography finds unexpected beauty in quotidian scenes like morning commutes.",
+      "exampleTranslation": "她的攝影作品在早晨通勤這類平凡的日常場景中發掘出意想不到的美感。",
+      "distractors": [
+        "罕見珍稀的",
+        "宏偉壯麗的",
+        "驚天動地的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "raconteur",
+      "phonetic": "/ˌræk.ɑːnˈtɜːr/",
+      "partOfSpeech": "n.",
+      "translation": "善於講故事的人；妙語如珠的敘述者",
+      "answer": "說故事高手",
+      "example": "Our retired professor was a brilliant raconteur who captivated every dinner guest.",
+      "exampleTranslation": "我們退休的教授是個極具魅力的說故事高手，讓每位晚宴賓客都聽得入迷。",
+      "distractors": [
+        "沉默寡言者",
+        "專業審計師",
+        "幕後操盤手"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "rancor",
+      "phonetic": "/ˈræŋ.kər/",
+      "partOfSpeech": "n.",
+      "translation": "怨恨；深仇；惡意",
+      "answer": "深仇怨恨",
+      "example": "They resolved the contract dispute without any lingering rancor on either side.",
+      "exampleTranslation": "他們解決了合約糾紛，雙方都沒有留下任何怨恨。",
+      "distractors": [
+        "真摯情誼",
+        "寬宏大量",
+        "由衷感激"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "rapacious",
+      "phonetic": "/rəˈpeɪ.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "貪婪的；掠奪成性的；索求無度的",
+      "answer": "貪婪掠奪的",
+      "example": "Regulators stepped in to curb the rapacious lending practices targeting young borrowers.",
+      "exampleTranslation": "監管機構介入遏止針對年輕借款人的貪婪放貸行為。",
+      "distractors": [
+        "慷慨無私的",
+        "節儉樸實的",
+        "仁慈寬厚的"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "rapprochement",
+      "phonetic": "/ˌræp.roʊʃˈmɑːn/",
+      "partOfSpeech": "n.",
+      "translation": "和解；恢復友好關係",
+      "answer": "恢復友好和解",
+      "example": "The trade summit signaled a gradual rapprochement between the two rival economies.",
+      "exampleTranslation": "這場貿易高峰會象徵這兩個競爭經濟體正逐步恢復友好關係。",
+      "distractors": [
+        "徹底決裂",
+        "武裝衝突",
+        "長期僵局"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "recalcitrant",
+      "phonetic": "/rɪˈkæl.sɪ.trənt/",
+      "partOfSpeech": "adj.",
+      "translation": "頑抗的；桀驁不馴的；難以駕馭的",
+      "answer": "頑強抗拒的",
+      "example": "Management struggled to bring the recalcitrant regional branch in line with new compliance rules.",
+      "exampleTranslation": "管理層費盡心力才讓這個頑抗的區域分公司遵守新的合規規定。",
+      "distractors": [
+        "溫順服從的",
+        "積極配合的",
+        "隨和好相處的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "recant",
+      "phonetic": "/rɪˈkænt/",
+      "partOfSpeech": "v.",
+      "translation": "公開撤回；聲明放棄（過去的信仰或言論）",
+      "answer": "公開撤回言論",
+      "example": "Facing mounting evidence, the witness decided to recant his earlier testimony.",
+      "exampleTranslation": "面對越來越多證據，這名證人決定公開撤回他先前的證詞。",
+      "distractors": [
+        "堅決捍衛",
+        "大肆宣揚",
+        "反覆強調"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "recondite",
+      "phonetic": "/ˈrek.ən.daɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "深奧的；艱澀難懂的；冷僻的",
+      "answer": "深奧冷僻的",
+      "example": "Few readers outside the field could follow his recondite treatise on medieval tax law.",
+      "exampleTranslation": "該領域以外很少有讀者能看懂他那篇關於中世紀稅法的深奧論著。",
+      "distractors": [
+        "淺顯易懂的",
+        "家喻戶曉的",
+        "通俗大眾的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "rectitude",
+      "phonetic": "/ˈrek.tə.tuːd/",
+      "partOfSpeech": "n.",
+      "translation": "正直；品行端正；廉潔",
+      "answer": "品行正直",
+      "example": "Even her sharpest political opponents never questioned her personal rectitude.",
+      "exampleTranslation": "就連她最嚴厲的政治對手也從未質疑過她個人的品行正直。",
+      "distractors": [
+        "卑劣行徑",
+        "貪腐墮落",
+        "投機取巧"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "redoubtable",
+      "phonetic": "/rɪˈdaʊ.t̬ə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "令人敬畏的；實力強大而可怕的",
+      "answer": "令人敬畏的",
+      "example": "She proved to be a redoubtable negotiator who rarely conceded a single clause.",
+      "exampleTranslation": "她證明自己是個令人敬畏的談判高手，很少在任何條款上讓步。",
+      "distractors": [
+        "微不足道的",
+        "軟弱無能的",
+        "平庸普通的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "remiss",
+      "phonetic": "/rɪˈmɪs/",
+      "partOfSpeech": "adj.",
+      "translation": "疏忽的；怠慢的；玩忽職守的",
+      "answer": "疏忽怠慢的",
+      "example": "The auditor noted that the firm had been remiss in updating its cybersecurity logs.",
+      "exampleTranslation": "稽核人員指出，該公司在更新資安日誌方面有所疏忽。",
+      "distractors": [
+        "盡心盡責的",
+        "一絲不苟的",
+        "勤奮謹慎的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "remonstrate",
+      "phonetic": "/ˈrem.ən.streɪt/",
+      "partOfSpeech": "v.",
+      "translation": "抗議；提出異議；勸諫",
+      "answer": "提出異議勸阻",
+      "example": "Residents gathered outside city hall to remonstrate against the sudden zoning change.",
+      "exampleTranslation": "居民聚集在市政廳外，對這項突如其來的分區變更提出抗議。",
+      "distractors": [
+        "無條件贊成",
+        "默許縱容",
+        "熱情擁護"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "repartee",
+      "phonetic": "/ˌrep.ərˈtiː/",
+      "partOfSpeech": "n.",
+      "translation": "機智巧妙的應答；妙語對答",
+      "answer": "機智妙語應答",
+      "example": "The talk show thrives on the sharp repartee between its two co-hosts.",
+      "exampleTranslation": "這個脫口秀節目靠著兩位共同主持人之間犀利的機智對答而大受歡迎。",
+      "distractors": [
+        "漫長獨白",
+        "冷場沉默",
+        "含糊推託"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "replete",
+      "phonetic": "/rɪˈpliːt/",
+      "partOfSpeech": "adj.",
+      "translation": "充滿的；飽滿的；應有盡有的",
+      "answer": "充滿豐富的",
+      "example": "The annual report is replete with case studies from emerging Asian markets.",
+      "exampleTranslation": "這份年度報告充滿了來自亞洲新興市場的案例研究。",
+      "distractors": [
+        "空洞匱乏的",
+        "殘缺不全的",
+        "貧瘠單調的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "repudiate",
+      "phonetic": "/rɪˈpjuː.di.eɪt/",
+      "partOfSpeech": "v.",
+      "translation": "斷然拒絕；否認；駁斥；不承認",
+      "answer": "斷然否認駁斥",
+      "example": "The board issued a statement to repudiate rumors of an impending merger.",
+      "exampleTranslation": "董事會發表聲明，斷然駁斥即將合併的傳聞。",
+      "distractors": [
+        "欣然接納",
+        "公開背書",
+        "主動證實"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "rescind",
+      "phonetic": "/rɪˈsɪnd/",
+      "partOfSpeech": "v.",
+      "translation": "撤銷；廢除；取消（法律、合約或決定）",
+      "answer": "正式撤銷廢除",
+      "example": "Public pressure forced the council to rescind the controversial parking fee hike.",
+      "exampleTranslation": "公眾壓力迫使議會正式撤銷這項具爭議性的停車費調漲案。",
+      "distractors": [
+        "正式頒布",
+        "強行實施",
+        "永久延續"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "reticent",
+      "phonetic": "/ˈret̬.ə.sənt/",
+      "partOfSpeech": "adj.",
+      "translation": "沉默寡言的；有保留的；不願多談的",
+      "answer": "沉默保留的",
+      "example": "The founder remained reticent about her next startup until the patent was approved.",
+      "exampleTranslation": "在專利核准之前，這位創辦人對她的下一個新創項目始終保持低調不願多談。",
+      "distractors": [
+        "滔滔不絕的",
+        "口無遮攔的",
+        "直言不諱的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "saccharine",
+      "phonetic": "/ˈsæk.ər.ɪn/",
+      "partOfSpeech": "adj.",
+      "translation": "過分甜膩的；矯揉造作的；肉麻的",
+      "answer": "過分甜膩的",
+      "example": "Critics dismissed the holiday film as overly saccharine and predictable.",
+      "exampleTranslation": "影評人認為這部節慶電影過於甜膩矯情且老套。",
+      "distractors": [
+        "冷峻寫實的",
+        "辛辣諷刺的",
+        "樸實無華的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "sacrosanct",
+      "phonetic": "/ˈsæk.roʊ.sæŋkt/",
+      "partOfSpeech": "adj.",
+      "translation": "神聖不可侵犯的；絕對不能動搖的",
+      "answer": "不可侵犯的",
+      "example": "To investigative journalists, protecting confidential sources is a sacrosanct duty.",
+      "exampleTranslation": "對調查記者而言，保護機密消息來源是神聖不可侵犯的職責。",
+      "distractors": [
+        "無關緊要的",
+        "隨時可棄的",
+        "備受輕視的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "sagacious",
+      "phonetic": "/səˈɡeɪ.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "英明的；睿智的；有遠見卓識的",
+      "answer": "睿智有遠見的",
+      "example": "Her sagacious decision to hedge currency risk saved the exporter millions.",
+      "exampleTranslation": "她進行匯率避險的睿智決定，為這家出口商省下了數百萬資金。",
+      "distractors": [
+        "短視近利的",
+        "魯莽草率的",
+        "愚昧無知的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "salient",
+      "phonetic": "/ˈseɪ.li.ənt/",
+      "partOfSpeech": "adj.",
+      "translation": "顯著的；突出的；最關鍵的",
+      "answer": "顯著突出的",
+      "example": "The briefing paper highlights the three most salient risks in the supply chain.",
+      "exampleTranslation": "這份簡報文件重點標出了供應鏈中最顯著的三項風險。",
+      "distractors": [
+        "隱晦不明的",
+        "微末次要的",
+        "模糊不清的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "salubrious",
+      "phonetic": "/səˈluː.bri.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "有益健康的；氣候宜人的",
+      "answer": "有益健康的",
+      "example": "The coastal town is famous for its salubrious sea air and relaxed pace of life.",
+      "exampleTranslation": "這座海濱小鎮以有益健康的海洋空氣和悠閒的生活步調聞名。",
+      "distractors": [
+        "有害健康的",
+        "惡臭污濁的",
+        "險惡致命的"
+      ],
+      "tags": [
+        "env",
+        "master"
+      ]
+    },
+    {
+      "word": "salutary",
+      "phonetic": "/ˈsæl.jə.ter.i/",
+      "partOfSpeech": "adj.",
+      "translation": "有益的；具警示教訓意義的；促進健康的",
+      "answer": "有益警示的",
+      "example": "That narrow product failure served as a salutary reminder to test assumptions early.",
+      "exampleTranslation": "那次險些失利的產品經驗成為一個有益的警醒，提醒團隊及早驗證假設。",
+      "distractors": [
+        "毫無益處的",
+        "誤導方向的",
+        "雪上加霜的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "sanctimonious",
+      "phonetic": "/ˌsæŋk.təˈmoʊ.ni.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "假裝聖潔的；道貌岸然的；偽善說教的",
+      "answer": "道貌岸然的",
+      "example": "Employees grew tired of his sanctimonious lectures on work ethic while he took long lunches.",
+      "exampleTranslation": "員工對他一邊吃著冗長午餐、一邊道貌岸然大談職業道德的說教感到厭煩。",
+      "distractors": [
+        "坦率真誠的",
+        "謙遜低調的",
+        "言行一致的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "sanguine",
+      "phonetic": "/ˈsæŋ.ɡwɪn/",
+      "partOfSpeech": "adj.",
+      "translation": "樂觀的；自信滿滿的",
+      "answer": "樂觀自信的",
+      "example": "Analysts remain sanguine about semiconductor demand despite short-term inventory swings.",
+      "exampleTranslation": "儘管短期庫存波動，分析師對半導體需求仍抱持樂觀態度。",
+      "distractors": [
+        "悲觀絕望的",
+        "憂心忡忡的",
+        "消極退縮的"
+      ],
+      "tags": [
+        "econ",
+        "master"
+      ]
+    },
+    {
+      "word": "sardonic",
+      "phonetic": "/sɑːrˈdɑː.nɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "冷嘲熱諷的；嘲弄挖苦的",
+      "answer": "冷嘲熱諷的",
+      "example": "He replied to the overly optimistic forecast with a sardonic smile.",
+      "exampleTranslation": "他帶著冷嘲熱諷的微笑回應這份過於樂觀的預測。",
+      "distractors": [
+        "熱情讚美的",
+        "天真無邪的",
+        "誠懇致意的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "scathing",
+      "phonetic": "/ˈskeɪ.ðɪŋ/",
+      "partOfSpeech": "adj.",
+      "translation": "嚴厲抨擊的；尖銳刻薄的",
+      "answer": "嚴厲抨擊的",
+      "example": "The watchdog group published a scathing audit of the hospital billing system.",
+      "exampleTranslation": "該監督團體發表了一份針對醫院計費系統的嚴厲稽核報告。",
+      "distractors": [
+        "溫和婉轉的",
+        "高度讚揚的",
+        "敷衍帶過的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "schism",
+      "phonetic": "/ˈskɪz.əm/",
+      "partOfSpeech": "n.",
+      "translation": "分裂；派系決裂",
+      "answer": "嚴重分裂決裂",
+      "example": "Disagreements over AI safety triggered a deep schism within the research lab.",
+      "exampleTranslation": "關於人工智慧安全的分歧在該研究實驗室內部引發了嚴重的分裂。",
+      "distractors": [
+        "團結一致",
+        "緊密結盟",
+        "高度共識"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "scurrilous",
+      "phonetic": "/ˈskɜːr.ə.ləs/",
+      "partOfSpeech": "adj.",
+      "translation": "惡意中傷的；粗俗誹謗的",
+      "answer": "惡意中傷的",
+      "example": "The candidate sued the tabloid for printing scurrilous claims about her family.",
+      "exampleTranslation": "該候選人控告八卦小報刊登對她家人的惡意中傷言論。",
+      "distractors": [
+        "客觀公正的",
+        "文雅得體的",
+        "備受推崇的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "seditious",
+      "phonetic": "/səˈdɪʃ.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "煽動叛亂的；顛覆政權的",
+      "answer": "煽動叛亂的",
+      "example": "Pamphlets calling for an armed uprising were banned as seditious material.",
+      "exampleTranslation": "號召武裝起義的小冊子因被認定具煽動叛亂性質而遭到查禁。",
+      "distractors": [
+        "愛國忠誠的",
+        "安分守己的",
+        "和平倡議的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "sedulous",
+      "phonetic": "/ˈsedʒ.ə.ləs/",
+      "partOfSpeech": "adj.",
+      "translation": "勤勉不懈的；專心致志的；刻苦的",
+      "answer": "勤勉不懈的",
+      "example": "Through sedulous archival research, the historian uncovered letters lost for a century.",
+      "exampleTranslation": "透過勤勉不懈的檔案研究，這位歷史學家發掘出遺失了一世紀的信件。",
+      "distractors": [
+        "懶散怠惰的",
+        "敷衍了事的",
+        "半途而廢的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "seminal",
+      "phonetic": "/ˈsem.ə.nəl/",
+      "partOfSpeech": "adj.",
+      "translation": "開創性的；具深遠影響力的",
+      "answer": "開創深遠的",
+      "example": "Her seminal 1998 paper reshaped how economists model urban housing markets.",
+      "exampleTranslation": "她於 1998 年發表的開創性論文重塑了經濟學家對都市房市建模的方式。",
+      "distractors": [
+        "陳腔濫調的",
+        "毫無新意的",
+        "無關緊要的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "sententious",
+      "phonetic": "/senˈten.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "愛說教的；好發格言式空論的；自以為是的",
+      "answer": "好說教賣弄的",
+      "example": "Rather than offering practical help, the mentor gave a sententious speech full of clichés.",
+      "exampleTranslation": "那位導師沒有提供實際協助，反而發表了一段充滿陳腔濫調的說教演說。",
+      "distractors": [
+        "言簡意賅的",
+        "真摯謙卑的",
+        "切中要害的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "sequester",
+      "phonetic": "/sɪˈkwes.tər/",
+      "partOfSpeech": "v.",
+      "translation": "隔離；使隔絕；扣押（財產）",
+      "answer": "隔離隔絕",
+      "example": "The judge decided to sequester the jury during the high-profile corruption trial.",
+      "exampleTranslation": "法官決定在這場備受矚目的貪污審判期間隔離陪審團。",
+      "distractors": [
+        "公開釋放",
+        "任意混合",
+        "廣為散布"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "shibboleth",
+      "phonetic": "/ˈʃɪb.ə.leθ/",
+      "partOfSpeech": "n.",
+      "translation": "陳腐信條；行話暗號；區分群體的標準",
+      "answer": "過時信條暗號",
+      "example": "In modern software teams, strict office hours have become an outdated shibboleth.",
+      "exampleTranslation": "在現代軟體團隊中，死板的上下班時間已成了過時的陳腐信條。",
+      "distractors": [
+        "創新突破",
+        "科學定律",
+        "普世真理"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "sinecure",
+      "phonetic": "/ˈsaɪ.nə.kjʊr/",
+      "partOfSpeech": "n.",
+      "translation": "掛名肥缺；領乾薪的閒職",
+      "answer": "領乾薪的肥缺",
+      "example": "Critics alleged that the advisory post was merely a sinecure for political allies.",
+      "exampleTranslation": "批評者指控這個顧問職位只是給政治盟友領乾薪的肥缺。",
+      "distractors": [
+        "血汗苦差事",
+        "高風險職位",
+        "無薪志工缺"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "solicitous",
+      "phonetic": "/səˈlɪs.ə.t̬əs/",
+      "partOfSpeech": "adj.",
+      "translation": "關切備至的；殷勤掛念的",
+      "answer": "關切掛念的",
+      "example": "The flight attendants were remarkably solicitous toward elderly passengers on the long flight.",
+      "exampleTranslation": "空服員在長途班機上對年長乘客表現得格外關切體貼。",
+      "distractors": [
+        "冷漠無情的",
+        "粗魯怠慢的",
+        "漠不關心的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "sophistry",
+      "phonetic": "/ˈsɑː.fɪ.stri/",
+      "partOfSpeech": "n.",
+      "translation": "詭辯；強詞奪理的論證",
+      "answer": "詭辯強詞奪理",
+      "example": "Voters quickly saw through the spokesperson's sophistry regarding the budget deficit.",
+      "exampleTranslation": "選民很快看穿了發言人針對預算赤字的詭辯。",
+      "distractors": [
+        "嚴謹論證",
+        "客觀事實",
+        "坦誠告白"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    },
+    {
+      "word": "soporific",
+      "phonetic": "/ˌsɑː.pəˈrɪf.ɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "催眠的；令人昏昏欲睡的",
+      "answer": "催眠欲睡的",
+      "example": "Even dedicated students struggled to stay awake during the lecturer's soporific monotone.",
+      "exampleTranslation": "在講師單調催眠的語調下，就連用功的學生也很難保持清醒。",
+      "distractors": [
+        "振奮人心的",
+        "驚險刺激的",
+        "扣人心弦的"
+      ],
+      "tags": [
+        "academic",
+        "master"
+      ]
+    },
+    {
+      "word": "specious",
+      "phonetic": "/ˈspiː.ʃəs/",
+      "partOfSpeech": "adj.",
+      "translation": "似是而非的；表面有理實則錯誤的",
+      "answer": "似是而非的",
+      "example": "The consultant relied on a specious correlation to justify cutting the training budget.",
+      "exampleTranslation": "那位顧問仰賴一個似是而非的關聯性，來合理化削減培訓預算的決定。",
+      "distractors": [
+        "無懈可擊的",
+        "真憑實據的",
+        "合乎邏輯的"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    },
+    {
+      "word": "spurious",
+      "phonetic": "/ˈspjʊr.i.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "偽造的；虛假的；無根據的",
+      "answer": "虛假偽造的",
+      "example": "Several spurious invoices slipped through the accounting software before the audit.",
+      "exampleTranslation": "在稽核之前，有好幾張偽造的發票混過了會計軟體。",
+      "distractors": [
+        "貨真價實的",
+        "官方認證的",
+        "確鑿無疑的"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    },
+    {
+      "word": "staid",
+      "phonetic": "/steɪd/",
+      "partOfSpeech": "adj.",
+      "translation": "沉穩保守的；一本正經的；枯燥平穩的",
+      "answer": "沉穩保守的",
+      "example": "The staid banking firm surprised clients by launching a playful mobile campaign.",
+      "exampleTranslation": "這家向來沉穩保守的銀行推出活潑的行動裝置行銷活動，讓客戶大感驚訝。",
+      "distractors": [
+        "輕浮張揚的",
+        "狂放不羈的",
+        "前衛叛逆的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "strident",
+      "phonetic": "/ˈstraɪ.dənt/",
+      "partOfSpeech": "adj.",
+      "translation": "刺耳的；尖銳強硬的；激進咄咄逼人的",
+      "answer": "刺耳強硬的",
+      "example": "A strident tone in negotiations often hardens the opposing side's position.",
+      "exampleTranslation": "談判時過於尖銳強硬的語氣往往會讓對方的立場變得更僵硬。",
+      "distractors": [
+        "溫柔悅耳的",
+        "低聲下氣的",
+        "委婉柔和的"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "tacit",
+      "phonetic": "/ˈtæs.ɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "心照不宣的；默許的；不言而喻的",
+      "answer": "心照不宣的",
+      "example": "Leaving the proposal unchallenged amounted to tacit approval from the committee.",
+      "exampleTranslation": "對這項提案未提出異議，形同委員會給予默許。",
+      "distractors": [
+        "明文規定的",
+        "公開反對的",
+        "大張旗鼓的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "taciturn",
+      "phonetic": "/ˈtæs.ə.tɜːrn/",
+      "partOfSpeech": "adj.",
+      "translation": "沉默寡言的；不愛說話的",
+      "answer": "沉默寡言的",
+      "example": "Though taciturn in meetings, the lead engineer wrote remarkably clear design docs.",
+      "exampleTranslation": "儘管在會議上沉默寡言，這位首席工程師撰寫的設計文件卻異常清晰。",
+      "distractors": [
+        "健談多話的",
+        "誇誇其談的",
+        "熱情外向的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "tangential",
+      "phonetic": "/tænˈdʒen.ʃəl/",
+      "partOfSpeech": "adj.",
+      "translation": "離題的；僅稍微相關的；非核心的",
+      "answer": "離題非核心的",
+      "example": "Let us table tangential details and focus on the quarterly revenue targets.",
+      "exampleTranslation": "我們先把離題的細節擱置一旁，專注在季度營收目標上。",
+      "distractors": [
+        "切中核心的",
+        "息息相關的",
+        "至關重要的"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    },
+    {
+      "word": "tantamount",
+      "phonetic": "/ˈtæn.tə.maʊnt/",
+      "partOfSpeech": "adj.",
+      "translation": "等同於；相當於（通常帶負面意味）",
+      "answer": "實質等同的",
+      "example": "Deleting safety logs before an inspection is tantamount to admitting negligence.",
+      "exampleTranslation": "在檢查前刪除安全紀錄，實質上等同於承認疏失。",
+      "distractors": [
+        "截然不同的",
+        "毫無關聯的",
+        "微不足道的"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "tautology",
+      "phonetic": "/tɔːˈtɑː.lə.dʒi/",
+      "partOfSpeech": "n.",
+      "translation": "同義反覆；冗詞贅語；永真式",
+      "answer": "同義反覆贅言",
+      "example": "Saying \"a free gift\" is a common tautology because gifts are free by definition.",
+      "exampleTranslation": "說「免費贈品」是一種常見的同義反覆，因為贈品依定義就是免費的。",
+      "distractors": [
+        "精闢警句",
+        "邏輯矛盾",
+        "雙關巧語"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    },
+    {
+      "word": "tawdry",
+      "phonetic": "/ˈtɔː.dri/",
+      "partOfSpeech": "adj.",
+      "translation": "俗麗廉價的；低俗不堪的",
+      "answer": "俗麗低俗的",
+      "example": "Tourists avoided the tawdry souvenir stalls lining the boardwalk.",
+      "exampleTranslation": "觀光客避開了木棧道旁那些俗麗廉價的紀念品攤位。",
+      "distractors": [
+        "典雅精緻的",
+        "高貴大方的",
+        "物超所值的"
+      ],
+      "tags": [
+        "culture",
+        "master"
+      ]
+    },
+    {
+      "word": "temerity",
+      "phonetic": "/təˈmer.ə.t̬i/",
+      "partOfSpeech": "n.",
+      "translation": "魯莽；冒失；大膽無禮",
+      "answer": "魯莽大膽",
+      "example": "The intern had the temerity to interrupt the CEO mid-presentation.",
+      "exampleTranslation": "那名實習生竟然膽大妄為到在執行長簡報到一半時插嘴。",
+      "distractors": [
+        "謹小慎微",
+        "怯懦退縮",
+        "畢恭畢敬"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "tenuous",
+      "phonetic": "/ˈten.ju.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "薄弱的；站不住腳的；纖細微弱的",
+      "answer": "薄弱牽強的",
+      "example": "Prosecutors admitted that the link between the two suspects was tenuous at best.",
+      "exampleTranslation": "檢方承認兩名嫌犯之間的關聯充其量十分薄弱。",
+      "distractors": [
+        "堅實確鑿的",
+        "密不可分的",
+        "強而有力的"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    },
+    {
+      "word": "tepid",
+      "phonetic": "/ˈtep.ɪd/",
+      "partOfSpeech": "adj.",
+      "translation": "微溫的；不冷不熱的；反應冷淡的",
+      "answer": "冷淡不熱絡的",
+      "example": "The product launch drew only tepid applause from retail analysts.",
+      "exampleTranslation": "這場產品發表會只獲得零售分析師冷淡稀落的掌聲。",
+      "distractors": [
+        "熱烈沸騰的",
+        "狂熱追捧的",
+        "冰冷刺骨的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "terse",
+      "phonetic": "/tɜːrs/",
+      "partOfSpeech": "adj.",
+      "translation": "簡潔扼要的；精練甚至顯得冷淡的",
+      "answer": "簡潔精練的",
+      "example": "Her terse email confirmed the meeting time in just seven words.",
+      "exampleTranslation": "她那封簡潔扼要的電子郵件只用了七個字就確認了會議時間。",
+      "distractors": [
+        "冗長囉唆的",
+        "含糊其辭的",
+        "熱情洋溢的"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "timorous",
+      "phonetic": "/ˈtɪm.ər.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "膽怯的；羞怯的；戰戰兢兢的",
+      "answer": "膽怯畏縮的",
+      "example": "A timorous voice from the back row asked whether the deadline could be extended.",
+      "exampleTranslation": "後排傳來一個膽怯的聲音，詢問截止日期能否延長。",
+      "distractors": [
+        "大膽無畏的",
+        "自信果斷的",
+        "傲慢跋扈的"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "tirade",
+      "phonetic": "/ˈtaɪ.reɪd/",
+      "partOfSpeech": "n.",
+      "translation": "長篇大論的抨擊；怒斥",
+      "answer": "長篇怒斥抨擊",
+      "example": "The coach launched into a five-minute tirade over the team's careless turnovers.",
+      "exampleTranslation": "教練對球隊漫不經心的失誤展開了長達五分鐘的怒斥。",
+      "distractors": [
+        "誠摯讚美",
+        "簡短寒暄",
+        "理性建言"
+      ],
+      "tags": [
+        "media",
+        "master"
+      ]
+    },
+    {
+      "word": "torpor",
+      "phonetic": "/ˈtɔːr.pər/",
+      "partOfSpeech": "n.",
+      "translation": "遲鈍；麻木；萎靡不振；蟄伏",
+      "answer": "麻木遲鈍萎靡",
+      "example": "An afternoon slump plunged the entire office into quiet torpor.",
+      "exampleTranslation": "午後的倦怠感讓整間辦公室陷入一片沉寂的萎靡狀態。",
+      "distractors": [
+        "精力充沛",
+        "亢奮躁動",
+        "敏捷機警"
+      ],
+      "tags": [
+        "mindset",
+        "master"
+      ]
+    },
+    {
+      "word": "tortuous",
+      "phonetic": "/ˈtɔːr.tʃu.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "曲折蜿蜒的；拐彎抹角且複雜的",
+      "answer": "曲折複雜的",
+      "example": "Applicants must navigate a tortuous visa process before relocating abroad.",
+      "exampleTranslation": "申請人在移居海外前必須經歷曲折繁複的簽證流程。",
+      "distractors": [
+        "筆直順暢的",
+        "簡單明瞭的",
+        "坦率直接的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "tractable",
+      "phonetic": "/ˈtræk.tə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "易於處理的；溫順聽話的；好駕馭的",
+      "answer": "溫順易處理的",
+      "example": "Breaking the migration into smaller phases made a daunting project tractable.",
+      "exampleTranslation": "把系統遷移拆分成較小的階段，讓原本艱鉅的專案變得易於掌控。",
+      "distractors": [
+        "棘手難纏的",
+        "桀驁不馴的",
+        "失控混亂的"
+      ],
+      "tags": [
+        "logic",
+        "master"
+      ]
+    }
+  ]
+}

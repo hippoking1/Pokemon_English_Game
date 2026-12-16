@@ -1,0 +1,3234 @@
+{
+  "name": "Lv.7 科技文化與策略思維（高階擴充）",
+  "description": "學測中級與多益核心字彙：科技數位、職場商務、文化交流與策略動詞",
+  "levelTier": 7,
+  "entries": [
+    {
+      "word": "accelerate",
+      "phonetic": "/əkˈsɛl.ə.reɪt/",
+      "partOfSpeech": "v.",
+      "translation": "加速；促進；使提前發生",
+      "answer": "加速促進",
+      "example": "New automated tools help the engineering team accelerate software delivery.",
+      "exampleTranslation": "新的自動化工具能協助工程團隊加速軟體交付。",
+      "distractors": [
+        "延緩進度",
+        "暫停運作",
+        "縮減規模"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "access",
+      "phonetic": "/ˈæk.sɛs/",
+      "partOfSpeech": "n./v.",
+      "translation": "存取；進入；使用權；取得",
+      "answer": "存取",
+      "example": "Employees need two-factor authentication to access the internal database.",
+      "exampleTranslation": "員工需要雙重驗證才能存取內部資料庫。",
+      "distractors": [
+        "封鎖",
+        "清除",
+        "遮蔽"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "accommodate",
+      "phonetic": "/əˈkɑː.mə.deɪt/",
+      "partOfSpeech": "v.",
+      "translation": "容納；提供住宿；配合、適應",
+      "answer": "容納配合",
+      "example": "The new server architecture can accommodate twice as much traffic.",
+      "exampleTranslation": "新的伺服器架構可以容納兩倍的流量。",
+      "distractors": [
+        "排斥拒絕",
+        "縮減限制",
+        "拆解分割"
+      ],
+      "tags": [
+        "business",
+        "tech"
+      ]
+    },
+    {
+      "word": "acquire",
+      "phonetic": "/əˈkwaɪ.ər/",
+      "partOfSpeech": "v.",
+      "translation": "取得；獲得；收購（企業）",
+      "answer": "取得收購",
+      "example": "The tech giant plans to acquire a promising AI startup next quarter.",
+      "exampleTranslation": "這家科技巨頭計畫於下季收購一家前景看好的 AI 新創公司。",
+      "distractors": [
+        "出售轉讓",
+        "放棄解散",
+        "租借外包"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "activate",
+      "phonetic": "/ˈæk.tə.veɪt/",
+      "partOfSpeech": "v.",
+      "translation": "啟動；啟用；觸發",
+      "answer": "啟動啟用",
+      "example": "Please click the link in your email to activate your account.",
+      "exampleTranslation": "請點擊電子郵件中的連結以啟用您的帳號。",
+      "distractors": [
+        "停用關閉",
+        "凍結鎖定",
+        "重設清除"
+      ],
+      "tags": [
+        "tech",
+        "toeic"
+      ]
+    },
+    {
+      "word": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "partOfSpeech": "v.",
+      "translation": "適應；調整；改編",
+      "answer": "適應調整",
+      "example": "Traditional retailers must adapt quickly to changing consumer habits.",
+      "exampleTranslation": "傳統零售商必須快速適應不斷變化的消費習慣。",
+      "distractors": [
+        "抗拒排斥",
+        "固守僵化",
+        "複製照抄"
+      ],
+      "tags": [
+        "mindset",
+        "business"
+      ]
+    },
+    {
+      "word": "agenda",
+      "phonetic": "/əˈdʒɛn.də/",
+      "partOfSpeech": "n.",
+      "translation": "議程；待辦事項；計畫目標",
+      "answer": "會議議程",
+      "example": "Cybersecurity is the top item on today's board meeting agenda.",
+      "exampleTranslation": "資安是今天董事會議程上的首要項目。",
+      "distractors": [
+        "會議紀錄",
+        "財務報表",
+        "人事名冊"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "allocate",
+      "phonetic": "/ˈæl.ə.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "分配；撥出（資金、資源或時間）",
+      "answer": "分配撥給",
+      "example": "Management decided to allocate more budget to cloud infrastructure.",
+      "exampleTranslation": "管理層決定撥出更多預算給雲端基礎設施。",
+      "distractors": [
+        "凍結扣留",
+        "挪用耗盡",
+        "回收撤銷"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "anticipate",
+      "phonetic": "/ænˈtɪs.ə.peɪt/",
+      "partOfSpeech": "v.",
+      "translation": "預期；預料；提前因應",
+      "answer": "預期預料",
+      "example": "Analysts anticipate strong demand for electric vehicles this year.",
+      "exampleTranslation": "分析師預期今年電動車的需求將會十分強勁。",
+      "distractors": [
+        "忽略低估",
+        "回憶追溯",
+        "否認反駁"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "archive",
+      "phonetic": "/ˈɑːr.kaɪv/",
+      "partOfSpeech": "n./v.",
+      "translation": "檔案庫；封存；歸檔保存",
+      "answer": "歸檔封存",
+      "example": "The system automatically moves old records to the archive every month.",
+      "exampleTranslation": "系統每個月會自動將舊紀錄移至檔案庫封存。",
+      "distractors": [
+        "永久刪除",
+        "即時廣播",
+        "公開發布"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "artificial",
+      "phonetic": "/ˌɑːr.təˈfɪʃ.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "人造的；人工的；虛假的",
+      "answer": "人造人工",
+      "example": "The lab developed an artificial material that mimics human skin.",
+      "exampleTranslation": "該實驗室開發出一種能模擬人類皮膚的人造材料。",
+      "distractors": [
+        "天然原生",
+        "有機純正",
+        "傳統手工"
+      ],
+      "tags": [
+        "science",
+        "tech"
+      ]
+    },
+    {
+      "word": "assess",
+      "phonetic": "/əˈsɛs/",
+      "partOfSpeech": "v.",
+      "translation": "評估；評定；估算價值",
+      "answer": "評估評定",
+      "example": "Consultants were hired to assess the risks of the merger.",
+      "exampleTranslation": "顧問受聘來評估這起併購案的風險。",
+      "distractors": [
+        "盲從採信",
+        "擱置拖延",
+        "捏造誇大"
+      ],
+      "tags": [
+        "business",
+        "academic"
+      ]
+    },
+    {
+      "word": "asset",
+      "phonetic": "/ˈæs.ɛt/",
+      "partOfSpeech": "n.",
+      "translation": "資產；有價值的資源或長處",
+      "answer": "資產優勢",
+      "example": "Her fluency in three languages is a major asset to the team.",
+      "exampleTranslation": "她精通三種語言是團隊的一大重要資產。",
+      "distractors": [
+        "負債虧損",
+        "障礙阻礙",
+        "開銷成本"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "audit",
+      "phonetic": "/ˈɔː.dɪt/",
+      "partOfSpeech": "n./v.",
+      "translation": "稽核；審計；查帳",
+      "answer": "審計稽核",
+      "example": "An external firm will conduct a financial audit next week.",
+      "exampleTranslation": "一家外部事務所將於下週進行財務稽核。",
+      "distractors": [
+        "預算編列",
+        "資金募集",
+        "股利發放"
+      ],
+      "tags": [
+        "business",
+        "law"
+      ]
+    },
+    {
+      "word": "authorize",
+      "phonetic": "/ˈɔː.θə.raɪz/",
+      "partOfSpeech": "v.",
+      "translation": "授權；批准；核准",
+      "answer": "授權核准",
+      "example": "Only the department director can authorize payments over ten thousand dollars.",
+      "exampleTranslation": "只有部門主管可以核准超過一萬美元的款項。",
+      "distractors": [
+        "駁回否決",
+        "拖欠拒付",
+        "越權代行"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "automate",
+      "phonetic": "/ˈɔː.tə.meɪt/",
+      "partOfSpeech": "v.",
+      "translation": "使自動化；自動執行",
+      "answer": "使自動化",
+      "example": "We wrote a script to automate daily data backups.",
+      "exampleTranslation": "我們寫了一個腳本來讓每日資料備份自動化。",
+      "distractors": [
+        "手動操作",
+        "逐一檢查",
+        "委外處理"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "backup",
+      "phonetic": "/ˈbæk.ʌp/",
+      "partOfSpeech": "n./adj.",
+      "translation": "備份；後備支援；備用的",
+      "answer": "備份支援",
+      "example": "Always keep a cloud backup of your critical project files.",
+      "exampleTranslation": "務必將重要專案檔案保留一份雲端備份。",
+      "distractors": [
+        "原始草稿",
+        "暫存快取",
+        "損毀檔案"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "bandwidth",
+      "phonetic": "/ˈbænd.wɪdθ/",
+      "partOfSpeech": "n.",
+      "translation": "頻寬；資訊傳輸容量；（喻）心力餘裕",
+      "answer": "網路頻寬",
+      "example": "Streaming high-definition video requires considerable network bandwidth.",
+      "exampleTranslation": "串流高畫質影片需要相當大的網路頻寬。",
+      "distractors": [
+        "硬碟容量",
+        "處理時脈",
+        "螢幕解析"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "bankrupt",
+      "phonetic": "/ˈbæŋk.rʌpt/",
+      "partOfSpeech": "adj./v.",
+      "translation": "破產的；使破產；倒閉",
+      "answer": "破產倒閉",
+      "example": "Heavy debt eventually forced the airline to go bankrupt.",
+      "exampleTranslation": "沉重的債務最終迫使該航空公司宣告破產。",
+      "distractors": [
+        "獲利豐厚",
+        "掛牌上市",
+        "擴張併購"
+      ],
+      "tags": [
+        "econ",
+        "law"
+      ]
+    },
+    {
+      "word": "barrier",
+      "phonetic": "/ˈbær.i.ər/",
+      "partOfSpeech": "n.",
+      "translation": "障礙；壁壘；隔閡",
+      "answer": "障礙壁壘",
+      "example": "High entry costs remain a major barrier for small competitors.",
+      "exampleTranslation": "高昂的進入成本對小型競爭者而言仍是重大障礙。",
+      "distractors": [
+        "捷徑通道",
+        "獎勵補助",
+        "關鍵契機"
+      ],
+      "tags": [
+        "econ",
+        "society"
+      ]
+    },
+    {
+      "word": "benchmark",
+      "phonetic": "/ˈbɛntʃ.mɑːrk/",
+      "partOfSpeech": "n./v.",
+      "translation": "基準；標竿；測試基準點",
+      "answer": "基準標竿",
+      "example": "This flagship processor sets a new benchmark for mobile performance.",
+      "exampleTranslation": "這款旗艦處理器為行動裝置效能樹立了新的標竿。",
+      "distractors": [
+        "誤差容許",
+        "最低底線",
+        "過時規格"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪ.əs/",
+      "partOfSpeech": "n./v.",
+      "translation": "偏見；偏差；使產生偏好",
+      "answer": "偏見偏差",
+      "example": "Researchers must eliminate sampling bias to ensure valid results.",
+      "exampleTranslation": "研究人員必須排除抽樣偏差，以確保結果有效。",
+      "distractors": [
+        "客觀中立",
+        "精準校對",
+        "共識結論"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "bonus",
+      "phonetic": "/ˈboʊ.nəs/",
+      "partOfSpeech": "n.",
+      "translation": "獎金；紅利；額外好處",
+      "answer": "獎金紅利",
+      "example": "All full-time staff received a performance bonus at year-end.",
+      "exampleTranslation": "所有全職員工在年底都領到了一筆績效獎金。",
+      "distractors": [
+        "罰款扣薪",
+        "基本底薪",
+        "稅務扣除"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "breakthrough",
+      "phonetic": "/ˈbreɪk.θruː/",
+      "partOfSpeech": "n.",
+      "translation": "突破；重大進展；關鍵發現",
+      "answer": "重大突破",
+      "example": "Battery scientists announced a major breakthrough in charging speed.",
+      "exampleTranslation": "電池科學家宣布在充電速度上取得重大突破。",
+      "distractors": [
+        "瓶頸停滯",
+        "技術退步",
+        "例行維護"
+      ],
+      "tags": [
+        "science",
+        "tech"
+      ]
+    },
+    {
+      "word": "browse",
+      "phonetic": "/braʊz/",
+      "partOfSpeech": "v.",
+      "translation": "瀏覽；隨意翻閱；吃草",
+      "answer": "瀏覽查閱",
+      "example": "Visitors can browse the online catalog before placing an order.",
+      "exampleTranslation": "訪客在下單前可以先瀏覽線上型錄。",
+      "distractors": [
+        "封鎖屏蔽",
+        "修改編譯",
+        "壓縮封存"
+      ],
+      "tags": [
+        "tech",
+        "toeic"
+      ]
+    },
+    {
+      "word": "buffer",
+      "phonetic": "/ˈbʌf.ər/",
+      "partOfSpeech": "n./v.",
+      "translation": "緩衝區；緩衝物；減輕衝擊",
+      "answer": "緩衝區",
+      "example": "Always add a two-day buffer to your project schedule for unexpected delays.",
+      "exampleTranslation": "專案時程務必預留兩天緩衝時間，以因應突發延誤。",
+      "distractors": [
+        "截止期限",
+        "瓶頸關卡",
+        "單點故障"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "calibrate",
+      "phonetic": "/ˈkæl.ə.breɪt/",
+      "partOfSpeech": "v.",
+      "translation": "校準；微調刻度；調整精準度",
+      "answer": "校準微調",
+      "example": "Technicians need to calibrate the sensors before starting the experiment.",
+      "exampleTranslation": "技術人員在開始實驗前需要校準感測器。",
+      "distractors": [
+        "拆解報廢",
+        "任意估測",
+        "超載加速"
+      ],
+      "tags": [
+        "science",
+        "tech"
+      ]
+    },
+    {
+      "word": "candidate",
+      "phonetic": "/ˈkæn.dɪ.deɪt/",
+      "partOfSpeech": "n.",
+      "translation": "候選人；求職者；候選方案",
+      "answer": "候選人員",
+      "example": "Each candidate must complete a technical coding interview.",
+      "exampleTranslation": "每位求職候選人都必須完成技術程式面試。",
+      "distractors": [
+        "現任主管",
+        "退休顧問",
+        "外部股東"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "capacity",
+      "phonetic": "/kəˈpæs.ə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "容量；產能；能力；職位身分",
+      "answer": "容量產能",
+      "example": "The factory is currently operating at full capacity to meet demand.",
+      "exampleTranslation": "這座工廠目前正以滿載產能運作以滿足需求。",
+      "distractors": [
+        "耗損缺口",
+        "運輸距離",
+        "營運成本"
+      ],
+      "tags": [
+        "business",
+        "tech"
+      ]
+    },
+    {
+      "word": "capital",
+      "phonetic": "/ˈkæp.ə.təl/",
+      "partOfSpeech": "n./adj.",
+      "translation": "資本；資金；首都；大寫字母",
+      "answer": "資本資金",
+      "example": "Startups often raise venture capital to scale their operations.",
+      "exampleTranslation": "新創公司經常籌集創投資本來擴大營運規模。",
+      "distractors": [
+        "債務利息",
+        "營業虧損",
+        "稅金罰鍰"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "cargo",
+      "phonetic": "/ˈkɑːr.ɡoʊ/",
+      "partOfSpeech": "n.",
+      "translation": "（船、飛機、卡車載運的）貨物",
+      "answer": "載運貨物",
+      "example": "The cargo ship waited outside the port due to severe weather.",
+      "exampleTranslation": "該貨輪因惡劣天氣而在港外等候。",
+      "distractors": [
+        "隨身行李",
+        "船員名單",
+        "航線地圖"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "carrier",
+      "phonetic": "/ˈkær.i.ər/",
+      "partOfSpeech": "n.",
+      "translation": "運送業者；電信商；航空母艦；帶原者",
+      "answer": "承運商",
+      "example": "Select a reliable shipping carrier for international express deliveries.",
+      "exampleTranslation": "請為國際快遞配送選擇一家可靠的貨運承運商。",
+      "distractors": [
+        "收件人",
+        "海關人員",
+        "製造工廠"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "catalog",
+      "phonetic": "/ˈkæt.ə.lɔːɡ/",
+      "partOfSpeech": "n./v.",
+      "translation": "目錄；型錄；將……編目",
+      "answer": "商品目錄",
+      "example": "Our spring product catalog is now available for download.",
+      "exampleTranslation": "我們的春季產品目錄現已開放下載。",
+      "distractors": [
+        "交易收據",
+        "退貨申請",
+        "保固條款"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "certificate",
+      "phonetic": "/sərˈtɪf.ə.kət/",
+      "partOfSpeech": "n.",
+      "translation": "證書；憑證；執照",
+      "answer": "證書憑證",
+      "example": "Every browser checks the website's digital certificate for security.",
+      "exampleTranslation": "每個瀏覽器都會檢查網站的數位憑證以確保安全。",
+      "distractors": [
+        "違約罰單",
+        "口頭承諾",
+        "草擬備忘"
+      ],
+      "tags": [
+        "tech",
+        "toeic"
+      ]
+    },
+    {
+      "word": "circuit",
+      "phonetic": "/ˈsɜːr.kɪt/",
+      "partOfSpeech": "n.",
+      "translation": "電路；迴路；巡迴路線",
+      "answer": "電路迴路",
+      "example": "A short circuit caused the entire lab to lose power.",
+      "exampleTranslation": "短路導致整間實驗室斷電。",
+      "distractors": [
+        "無線訊號",
+        "磁場感應",
+        "機械齒輪"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "commission",
+      "phonetic": "/kəˈmɪʃ.ən/",
+      "partOfSpeech": "n./v.",
+      "translation": "佣金；手續費；委員會；委託",
+      "answer": "佣金抽成",
+      "example": "Sales representatives earn a ten percent commission on each contract.",
+      "exampleTranslation": "業務代表每簽下一份合約可獲得百分之十的佣金。",
+      "distractors": [
+        "固定月薪",
+        "押金保證",
+        "違約賠償"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "commodity",
+      "phonetic": "/kəˈmɑː.də.ti/",
+      "partOfSpeech": "n.",
+      "translation": "大宗商品；日用品；有價物",
+      "answer": "大宗商品",
+      "example": "Crude oil remains a heavily traded global commodity.",
+      "exampleTranslation": "原油依然是全球交易量龐大的大宗商品。",
+      "distractors": [
+        "無形專利",
+        "內部機密",
+        "人力資源"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "commute",
+      "phonetic": "/kəˈmjuːt/",
+      "partOfSpeech": "v./n.",
+      "translation": "通勤；往返上下班；減刑",
+      "answer": "通勤往返",
+      "example": "Remote work saves employees an hour of daily commute.",
+      "exampleTranslation": "遠距工作為員工省下了每天一小時的通勤時間。",
+      "distractors": [
+        "出差派駐",
+        "居家隔離",
+        "加班留守"
+      ],
+      "tags": [
+        "society",
+        "toeic"
+      ]
+    },
+    {
+      "word": "compatible",
+      "phonetic": "/kəmˈpæt.ə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "相容的；兼容的；合得來的",
+      "answer": "相容兼容",
+      "example": "Make sure the new graphics card is compatible with your motherboard.",
+      "exampleTranslation": "請確認這張新顯示卡與您的主機板相容。",
+      "distractors": [
+        "衝突互斥",
+        "過時淘汰",
+        "獨立封閉"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "compensate",
+      "phonetic": "/ˈkɑːm.pən.seɪt/",
+      "partOfSpeech": "v.",
+      "translation": "補償；賠償；彌補",
+      "answer": "補償彌補",
+      "example": "The airline offered vouchers to compensate passengers for the delay.",
+      "exampleTranslation": "航空公司提供折價券以補償旅客因延誤造成的損失。",
+      "distractors": [
+        "罰款懲處",
+        "沒收扣押",
+        "忽略推卸"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "compile",
+      "phonetic": "/kəmˈpaɪl/",
+      "partOfSpeech": "v.",
+      "translation": "編譯；彙編；整理資料",
+      "answer": "編譯彙編",
+      "example": "It takes less than ten seconds to compile the entire codebase.",
+      "exampleTranslation": "編譯整個程式碼庫只需要不到十秒鐘。",
+      "distractors": [
+        "拆解反組",
+        "清空刪除",
+        "加密混淆"
+      ],
+      "tags": [
+        "tech",
+        "academic"
+      ]
+    },
+    {
+      "word": "comply",
+      "phonetic": "/kəmˈplaɪ/",
+      "partOfSpeech": "v.",
+      "translation": "遵守；順從；符合規定",
+      "answer": "遵守符合",
+      "example": "All vendors must comply with strict data privacy regulations.",
+      "exampleTranslation": "所有供應商都必須遵守嚴格的資料隱私法規。",
+      "distractors": [
+        "違背牴觸",
+        "規避繞過",
+        "廢除撤銷"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "compress",
+      "phonetic": "/kəmˈprɛs/",
+      "partOfSpeech": "v.",
+      "translation": "壓縮；濃縮；擠壓",
+      "answer": "壓縮濃縮",
+      "example": "You should compress large images before uploading them to the website.",
+      "exampleTranslation": "在將大型圖片上傳至網站前，你應該先進行壓縮。",
+      "distractors": [
+        "解壓展開",
+        "放大拉伸",
+        "複製備份"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "compromise",
+      "phonetic": "/ˈkɑːm.prə.maɪz/",
+      "partOfSpeech": "n./v.",
+      "translation": "妥協；折衷；危害、洩漏（安全）",
+      "answer": "妥協折衷",
+      "example": "Both sides reached a compromise after hours of negotiation.",
+      "exampleTranslation": "雙方經過數小時的談判後達成了妥協。",
+      "distractors": [
+        "僵持對立",
+        "強硬拒絕",
+        "單方撤回"
+      ],
+      "tags": [
+        "society",
+        "business"
+      ]
+    },
+    {
+      "word": "configure",
+      "phonetic": "/kənˈfɪɡ.jər/",
+      "partOfSpeech": "v.",
+      "translation": "設定；配置（軟硬體參數）",
+      "answer": "設定配置",
+      "example": "The IT team helped configure the firewall for remote access.",
+      "exampleTranslation": "資訊團隊協助配置了用於遠端存取的防火牆。",
+      "distractors": [
+        "拆解報廢",
+        "重置清除",
+        "拔除斷線"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "consensus",
+      "phonetic": "/kənˈsɛn.səs/",
+      "partOfSpeech": "n.",
+      "translation": "共識；一致意見",
+      "answer": "群體共識",
+      "example": "The committee reached a consensus on the annual sustainability goals.",
+      "exampleTranslation": "委員會對年度永續發展目標達成了共識。",
+      "distractors": [
+        "激烈分歧",
+        "個人偏見",
+        "少數否決"
+      ],
+      "tags": [
+        "society",
+        "logic"
+      ]
+    },
+    {
+      "word": "consolidate",
+      "phonetic": "/kənˈsɑː.lə.deɪt/",
+      "partOfSpeech": "v.",
+      "translation": "整合；合併；鞏固",
+      "answer": "整合鞏固",
+      "example": "The company aims to consolidate three regional offices into one hub.",
+      "exampleTranslation": "該公司計畫將三個區域辦公室整併為單一營運中心。",
+      "distractors": [
+        "分散拆分",
+        "削弱瓦解",
+        "裁撤解散"
+      ],
+      "tags": [
+        "business",
+        "master"
+      ]
+    },
+    {
+      "word": "contemporary",
+      "phonetic": "/kənˈtɛm.pə.rɛr.i/",
+      "partOfSpeech": "adj./n.",
+      "translation": "當代的；現代的；同時代的人",
+      "answer": "當代現代",
+      "example": "The museum features an exhibition of contemporary digital art.",
+      "exampleTranslation": "這座美術館展出了一場當代數位藝術展。",
+      "distractors": [
+        "遠古史前",
+        "過時老舊",
+        "虛擬架空"
+      ],
+      "tags": [
+        "culture",
+        "academic"
+      ]
+    },
+    {
+      "word": "context",
+      "phonetic": "/ˈkɑːn.tɛkst/",
+      "partOfSpeech": "n.",
+      "translation": "脈絡；背景；上下文情境",
+      "answer": "情境脈絡",
+      "example": "A single quote can easily be misunderstood when taken out of context.",
+      "exampleTranslation": "單獨一句引文如果脫離上下文脈絡，很容易遭到誤解。",
+      "distractors": [
+        "結論摘要",
+        "表面字義",
+        "虛構情節"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "corridor",
+      "phonetic": "/ˈkɔːr.ɪ.dɔːr/",
+      "partOfSpeech": "n.",
+      "translation": "走廊；通道；狹長地帶",
+      "answer": "走廊通道",
+      "example": "Please keep the emergency exit corridor clear at all times.",
+      "exampleTranslation": "請隨時保持緊急出口走廊暢通。",
+      "distractors": [
+        "地下室",
+        "頂樓天台",
+        "封閉密室"
+      ],
+      "tags": [
+        "toeic",
+        "society"
+      ]
+    },
+    {
+      "word": "courier",
+      "phonetic": "/ˈkʊr.i.ər/",
+      "partOfSpeech": "n.",
+      "translation": "快遞員；信差；急件遞送服務",
+      "answer": "快遞人員",
+      "example": "We sent the signed legal documents by same-day courier.",
+      "exampleTranslation": "我們透過當日快遞寄出了已簽署的法律文件。",
+      "distractors": [
+        "海關關員",
+        "倉儲管理",
+        "批發代理"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "criterion",
+      "phonetic": "/kraɪˈtɪr.i.ən/",
+      "partOfSpeech": "n.",
+      "translation": "標準；準則；評斷依據",
+      "answer": "評斷準則",
+      "example": "Reliability is the most important criterion when choosing a cloud provider.",
+      "exampleTranslation": "選擇雲端服務商時，可靠性是最重要的評斷準則。",
+      "distractors": [
+        "例外特例",
+        "主觀猜測",
+        "附帶條件"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "curriculum",
+      "phonetic": "/kəˈrɪk.jə.ləm/",
+      "partOfSpeech": "n.",
+      "translation": "課程綱要；全部課程",
+      "answer": "課程綱要",
+      "example": "Many universities are adding AI ethics to their core curriculum.",
+      "exampleTranslation": "許多大學正將人工智慧倫理納入核心課程綱要中。",
+      "distractors": [
+        "畢業證書",
+        "學費明細",
+        "校園規章"
+      ],
+      "tags": [
+        "academic",
+        "culture"
+      ]
+    },
+    {
+      "word": "cyber",
+      "phonetic": "/ˈsaɪ.bər/",
+      "partOfSpeech": "adj.",
+      "translation": "網路的；資訊空間的；電腦相關的",
+      "answer": "網路資訊",
+      "example": "Governments are investing heavily to defend against state-sponsored cyber attacks.",
+      "exampleTranslation": "各國政府正投入龐大資金防禦國家支持的網路攻擊。",
+      "distractors": [
+        "實體機械",
+        "傳統紙本",
+        "地理氣候"
+      ],
+      "tags": [
+        "tech",
+        "society"
+      ]
+    },
+    {
+      "word": "dashboard",
+      "phonetic": "/ˈdæʃ.bɔːrd/",
+      "partOfSpeech": "n.",
+      "translation": "儀表板；數據監控面板",
+      "answer": "數據儀表板",
+      "example": "The analytics dashboard displays real-time sales metrics across all regions.",
+      "exampleTranslation": "分析儀表板即時顯示所有地區的銷售指標。",
+      "distractors": [
+        "備份光碟",
+        "電源供應",
+        "紙本帳冊"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "decode",
+      "phonetic": "/ˌdiːˈkoʊd/",
+      "partOfSpeech": "v.",
+      "translation": "解碼；譯解；破譯",
+      "answer": "解碼破譯",
+      "example": "Engineers worked overnight to decode the corrupted telemetry signal.",
+      "exampleTranslation": "工程師徹夜工作以解碼受損的遙測訊號。",
+      "distractors": [
+        "加密封鎖",
+        "干擾遮蔽",
+        "壓縮打包"
+      ],
+      "tags": [
+        "tech",
+        "logic"
+      ]
+    },
+    {
+      "word": "dedicate",
+      "phonetic": "/ˈdɛd.ɪ.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "奉獻；致力於；專用配置",
+      "answer": "致力奉獻",
+      "example": "She decided to dedicate the next five years to renewable energy research.",
+      "exampleTranslation": "她決定將未來五年奉獻給再生能源研究。",
+      "distractors": [
+        "荒廢擱置",
+        "分散轉移",
+        "迴避推託"
+      ],
+      "tags": [
+        "mindset",
+        "academic"
+      ]
+    },
+    {
+      "word": "deduct",
+      "phonetic": "/dɪˈdʌkt/",
+      "partOfSpeech": "v.",
+      "translation": "扣除；減去；扣減",
+      "answer": "扣除減去",
+      "example": "The payroll system will automatically deduct income tax from your salary.",
+      "exampleTranslation": "薪資系統會自動從您的薪水中扣除所得稅。",
+      "distractors": [
+        "發放加給",
+        "退還補貼",
+        "累計加總"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "default",
+      "phonetic": "/dɪˈfɔːlt/",
+      "partOfSpeech": "n./v.",
+      "translation": "預設值；違約；未履行債務",
+      "answer": "預設值",
+      "example": "You should change the default administrator password immediately after setup.",
+      "exampleTranslation": "設定完成後，您應該立即更改預設的管理員密碼。",
+      "distractors": [
+        "自訂參數",
+        "臨時權限",
+        "最高規格"
+      ],
+      "tags": [
+        "tech",
+        "econ"
+      ]
+    },
+    {
+      "word": "deficit",
+      "phonetic": "/ˈdɛf.ə.sɪt/",
+      "partOfSpeech": "n.",
+      "translation": "赤字；逆差；虧損；不足額",
+      "answer": "赤字虧損",
+      "example": "Rising imports widened the country's trade deficit last quarter.",
+      "exampleTranslation": "進口增加導致該國上一季的貿易逆差擴大。",
+      "distractors": [
+        "財政盈餘",
+        "淨利成長",
+        "資本公積"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "deploy",
+      "phonetic": "/dɪˈplɔɪ/",
+      "partOfSpeech": "v.",
+      "translation": "部署；調動；有效運用",
+      "answer": "部署",
+      "example": "The engineering team plans to deploy the security patch tonight.",
+      "exampleTranslation": "工程團隊計畫在今晚部署這個安全修補程式。",
+      "distractors": [
+        "撤回",
+        "凍結",
+        "刪除"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "deposit",
+      "phonetic": "/dɪˈpɑː.zɪt/",
+      "partOfSpeech": "n./v.",
+      "translation": "押金；存款；存入",
+      "answer": "押金",
+      "example": "Tenants must pay a security deposit before receiving the keys.",
+      "exampleTranslation": "房客在領取鑰匙前必須支付一筆押金。",
+      "distractors": [
+        "違約金",
+        "手續費",
+        "補償金"
+      ],
+      "tags": [
+        "toeic",
+        "econ"
+      ]
+    },
+    {
+      "word": "diagnose",
+      "phonetic": "/ˌdaɪ.əɡˈnoʊs/",
+      "partOfSpeech": "v.",
+      "translation": "診斷；判斷原因",
+      "answer": "診斷",
+      "example": "Engineers used log files to diagnose the server failure.",
+      "exampleTranslation": "工程師利用日誌檔來診斷伺服器故障的原因。",
+      "distractors": [
+        "治癒",
+        "忽略",
+        "掩蓋"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "disclose",
+      "phonetic": "/dɪsˈkloʊz/",
+      "partOfSpeech": "v.",
+      "translation": "揭露；公開；透露",
+      "answer": "揭露",
+      "example": "The company refused to disclose the terms of the merger.",
+      "exampleTranslation": "該公司拒絕揭露這次併購案的條款。",
+      "distractors": [
+        "隱瞞",
+        "否認",
+        "偽造"
+      ],
+      "tags": [
+        "business",
+        "law"
+      ]
+    },
+    {
+      "word": "discount",
+      "phonetic": "/ˈdɪs.kaʊnt/",
+      "partOfSpeech": "n./v.",
+      "translation": "折扣；打折；輕視",
+      "answer": "折扣",
+      "example": "Members receive a twenty percent discount on all online courses.",
+      "exampleTranslation": "會員購買所有線上課程皆可享有八折優惠。",
+      "distractors": [
+        "附加費",
+        "原價",
+        "退稅"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "dispatch",
+      "phonetic": "/dɪˈspætʃ/",
+      "partOfSpeech": "v./n.",
+      "translation": "派遣；發送；急件",
+      "answer": "派遣",
+      "example": "The company will dispatch a technician to inspect the network.",
+      "exampleTranslation": "公司將派遣一名技師前來檢查網路。",
+      "distractors": [
+        "召回",
+        "攔截",
+        "扣留"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "dispute",
+      "phonetic": "/dɪˈspjuːt/",
+      "partOfSpeech": "n./v.",
+      "translation": "爭議；糾紛；爭論",
+      "answer": "爭議",
+      "example": "Both parties agreed to settle the contract dispute out of court.",
+      "exampleTranslation": "雙方同意在庭外解決這起合約爭議。",
+      "distractors": [
+        "共識",
+        "協議",
+        "妥協"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "disrupt",
+      "phonetic": "/dɪsˈrʌpt/",
+      "partOfSpeech": "v.",
+      "translation": "擾亂；中斷；顛覆",
+      "answer": "擾亂",
+      "example": "New AI startups continue to disrupt traditional software business models.",
+      "exampleTranslation": "新興 AI 新創公司持續顛覆傳統軟體商業模式。",
+      "distractors": [
+        "維持",
+        "修復",
+        "穩定"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "diverse",
+      "phonetic": "/daɪˈvɜːrs/",
+      "partOfSpeech": "adj.",
+      "translation": "多元的；各式各樣的",
+      "answer": "多元的",
+      "example": "A diverse team often brings fresh perspectives to complex problems.",
+      "exampleTranslation": "多元化的團隊往往能為複雜問題帶來嶄新觀點。",
+      "distractors": [
+        "單一的",
+        "同質的",
+        "封閉的"
+      ],
+      "tags": [
+        "society",
+        "culture"
+      ]
+    },
+    {
+      "word": "dividend",
+      "phonetic": "/ˈdɪv.ɪ.dend/",
+      "partOfSpeech": "n.",
+      "translation": "股利；紅利；回報",
+      "answer": "股利",
+      "example": "The board voted to increase the annual cash dividend for shareholders.",
+      "exampleTranslation": "董事會投票通過提高股東的年度現金股利。",
+      "distractors": [
+        "負債",
+        "稅額",
+        "本金"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "domain",
+      "phonetic": "/doʊˈmeɪn/",
+      "partOfSpeech": "n.",
+      "translation": "領域；網域；領土",
+      "answer": "領域",
+      "example": "Natural language processing is a rapidly growing domain in computer science.",
+      "exampleTranslation": "自然語言處理是電腦科學中快速發展的領域。",
+      "distractors": [
+        "邊界",
+        "漏洞",
+        "附錄"
+      ],
+      "tags": [
+        "tech",
+        "academic"
+      ]
+    },
+    {
+      "word": "ecology",
+      "phonetic": "/ɪˈkɑː.lə.dʒi/",
+      "partOfSpeech": "n.",
+      "translation": "生態學；生態系統",
+      "answer": "生態學",
+      "example": "Rising ocean temperatures threaten the delicate ecology of coral reefs.",
+      "exampleTranslation": "海洋溫度上升威脅著珊瑚礁脆弱的生態。",
+      "distractors": [
+        "地質學",
+        "氣象學",
+        "天文學"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "eligible",
+      "phonetic": "/ˈel.ɪ.dʒə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "有資格的；符合條件的",
+      "answer": "有資格的",
+      "example": "Full-time employees are eligible for the annual training subsidy.",
+      "exampleTranslation": "全職員工有資格申請年度培訓補助。",
+      "distractors": [
+        "被淘汰的",
+        "違規的",
+        "無效的"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "eliminate",
+      "phonetic": "/ɪˈlɪm.ə.neɪt/",
+      "partOfSpeech": "v.",
+      "translation": "消除；排除；淘汰",
+      "answer": "消除",
+      "example": "Automation helped the factory eliminate repetitive manual errors.",
+      "exampleTranslation": "自動化幫助工廠消除了重複性的人為失誤。",
+      "distractors": [
+        "保留",
+        "累積",
+        "放大"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "embed",
+      "phonetic": "/ɪmˈbed/",
+      "partOfSpeech": "v.",
+      "translation": "嵌入；深植",
+      "answer": "嵌入",
+      "example": "You can embed the interactive chart directly into your presentation slide.",
+      "exampleTranslation": "你可以將互動圖表直接嵌入簡報投影片中。",
+      "distractors": [
+        "拆解",
+        "剝離",
+        "封鎖"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "endorse",
+      "phonetic": "/ɪnˈdɔːrs/",
+      "partOfSpeech": "v.",
+      "translation": "背書；支持；代言",
+      "answer": "背書支持",
+      "example": "Several industry leaders decided to endorse the new open-source standard.",
+      "exampleTranslation": "數位業界領袖決定公開支持這項新的開源標準。",
+      "distractors": [
+        "公開反對",
+        "拒絕承認",
+        "質疑批評"
+      ],
+      "tags": [
+        "business",
+        "media"
+      ]
+    },
+    {
+      "word": "enforce",
+      "phonetic": "/ɪnˈfɔːrs/",
+      "partOfSpeech": "v.",
+      "translation": "執行；強制實施",
+      "answer": "強制執行",
+      "example": "Regulators will strictly enforce the updated data privacy rules.",
+      "exampleTranslation": "監管機構將嚴格執行更新後的資料隱私規定。",
+      "distractors": [
+        "廢除取消",
+        "私下放寬",
+        "刻意忽略"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "entrepreneur",
+      "phonetic": "/ˌɑːn.trə.prəˈnɜːr/",
+      "partOfSpeech": "n.",
+      "translation": "企業家；創業者",
+      "answer": "創業者",
+      "example": "The young entrepreneur raised enough capital to launch her biotech startup.",
+      "exampleTranslation": "這位年輕的創業者籌集到足夠資金來啟動她的生技新創公司。",
+      "distractors": [
+        "受僱者",
+        "稽核員",
+        "經紀人"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "execute",
+      "phonetic": "/ˈek.sə.kjuːt/",
+      "partOfSpeech": "v.",
+      "translation": "執行；實施；處決",
+      "answer": "執行",
+      "example": "A clear strategy means nothing unless the team can execute it well.",
+      "exampleTranslation": "再清楚的策略若無法被團隊妥善執行也毫無意義。",
+      "distractors": [
+        "擱置",
+        "草擬",
+        "推翻"
+      ],
+      "tags": [
+        "business",
+        "tech"
+      ]
+    },
+    {
+      "word": "executive",
+      "phonetic": "/ɪɡˈzek.jə.tɪv/",
+      "partOfSpeech": "n./adj.",
+      "translation": "高階主管；行政的",
+      "answer": "高階主管",
+      "example": "Every senior executive attended the quarterly strategy review.",
+      "exampleTranslation": "每位高階主管都出席了季度策略檢討會議。",
+      "distractors": [
+        "實習生",
+        "技術員",
+        "承包商"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "expire",
+      "phonetic": "/ɪkˈspaɪər/",
+      "partOfSpeech": "v.",
+      "translation": "到期；失效；終止",
+      "answer": "到期失效",
+      "example": "Your trial membership will expire at the end of this month.",
+      "exampleTranslation": "您的試用會員資格將於本月底到期。",
+      "distractors": [
+        "正式生效",
+        "無限延長",
+        "立即啟動"
+      ],
+      "tags": [
+        "toeic",
+        "law"
+      ]
+    },
+    {
+      "word": "facilitate",
+      "phonetic": "/fəˈsɪl.ə.teɪt/",
+      "partOfSpeech": "v.",
+      "translation": "促進；使便利；協助推動",
+      "answer": "促進",
+      "example": "Shared cloud workspaces facilitate seamless collaboration across time zones.",
+      "exampleTranslation": "共享雲端工作區能促進跨時區的無縫協作。",
+      "distractors": [
+        "阻礙",
+        "延宕",
+        "禁止"
+      ],
+      "tags": [
+        "business",
+        "academic"
+      ]
+    },
+    {
+      "word": "feasible",
+      "phonetic": "/ˈfiː.zə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "可行的；行得通的",
+      "answer": "可行的",
+      "example": "Building a high-speed rail line through the mountains is technically feasible.",
+      "exampleTranslation": "在山區興建高速鐵路線在技術上是可行的。",
+      "distractors": [
+        "荒謬的",
+        "過時的",
+        "非法的"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "financial",
+      "phonetic": "/faɪˈnæn.ʃəl/",
+      "partOfSpeech": "adj.",
+      "translation": "財務的；金融的",
+      "answer": "財務的",
+      "example": "Investors closely examine quarterly financial reports before buying shares.",
+      "exampleTranslation": "投資人在買進股票前會仔細檢視季度財務報告。",
+      "distractors": [
+        "氣候的",
+        "文化的",
+        "醫療的"
+      ],
+      "tags": [
+        "econ",
+        "toeic"
+      ]
+    },
+    {
+      "word": "fiscal",
+      "phonetic": "/ˈfɪs.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "財政的；會計年度的",
+      "answer": "財政的",
+      "example": "The government announced new fiscal policies to curb inflation.",
+      "exampleTranslation": "政府宣布新的財政政策以抑制通貨膨脹。",
+      "distractors": [
+        "軍事的",
+        "環境的",
+        "學術的"
+      ],
+      "tags": [
+        "econ",
+        "society"
+      ]
+    },
+    {
+      "word": "fluctuate",
+      "phonetic": "/ˈflʌk.tʃu.eɪt/",
+      "partOfSpeech": "v.",
+      "translation": "波動；起伏不定",
+      "answer": "波動",
+      "example": "Raw material prices tend to fluctuate sharply during supply chain crises.",
+      "exampleTranslation": "原物料價格在供應鏈危機期間往往會劇烈波動。",
+      "distractors": [
+        "停滯",
+        "暴跌",
+        "鎖定"
+      ],
+      "tags": [
+        "econ",
+        "academic"
+      ]
+    },
+    {
+      "word": "fraud",
+      "phonetic": "/frɔːd/",
+      "partOfSpeech": "n.",
+      "translation": "詐欺；詐騙行為",
+      "answer": "詐欺",
+      "example": "The bank deployed real-time algorithms to detect credit card fraud.",
+      "exampleTranslation": "銀行部署了即時演算法來偵測信用卡詐欺行為。",
+      "distractors": [
+        "合規",
+        "補償",
+        "信託"
+      ],
+      "tags": [
+        "law",
+        "econ"
+      ]
+    },
+    {
+      "word": "freelance",
+      "phonetic": "/ˈfriː.læns/",
+      "partOfSpeech": "adj./v./n.",
+      "translation": "自由接案的；兼職工作的",
+      "answer": "自由接案的",
+      "example": "Many graphic designers prefer freelance work for its flexible schedule.",
+      "exampleTranslation": "許多平面設計師偏好自由接案的工作，因為時間很有彈性。",
+      "distractors": [
+        "終身僱用的",
+        "強制輪班的",
+        "無給職的"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "freight",
+      "phonetic": "/freɪt/",
+      "partOfSpeech": "n.",
+      "translation": "貨運；貨物；運費",
+      "answer": "貨運",
+      "example": "Shipping delays have significantly increased international air freight costs.",
+      "exampleTranslation": "航運延誤大幅推升了國際空運的貨運成本。",
+      "distractors": [
+        "客運",
+        "倉儲",
+        "關稅"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "genetic",
+      "phonetic": "/dʒəˈnet.ɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "基因的；遺傳的",
+      "answer": "基因的",
+      "example": "Recent advances in genetic research have transformed personalized medicine.",
+      "exampleTranslation": "近期基因研究的進展徹底改變了個人化醫療。",
+      "distractors": [
+        "機械的",
+        "光學的",
+        "聲學的"
+      ],
+      "tags": [
+        "science",
+        "academic"
+      ]
+    },
+    {
+      "word": "genre",
+      "phonetic": "/ˈʒɑːn.rə/",
+      "partOfSpeech": "n.",
+      "translation": "類型；體裁；流派",
+      "answer": "體裁類型",
+      "example": "Cyberpunk is a popular science fiction genre set in dystopian futures.",
+      "exampleTranslation": "賽博龐克是一種設定在反烏托邦未來的熱門科幻類型。",
+      "distractors": [
+        "序言導讀",
+        "參考文獻",
+        "版權聲明"
+      ],
+      "tags": [
+        "culture",
+        "media"
+      ]
+    },
+    {
+      "word": "hazard",
+      "phonetic": "/ˈhæz.ərd/",
+      "partOfSpeech": "n.",
+      "translation": "危險；隱患；危害物",
+      "answer": "危害",
+      "example": "Improperly stored lithium batteries pose a serious fire hazard.",
+      "exampleTranslation": "不當存放的鋰電池會構成嚴重的火災隱患。",
+      "distractors": [
+        "防護",
+        "保障",
+        "效益"
+      ],
+      "tags": [
+        "env",
+        "society"
+      ]
+    },
+    {
+      "word": "hierarchy",
+      "phonetic": "/ˈhaɪ.ə.rɑːr.ki/",
+      "partOfSpeech": "n.",
+      "translation": "階層制度；等級體系",
+      "answer": "階層制度",
+      "example": "Flat startups avoid the rigid hierarchy common in traditional corporations.",
+      "exampleTranslation": "扁平化組織的新創公司會避免傳統企業常見的僵化階層制度。",
+      "distractors": [
+        "平行結構",
+        "隨機抽樣",
+        "自治聯盟"
+      ],
+      "tags": [
+        "society",
+        "business"
+      ]
+    },
+    {
+      "word": "hybrid",
+      "phonetic": "/ˈhaɪ.brɪd/",
+      "partOfSpeech": "adj./n.",
+      "translation": "混合的；油電混合的；混合體",
+      "answer": "混合的",
+      "example": "Our company adopted a hybrid work model combining office and remote days.",
+      "exampleTranslation": "我們公司採用結合進辦公室與遠距辦公的混合工作模式。",
+      "distractors": [
+        "純粹的",
+        "單一的",
+        "傳統的"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "incentive",
+      "phonetic": "/ɪnˈsen.tɪv/",
+      "partOfSpeech": "n.",
+      "translation": "誘因；激勵措施；獎勵",
+      "answer": "誘因",
+      "example": "Performance bonuses provide a strong incentive for sales teams to exceed targets.",
+      "exampleTranslation": "績效獎金為業務團隊提供了超越目標的強力誘因。",
+      "distractors": [
+        "罰則",
+        "門檻",
+        "阻礙"
+      ],
+      "tags": [
+        "econ",
+        "mindset"
+      ]
+    },
+    {
+      "word": "infrastructure",
+      "phonetic": "/ˈɪn.frə.strʌk.tʃər/",
+      "partOfSpeech": "n.",
+      "translation": "基礎設施；基礎架構",
+      "answer": "基礎設施",
+      "example": "Upgrading cloud infrastructure is essential for handling peak traffic.",
+      "exampleTranslation": "升級雲端基礎架構對於處理尖峰流量至關重要。",
+      "distractors": [
+        "終端裝置",
+        "行銷通路",
+        "消費商品"
+      ],
+      "tags": [
+        "tech",
+        "society"
+      ]
+    },
+    {
+      "word": "innovate",
+      "phonetic": "/ˈɪn.ə.veɪt/",
+      "partOfSpeech": "v.",
+      "translation": "創新；改革",
+      "answer": "創新",
+      "example": "Tech firms must constantly innovate to stay ahead of fierce competition.",
+      "exampleTranslation": "科技公司必須持續創新，才能在激烈競爭中保持領先。",
+      "distractors": [
+        "抄襲",
+        "守舊",
+        "停產"
+      ],
+      "tags": [
+        "tech",
+        "mindset"
+      ]
+    },
+    {
+      "word": "insight",
+      "phonetic": "/ˈɪn.saɪt/",
+      "partOfSpeech": "n.",
+      "translation": "洞察力；深刻見解",
+      "answer": "洞察力",
+      "example": "User interviews gave the product team valuable insight into customer pain points.",
+      "exampleTranslation": "使用者訪談讓產品團隊對顧客痛點有了深刻的洞察。",
+      "distractors": [
+        "偏見",
+        "錯覺",
+        "盲點"
+      ],
+      "tags": [
+        "mindset",
+        "academic"
+      ]
+    },
+    {
+      "word": "interactive",
+      "phonetic": "/ˌɪn.tərˈæk.tɪv/",
+      "partOfSpeech": "adj.",
+      "translation": "互動式的；互相影響的",
+      "answer": "互動式的",
+      "example": "The museum launched an interactive exhibit that responds to visitors' gestures.",
+      "exampleTranslation": "這間博物館推出了能感應訪客手勢的互動式展覽。",
+      "distractors": [
+        "單向的",
+        "靜態的",
+        "被動的"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "inventory",
+      "phonetic": "/ˈɪn.vən.tɔːr.i/",
+      "partOfSpeech": "n.",
+      "translation": "庫存；存貨清單",
+      "answer": "庫存",
+      "example": "Real-time sensors help retailers track warehouse inventory accurately.",
+      "exampleTranslation": "即時感測器能幫助零售商精準追蹤倉庫庫存。",
+      "distractors": [
+        "營收",
+        "負債",
+        "折舊"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "invoice",
+      "phonetic": "/ˈɪn.vɔɪs/",
+      "partOfSpeech": "n./v.",
+      "translation": "請款單；發票；開立發票",
+      "answer": "請款單",
+      "example": "Please include the purchase order number on your invoice for faster payment.",
+      "exampleTranslation": "請在您的請款單上註明採購單編號，以加快付款流程。",
+      "distractors": [
+        "報價單",
+        "履歷表",
+        "合約書"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪn.ə.rer.i/",
+      "partOfSpeech": "n.",
+      "translation": "行程表；旅行路線",
+      "answer": "行程表",
+      "example": "The assistant emailed the updated conference itinerary to all speakers.",
+      "exampleTranslation": "助理將更新後的研討會行程表寄給了所有講者。",
+      "distractors": [
+        "預算書",
+        "價目表",
+        "座位表"
+      ],
+      "tags": [
+        "toeic",
+        "culture"
+      ]
+    },
+    {
+      "word": "keyword",
+      "phonetic": "/ˈkiː.wɜːrd/",
+      "partOfSpeech": "n.",
+      "translation": "關鍵字；檢索詞",
+      "answer": "關鍵字",
+      "example": "Choosing the right keyword can dramatically improve your search engine ranking.",
+      "exampleTranslation": "選對關鍵字能大幅提升你的搜尋引擎排名。",
+      "distractors": [
+        "註腳",
+        "標點",
+        "摘要"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "layout",
+      "phonetic": "/ˈleɪ.aʊt/",
+      "partOfSpeech": "n.",
+      "translation": "版面配置；格局規劃",
+      "answer": "版面配置",
+      "example": "The designer simplified the page layout to improve mobile readability.",
+      "exampleTranslation": "設計師簡化了頁面版面配置，以提升手機上的閱讀體驗。",
+      "distractors": [
+        "檔案格式",
+        "背景音樂",
+        "加密演算法"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "lease",
+      "phonetic": "/liːs/",
+      "partOfSpeech": "n./v.",
+      "translation": "租約；租賃；出租",
+      "answer": "租約",
+      "example": "Our office lease expires in December, so we need to negotiate soon.",
+      "exampleTranslation": "我們辦公室的租約將於十二月到期，因此需要盡快協商。",
+      "distractors": [
+        "產權",
+        "保單",
+        "收據"
+      ],
+      "tags": [
+        "toeic",
+        "law"
+      ]
+    },
+    {
+      "word": "legacy",
+      "phonetic": "/ˈleɡ.ə.si/",
+      "partOfSpeech": "n./adj.",
+      "translation": "遺產；歷史遺留的；舊系統的",
+      "answer": "歷史遺產",
+      "example": "The founder left behind a lasting legacy of engineering excellence.",
+      "exampleTranslation": "創辦人留下了追求卓越工程品質的深遠傳承。",
+      "distractors": [
+        "即時現況",
+        "未來藍圖",
+        "短期收益"
+      ],
+      "tags": [
+        "culture",
+        "tech"
+      ]
+    },
+    {
+      "word": "leverage",
+      "phonetic": "/ˈlev.ər.ɪdʒ/",
+      "partOfSpeech": "n./v.",
+      "translation": "槓桿作用；影響力；善用資源",
+      "answer": "善用",
+      "example": "Small teams can leverage AI tools to compete with larger firms.",
+      "exampleTranslation": "小型團隊可以善用 AI 工具與大型企業競爭。",
+      "distractors": [
+        "閒置",
+        "浪費",
+        "忽視"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "liability",
+      "phonetic": "/ˌlaɪ.əˈbɪl.ə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "法律責任；負債；負擔",
+      "answer": "法律責任",
+      "example": "The company purchased insurance to limit its liability for workplace accidents.",
+      "exampleTranslation": "該公司購買保險以限制其在職災事故中的法律責任。",
+      "distractors": [
+        "固定資產",
+        "專利權利",
+        "營運利潤"
+      ],
+      "tags": [
+        "law",
+        "econ"
+      ]
+    },
+    {
+      "word": "margin",
+      "phonetic": "/ˈmɑːr.dʒɪn/",
+      "partOfSpeech": "n.",
+      "translation": "利潤率；邊緣；頁邊空白",
+      "answer": "利潤率",
+      "example": "Rising component costs squeezed the hardware maker's profit margin.",
+      "exampleTranslation": "零組件成本上漲壓縮了這家硬體製造商的利潤率。",
+      "distractors": [
+        "總營收",
+        "固定成本",
+        "市佔率"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "mentor",
+      "phonetic": "/ˈmen.tɔːr/",
+      "partOfSpeech": "n./v.",
+      "translation": "導師；顧問；指導",
+      "answer": "導師",
+      "example": "Having an experienced mentor helped me navigate my first management role.",
+      "exampleTranslation": "有一位經驗豐富的導師，幫助我度過第一次擔任主管的適應期。",
+      "distractors": [
+        "學徒",
+        "對手",
+        "訪客"
+      ],
+      "tags": [
+        "mindset",
+        "business"
+      ]
+    },
+    {
+      "word": "merge",
+      "phonetic": "/mɜːrdʒ/",
+      "partOfSpeech": "v.",
+      "translation": "合併；融合",
+      "answer": "合併",
+      "example": "The two regional banks plan to merge by the end of next year.",
+      "exampleTranslation": "這兩家區域性銀行計畫在明年底前完成合併。",
+      "distractors": [
+        "拆分",
+        "解散",
+        "清算"
+      ],
+      "tags": [
+        "business",
+        "tech"
+      ]
+    },
+    {
+      "word": "module",
+      "phonetic": "/ˈmɑː.dʒuːl/",
+      "partOfSpeech": "n.",
+      "translation": "模組；單元",
+      "answer": "模組",
+      "example": "Each software module can be tested independently before integration.",
+      "exampleTranslation": "每個軟體模組在整合前都可以獨立進行測試。",
+      "distractors": [
+        "漏洞",
+        "憑證",
+        "指令"
+      ],
+      "tags": [
+        "tech",
+        "academic"
+      ]
+    },
+    {
+      "word": "monopoly",
+      "phonetic": "/məˈnɑː.pə.li/",
+      "partOfSpeech": "n.",
+      "translation": "壟斷；獨占",
+      "answer": "壟斷",
+      "example": "Antitrust laws prevent any single firm from holding a market monopoly.",
+      "exampleTranslation": "反壟斷法旨在防止任何單一企業獨占市場。",
+      "distractors": [
+        "競爭",
+        "破產",
+        "補貼"
+      ],
+      "tags": [
+        "econ",
+        "law"
+      ]
+    },
+    {
+      "word": "mortgage",
+      "phonetic": "/ˈmɔːr.ɡɪdʒ/",
+      "partOfSpeech": "n./v.",
+      "translation": "房屋貸款；抵押",
+      "answer": "房屋貸款",
+      "example": "Lower interest rates prompted many families to refinance their mortgage.",
+      "exampleTranslation": "較低的利率促使許多家庭辦理房貸轉貸。",
+      "distractors": [
+        "定存單",
+        "信用卡",
+        "退休金"
+      ],
+      "tags": [
+        "econ",
+        "society"
+      ]
+    },
+    {
+      "word": "narrative",
+      "phonetic": "/ˈnær.ə.tɪv/",
+      "partOfSpeech": "n./adj.",
+      "translation": "敘事；故事；論述",
+      "answer": "敘事",
+      "example": "A compelling brand narrative helps customers connect emotionally with a product.",
+      "exampleTranslation": "引人入勝的品牌敘事能幫助顧客與產品建立情感連結。",
+      "distractors": [
+        "數據",
+        "法規",
+        "規格"
+      ],
+      "tags": [
+        "culture",
+        "media"
+      ]
+    },
+    {
+      "word": "neural",
+      "phonetic": "/ˈnʊr.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "神經的；神經網路的",
+      "answer": "神經的",
+      "example": "Modern translation apps rely on deep neural networks for higher accuracy.",
+      "exampleTranslation": "現代翻譯應用程式依賴深度神經網路來提高準確度。",
+      "distractors": [
+        "骨骼的",
+        "肌肉的",
+        "呼吸的"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "neutral",
+      "phonetic": "/ˈnuː.trəl/",
+      "partOfSpeech": "adj.",
+      "translation": "中立的；中性的",
+      "answer": "中立的",
+      "example": "A mediator must remain neutral when listening to both sides of a conflict.",
+      "exampleTranslation": "調解人在聆聽衝突雙方意見時必須保持中立。",
+      "distractors": [
+        "偏頗的",
+        "激進的",
+        "敵對的"
+      ],
+      "tags": [
+        "logic",
+        "society"
+      ]
+    },
+    {
+      "word": "node",
+      "phonetic": "/noʊd/",
+      "partOfSpeech": "n.",
+      "translation": "節點；交會點",
+      "answer": "節點",
+      "example": "If one network node goes offline, traffic automatically reroutes through others.",
+      "exampleTranslation": "如果其中一個網路節點離線，流量會自動改由其他節點傳輸。",
+      "distractors": [
+        "封包",
+        "頻寬",
+        "延遲"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "notion",
+      "phonetic": "/ˈnoʊ.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "概念；觀念；想法",
+      "answer": "觀念",
+      "example": "Data challenges the common notion that longer meetings yield better decisions.",
+      "exampleTranslation": "數據打破了會議開得越久決策越好的常見觀念。",
+      "distractors": [
+        "證據",
+        "結果",
+        "義務"
+      ],
+      "tags": [
+        "mindset",
+        "academic"
+      ]
+    },
+    {
+      "word": "offset",
+      "phonetic": "/ˈɔːf.set/",
+      "partOfSpeech": "v./n.",
+      "translation": "抵銷；補償",
+      "answer": "抵銷",
+      "example": "Higher productivity helped offset the rising cost of energy.",
+      "exampleTranslation": "更高的生產力幫助抵銷了不斷上漲的能源成本。",
+      "distractors": [
+        "加劇",
+        "累積",
+        "轉嫁"
+      ],
+      "tags": [
+        "econ",
+        "env"
+      ]
+    },
+    {
+      "word": "optical",
+      "phonetic": "/ˈɑːp.tɪ.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "光學的；視覺的",
+      "answer": "光學的",
+      "example": "The lab upgraded to an optical sensor for higher precision.",
+      "exampleTranslation": "實驗室升級了光學感測器以提高精準度。",
+      "distractors": [
+        "聲學的",
+        "磁性的",
+        "熱能的"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "optimal",
+      "phonetic": "/ˈɑːp.tɪ.məl/",
+      "partOfSpeech": "adj.",
+      "translation": "最佳的；最理想的",
+      "answer": "最佳的",
+      "example": "We need to find the optimal balance between cost and quality.",
+      "exampleTranslation": "我們需要在成本與品質之間找到最佳平衡。",
+      "distractors": [
+        "最差的",
+        "隨機的",
+        "暫時的"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "optimize",
+      "phonetic": "/ˈɑːp.tə.maɪz/",
+      "partOfSpeech": "v.",
+      "translation": "使最佳化；充分利用",
+      "answer": "最佳化",
+      "example": "Engineers are working to optimize the app's battery usage.",
+      "exampleTranslation": "工程師正努力將應用程式的電池耗電量最佳化。",
+      "distractors": [
+        "縮減",
+        "延緩",
+        "淘汰"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "orbit",
+      "phonetic": "/ˈɔːr.bɪt/",
+      "partOfSpeech": "n./v.",
+      "translation": "軌道；繞軌道運行",
+      "answer": "軌道",
+      "example": "The weather satellite will enter a stable orbit tomorrow.",
+      "exampleTranslation": "這顆氣象衛星將於明天進入穩定軌道。",
+      "distractors": [
+        "核心",
+        "表面",
+        "大氣"
+      ],
+      "tags": [
+        "science",
+        "tech"
+      ]
+    },
+    {
+      "word": "organic",
+      "phonetic": "/ɔːrˈɡæn.ɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "有機的；器官的；自然演進的",
+      "answer": "有機的",
+      "example": "Many local farmers have switched to organic farming methods.",
+      "exampleTranslation": "許多當地農民已改採有機耕作方式。",
+      "distractors": [
+        "合成的",
+        "無菌的",
+        "加工的"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "outcome",
+      "phonetic": "/ˈaʊt.kʌm/",
+      "partOfSpeech": "n.",
+      "translation": "結果；結局；成效",
+      "answer": "結果",
+      "example": "The final outcome of the negotiation surprised everyone.",
+      "exampleTranslation": "這場談判的最終結果讓每個人都感到驚訝。",
+      "distractors": [
+        "起點",
+        "過程",
+        "動機"
+      ],
+      "tags": [
+        "business",
+        "logic"
+      ]
+    },
+    {
+      "word": "outsource",
+      "phonetic": "/ˈaʊt.sɔːrs/",
+      "partOfSpeech": "v.",
+      "translation": "外包；委外處理",
+      "answer": "外包",
+      "example": "Many tech firms outsource customer support to reduce expenses.",
+      "exampleTranslation": "許多科技公司將客戶支援外包以降低開銷。",
+      "distractors": [
+        "內銷",
+        "併購",
+        "裁員"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "oversee",
+      "phonetic": "/ˌoʊ.vərˈsiː/",
+      "partOfSpeech": "v.",
+      "translation": "監督；監管；俯瞰",
+      "answer": "監督",
+      "example": "She was hired to oversee the construction of the new campus.",
+      "exampleTranslation": "她受聘監督新校區的興建工程。",
+      "distractors": [
+        "忽略",
+        "委託",
+        "撤銷"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "paradox",
+      "phonetic": "/ˈpær.ə.dɑːks/",
+      "partOfSpeech": "n.",
+      "translation": "悖論；自相矛盾的說法",
+      "answer": "悖論",
+      "example": "It is a strange paradox that faster tools often leave us busier.",
+      "exampleTranslation": "更快的工具往往讓我們更忙碌，這真是個奇怪的悖論。",
+      "distractors": [
+        "共識",
+        "假設",
+        "定論"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "parallel",
+      "phonetic": "/ˈpær.ə.lel/",
+      "partOfSpeech": "adj./n.",
+      "translation": "平行的；類似的；平行線",
+      "answer": "平行的",
+      "example": "The two highways run parallel to each other along the coast.",
+      "exampleTranslation": "這兩條公路沿著海岸彼此平行延伸。",
+      "distractors": [
+        "垂直的",
+        "交錯的",
+        "彎曲的"
+      ],
+      "tags": [
+        "science",
+        "logic"
+      ]
+    },
+    {
+      "word": "parameter",
+      "phonetic": "/pəˈræm.ə.tər/",
+      "partOfSpeech": "n.",
+      "translation": "參數；界限；規範",
+      "answer": "參數",
+      "example": "You can adjust each parameter in the configuration menu.",
+      "exampleTranslation": "你可以在設定選單中調整每一個參數。",
+      "distractors": [
+        "結果",
+        "格式",
+        "帳號"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "parcel",
+      "phonetic": "/ˈpɑːr.səl/",
+      "partOfSpeech": "n.",
+      "translation": "包裹；小包；一塊土地",
+      "answer": "包裹",
+      "example": "A courier delivered the parcel to the front desk this morning.",
+      "exampleTranslation": "快遞員今天早上把包裹送到了櫃檯。",
+      "distractors": [
+        "發票",
+        "收據",
+        "合約"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "passport",
+      "phonetic": "/ˈpæs.pɔːrt/",
+      "partOfSpeech": "n.",
+      "translation": "護照；通行證",
+      "answer": "護照",
+      "example": "Make sure your passport is valid for at least six months.",
+      "exampleTranslation": "請確保你的護照至少還有六個月的有效期。",
+      "distractors": [
+        "簽證",
+        "機票",
+        "駕照"
+      ],
+      "tags": [
+        "toeic",
+        "society"
+      ]
+    },
+    {
+      "word": "payroll",
+      "phonetic": "/ˈpeɪ.roʊl/",
+      "partOfSpeech": "n.",
+      "translation": "薪資冊；在職人員名單；薪資總額",
+      "answer": "薪資冊",
+      "example": "The accounting team processes the monthly payroll on the fifth.",
+      "exampleTranslation": "會計團隊會在每月五號處理月薪發放作業。",
+      "distractors": [
+        "採購單",
+        "報價單",
+        "資產表"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "penalty",
+      "phonetic": "/ˈpen.əl.ti/",
+      "partOfSpeech": "n.",
+      "translation": "處罰；罰金；不利後果",
+      "answer": "罰則",
+      "example": "Late submissions will incur a ten percent grade penalty.",
+      "exampleTranslation": "遲交作業將會面臨扣十分之一成績的處罰。",
+      "distractors": [
+        "獎勵",
+        "津貼",
+        "優惠"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "perceive",
+      "phonetic": "/pərˈsiːv/",
+      "partOfSpeech": "v.",
+      "translation": "察覺；感知；理解為",
+      "answer": "察覺",
+      "example": "Different cultures often perceive the same gesture quite differently.",
+      "exampleTranslation": "不同文化對同一個手勢的理解往往截然不同。",
+      "distractors": [
+        "偽造",
+        "拒絕",
+        "遺忘"
+      ],
+      "tags": [
+        "mindset",
+        "academic"
+      ]
+    },
+    {
+      "word": "pioneer",
+      "phonetic": "/ˌpaɪ.əˈnɪr/",
+      "partOfSpeech": "n./v.",
+      "translation": "先驅；開拓者；開創",
+      "answer": "先驅",
+      "example": "She was a true pioneer in modern renewable energy research.",
+      "exampleTranslation": "她是現代再生能源研究領域名副其實的先驅。",
+      "distractors": [
+        "跟隨者",
+        "旁觀者",
+        "競爭者"
+      ],
+      "tags": [
+        "culture",
+        "tech"
+      ]
+    },
+    {
+      "word": "pixel",
+      "phonetic": "/ˈpɪk.səl/",
+      "partOfSpeech": "n.",
+      "translation": "像素（構成數位影像的最小單位）",
+      "answer": "像素",
+      "example": "Each pixel on the display contributes to the sharp image.",
+      "exampleTranslation": "螢幕上的每一個像素都造就了清晰的影像。",
+      "distractors": [
+        "頻寬",
+        "字型",
+        "音量"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "pledge",
+      "phonetic": "/pledʒ/",
+      "partOfSpeech": "n./v.",
+      "translation": "承諾；誓言；保證",
+      "answer": "承諾",
+      "example": "Several nations signed a pledge to cut carbon emissions by half.",
+      "exampleTranslation": "多個國家簽署了承諾，要把碳排放量減半。",
+      "distractors": [
+        "抗議",
+        "懷疑",
+        "懲罰"
+      ],
+      "tags": [
+        "society",
+        "business"
+      ]
+    },
+    {
+      "word": "portal",
+      "phonetic": "/ˈpɔːr.təl/",
+      "partOfSpeech": "n.",
+      "translation": "入口網站；大門；通道",
+      "answer": "入口網站",
+      "example": "Students can check their grades through the online portal.",
+      "exampleTranslation": "學生可以透過線上入口網站查詢成績。",
+      "distractors": [
+        "防火牆",
+        "瀏覽器",
+        "作業系統"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "portfolio",
+      "phonetic": "/pɔːrtˈfoʊ.li.oʊ/",
+      "partOfSpeech": "n.",
+      "translation": "作品集；投資組合；公事包",
+      "answer": "作品集",
+      "example": "Graduates should include their best projects in a digital portfolio.",
+      "exampleTranslation": "畢業生應將自己最出色的專案放進數位作品集中。",
+      "distractors": [
+        "推薦信",
+        "成績單",
+        "履歷表"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "postpone",
+      "phonetic": "/ˌpoʊstˈpoʊn/",
+      "partOfSpeech": "v.",
+      "translation": "延後；延期；推遲",
+      "answer": "延後",
+      "example": "The committee decided to postpone the meeting until next Monday.",
+      "exampleTranslation": "委員會決定將會議延後到下週一舉行。",
+      "distractors": [
+        "提前",
+        "取消",
+        "恢復"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "premium",
+      "phonetic": "/ˈpriː.mi.əm/",
+      "partOfSpeech": "adj./n.",
+      "translation": "優質的；高價的；保險費；額外費用",
+      "answer": "優質的",
+      "example": "Customers are willing to pay more for premium coffee beans.",
+      "exampleTranslation": "顧客願意花更多錢購買優質咖啡豆。",
+      "distractors": [
+        "劣質的",
+        "過期的",
+        "免費的"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "privilege",
+      "phonetic": "/ˈprɪv.əl.ɪdʒ/",
+      "partOfSpeech": "n.",
+      "translation": "特權；特殊待遇；榮幸",
+      "answer": "特權",
+      "example": "Access to clean drinking water should be a right, not a privilege.",
+      "exampleTranslation": "取得乾淨飲用水應該是一項權利，而非特權。",
+      "distractors": [
+        "義務",
+        "負擔",
+        "懲處"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "probe",
+      "phonetic": "/proʊb/",
+      "partOfSpeech": "v./n.",
+      "translation": "深入調查；探查；探測器",
+      "answer": "調查",
+      "example": "Investigators launched a formal probe into the data breach.",
+      "exampleTranslation": "調查人員針對這起資料外洩事件展開正式調查。",
+      "distractors": [
+        "掩蓋",
+        "慶祝",
+        "撤回"
+      ],
+      "tags": [
+        "law",
+        "science"
+      ]
+    },
+    {
+      "word": "processor",
+      "phonetic": "/ˈprɑː.ses.ər/",
+      "partOfSpeech": "n.",
+      "translation": "處理器；加工設備",
+      "answer": "處理器",
+      "example": "A faster processor allows the laptop to handle heavy editing smoothly.",
+      "exampleTranslation": "更快的處理器能讓筆電流暢處理繁重的剪輯工作。",
+      "distractors": [
+        "顯示卡",
+        "主機板",
+        "散熱器"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "prospect",
+      "phonetic": "/ˈprɑː.spekt/",
+      "partOfSpeech": "n.",
+      "translation": "前景；可能性；潛在客戶",
+      "answer": "前景",
+      "example": "The prospect of working abroad excited the young engineer.",
+      "exampleTranslation": "到海外工作的前景讓這位年輕工程師相當興奮。",
+      "distractors": [
+        "回憶",
+        "遺憾",
+        "障礙"
+      ],
+      "tags": [
+        "business",
+        "mindset"
+      ]
+    },
+    {
+      "word": "protocol",
+      "phonetic": "/ˈproʊ.tə.kɑːl/",
+      "partOfSpeech": "n.",
+      "translation": "協定；通訊協定；標準規範；外交禮儀",
+      "answer": "協定",
+      "example": "All staff members must follow strict safety protocol in the lab.",
+      "exampleTranslation": "所有人員在實驗室內都必須遵守嚴格的安全規範。",
+      "distractors": [
+        "謠言",
+        "靈感",
+        "偏見"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "quantum",
+      "phonetic": "/ˈkwɑːn.təm/",
+      "partOfSpeech": "adj./n.",
+      "translation": "量子的；量子；極微小的單位",
+      "answer": "量子的",
+      "example": "Scientists achieved a major breakthrough in quantum computing.",
+      "exampleTranslation": "科學家在量子運算領域取得了重大突破。",
+      "distractors": [
+        "傳統的",
+        "機械的",
+        "類比的"
+      ],
+      "tags": [
+        "science",
+        "tech"
+      ]
+    },
+    {
+      "word": "query",
+      "phonetic": "/ˈkwɪr.i/",
+      "partOfSpeech": "n./v.",
+      "translation": "查詢；疑問；詢問",
+      "answer": "查詢",
+      "example": "The database returned thousands of results for a single query.",
+      "exampleTranslation": "資料庫針對單一次查詢就傳回了數千筆結果。",
+      "distractors": [
+        "刪除",
+        "備份",
+        "加密"
+      ],
+      "tags": [
+        "tech",
+        "academic"
+      ]
+    },
+    {
+      "word": "queue",
+      "phonetic": "/kjuː/",
+      "partOfSpeech": "n./v.",
+      "translation": "排隊行列；佇列；排隊等候",
+      "answer": "排隊行列",
+      "example": "There was a long queue outside the concert hall before doors opened.",
+      "exampleTranslation": "開門入場前，音樂廳外排了長長的人龍。",
+      "distractors": [
+        "緊急出口",
+        "停車場",
+        "售票亭"
+      ],
+      "tags": [
+        "tech",
+        "society"
+      ]
+    },
+    {
+      "word": "quota",
+      "phonetic": "/ˈkwoʊ.tə/",
+      "partOfSpeech": "n.",
+      "translation": "配額；限額；定額指標",
+      "answer": "配額",
+      "example": "Each sales representative has a monthly quota to meet.",
+      "exampleTranslation": "每位業務代表每個月都有必須達成的業績配額。",
+      "distractors": [
+        "紅利",
+        "稅率",
+        "匯率"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "radar",
+      "phonetic": "/ˈreɪ.dɑːr/",
+      "partOfSpeech": "n.",
+      "translation": "雷達（無線電偵測與測距裝置）",
+      "answer": "雷達",
+      "example": "Air traffic controllers tracked the storm on their radar screen.",
+      "exampleTranslation": "航管人員透過雷達螢幕追蹤暴風雨的動向。",
+      "distractors": [
+        "羅盤",
+        "聲納",
+        "天線"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "rebate",
+      "phonetic": "/ˈriː.beɪt/",
+      "partOfSpeech": "n.",
+      "translation": "現金回饋；退款；折扣回扣",
+      "answer": "現金回饋",
+      "example": "Buyers can claim a fifty-dollar rebate after registering the appliance.",
+      "exampleTranslation": "買家在註冊這台家電後，即可申請五十美元的現金回饋。",
+      "distractors": [
+        "滯納金",
+        "手續費",
+        "保證金"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "reboot",
+      "phonetic": "/ˌriːˈbuːt/",
+      "partOfSpeech": "v./n.",
+      "translation": "重新啟動；重啟（系列作品）",
+      "answer": "重新啟動",
+      "example": "Please reboot your computer to finish installing the security patch.",
+      "exampleTranslation": "請重新啟動電腦以完成安全性修補程式的安裝。",
+      "distractors": [
+        "強制關機",
+        "格式化",
+        "解除安裝"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "recession",
+      "phonetic": "/rɪˈseʃ.ən/",
+      "partOfSpeech": "n.",
+      "translation": "經濟衰退；不景氣；退後",
+      "answer": "經濟衰退",
+      "example": "Consumer spending dropped sharply during the economic recession.",
+      "exampleTranslation": "在經濟衰退期間，消費者支出大幅下滑。",
+      "distractors": [
+        "通貨膨脹",
+        "市場繁榮",
+        "貿易順差"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "redeem",
+      "phonetic": "/rɪˈdiːm/",
+      "partOfSpeech": "v.",
+      "translation": "兌換；贖回；彌補過失",
+      "answer": "兌換",
+      "example": "You can redeem your loyalty points for free flight upgrades.",
+      "exampleTranslation": "你可以用會員點數兌換免費的機位升等。",
+      "distractors": [
+        "轉帳",
+        "透支",
+        "凍結"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "redirect",
+      "phonetic": "/ˌriː.dɪˈrekt/",
+      "partOfSpeech": "v.",
+      "translation": "重新導向；轉寄；改變方向",
+      "answer": "重新導向",
+      "example": "The old website will automatically redirect visitors to the new domain.",
+      "exampleTranslation": "舊網站會自動將訪客重新導向至新網域。",
+      "distractors": [
+        "封鎖存取",
+        "清除快取",
+        "下載檔案"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "refine",
+      "phonetic": "/rɪˈfaɪn/",
+      "partOfSpeech": "v.",
+      "translation": "精煉；改良；使更精緻",
+      "answer": "精煉改良",
+      "example": "The design team spent weeks trying to refine the user interface.",
+      "exampleTranslation": "設計團隊花了數週時間努力精煉改良使用者介面。",
+      "distractors": [
+        "草率放棄",
+        "全面破壞",
+        "盲目模仿"
+      ],
+      "tags": [
+        "business",
+        "tech"
+      ]
+    },
+    {
+      "word": "refresh",
+      "phonetic": "/rɪˈfreʃ/",
+      "partOfSpeech": "v.",
+      "translation": "重新整理；更新；使恢復精神",
+      "answer": "重新整理",
+      "example": "Try to refresh the webpage if the latest prices do not appear.",
+      "exampleTranslation": "如果最新價格沒有顯示，請試著重新整理網頁。",
+      "distractors": [
+        "關閉分頁",
+        "清除紀錄",
+        "匯出資料"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "refund",
+      "phonetic": "/ˈriː.fʌnd/",
+      "partOfSpeech": "n./v.",
+      "translation": "退款；退還金額",
+      "answer": "退款",
+      "example": "The airline promised a full refund for all canceled flights.",
+      "exampleTranslation": "該航空公司承諾對所有取消的航班提供全額退款。",
+      "distractors": [
+        "押金",
+        "帳單",
+        "稅金"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "reimburse",
+      "phonetic": "/ˌriː.ɪmˈbɜːrs/",
+      "partOfSpeech": "v.",
+      "translation": "報銷；償還；補償費用",
+      "answer": "報銷補償",
+      "example": "The company will reimburse employees for approved travel expenses.",
+      "exampleTranslation": "公司會為員工報銷經核准的出差費用。",
+      "distractors": [
+        "預支薪水",
+        "扣留款項",
+        "課徵罰金"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "reinforce",
+      "phonetic": "/ˌriː.ɪnˈfɔːrs/",
+      "partOfSpeech": "v.",
+      "translation": "強化；加固；增強（觀念或部隊）",
+      "answer": "強化",
+      "example": "Steel beams were added to reinforce the aging bridge structure.",
+      "exampleTranslation": "工程人員加裝了鋼樑以強化老舊的橋樑結構。",
+      "distractors": [
+        "削弱",
+        "拆除",
+        "隔離"
+      ],
+      "tags": [
+        "tech",
+        "mindset"
+      ]
+    },
+    {
+      "word": "render",
+      "phonetic": "/ˈren.dər/",
+      "partOfSpeech": "v.",
+      "translation": "算繪；渲染；呈現；使成為；提供",
+      "answer": "算繪呈現",
+      "example": "It took the graphics card several minutes to render the 3D scene.",
+      "exampleTranslation": "顯示卡花了好幾分鐘才將這個 3D 場景算繪出來。",
+      "distractors": [
+        "壓縮封裝",
+        "截圖儲存",
+        "列印輸出"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "reputation",
+      "phonetic": "/ˌrep.jəˈteɪ.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "聲譽；名聲；口碑",
+      "answer": "聲譽",
+      "example": "The restaurant built a solid reputation for fresh local seafood.",
+      "exampleTranslation": "這家餐廳以新鮮的當地海鮮建立了良好的聲譽。",
+      "distractors": [
+        "利潤",
+        "規模",
+        "成本"
+      ],
+      "tags": [
+        "business",
+        "society"
+      ]
+    },
+    {
+      "word": "resolution",
+      "phonetic": "/ˌrez.əˈluː.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "解析度；決議；決心；解決方案",
+      "answer": "解析度",
+      "example": "Higher screen resolution makes small text much easier to read.",
+      "exampleTranslation": "較高的螢幕解析度能讓小字體更容易閱讀。",
+      "distractors": [
+        "更新率",
+        "對比度",
+        "長寬比"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "retrieve",
+      "phonetic": "/rɪˈtriːv/",
+      "partOfSpeech": "v.",
+      "translation": "取回；檢索；挽回",
+      "answer": "取回",
+      "example": "Technicians managed to retrieve the lost files from the backup drive.",
+      "exampleTranslation": "技術人員設法從備份硬碟中取回了遺失的檔案。",
+      "distractors": [
+        "銷毀",
+        "覆蓋",
+        "隱藏"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "router",
+      "phonetic": "/ˈraʊ.tər/",
+      "partOfSpeech": "n.",
+      "translation": "路由器；網路資料轉發設備",
+      "answer": "路由器",
+      "example": "Place the wireless router in a central spot for better signal coverage.",
+      "exampleTranslation": "將無線路由器放在中央位置以獲得更好的訊號覆蓋範圍。",
+      "distractors": [
+        "印表機",
+        "掃描器",
+        "投影機"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "salary",
+      "phonetic": "/ˈsæl.ər.i/",
+      "partOfSpeech": "n.",
+      "translation": "薪水；月薪；固定薪資",
+      "answer": "薪水",
+      "example": "The job offer includes a competitive starting salary and full benefits.",
+      "exampleTranslation": "這份工作邀約包含具競爭力的起薪與完整福利。",
+      "distractors": [
+        "租金",
+        "學費",
+        "稅金"
+      ],
+      "tags": [
+        "toeic",
+        "business"
+      ]
+    },
+    {
+      "word": "scarce",
+      "phonetic": "/skers/",
+      "partOfSpeech": "adj.",
+      "translation": "稀缺的；罕見的；不足的",
+      "answer": "稀缺的",
+      "example": "Fresh water became scarce after three months without rain.",
+      "exampleTranslation": "連續三個月沒有下雨後，淡水變得十分稀缺。",
+      "distractors": [
+        "充沛的",
+        "過剩的",
+        "廉價的"
+      ],
+      "tags": [
+        "econ",
+        "env"
+      ]
+    },
+    {
+      "word": "scope",
+      "phonetic": "/skoʊp/",
+      "partOfSpeech": "n.",
+      "translation": "範疇；範圍；視野；餘地",
+      "answer": "範疇",
+      "example": "Adding those extra features falls outside the scope of this project.",
+      "exampleTranslation": "加入那些額外功能已經超出了這個專案的範疇。",
+      "distractors": [
+        "預算",
+        "期限",
+        "職稱"
+      ],
+      "tags": [
+        "business",
+        "academic"
+      ]
+    },
+    {
+      "word": "script",
+      "phonetic": "/skrɪpt/",
+      "partOfSpeech": "n.",
+      "translation": "腳本；劇本；手寫字體",
+      "answer": "腳本",
+      "example": "She wrote a short Python script to automate the daily report.",
+      "exampleTranslation": "她寫了一段簡短的 Python 腳本來自動產生每日報表。",
+      "distractors": [
+        "資料庫",
+        "硬碟",
+        "介面"
+      ],
+      "tags": [
+        "tech",
+        "media"
+      ]
+    },
+    {
+      "word": "security",
+      "phonetic": "/sɪˈkjʊr.ə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "安全性；保全；有價證券",
+      "answer": "安全性",
+      "example": "Two-factor authentication adds an extra layer of account security.",
+      "exampleTranslation": "雙重驗證為帳號安全性多加了一層保障。",
+      "distractors": [
+        "相容性",
+        "可攜性",
+        "穩定性"
+      ],
+      "tags": [
+        "tech",
+        "society"
+      ]
+    },
+    {
+      "word": "segment",
+      "phonetic": "/ˈseɡ.mənt/",
+      "partOfSpeech": "n./v.",
+      "translation": "區塊；區隔；部分；分割",
+      "answer": "區隔區塊",
+      "example": "This marketing campaign targets the young professional segment.",
+      "exampleTranslation": "這項行銷活動鎖定年輕專業人士這個客群區隔。",
+      "distractors": [
+        "總體市場",
+        "供應鏈",
+        "營業額"
+      ],
+      "tags": [
+        "business",
+        "econ"
+      ]
+    },
+    {
+      "word": "server",
+      "phonetic": "/ˈsɜːr.vər/",
+      "partOfSpeech": "n.",
+      "translation": "伺服器；發球員；服務生",
+      "answer": "伺服器",
+      "example": "The website went down briefly when the main server overloaded.",
+      "exampleTranslation": "主伺服器過載時，網站曾短暫當機。",
+      "distractors": [
+        "瀏覽器",
+        "終端機",
+        "工作站"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "shortcut",
+      "phonetic": "/ˈʃɔːrt.kʌt/",
+      "partOfSpeech": "n.",
+      "translation": "捷徑；快捷鍵；快速方式",
+      "answer": "快捷方式",
+      "example": "Pressing Ctrl+S is a quick shortcut to save your document.",
+      "exampleTranslation": "按下 Ctrl+S 是儲存文件的快速捷徑。",
+      "distractors": [
+        "系統錯誤",
+        "預設路徑",
+        "備份檔案"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "word": "shortage",
+      "phonetic": "/ˈʃɔːr.tɪdʒ/",
+      "partOfSpeech": "n.",
+      "translation": "短缺；不足；缺乏",
+      "answer": "短缺",
+      "example": "A global chip shortage delayed the launch of several new cars.",
+      "exampleTranslation": "全球晶片短缺延後了幾款新車的上市時程。",
+      "distractors": [
+        "過剩",
+        "囤積",
+        "漲價"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "shuttle",
+      "phonetic": "/ˈʃʌt.əl/",
+      "partOfSpeech": "n.",
+      "translation": "接駁車；太空梭；往返班車",
+      "answer": "接駁車",
+      "example": "A free airport shuttle runs between the hotel and Terminal 2.",
+      "exampleTranslation": "飯店與第二航廈之間有免費的機場接駁車行駛。",
+      "distractors": [
+        "貨運船",
+        "計程車",
+        "觀光車"
+      ],
+      "tags": [
+        "toeic",
+        "tech"
+      ]
+    },
+    {
+      "word": "silicon",
+      "phonetic": "/ˈsɪl.ɪ.kən/",
+      "partOfSpeech": "n.",
+      "translation": "矽（半導體核心材料）",
+      "answer": "矽元素",
+      "example": "Ultra-pure silicon is the primary material used to make microchips.",
+      "exampleTranslation": "超高純度的矽是製造微晶片的主要材料。",
+      "distractors": [
+        "碳元素",
+        "鋁元素",
+        "鐵元素"
+      ],
+      "tags": [
+        "tech",
+        "science"
+      ]
+    },
+    {
+      "word": "simultaneous",
+      "phonetic": "/ˌsaɪ.məlˈteɪ.ni.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "同時發生的；同步的",
+      "answer": "同步的",
+      "example": "The conference offered simultaneous translation in four languages.",
+      "exampleTranslation": "這場研討會提供四種語言的同步口譯。",
+      "distractors": [
+        "交替的",
+        "延遲的",
+        "獨立的"
+      ],
+      "tags": [
+        "academic",
+        "tech"
+      ]
+    }
+  ]
+}

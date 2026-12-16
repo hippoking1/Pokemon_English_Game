@@ -1,0 +1,3244 @@
+{
+  "name": "Lv.8 批判思考與社會議題（高階擴充）",
+  "description": "學測中高級與多益進階字彙：社會議題、環境永續、法律政策與論證推論",
+  "levelTier": 8,
+  "entries": [
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæb.strækt/",
+      "partOfSpeech": "adj.",
+      "translation": "抽象的；純理論的",
+      "answer": "抽象的",
+      "example": "The professor explained the abstract concept using everyday examples.",
+      "exampleTranslation": "教授用日常生活中的例子來解釋這個抽象的概念。",
+      "distractors": [
+        "具體的",
+        "膚淺的",
+        "荒謬的"
+      ],
+      "tags": [
+        "academic",
+        "logic"
+      ]
+    },
+    {
+      "word": "absurd",
+      "phonetic": "/əbˈsɜːrd/",
+      "partOfSpeech": "adj.",
+      "translation": "荒謬的；可笑的；不合理的",
+      "answer": "荒謬的",
+      "example": "It is absurd to expect instant results without putting in consistent effort.",
+      "exampleTranslation": "沒有持續付出努力卻期待立竿見影的成果，這簡直太荒謬了。",
+      "distractors": [
+        "合理的",
+        "嚴謹的",
+        "謹慎的"
+      ],
+      "tags": [
+        "logic",
+        "society"
+      ]
+    },
+    {
+      "word": "abuse",
+      "phonetic": "/əˈbjuːz/",
+      "partOfSpeech": "v./n.",
+      "translation": "濫用；虐待；惡習",
+      "answer": "濫用",
+      "example": "No leader should abuse public trust for personal gain.",
+      "exampleTranslation": "任何領導者都不應該為了私利而濫用大眾的信任。",
+      "distractors": [
+        "珍惜",
+        "履行",
+        "捍衛"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "aggravate",
+      "phonetic": "/ˈæɡ.rə.veɪt/",
+      "partOfSpeech": "v.",
+      "translation": "使惡化；加劇；激怒",
+      "answer": "使惡化",
+      "example": "Delaying the repairs will only aggravate the structural damage to the bridge.",
+      "exampleTranslation": "延遲維修只會讓橋樑的結構性損壞更加惡化。",
+      "distractors": [
+        "緩解",
+        "改善",
+        "修復"
+      ],
+      "tags": [
+        "society",
+        "logic"
+      ]
+    },
+    {
+      "word": "allege",
+      "phonetic": "/əˈledʒ/",
+      "partOfSpeech": "v.",
+      "translation": "聲稱；斷言（未經證實）；指控",
+      "answer": "聲稱",
+      "example": "Several witnesses allege that the company ignored safety warnings before the accident.",
+      "exampleTranslation": "數名目擊者聲稱，該公司在事故發生前忽視了安全警告。",
+      "distractors": [
+        "證實",
+        "否認",
+        "撤回"
+      ],
+      "tags": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "word": "alliance",
+      "phonetic": "/əˈlaɪ.əns/",
+      "partOfSpeech": "n.",
+      "translation": "聯盟；結盟；同盟關係",
+      "answer": "聯盟",
+      "example": "The two nations formed a strategic alliance to strengthen regional security.",
+      "exampleTranslation": "這兩個國家組成了戰略聯盟，以加強區域安全。",
+      "distractors": [
+        "衝突",
+        "分裂",
+        "敵意"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "analogy",
+      "phonetic": "/əˈnæl.ə.dʒi/",
+      "partOfSpeech": "n.",
+      "translation": "類比；比喻",
+      "answer": "類比",
+      "example": "The speaker drew an analogy between the human brain and a complex computer network.",
+      "exampleTranslation": "講者將人類大腦與複雜的電腦網路做了一個類比。",
+      "distractors": [
+        "矛盾",
+        "假設",
+        "結論"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "anonymous",
+      "phonetic": "/əˈnɑː.nə.məs/",
+      "partOfSpeech": "adj.",
+      "translation": "匿名的；不具名的",
+      "answer": "匿名的",
+      "example": "Employees can submit feedback through an anonymous online survey.",
+      "exampleTranslation": "員工可以透過匿名的線上問卷提交意見回饋。",
+      "distractors": [
+        "公開的",
+        "具名的",
+        "官方的"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "apathy",
+      "phonetic": "/ˈæp.ə.θi/",
+      "partOfSpeech": "n.",
+      "translation": "冷漠；無動於衷",
+      "answer": "冷漠",
+      "example": "Low voter turnout often reflects widespread political apathy among young citizens.",
+      "exampleTranslation": "低投票率往往反映出年輕公民對政治普遍冷漠。",
+      "distractors": [
+        "熱忱",
+        "焦慮",
+        "同情"
+      ],
+      "tags": [
+        "society",
+        "mindset"
+      ]
+    },
+    {
+      "word": "arbitrary",
+      "phonetic": "/ˈɑːr.bə.trer.i/",
+      "partOfSpeech": "adj.",
+      "translation": "任意的；武斷的；專橫的",
+      "answer": "武斷的",
+      "example": "Critics argued that the committee's decision was completely arbitrary and lacked clear criteria.",
+      "exampleTranslation": "批評者主張，該委員會的決定完全出於武斷，且缺乏明確的標準。",
+      "distractors": [
+        "客觀的",
+        "謹慎的",
+        "合理的"
+      ],
+      "tags": [
+        "logic",
+        "law"
+      ]
+    },
+    {
+      "word": "asylum",
+      "phonetic": "/əˈsaɪ.ləm/",
+      "partOfSpeech": "n.",
+      "translation": "庇護；政治庇護；收容所",
+      "answer": "政治庇護",
+      "example": "Many refugees sought political asylum in neighboring countries to escape persecution.",
+      "exampleTranslation": "許多難民為了逃避迫害而向鄰國尋求政治庇護。",
+      "distractors": [
+        "驅逐出境",
+        "經濟制裁",
+        "強制遣返"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "authoritarian",
+      "phonetic": "/əˌθɔːr.əˈter.i.ən/",
+      "partOfSpeech": "adj.",
+      "translation": "威權主義的；獨裁的；專制的",
+      "answer": "威權的",
+      "example": "Under an authoritarian regime, independent journalism is often heavily restricted.",
+      "exampleTranslation": "在威權體制下，獨立新聞業往往受到嚴格限制。",
+      "distractors": [
+        "民主的",
+        "寬容的",
+        "自由的"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "avert",
+      "phonetic": "/əˈvɜːrt/",
+      "partOfSpeech": "v.",
+      "translation": "避免；防止；轉移視線",
+      "answer": "避免",
+      "example": "Swift diplomatic talks helped avert a costly trade war between the two economies.",
+      "exampleTranslation": "迅速的外交談判協助避免了這兩個經濟體之間一場代價高昂的貿易戰。",
+      "distractors": [
+        "引發",
+        "加劇",
+        "延誤"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "backlash",
+      "phonetic": "/ˈbæk.læʃ/",
+      "partOfSpeech": "n.",
+      "translation": "強烈反彈；激烈抵制",
+      "answer": "強烈反彈",
+      "example": "The sudden price hike triggered a massive backlash from loyal customers.",
+      "exampleTranslation": "突然漲價引發了忠實顧客的強烈反彈。",
+      "distractors": [
+        "熱烈支持",
+        "一致贊同",
+        "沉默妥協"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "ballot",
+      "phonetic": "/ˈbæl.ət/",
+      "partOfSpeech": "n.",
+      "translation": "選票；投票",
+      "answer": "選票",
+      "example": "Each eligible citizen may cast only one ballot in the national election.",
+      "exampleTranslation": "每位合格公民在全國大選中只能投下一張選票。",
+      "distractors": [
+        "法案",
+        "政見",
+        "憲章"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "campaign",
+      "phonetic": "/kæmˈpeɪn/",
+      "partOfSpeech": "n./v.",
+      "translation": "運動；競選活動；發起運動",
+      "answer": "競選活動",
+      "example": "The candidate spent months organizing a grassroots campaign across rural towns.",
+      "exampleTranslation": "這位候選人花了數個月時間，在鄉村城鎮組織草根競選活動。",
+      "distractors": [
+        "投票結果",
+        "民意調查",
+        "政黨聯盟"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "capitalism",
+      "phonetic": "/ˈkæp.ɪ.təl.ɪ.zəm/",
+      "partOfSpeech": "n.",
+      "translation": "資本主義",
+      "answer": "資本主義",
+      "example": "Economists continue to debate how capitalism shapes income inequality in modern societies.",
+      "exampleTranslation": "經濟學家持續辯論資本主義如何影響現代社會的所得不均。",
+      "distractors": [
+        "社會主義",
+        "封建制度",
+        "共產主義"
+      ],
+      "tags": [
+        "econ",
+        "society"
+      ]
+    },
+    {
+      "word": "catastrophe",
+      "phonetic": "/kəˈtæs.trə.fi/",
+      "partOfSpeech": "n.",
+      "translation": "大災難；浩劫",
+      "answer": "大災難",
+      "example": "Scientists warned that unchecked global warming could lead to an ecological catastrophe.",
+      "exampleTranslation": "科學家警告，不受控制的全球暖化可能會導致生態大災難。",
+      "distractors": [
+        "奇蹟",
+        "轉機",
+        "繁榮"
+      ],
+      "tags": [
+        "env",
+        "society"
+      ]
+    },
+    {
+      "word": "censorship",
+      "phonetic": "/ˈsen.sər.ʃɪp/",
+      "partOfSpeech": "n.",
+      "translation": "審查制度；言論審查",
+      "answer": "審查制度",
+      "example": "Human rights groups strongly oppose government censorship of online news platforms.",
+      "exampleTranslation": "人權團體強烈反對政府對線上新聞平台實施審查制度。",
+      "distractors": [
+        "言論自由",
+        "資訊公開",
+        "新聞倫理"
+      ],
+      "tags": [
+        "media",
+        "law"
+      ]
+    },
+    {
+      "word": "charter",
+      "phonetic": "/ˈtʃɑːr.tər/",
+      "partOfSpeech": "n.",
+      "translation": "憲章；特許狀；包租",
+      "answer": "憲章",
+      "example": "The founding members signed a charter outlining the organization's core principles.",
+      "exampleTranslation": "創始成員簽署了一份憲章，概述該組織的核心原則。",
+      "distractors": [
+        "判決",
+        "罰則",
+        "預算"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "coexist",
+      "phonetic": "/ˌkoʊ.ɪɡˈzɪst/",
+      "partOfSpeech": "v.",
+      "translation": "共存；和平共處",
+      "answer": "共存",
+      "example": "Urban planners are designing green spaces where wildlife and residents can coexist.",
+      "exampleTranslation": "都市規劃師正在設計能讓野生動物與居民和平共存的綠地空間。",
+      "distractors": [
+        "對立",
+        "排斥",
+        "滅絕"
+      ],
+      "tags": [
+        "society",
+        "env"
+      ]
+    },
+    {
+      "word": "compulsory",
+      "phonetic": "/kəmˈpʌl.sər.i/",
+      "partOfSpeech": "adj.",
+      "translation": "強制的；義務的；必修的",
+      "answer": "強制的",
+      "example": "Wearing a seat belt is compulsory for all passengers in the vehicle.",
+      "exampleTranslation": "車內所有乘客都必須強制繫上安全帶。",
+      "distractors": [
+        "自願的",
+        "選修的",
+        "彈性的"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "concede",
+      "phonetic": "/kənˈsiːd/",
+      "partOfSpeech": "v.",
+      "translation": "承認；讓步；承認失敗",
+      "answer": "承認",
+      "example": "Even his fiercest opponents had to concede that the policy reduced traffic congestion.",
+      "exampleTranslation": "就連他最激烈的反對者也不得不承認，這項政策減輕了交通壅塞。",
+      "distractors": [
+        "否認",
+        "反駁",
+        "質疑"
+      ],
+      "tags": [
+        "logic",
+        "society"
+      ]
+    },
+    {
+      "word": "conspiracy",
+      "phonetic": "/kənˈspɪr.ə.si/",
+      "partOfSpeech": "n.",
+      "translation": "陰謀；共謀",
+      "answer": "陰謀",
+      "example": "Investigators uncovered a conspiracy to manipulate the bidding process for public contracts.",
+      "exampleTranslation": "調查人員揭發了一起操縱公共工程招標程序的陰謀。",
+      "distractors": [
+        "真相",
+        "善意",
+        "共識"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "contaminate",
+      "phonetic": "/kənˈtæm.ə.neɪt/",
+      "partOfSpeech": "v.",
+      "translation": "汙染；毒害；弄髒",
+      "answer": "汙染",
+      "example": "Industrial waste leaked into the river and threatened to contaminate the local water supply.",
+      "exampleTranslation": "工業廢水洩漏進河川，恐將汙染當地的自來水供應。",
+      "distractors": [
+        "淨化",
+        "過濾",
+        "保護"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "correlate",
+      "phonetic": "/ˈkɔːr.ə.leɪt/",
+      "partOfSpeech": "v.",
+      "translation": "相關聯；有密切關係",
+      "answer": "相關聯",
+      "example": "Data from the study show that regular exercise and better sleep quality strongly correlate.",
+      "exampleTranslation": "研究數據顯示，規律運動與較佳的睡眠品質有高度關聯。",
+      "distractors": [
+        "相排斥",
+        "無關聯",
+        "相對立"
+      ],
+      "tags": [
+        "academic",
+        "science"
+      ]
+    },
+    {
+      "word": "counterfeit",
+      "phonetic": "/ˈkaʊn.tər.fɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "偽造的；仿冒的",
+      "answer": "偽造的",
+      "example": "Border officials seized thousands of counterfeit luxury watches during the inspection.",
+      "exampleTranslation": "海關官員在檢查期間查獲了數千只偽造的名牌手錶。",
+      "distractors": [
+        "正版的",
+        "原創的",
+        "合法的"
+      ],
+      "tags": [
+        "law",
+        "econ"
+      ]
+    },
+    {
+      "word": "critique",
+      "phonetic": "/krɪˈtiːk/",
+      "partOfSpeech": "n./v.",
+      "translation": "評論；批判；評析",
+      "answer": "批判",
+      "example": "The article offers a sharp critique of how social media algorithms shape public opinion.",
+      "exampleTranslation": "這篇文章針對社群媒體演算法如何形塑輿論提出了尖銳的批判。",
+      "distractors": [
+        "讚美",
+        "奉承",
+        "模仿"
+      ],
+      "tags": [
+        "academic",
+        "logic"
+      ]
+    },
+    {
+      "word": "currency",
+      "phonetic": "/ˈkɜːr.ən.si/",
+      "partOfSpeech": "n.",
+      "translation": "貨幣；通貨；流通性",
+      "answer": "貨幣",
+      "example": "Exchange rate fluctuations can affect the value of a country's currency overnight.",
+      "exampleTranslation": "匯率波動可能在一夜之間影響一個國家貨幣的價值。",
+      "distractors": [
+        "關稅",
+        "債券",
+        "股息"
+      ],
+      "tags": [
+        "econ",
+        "toeic"
+      ]
+    },
+    {
+      "word": "cynical",
+      "phonetic": "/ˈsɪn.ɪ.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "憤世嫉俗的；懷疑他人動機的",
+      "answer": "憤世嫉俗的",
+      "example": "Years of broken promises made voters cynical about political reform.",
+      "exampleTranslation": "多年來一再跳票的承諾，讓選民對政治改革變得憤世嫉俗。",
+      "distractors": [
+        "樂觀開朗的",
+        "單純天真的",
+        "熱誠積極的"
+      ],
+      "tags": [
+        "mindset",
+        "society"
+      ]
+    },
+    {
+      "word": "deadlock",
+      "phonetic": "/ˈded.lɑːk/",
+      "partOfSpeech": "n.",
+      "translation": "僵局；僵持不下",
+      "answer": "僵局",
+      "example": "After twelve hours of debate, labor and management remained in a complete deadlock.",
+      "exampleTranslation": "經過十二小時的辯論，勞資雙方仍陷入完全的僵局。",
+      "distractors": [
+        "突破",
+        "共識",
+        "妥協"
+      ],
+      "tags": [
+        "society",
+        "toeic"
+      ]
+    },
+    {
+      "word": "deforestation",
+      "phonetic": "/diːˌfɔːr.ɪˈsteɪ.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "濫伐森林；森林砍伐",
+      "answer": "森林砍伐",
+      "example": "Rapid deforestation in tropical regions threatens both biodiversity and global climate stability.",
+      "exampleTranslation": "熱帶地區快速的森林砍伐，威脅著生物多樣性與全球氣候穩定。",
+      "distractors": [
+        "造林保育",
+        "生態復育",
+        "永續農業"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "defy",
+      "phonetic": "/dɪˈfaɪ/",
+      "partOfSpeech": "v.",
+      "translation": "違抗；公然反抗；挑戰",
+      "answer": "違抗",
+      "example": "Protesters chose to defy the curfew and gather peacefully in the city square.",
+      "exampleTranslation": "抗議者選擇違抗宵禁，並在城市廣場和平集結。",
+      "distractors": [
+        "服從",
+        "遵守",
+        "配合"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "delegate",
+      "phonetic": "/ˈdel.ə.ɡeɪt/",
+      "partOfSpeech": "v./n.",
+      "translation": "授權；委派；代表",
+      "answer": "委派",
+      "example": "Effective managers know how to delegate routine tasks so they can focus on strategy.",
+      "exampleTranslation": "高效率的管理者懂得如何委派日常事務，好讓自己專注於策略規劃。",
+      "distractors": [
+        "獨攬",
+        "延宕",
+        "拒絕"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "denounce",
+      "phonetic": "/dɪˈnaʊns/",
+      "partOfSpeech": "v.",
+      "translation": "公開譴責；痛斥",
+      "answer": "公開譴責",
+      "example": "International leaders gathered to denounce the violent crackdown on peaceful demonstrators.",
+      "exampleTranslation": "各國領袖齊聚一堂，公開譴責對和平示威者的暴力鎮壓。",
+      "distractors": [
+        "公開表揚",
+        "默許縱容",
+        "全力支持"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "deprive",
+      "phonetic": "/dɪˈpraɪv/",
+      "partOfSpeech": "v.",
+      "translation": "剝奪；使喪失",
+      "answer": "剝奪",
+      "example": "A lack of clean water can deprive entire communities of basic health and education.",
+      "exampleTranslation": "缺乏乾淨水源可能會剝奪整個社區獲得基本健康與教育的機會。",
+      "distractors": [
+        "賦予",
+        "補償",
+        "提供"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "detain",
+      "phonetic": "/dɪˈteɪn/",
+      "partOfSpeech": "v.",
+      "translation": "拘留；扣押；耽擱",
+      "answer": "拘留",
+      "example": "Police may not detain a suspect without presenting valid legal grounds.",
+      "exampleTranslation": "警方若未提出有效的法律依據，不得拘留嫌疑人。",
+      "distractors": [
+        "釋放",
+        "保釋",
+        "赦免"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "deteriorate",
+      "phonetic": "/dɪˈtɪr.i.ə.reɪt/",
+      "partOfSpeech": "v.",
+      "translation": "惡化；退化；變壞",
+      "answer": "惡化",
+      "example": "Air quality tends to deteriorate rapidly during the dry winter months.",
+      "exampleTranslation": "乾燥的冬季期間，空氣品質往往會迅速惡化。",
+      "distractors": [
+        "好轉",
+        "穩定",
+        "復甦"
+      ],
+      "tags": [
+        "env",
+        "master"
+      ]
+    },
+    {
+      "word": "detrimental",
+      "phonetic": "/ˌdet.rɪˈmen.təl/",
+      "partOfSpeech": "adj.",
+      "translation": "有害的；不利的",
+      "answer": "有害的",
+      "example": "Chronic sleep deprivation is detrimental to both memory retention and emotional balance.",
+      "exampleTranslation": "長期睡眠不足對記憶力維持與情緒平衡都有害。",
+      "distractors": [
+        "有益的",
+        "無害的",
+        "關鍵的"
+      ],
+      "tags": [
+        "academic",
+        "science"
+      ]
+    },
+    {
+      "word": "dignity",
+      "phonetic": "/ˈdɪɡ.nə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "尊嚴；莊重",
+      "answer": "尊嚴",
+      "example": "Every worker deserves to be treated with respect and dignity regardless of their job title.",
+      "exampleTranslation": "無論職稱如何，每位勞工都值得受到尊重與有尊嚴的對待。",
+      "distractors": [
+        "羞辱",
+        "偏見",
+        "傲慢"
+      ],
+      "tags": [
+        "society",
+        "mindset"
+      ]
+    },
+    {
+      "word": "discrepancy",
+      "phonetic": "/dɪˈskrep.ən.si/",
+      "partOfSpeech": "n.",
+      "translation": "差異；不一致；出入",
+      "answer": "差異出入",
+      "example": "Auditors discovered a major discrepancy between the reported revenue and actual bank deposits.",
+      "exampleTranslation": "審計人員發現申報營收與實際銀行存款之間存在重大出入。",
+      "distractors": [
+        "完全一致",
+        "高度吻合",
+        "精準無誤"
+      ],
+      "tags": [
+        "business",
+        "logic"
+      ]
+    },
+    {
+      "word": "disparity",
+      "phonetic": "/dɪˈspær.ə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "懸殊；差距；不平等",
+      "answer": "懸殊差距",
+      "example": "The report highlights a widening disparity in healthcare access between urban and rural areas.",
+      "exampleTranslation": "該報告突顯出城鄉之間在醫療資源取得上的差距正不斷擴大。",
+      "distractors": [
+        "均等分配",
+        "高度一致",
+        "完全相同"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "dissent",
+      "phonetic": "/dɪˈsent/",
+      "partOfSpeech": "n./v.",
+      "translation": "異議；不同意見；持異議",
+      "answer": "異議",
+      "example": "In a healthy democracy, peaceful dissent is protected rather than punished.",
+      "exampleTranslation": "在健全的民主制度中，和平的異議會受到保障而非懲罰。",
+      "distractors": [
+        "共識",
+        "贊同",
+        "順從"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "dubious",
+      "phonetic": "/ˈduː.bi.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "可疑的；半信半疑的；靠不住的",
+      "answer": "可疑的",
+      "example": "Consumers should be cautious of dubious claims promising effortless weight loss.",
+      "exampleTranslation": "消費者對於那些宣稱能輕鬆減肥的可疑說法應該提高警覺。",
+      "distractors": [
+        "可靠的",
+        "確鑿的",
+        "誠實的"
+      ],
+      "tags": [
+        "logic",
+        "media"
+      ]
+    },
+    {
+      "word": "ecosystem",
+      "phonetic": "/ˈiː.koʊ.sɪs.təm/",
+      "partOfSpeech": "n.",
+      "translation": "生態系統；生態系",
+      "answer": "生態系統",
+      "example": "Coral reefs support a fragile marine ecosystem that feeds millions of people.",
+      "exampleTranslation": "珊瑚礁支撐著脆弱的海洋生態系統，養活了數百萬人口。",
+      "distractors": [
+        "經濟體系",
+        "政治體制",
+        "教育制度"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "electorate",
+      "phonetic": "/ɪˈlek.tər.ət/",
+      "partOfSpeech": "n.",
+      "translation": "全體選民；選民",
+      "answer": "全體選民",
+      "example": "Candidates tailored their economic proposals to appeal to a younger electorate.",
+      "exampleTranslation": "候選人調整了經濟政見，以吸引更年輕的選民族群。",
+      "distractors": [
+        "內閣官員",
+        "司法機構",
+        "企業財團"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "embargo",
+      "phonetic": "/ɪmˈbɑːr.ɡoʊ/",
+      "partOfSpeech": "n./v.",
+      "translation": "禁運；貿易封鎖",
+      "answer": "禁運",
+      "example": "The coalition imposed an oil embargo to pressure the government into negotiations.",
+      "exampleTranslation": "該聯盟實施石油禁運，以迫使該國政府坐上談判桌。",
+      "distractors": [
+        "補貼",
+        "免稅",
+        "傾銷"
+      ],
+      "tags": [
+        "econ",
+        "law"
+      ]
+    },
+    {
+      "word": "empirical",
+      "phonetic": "/ɪmˈpɪr.ɪ.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "實證的；經驗主義的",
+      "answer": "實證的",
+      "example": "Policy decisions should be grounded in empirical evidence rather than personal intuition.",
+      "exampleTranslation": "政策決定應該建立在實證證據上，而非個人直覺。",
+      "distractors": [
+        "空想的",
+        "主觀的",
+        "虛構的"
+      ],
+      "tags": [
+        "academic",
+        "science"
+      ]
+    },
+    {
+      "word": "endanger",
+      "phonetic": "/ɪnˈdeɪn.dʒər/",
+      "partOfSpeech": "v.",
+      "translation": "危及；使陷於危險",
+      "answer": "危及",
+      "example": "Reckless driving can endanger both the driver and innocent pedestrians.",
+      "exampleTranslation": "魯莽駕駛可能會危及駕駛本人以及無辜行人的安全。",
+      "distractors": [
+        "保護",
+        "挽救",
+        "鞏固"
+      ],
+      "tags": [
+        "society",
+        "env"
+      ]
+    },
+    {
+      "word": "eradicate",
+      "phonetic": "/ɪˈræd.ɪ.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "根除；消滅；徹底消除",
+      "answer": "根除",
+      "example": "Global vaccination efforts successfully helped eradicate smallpox in the twentieth century.",
+      "exampleTranslation": "全球疫苗接種行動在二十世紀成功協助根除了天花。",
+      "distractors": [
+        "散播",
+        "滋長",
+        "保留"
+      ],
+      "tags": [
+        "science",
+        "society"
+      ]
+    },
+    {
+      "word": "evade",
+      "phonetic": "/ɪˈveɪd/",
+      "partOfSpeech": "v.",
+      "translation": "逃避；規避；躲避",
+      "answer": "逃避",
+      "example": "Shell companies are sometimes used to evade corporate taxes across borders.",
+      "exampleTranslation": "空殼公司有時會被用來跨國逃避企業稅。",
+      "distractors": [
+        "承擔",
+        "履行",
+        "面對"
+      ],
+      "tags": [
+        "law",
+        "econ"
+      ]
+    },
+    {
+      "word": "exacerbate",
+      "phonetic": "/ɪɡˈzæs.ər.beɪt/",
+      "partOfSpeech": "v.",
+      "translation": "使惡化；加劇（問題或矛盾）",
+      "answer": "加劇",
+      "example": "Rising housing costs continue to exacerbate financial stress for young families.",
+      "exampleTranslation": "不斷上漲的居住成本持續加劇年輕家庭的財務壓力。",
+      "distractors": [
+        "緩和",
+        "減輕",
+        "消除"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "expenditure",
+      "phonetic": "/ɪkˈspen.dɪ.tʃər/",
+      "partOfSpeech": "n.",
+      "translation": "支出；花費；經費",
+      "answer": "支出",
+      "example": "The city council voted to increase public expenditure on renewable energy infrastructure.",
+      "exampleTranslation": "市議會表決通過增加再生能源基礎建設的公共支出。",
+      "distractors": [
+        "收入",
+        "盈餘",
+        "儲蓄"
+      ],
+      "tags": [
+        "econ",
+        "toeic"
+      ]
+    },
+    {
+      "word": "extinct",
+      "phonetic": "/ɪkˈstɪŋkt/",
+      "partOfSpeech": "adj.",
+      "translation": "滅絕的；絕種的；熄滅的",
+      "answer": "滅絕的",
+      "example": "Habitat destruction has pushed several native bird species dangerously close to becoming extinct.",
+      "exampleTranslation": "棲地破壞已將數種原生鳥類推向瀕臨滅絕的危險邊緣。",
+      "distractors": [
+        "繁盛的",
+        "新興的",
+        "常見的"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "fabricate",
+      "phonetic": "/ˈfæb.rɪ.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "捏造；偽造；編造",
+      "answer": "捏造",
+      "example": "The investigation revealed that the witness tried to fabricate an alibi for that evening.",
+      "exampleTranslation": "調查顯示，該名證人企圖為當天晚上捏造不在場證明。",
+      "distractors": [
+        "查證",
+        "揭露",
+        "還原"
+      ],
+      "tags": [
+        "logic",
+        "media"
+      ]
+    },
+    {
+      "word": "fallacy",
+      "phonetic": "/ˈfæl.ə.si/",
+      "partOfSpeech": "n.",
+      "translation": "謬誤；錯誤觀念；邏輯謬論",
+      "answer": "謬誤",
+      "example": "Assuming that correlation implies causation is a classic logical fallacy.",
+      "exampleTranslation": "假設相關性就代表因果關係，是一個經典的邏輯謬誤。",
+      "distractors": [
+        "真理",
+        "定律",
+        "證據"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "famine",
+      "phonetic": "/ˈfæm.ɪn/",
+      "partOfSpeech": "n.",
+      "translation": "饑荒；嚴重糧荒",
+      "answer": "饑荒",
+      "example": "Prolonged drought and armed conflict have triggered a severe famine across the region.",
+      "exampleTranslation": "長期的乾旱與武裝衝突在該地區引發了嚴重的饑荒。",
+      "distractors": [
+        "豐收",
+        "富裕",
+        "賑災"
+      ],
+      "tags": [
+        "society",
+        "env"
+      ]
+    },
+    {
+      "word": "finite",
+      "phonetic": "/ˈfaɪ.naɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "有限的；有窮的",
+      "answer": "有限的",
+      "example": "Because fossil fuels are a finite resource, transitioning to clean energy is essential.",
+      "exampleTranslation": "由於化石燃料是有限的資源，轉型使用潔淨能源至關重要。",
+      "distractors": [
+        "無限的",
+        "永恆的",
+        "充足的"
+      ],
+      "tags": [
+        "science",
+        "logic"
+      ]
+    },
+    {
+      "word": "forecast",
+      "phonetic": "/ˈfɔːr.kæst/",
+      "partOfSpeech": "n./v.",
+      "translation": "預測；預報",
+      "answer": "預測",
+      "example": "Economists forecast steady growth in the service sector despite global trade uncertainties.",
+      "exampleTranslation": "儘管全球貿易存在不確定性，經濟學家仍預測服務業將穩定成長。",
+      "distractors": [
+        "回顧",
+        "隱瞞",
+        "質疑"
+      ],
+      "tags": [
+        "econ",
+        "toeic"
+      ]
+    },
+    {
+      "word": "formulate",
+      "phonetic": "/ˈfɔːr.mjə.leɪt/",
+      "partOfSpeech": "v.",
+      "translation": "制定；構想；系統地闡述",
+      "answer": "制定",
+      "example": "Experts worked together to formulate a long-term strategy for urban flood prevention.",
+      "exampleTranslation": "專家們共同合作，制定了一項都市防洪的長期策略。",
+      "distractors": [
+        "廢除",
+        "違背",
+        "擱置"
+      ],
+      "tags": [
+        "academic",
+        "toeic"
+      ]
+    },
+    {
+      "word": "fossil",
+      "phonetic": "/ˈfɑː.səl/",
+      "partOfSpeech": "n.",
+      "translation": "化石；僵化守舊的人或事物",
+      "answer": "化石",
+      "example": "Researchers discovered a well-preserved marine fossil in the mountain.",
+      "exampleTranslation": "研究人員在山區發現了一塊保存良好的海洋化石。",
+      "distractors": [
+        "礦脈",
+        "遺跡",
+        "岩層"
+      ],
+      "tags": [
+        "science",
+        "env"
+      ]
+    },
+    {
+      "word": "futile",
+      "phonetic": "/ˈfjuː.təl/",
+      "partOfSpeech": "adj.",
+      "translation": "徒勞的、無用的、沒有結果的",
+      "answer": "徒勞無功的",
+      "example": "All attempts to persuade the stubborn committee proved futile.",
+      "exampleTranslation": "所有試圖說服這個固執委員會的努力最終都證明是徒勞無功的。",
+      "distractors": [
+        "卓有成效的",
+        "勢在必行的",
+        "迫在眉睫的"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "genocide",
+      "phonetic": "/ˈdʒen.ə.saɪd/",
+      "partOfSpeech": "n.",
+      "translation": "種族滅絕、大屠殺",
+      "answer": "種族滅絕",
+      "example": "The international court prosecuted the leaders for committing genocide.",
+      "exampleTranslation": "國際法庭起訴了犯下種族滅絕罪行的領導人。",
+      "distractors": [
+        "政權更迭",
+        "外交制裁",
+        "武裝衝突"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "geopolitical",
+      "phonetic": "/ˌdʒiː.oʊ.pəˈlɪt̬.ɪ.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "地緣政治的",
+      "answer": "地緣政治的",
+      "example": "Rising tensions have reshaped the geopolitical landscape of the region.",
+      "exampleTranslation": "升高的緊張局勢重塑了該地區的地緣政治版圖。",
+      "distractors": [
+        "宏觀經濟的",
+        "文化多元的",
+        "生態永續的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "heritage",
+      "phonetic": "/ˈher.ɪ.t̬ɪdʒ/",
+      "partOfSpeech": "n.",
+      "translation": "遺產、傳統、文化傳承",
+      "answer": "文化遺產",
+      "example": "Preserving cultural heritage helps future generations understand their roots.",
+      "exampleTranslation": "保存文化遺產有助於後代了解自己的根源。",
+      "distractors": [
+        "社會制度",
+        "經濟命脈",
+        "法律條文"
+      ],
+      "tags": [
+        "culture",
+        "society"
+      ]
+    },
+    {
+      "word": "hoax",
+      "phonetic": "/hoʊks/",
+      "partOfSpeech": "n./v.",
+      "translation": "騙局、惡作劇；欺騙、愚弄",
+      "answer": "騙局",
+      "example": "The viral rumor about a bank collapse turned out to be a hoax.",
+      "exampleTranslation": "那則關於銀行倒閉的網路謠言結果只是一場騙局。",
+      "distractors": [
+        "共識",
+        "先例",
+        "契機"
+      ],
+      "tags": [
+        "media",
+        "society"
+      ]
+    },
+    {
+      "word": "holistic",
+      "phonetic": "/hoʊˈlɪs.tɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "整體的、全盤考量的、全人醫療的",
+      "answer": "全面整體的",
+      "example": "The clinic takes a holistic approach to treating chronic stress.",
+      "exampleTranslation": "這家診所採取全面整體的方法來治療慢性壓力。",
+      "distractors": [
+        "片面局部的",
+        "循序漸進的",
+        "隨機應變的"
+      ],
+      "tags": [
+        "academic",
+        "mindset"
+      ]
+    },
+    {
+      "word": "hypocrisy",
+      "phonetic": "/hɪˈpɑː.krə.si/",
+      "partOfSpeech": "n.",
+      "translation": "虛偽、偽善、口是心非",
+      "answer": "虛偽",
+      "example": "Voters grew tired of the politician's blatant hypocrisy on tax reform.",
+      "exampleTranslation": "選民對那名政治人物在稅制改革上公然的虛偽感到厭倦。",
+      "distractors": [
+        "誠信",
+        "偏見",
+        "傲慢"
+      ],
+      "tags": [
+        "society",
+        "mindset"
+      ]
+    },
+    {
+      "word": "illicit",
+      "phonetic": "/ɪˈlɪs.ɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "非法的、違法的、不法取得的",
+      "answer": "非法的",
+      "example": "Police cracked down on the illicit trade of endangered wildlife.",
+      "exampleTranslation": "警方嚴厲打擊瀕危野生動物的非法交易。",
+      "distractors": [
+        "公開的",
+        "正當的",
+        "無償的"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "illiterate",
+      "phonetic": "/ɪˈlɪt̬.ɚ.ət/",
+      "partOfSpeech": "adj./n.",
+      "translation": "文盲的、不識字的；文盲",
+      "answer": "不識字的",
+      "example": "Expanding rural schools reduced the number of illiterate adults.",
+      "exampleTranslation": "擴增偏鄉學校減少了不識字成年人的人數。",
+      "distractors": [
+        "有學識的",
+        "固執己見的",
+        "精通雙語的"
+      ],
+      "tags": [
+        "society",
+        "academic"
+      ]
+    },
+    {
+      "word": "illusion",
+      "phonetic": "/ɪˈluː.ʒən/",
+      "partOfSpeech": "n.",
+      "translation": "錯覺、幻覺、假象",
+      "answer": "假象",
+      "example": "Rapid economic growth can create the illusion of permanent stability.",
+      "exampleTranslation": "快速的經濟成長可能會製造出永久穩定的假象。",
+      "distractors": [
+        "真相",
+        "證據",
+        "動機"
+      ],
+      "tags": [
+        "mindset",
+        "logic"
+      ]
+    },
+    {
+      "word": "imminent",
+      "phonetic": "/ˈɪm.ə.nənt/",
+      "partOfSpeech": "adj.",
+      "translation": "即將發生的、迫在眉睫的",
+      "answer": "迫在眉睫的",
+      "example": "Meteorologists warned residents of an imminent tropical storm.",
+      "exampleTranslation": "氣象學家警告居民熱帶風暴即將來襲。",
+      "distractors": [
+        "遙遙無期的",
+        "微不足道的",
+        "事後補救的"
+      ],
+      "tags": [
+        "master",
+        "society"
+      ]
+    },
+    {
+      "word": "impair",
+      "phonetic": "/ɪmˈper/",
+      "partOfSpeech": "v.",
+      "translation": "損害、削弱、使受損",
+      "answer": "損害",
+      "example": "Chronic lack of sleep can severely impair cognitive judgment.",
+      "exampleTranslation": "長期睡眠不足會嚴重損害認知判斷力。",
+      "distractors": [
+        "提升",
+        "恢復",
+        "保障"
+      ],
+      "tags": [
+        "science",
+        "academic"
+      ]
+    },
+    {
+      "word": "implement",
+      "phonetic": "/ˈɪm.plə.ment/",
+      "partOfSpeech": "v./n.",
+      "translation": "實施、執行；工具、器具",
+      "answer": "實施",
+      "example": "The ministry plans to implement the new privacy rules next month.",
+      "exampleTranslation": "該部會計畫於下個月實施新的隱私權規定。",
+      "distractors": [
+        "廢除",
+        "延宕",
+        "質疑"
+      ],
+      "tags": [
+        "business",
+        "society"
+      ]
+    },
+    {
+      "word": "implicate",
+      "phonetic": "/ˈɪm.plə.keɪt/",
+      "partOfSpeech": "v.",
+      "translation": "牽連、涉及、暗示與某事有關",
+      "answer": "牽連",
+      "example": "Leaked emails appear to implicate senior executives in the fraud.",
+      "exampleTranslation": "外流的電子郵件似乎顯示高階主管牽連在這起詐欺案中。",
+      "distractors": [
+        "開脫",
+        "表揚",
+        "庇護"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "implicit",
+      "phonetic": "/ɪmˈplɪs.ɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "含蓄的、隱含的、默許的",
+      "answer": "隱含的",
+      "example": "There was an implicit agreement among team members to share credit.",
+      "exampleTranslation": "團隊成員之間對於共享功勞有一種隱含的默契。",
+      "distractors": [
+        "明確的",
+        "公開的",
+        "強制的"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "inaccurate",
+      "phonetic": "/ɪnˈæk.jɚ.ət/",
+      "partOfSpeech": "adj.",
+      "translation": "不準確的、錯誤的、不精確的",
+      "answer": "不準確的",
+      "example": "Relying on inaccurate data led the analysts to a flawed forecast.",
+      "exampleTranslation": "依賴不準確的數據導致分析師做出有瑕疵的預測。",
+      "distractors": [
+        "極精確的",
+        "具權威的",
+        "無爭議的"
+      ],
+      "tags": [
+        "logic",
+        "media"
+      ]
+    },
+    {
+      "word": "incite",
+      "phonetic": "/ɪnˈsaɪt/",
+      "partOfSpeech": "v.",
+      "translation": "煽動、挑起、激怒",
+      "answer": "煽動",
+      "example": "The inflammatory speech was accused of trying to incite violence.",
+      "exampleTranslation": "那場具煽動性的演說被指控企圖挑起暴力。",
+      "distractors": [
+        "平息",
+        "調解",
+        "遏止"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "inconsistent",
+      "phonetic": "/ˌɪn.kənˈsɪs.tənt/",
+      "partOfSpeech": "adj.",
+      "translation": "不一致的、前後矛盾的、反覆無常的",
+      "answer": "前後矛盾的",
+      "example": "The witness gave an inconsistent account of what happened that night.",
+      "exampleTranslation": "證人對當晚發生的事情提供了前後矛盾的說法。",
+      "distractors": [
+        "始終如一的",
+        "條理分明的",
+        "無懈可擊的"
+      ],
+      "tags": [
+        "logic",
+        "law"
+      ]
+    },
+    {
+      "word": "indict",
+      "phonetic": "/ɪnˈdaɪt/",
+      "partOfSpeech": "v.",
+      "translation": "起訴、控告、提出公訴",
+      "answer": "起訴",
+      "example": "The grand jury voted to indict the former official on bribery charges.",
+      "exampleTranslation": "大陪審團投票決定以受賄罪起訴這名前官員。",
+      "distractors": [
+        "赦免",
+        "辯護",
+        "宣判"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "indispensable",
+      "phonetic": "/ˌɪn.dɪˈspen.sə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "不可或缺的、絕對必要的",
+      "answer": "不可或缺的",
+      "example": "Reliable public transit is indispensable for a modern metropolis.",
+      "exampleTranslation": "可靠的大眾運輸對現代大都會而言是不可或缺的。",
+      "distractors": [
+        "可有可無的",
+        "過時落伍的",
+        "窒礙難行的"
+      ],
+      "tags": [
+        "academic",
+        "society"
+      ]
+    },
+    {
+      "word": "infer",
+      "phonetic": "/ɪnˈfɝː/",
+      "partOfSpeech": "v.",
+      "translation": "推論、推斷、間接推測",
+      "answer": "推論",
+      "example": "From the declining sales figures, we can infer shifting consumer habits.",
+      "exampleTranslation": "從下滑的銷售數字中，我們可以推論出消費習慣正在轉變。",
+      "distractors": [
+        "臆測",
+        "否認",
+        "複製"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "institution",
+      "phonetic": "/ˌɪn.stəˈtuː.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "機構、制度、重要慣例",
+      "answer": "機構",
+      "example": "The central bank is a vital financial institution in any economy.",
+      "exampleTranslation": "中央銀行在任何經濟體中都是至關重要的金融機構。",
+      "distractors": [
+        "條款",
+        "提案",
+        "潮流"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "interfere",
+      "phonetic": "/ˌɪn.t̬ɚˈfɪr/",
+      "partOfSpeech": "v.",
+      "translation": "干涉、干預、妨礙",
+      "answer": "干預",
+      "example": "Regulators promised not to interfere with fair market competition.",
+      "exampleTranslation": "監管機構承諾不會干預公平的市場競爭。",
+      "distractors": [
+        "協助",
+        "退出",
+        "順應"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "intimidate",
+      "phonetic": "/ɪnˈtɪm.ə.deɪt/",
+      "partOfSpeech": "v.",
+      "translation": "恐嚇、威脅、脅迫",
+      "answer": "威嚇",
+      "example": "The company used lawsuits to intimidate journalists covering the story.",
+      "exampleTranslation": "該公司利用訴訟來威嚇報導這則新聞的記者。",
+      "distractors": [
+        "鼓勵",
+        "安撫",
+        "說服"
+      ],
+      "tags": [
+        "law",
+        "media"
+      ]
+    },
+    {
+      "word": "intrinsic",
+      "phonetic": "/ɪnˈtrɪn.zɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "固有的、內在的、本質的",
+      "answer": "內在固有的",
+      "example": "Curiosity is an intrinsic part of scientific discovery.",
+      "exampleTranslation": "好奇心是科學發現中內在固有的一部分。",
+      "distractors": [
+        "外在附帶的",
+        "短暫表面的",
+        "人為強加的"
+      ],
+      "tags": [
+        "academic",
+        "logic"
+      ]
+    },
+    {
+      "word": "investigate",
+      "phonetic": "/ɪnˈves.tə.ɡeɪt/",
+      "partOfSpeech": "v.",
+      "translation": "調查、偵查、研究",
+      "answer": "調查",
+      "example": "An independent panel will investigate the cause of the data breach.",
+      "exampleTranslation": "一個獨立小組將調查這起資料外洩的原因。",
+      "distractors": [
+        "隱瞞",
+        "忽略",
+        "核准"
+      ],
+      "tags": [
+        "law",
+        "toeic"
+      ]
+    },
+    {
+      "word": "irrational",
+      "phonetic": "/ɪˈræʃ.ən.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "不理性的、荒謬的、缺乏邏輯的",
+      "answer": "不理性的",
+      "example": "Panic buying is often driven by irrational fear rather than facts.",
+      "exampleTranslation": "恐慌性搶購往往是由不理性的恐懼而非事實所驅動。",
+      "distractors": [
+        "客觀的",
+        "審慎的",
+        "合邏輯的"
+      ],
+      "tags": [
+        "logic",
+        "mindset"
+      ]
+    },
+    {
+      "word": "irreversible",
+      "phonetic": "/ˌɪr.əˈvɝː.sə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "不可逆轉的、無法挽回的",
+      "answer": "不可逆轉的",
+      "example": "Scientists warn that coral reef loss could soon become irreversible.",
+      "exampleTranslation": "科學家警告珊瑚礁的流失很快就會變得不可逆轉。",
+      "distractors": [
+        "可修復的",
+        "暫時性的",
+        "微乎其微的"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "jeopardize",
+      "phonetic": "/ˈdʒep.ɚ.daɪz/",
+      "partOfSpeech": "v.",
+      "translation": "危及、損害、使陷於危險",
+      "answer": "危及",
+      "example": "Cutting safety inspections would jeopardize worker lives.",
+      "exampleTranslation": "削減安全檢查將會危及勞工的生命安全。",
+      "distractors": [
+        "保護",
+        "強化",
+        "鞏固"
+      ],
+      "tags": [
+        "business",
+        "society"
+      ]
+    },
+    {
+      "word": "journalism",
+      "phonetic": "/ˈdʒɝː.nə.lɪ.zəm/",
+      "partOfSpeech": "n.",
+      "translation": "新聞業、新聞學、新聞報導工作",
+      "answer": "新聞業",
+      "example": "Investigative journalism plays a key role in holding power accountable.",
+      "exampleTranslation": "調查報導新聞業在監督掌權者方面扮演關鍵角色。",
+      "distractors": [
+        "出版業",
+        "廣告業",
+        "影視業"
+      ],
+      "tags": [
+        "media",
+        "society"
+      ]
+    },
+    {
+      "word": "juvenile",
+      "phonetic": "/ˈdʒuː.və.nəl/",
+      "partOfSpeech": "adj./n.",
+      "translation": "青少年的、未成年的；青少年",
+      "answer": "青少年的",
+      "example": "The city expanded rehabilitation programs for juvenile offenders.",
+      "exampleTranslation": "該市擴大了針對青少年犯罪者的更生輔導計畫。",
+      "distractors": [
+        "高齡者的",
+        "專業人士的",
+        "外籍勞工的"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "lenient",
+      "phonetic": "/ˈliː.ni.ənt/",
+      "partOfSpeech": "adj.",
+      "translation": "寬大的、仁慈的、寬容的",
+      "answer": "寬大的",
+      "example": "Critics argued that the judge gave an overly lenient sentence.",
+      "exampleTranslation": "批評者主張法官做出了過於寬大的判決。",
+      "distractors": [
+        "嚴厲的",
+        "草率的",
+        "偏頗的"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "levy",
+      "phonetic": "/ˈlev.i/",
+      "partOfSpeech": "v./n.",
+      "translation": "徵收、課徵；稅款、徵收額",
+      "answer": "徵收",
+      "example": "Lawmakers proposed to levy a carbon tax on heavy industry.",
+      "exampleTranslation": "立法者提議對重工業徵收碳稅。",
+      "distractors": [
+        "減免",
+        "補貼",
+        "退還"
+      ],
+      "tags": [
+        "econ",
+        "law"
+      ]
+    },
+    {
+      "word": "litigation",
+      "phonetic": "/ˌlɪt̬.əˈɡeɪ.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "訴訟、打官司",
+      "answer": "訴訟",
+      "example": "The patent dispute dragged both tech firms into costly litigation.",
+      "exampleTranslation": "這起專利爭議將兩家科技公司拖入代價高昂的訴訟中。",
+      "distractors": [
+        "併購",
+        "協商",
+        "仲裁"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "livelihood",
+      "phonetic": "/ˈlaɪv.li.hʊd/",
+      "partOfSpeech": "n.",
+      "translation": "生計、謀生之道",
+      "answer": "生計",
+      "example": "Coastal erosion threatens the livelihood of local fishing families.",
+      "exampleTranslation": "海岸侵蝕威脅著當地漁民家庭的生計。",
+      "distractors": [
+        "名聲",
+        "消遣",
+        "信仰"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "malpractice",
+      "phonetic": "/ˌmælˈpræk.tɪs/",
+      "partOfSpeech": "n.",
+      "translation": "失職、瀆職、醫療或專業執業過失",
+      "answer": "執業過失",
+      "example": "The hospital tightened oversight after a surge in malpractice claims.",
+      "exampleTranslation": "在執業過失索賠案件激增後，這家醫院加強了內部監督。",
+      "distractors": [
+        "卓越績效",
+        "正當程序",
+        "內部稽核"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "marginalize",
+      "phonetic": "/ˈmɑːr.dʒə.nəl.aɪz/",
+      "partOfSpeech": "v.",
+      "translation": "使邊緣化、排擠、忽視",
+      "answer": "邊緣化",
+      "example": "Unfair zoning policies can marginalize low-income neighborhoods.",
+      "exampleTranslation": "不公平的分區規劃政策可能會使低收入社區被邊緣化。",
+      "distractors": [
+        "主流化",
+        "凝聚",
+        "賦權"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "methodology",
+      "phonetic": "/ˌmeθ.əˈdɑː.lə.dʒi/",
+      "partOfSpeech": "n.",
+      "translation": "方法論、一套研究方法",
+      "answer": "方法論",
+      "example": "The reviewers questioned the methodology behind the survey results.",
+      "exampleTranslation": "審稿人質疑這份調查結果背後所採用研究方法論。",
+      "distractors": [
+        "意識形態",
+        "統計誤差",
+        "假說前提"
+      ],
+      "tags": [
+        "academic",
+        "logic"
+      ]
+    },
+    {
+      "word": "migrate",
+      "phonetic": "/ˈmaɪ.ɡreɪt/",
+      "partOfSpeech": "v.",
+      "translation": "遷移、遷徙、移居；系統轉移",
+      "answer": "遷移",
+      "example": "Thousands of skilled workers migrate to urban centers each year.",
+      "exampleTranslation": "每年有數千名技術勞工遷移至都市中心。",
+      "distractors": [
+        "定居",
+        "滯留",
+        "撤退"
+      ],
+      "tags": [
+        "society",
+        "tech"
+      ]
+    },
+    {
+      "word": "misconception",
+      "phonetic": "/ˌmɪs.kənˈsep.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "誤解、錯誤觀念",
+      "answer": "誤解",
+      "example": "A common misconception is that renewable energy cannot scale.",
+      "exampleTranslation": "一個常見的誤解是認為再生能源無法擴大應用規模。",
+      "distractors": [
+        "共識",
+        "定論",
+        "洞見"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "misconduct",
+      "phonetic": "/ˌmɪsˈkɑːn.dʌkt/",
+      "partOfSpeech": "n.",
+      "translation": "不當行為、失職、不端舉止",
+      "answer": "不當行為",
+      "example": "The ethics board suspended the coach over financial misconduct.",
+      "exampleTranslation": "道德委員會因財務不當行為將該名教練停職。",
+      "distractors": [
+        "模範舉止",
+        "正當防衛",
+        "例行公事"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "misrepresent",
+      "phonetic": "/ˌmɪs.rep.rɪˈzent/",
+      "partOfSpeech": "v.",
+      "translation": "誤傳、曲解、不實陳述",
+      "answer": "曲解",
+      "example": "Selective quotes can misrepresent a speaker's original intent.",
+      "exampleTranslation": "選擇性斷章取義的引述可能會曲解講者的原意。",
+      "distractors": [
+        "闡明",
+        "引述",
+        "證實"
+      ],
+      "tags": [
+        "media",
+        "logic"
+      ]
+    },
+    {
+      "word": "monetary",
+      "phonetic": "/ˈmɑː.nə.ter.i/",
+      "partOfSpeech": "adj.",
+      "translation": "貨幣的、金融的",
+      "answer": "貨幣的",
+      "example": "The central bank adjusted monetary policy to curb inflation.",
+      "exampleTranslation": "中央銀行調整了貨幣政策以抑制通貨膨脹。",
+      "distractors": [
+        "財政的",
+        "外交的",
+        "貿易的"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "multilateral",
+      "phonetic": "/ˌmʌl.t̬iˈlæt̬.ɚ.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "多邊的、多國參與的",
+      "answer": "多邊的",
+      "example": "Climate agreements require sustained multilateral cooperation.",
+      "exampleTranslation": "氣候協議需要持續的多邊合作。",
+      "distractors": [
+        "單邊的",
+        "雙邊的",
+        "閉門的"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "naive",
+      "phonetic": "/naɪˈiːv/",
+      "partOfSpeech": "adj.",
+      "translation": "天真的、單純的、缺乏經驗的",
+      "answer": "天真的",
+      "example": "It is naive to assume that algorithms are completely free of bias.",
+      "exampleTranslation": "假設演算法完全沒有偏見是過於天真的想法。",
+      "distractors": [
+        "世故的",
+        "多疑的",
+        "務實的"
+      ],
+      "tags": [
+        "mindset",
+        "logic"
+      ]
+    },
+    {
+      "word": "negligence",
+      "phonetic": "/ˈneɡ.lə.dʒəns/",
+      "partOfSpeech": "n.",
+      "translation": "疏忽、過失、玩忽職守",
+      "answer": "疏忽",
+      "example": "The factory explosion was blamed on severe safety negligence.",
+      "exampleTranslation": "這場工廠爆炸被歸咎於嚴重的安全疏忽。",
+      "distractors": [
+        "謹慎",
+        "忠誠",
+        "遠見"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "negotiate",
+      "phonetic": "/nəˈɡoʊ.ʃi.eɪt/",
+      "partOfSpeech": "v.",
+      "translation": "談判、協商、交涉",
+      "answer": "談判",
+      "example": "Union representatives met with management to negotiate higher wages.",
+      "exampleTranslation": "工會代表與管理階層會面，針對提高薪資進行談判。",
+      "distractors": [
+        "妥協",
+        "抗議",
+        "毀約"
+      ],
+      "tags": [
+        "business",
+        "toeic"
+      ]
+    },
+    {
+      "word": "nuance",
+      "phonetic": "/ˈnuː.ɑːns/",
+      "partOfSpeech": "n.",
+      "translation": "細微差別、微妙之處",
+      "answer": "細微差別",
+      "example": "A good translator captures every subtle nuance of the original text.",
+      "exampleTranslation": "優秀的譯者能捕捉原文中每一個細微差別。",
+      "distractors": [
+        "明顯錯誤",
+        "核心主旨",
+        "表面形式"
+      ],
+      "tags": [
+        "academic",
+        "culture"
+      ]
+    },
+    {
+      "word": "objective",
+      "phonetic": "/əbˈdʒek.tɪv/",
+      "partOfSpeech": "adj./n.",
+      "translation": "客觀的、不偏頗的；目標、目的",
+      "answer": "客觀的",
+      "example": "Reporters must remain objective even when covering heated debates.",
+      "exampleTranslation": "記者即使在報導激烈辯論時也必須保持客觀。",
+      "distractors": [
+        "主觀的",
+        "偏激的",
+        "武斷的"
+      ],
+      "tags": [
+        "logic",
+        "media"
+      ]
+    },
+    {
+      "word": "obsolete",
+      "phonetic": "/ˌɑːb.səˈliːt/",
+      "partOfSpeech": "adj.",
+      "translation": "過時的、被淘汰的、廢棄不用的",
+      "answer": "過時的",
+      "example": "Streaming services have made physical rental stores largely obsolete.",
+      "exampleTranslation": "串流服務使實體租片店大多變得過時。",
+      "distractors": [
+        "先進的",
+        "搶手的",
+        "耐用的"
+      ],
+      "tags": [
+        "tech",
+        "business"
+      ]
+    },
+    {
+      "word": "obstruct",
+      "phonetic": "/əbˈstrʌkt/",
+      "partOfSpeech": "v.",
+      "translation": "阻礙、妨礙、堵塞",
+      "answer": "阻礙",
+      "example": "Protesters refused to obstruct emergency vehicles passing through.",
+      "exampleTranslation": "抗議者拒絕阻礙緊急救護車輛通行。",
+      "distractors": [
+        "協助",
+        "引導",
+        "加速"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "opaque",
+      "phonetic": "/oʊˈpeɪk/",
+      "partOfSpeech": "adj.",
+      "translation": "不透光的；隱晦難懂的、不透明的",
+      "answer": "不透明的",
+      "example": "Critics slammed the agency's opaque budgeting process.",
+      "exampleTranslation": "批評人士猛烈抨擊該機構不透明的預算編列流程。",
+      "distractors": [
+        "公開透明的",
+        "淺顯易懂的",
+        "標準化的"
+      ],
+      "tags": [
+        "society",
+        "master"
+      ]
+    },
+    {
+      "word": "orchestrate",
+      "phonetic": "/ˈɔːr.kə.streɪt/",
+      "partOfSpeech": "v.",
+      "translation": "精心策劃、統籌安排；為管弦樂團編曲",
+      "answer": "策劃",
+      "example": "Investigators believe a small group helped orchestrate the cyberattack.",
+      "exampleTranslation": "調查人員認為有一個小團體協助策劃了這起網路攻擊。",
+      "distractors": [
+        "瓦解",
+        "揭發",
+        "旁觀"
+      ],
+      "tags": [
+        "master",
+        "tech"
+      ]
+    },
+    {
+      "word": "outcry",
+      "phonetic": "/ˈaʊt.kraɪ/",
+      "partOfSpeech": "n.",
+      "translation": "強烈抗議、公憤、大聲疾呼",
+      "answer": "強烈抗議",
+      "example": "The sudden fare hike sparked a massive public outcry.",
+      "exampleTranslation": "票價突然調漲引發了大規模的公眾強烈抗議。",
+      "distractors": [
+        "熱烈歡迎",
+        "沉默順從",
+        "冷漠旁觀"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "outlaw",
+      "phonetic": "/ˈaʊt.lɑː/",
+      "partOfSpeech": "v./n.",
+      "translation": "立法禁止、宣布為非法；逃犯、不法之徒",
+      "answer": "立法禁止",
+      "example": "Several nations moved to outlaw single-use plastic bags.",
+      "exampleTranslation": "數個國家已著手立法禁止一次性塑膠袋。",
+      "distractors": [
+        "大力推廣",
+        "開放進口",
+        "減稅鼓勵"
+      ],
+      "tags": [
+        "law",
+        "env"
+      ]
+    },
+    {
+      "word": "outweigh",
+      "phonetic": "/ˌaʊtˈweɪ/",
+      "partOfSpeech": "v.",
+      "translation": "勝過、超過、比某事更重要",
+      "answer": "勝過",
+      "example": "The long-term health benefits far outweigh the initial costs.",
+      "exampleTranslation": "長期的健康益處遠遠勝過初期的成本。",
+      "distractors": [
+        "低於",
+        "抵銷",
+        "等同"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "overhaul",
+      "phonetic": "/ˈoʊ.vɚ.hɑːl/",
+      "partOfSpeech": "n./v.",
+      "translation": "徹底檢修、全面改革",
+      "answer": "徹底改革",
+      "example": "The ministry announced a complete overhaul of the pension system.",
+      "exampleTranslation": "該部會宣布對退休金制度進行徹底改革。",
+      "distractors": [
+        "微幅調整",
+        "維持現狀",
+        "局部廢除"
+      ],
+      "tags": [
+        "society",
+        "business"
+      ]
+    },
+    {
+      "word": "override",
+      "phonetic": "/ˌoʊ.vɚˈraɪd/",
+      "partOfSpeech": "v./n.",
+      "translation": "推翻、否決、凌駕於其上",
+      "answer": "推翻否決",
+      "example": "The parliament voted to override the president's veto.",
+      "exampleTranslation": "國會投票推翻了總統的否決權。",
+      "distractors": [
+        "追認核准",
+        "服從執行",
+        "延續保留"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "overturn",
+      "phonetic": "/ˌoʊ.vɚˈtɝːn/",
+      "partOfSpeech": "v.",
+      "translation": "推翻、撤銷判決；使翻覆",
+      "answer": "撤銷推翻",
+      "example": "The supreme court decided to overturn the lower court's ruling.",
+      "exampleTranslation": "最高法院決定撤銷推翻下級法院的裁決。",
+      "distractors": [
+        "維持原判",
+        "加重量刑",
+        "延期審理"
+      ],
+      "tags": [
+        "law",
+        "master"
+      ]
+    },
+    {
+      "word": "parliament",
+      "phonetic": "/ˈpɑːr.lə.mənt/",
+      "partOfSpeech": "n.",
+      "translation": "議會；國會（內閣制國家的最高立法機構）",
+      "answer": "議會",
+      "example": "The parliament voted overwhelmingly to pass the new environmental protection bill.",
+      "exampleTranslation": "議會以壓倒性多數表決通過了這項新的環境保護法案。",
+      "distractors": [
+        "內閣",
+        "法庭",
+        "政黨"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "partisan",
+      "phonetic": "/ˈpɑːr.tə.zən/",
+      "partOfSpeech": "adj.",
+      "translation": "偏袒黨派的；盲從特定政黨或派系的",
+      "answer": "偏袒黨派的",
+      "example": "Voters are growing tired of the endless partisan gridlock in the legislature.",
+      "exampleTranslation": "選民對立法機構中無休止的黨派僵局越來越感到厭倦。",
+      "distractors": [
+        "中立客觀的",
+        "民主開放的",
+        "激進革命的"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "patent",
+      "phonetic": "/ˈpæt.ənt/",
+      "partOfSpeech": "n./v.",
+      "translation": "專利；專利權；取得專利",
+      "answer": "專利權",
+      "example": "The biotech startup applied for a patent to protect its innovative vaccine formula.",
+      "exampleTranslation": "這家生技新創公司申請了專利權，以保護其創新的疫苗配方。",
+      "distractors": [
+        "著作權",
+        "保證金",
+        "營業執照"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "perpetuate",
+      "phonetic": "/pərˈpetʃ.u.eɪt/",
+      "partOfSpeech": "v.",
+      "translation": "使永久存在；使延續（尤指負面現象或觀念）",
+      "answer": "使延續",
+      "example": "Unchecked misinformation on social media can perpetuate harmful stereotypes.",
+      "exampleTranslation": "社群媒體上未經查證的假訊息可能會使有害的刻板印象持續存在。",
+      "distractors": [
+        "徹底根除",
+        "暫時擱置",
+        "大幅縮減"
+      ],
+      "tags": [
+        "society",
+        "academic"
+      ]
+    },
+    {
+      "word": "persecute",
+      "phonetic": "/ˈpɜːr.sə.kjuːt/",
+      "partOfSpeech": "v.",
+      "translation": "迫害；殘酷對待（常因種族、宗教或政見）",
+      "answer": "迫害",
+      "example": "History shows how authoritarian regimes often persecute political dissidents and minorities.",
+      "exampleTranslation": "歷史顯示威權政權經常迫害政治異議人士與少數群體。",
+      "distractors": [
+        "庇護",
+        "表揚",
+        "起訴"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "petition",
+      "phonetic": "/pəˈtɪʃ.ən/",
+      "partOfSpeech": "n./v.",
+      "translation": "請願書；連署；正式請求",
+      "answer": "請願書",
+      "example": "Over fifty thousand citizens signed a petition demanding stricter regulations on factory emissions.",
+      "exampleTranslation": "超過五萬名公民簽署了一份請願書，要求對工廠排放實施更嚴格的法規。",
+      "distractors": [
+        "傳票",
+        "判決書",
+        "備忘錄"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "plausible",
+      "phonetic": "/ˈplɔː.zə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "看似合理的；言之成理的；可信的",
+      "answer": "看似合理的",
+      "example": "The suspect offered a plausible explanation for his whereabouts on the night of the incident.",
+      "exampleTranslation": "嫌犯對案發當晚的行蹤提出了一個看似合理的解釋。",
+      "distractors": [
+        "荒謬絕倫的",
+        "顯而易見的",
+        "毫無根據的"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "plight",
+      "phonetic": "/plaɪt/",
+      "partOfSpeech": "n.",
+      "translation": "困境；苦境；艱難處境",
+      "answer": "困境",
+      "example": "The documentary brought international attention to the plight of displaced families.",
+      "exampleTranslation": "這部紀錄片讓國際社會關注流離失所家庭的困境。",
+      "distractors": [
+        "榮耀",
+        "特權",
+        "轉機"
+      ],
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "word": "polarize",
+      "phonetic": "/ˈpoʊ.lə.raɪz/",
+      "partOfSpeech": "v.",
+      "translation": "使兩極化；使嚴重對立",
+      "answer": "使兩極化",
+      "example": "Sensational headlines tend to polarize public opinion rather than foster constructive dialogue.",
+      "exampleTranslation": "聳動的標題往往會使公眾輿論兩極化，而非促進建設性的對話。",
+      "distractors": [
+        "使和解",
+        "使統一",
+        "使淡化"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "pollutant",
+      "phonetic": "/pəˈluː.tənt/",
+      "partOfSpeech": "n.",
+      "translation": "污染物；致污物質",
+      "answer": "污染物",
+      "example": "Industrial runoff remains a major pollutant threatening coastal marine ecosystems.",
+      "exampleTranslation": "工業廢水排放仍然是威脅沿海海洋生態系統的主要污染物。",
+      "distractors": [
+        "催化劑",
+        "副產品",
+        "防腐劑"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "precaution",
+      "phonetic": "/prɪˈkɔː.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "預防措施；防範；戒備",
+      "answer": "預防措施",
+      "example": "Officials closed the coastal highway as a precaution ahead of the approaching typhoon.",
+      "exampleTranslation": "官員在颱風逼近前封閉了濱海公路作為預防措施。",
+      "distractors": [
+        "補救辦法",
+        "懲罰條款",
+        "緊急避難"
+      ],
+      "tags": [
+        "society",
+        "env"
+      ]
+    },
+    {
+      "word": "precedent",
+      "phonetic": "/ˈpres.ɪ.dənt/",
+      "partOfSpeech": "n.",
+      "translation": "先例；前例；判例",
+      "answer": "先例",
+      "example": "The Supreme Court ruling set an important legal precedent for digital privacy cases.",
+      "exampleTranslation": "最高法院的這項裁決為數位隱私案件樹立了重要的法律先例。",
+      "distractors": [
+        "條約",
+        "草案",
+        "假設"
+      ],
+      "tags": [
+        "law",
+        "academic"
+      ]
+    },
+    {
+      "word": "prejudice",
+      "phonetic": "/ˈpredʒ.ə.dɪs/",
+      "partOfSpeech": "n./v.",
+      "translation": "偏見；成見；損害",
+      "answer": "偏見",
+      "example": "Blind prejudice can prevent us from evaluating people and ideas fairly.",
+      "exampleTranslation": "盲目的偏見會阻礙我們公正地評估他人與想法。",
+      "distractors": [
+        "共識",
+        "同理心",
+        "客觀性"
+      ],
+      "tags": [
+        "society",
+        "mindset"
+      ]
+    },
+    {
+      "word": "premise",
+      "phonetic": "/ˈprem.ɪs/",
+      "partOfSpeech": "n.",
+      "translation": "前提；假設；（邏輯推論的）依據",
+      "answer": "前提",
+      "example": "The entire economic forecast rests on the premise that inflation will continue to cool.",
+      "exampleTranslation": "整份經濟預測都建立在通膨將持續降溫的前提之上。",
+      "distractors": [
+        "結論",
+        "推論",
+        "悖論"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "preserve",
+      "phonetic": "/prɪˈzɜːrv/",
+      "partOfSpeech": "v.",
+      "translation": "保存；維護；保護（文化、環境或權益）",
+      "answer": "保存維護",
+      "example": "Local communities are working together to preserve the historic neighborhood from demolition.",
+      "exampleTranslation": "當地社區正攜手合作，保存這座歷史街區免遭拆除。",
+      "distractors": [
+        "徹底摧毀",
+        "強制徵收",
+        "全面翻新"
+      ],
+      "tags": [
+        "culture",
+        "env"
+      ]
+    },
+    {
+      "word": "prevail",
+      "phonetic": "/prɪˈveɪl/",
+      "partOfSpeech": "v.",
+      "translation": "盛行；佔優勢；最終獲勝",
+      "answer": "佔上風",
+      "example": "Despite initial setbacks, we believe that truth and justice will eventually prevail.",
+      "exampleTranslation": "儘管起初遭遇挫折，我們相信真理與正義終將獲勝。",
+      "distractors": [
+        "退縮",
+        "瓦解",
+        "妥協"
+      ],
+      "tags": [
+        "mindset",
+        "society"
+      ]
+    },
+    {
+      "word": "prevalent",
+      "phonetic": "/ˈprev.əl.ənt/",
+      "partOfSpeech": "adj.",
+      "translation": "普遍存在的；盛行的；廣泛流傳的",
+      "answer": "普遍盛行的",
+      "example": "Remote work has become increasingly prevalent across the technology sector in recent years.",
+      "exampleTranslation": "近年來，遠距工作在科技產業中變得越來越普遍。",
+      "distractors": [
+        "罕見稀有的",
+        "過時陳舊的",
+        "零星分散的"
+      ],
+      "tags": [
+        "society",
+        "academic"
+      ]
+    },
+    {
+      "word": "prohibit",
+      "phonetic": "/prəˈhɪb.ɪt/",
+      "partOfSpeech": "v.",
+      "translation": "明令禁止；阻止；使不可能",
+      "answer": "禁止",
+      "example": "New municipal laws prohibit single-use plastic bags at all major retail stores.",
+      "exampleTranslation": "新的市政法規禁止所有大型零售商店提供一次性塑膠袋。",
+      "distractors": [
+        "鼓勵",
+        "默許",
+        "豁免"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "propaganda",
+      "phonetic": "/ˌprɑː.pəˈɡæn.də/",
+      "partOfSpeech": "n.",
+      "translation": "政治宣傳；思想灌輸（尤指偏頗或誤導性資訊）",
+      "answer": "政治宣傳",
+      "example": "Critics warned that state-controlled media was spreading propaganda to manipulate public sentiment.",
+      "exampleTranslation": "評論者警告，國營媒體正在散播政治宣傳以操縱公眾情緒。",
+      "distractors": [
+        "調查報導",
+        "學術論文",
+        "民意調查"
+      ],
+      "tags": [
+        "media",
+        "society"
+      ]
+    },
+    {
+      "word": "prosecute",
+      "phonetic": "/ˈprɑː.sə.kjuːt/",
+      "partOfSpeech": "v.",
+      "translation": "起訴；檢控；依法追究",
+      "answer": "起訴",
+      "example": "The district attorney decided to prosecute the executives for insider trading.",
+      "exampleTranslation": "地方檢察官決定對這些高層主管提起內線交易的起訴。",
+      "distractors": [
+        "赦免",
+        "辯護",
+        "迫害"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "word": "prosperity",
+      "phonetic": "/prɑːˈsper.ə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "繁榮；興旺；經濟富裕",
+      "answer": "繁榮",
+      "example": "Long-term investment in education and infrastructure is essential for national prosperity.",
+      "exampleTranslation": "對教育與基礎建設的長期投資對國家繁榮至關重要。",
+      "distractors": [
+        "蕭條",
+        "動盪",
+        "貧困"
+      ],
+      "tags": [
+        "econ",
+        "society"
+      ]
+    },
+    {
+      "word": "provoke",
+      "phonetic": "/prəˈvoʊk/",
+      "partOfSpeech": "v.",
+      "translation": "挑釁；激怒；引發（反應或討論）",
+      "answer": "挑釁引發",
+      "example": "The diplomat chose his words carefully so as not to provoke an unnecessary crisis.",
+      "exampleTranslation": "這位外交官謹慎措辭，以免引發不必要的危機。",
+      "distractors": [
+        "安撫平息",
+        "刻意迴避",
+        "圓滿解決"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "prudent",
+      "phonetic": "/ˈpruː.dənt/",
+      "partOfSpeech": "adj.",
+      "translation": "審慎的；深謀遠慮的；精明穩健的",
+      "answer": "審慎的",
+      "example": "Financial advisors recommend taking a prudent approach when investing in volatile markets.",
+      "exampleTranslation": "理財顧問建議在波動劇烈的市場投資時採取審慎的態度。",
+      "distractors": [
+        "魯莽的",
+        "盲目的",
+        "揮霍的"
+      ],
+      "tags": [
+        "mindset",
+        "econ"
+      ]
+    },
+    {
+      "word": "quantify",
+      "phonetic": "/ˈkwɑːn.tə.faɪ/",
+      "partOfSpeech": "v.",
+      "translation": "量化；確定……的數量",
+      "answer": "量化",
+      "example": "Researchers are trying to quantify the economic cost of urban air pollution.",
+      "exampleTranslation": "研究人員正試圖量化都市空氣污染所帶來的經濟成本。",
+      "distractors": [
+        "簡化",
+        "誇大",
+        "猜測"
+      ],
+      "tags": [
+        "academic",
+        "science"
+      ]
+    },
+    {
+      "word": "quarantine",
+      "phonetic": "/ˈkwɔːr.ən.tiːn/",
+      "partOfSpeech": "n./v.",
+      "translation": "隔離；檢疫隔離期",
+      "answer": "檢疫隔離",
+      "example": "Travelers arriving from affected regions were required to undergo a seven-day quarantine.",
+      "exampleTranslation": "來自疫區的旅客必須接受為期七天的檢疫隔離。",
+      "distractors": [
+        "自由通行",
+        "公開集會",
+        "緊急疏散"
+      ],
+      "tags": [
+        "society",
+        "science"
+      ]
+    },
+    {
+      "word": "radical",
+      "phonetic": "/ˈræd.ɪ.kəl/",
+      "partOfSpeech": "adj.",
+      "translation": "激進的；根本的；徹底變革的",
+      "answer": "激進徹底的",
+      "example": "The committee proposed a radical overhaul of the country's outdated tax system.",
+      "exampleTranslation": "該委員會提議對該國過時的稅制進行徹底的改革。",
+      "distractors": [
+        "保守漸進的",
+        "微不足道的",
+        "敷衍表面的"
+      ],
+      "tags": [
+        "society",
+        "mindset"
+      ]
+    },
+    {
+      "word": "ratify",
+      "phonetic": "/ˈræt.ə.faɪ/",
+      "partOfSpeech": "v.",
+      "translation": "正式批准；簽署生效（條約、協議等）",
+      "answer": "正式批准",
+      "example": "Member states must ratify the climate accord before it can take legal effect.",
+      "exampleTranslation": "各成員國必須正式批准這項氣候協議，它才能產生法律效力。",
+      "distractors": [
+        "單方廢除",
+        "無限延後",
+        "公開否決"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "rational",
+      "phonetic": "/ˈræʃ.ən.əl/",
+      "partOfSpeech": "adj.",
+      "translation": "理性的；合理的；有邏輯依據的",
+      "answer": "理性的",
+      "example": "We need a rational debate based on verified data rather than emotional rhetoric.",
+      "exampleTranslation": "我們需要一場基於經過驗證數據的理性辯論，而不是情緒化的修辭。",
+      "distractors": [
+        "衝動的",
+        "荒誕的",
+        "迷信的"
+      ],
+      "tags": [
+        "logic",
+        "mindset"
+      ]
+    },
+    {
+      "word": "reckless",
+      "phonetic": "/ˈrek.ləs/",
+      "partOfSpeech": "adj.",
+      "translation": "魯莽的；不計後果的；輕率的",
+      "answer": "魯莽的",
+      "example": "Reckless lending practices by major banks contributed directly to the financial collapse.",
+      "exampleTranslation": "大型銀行魯莽的放貸行為直接導致了金融崩盤。",
+      "distractors": [
+        "謹慎的",
+        "保守的",
+        "冷靜的"
+      ],
+      "tags": [
+        "mindset",
+        "law"
+      ]
+    },
+    {
+      "word": "reconcile",
+      "phonetic": "/ˈrek.ən.saɪl/",
+      "partOfSpeech": "v.",
+      "translation": "使和解；調和；使一致",
+      "answer": "和解調和",
+      "example": "The mediator worked tirelessly to reconcile the conflicting demands of labor and management.",
+      "exampleTranslation": "調解員不遺餘力地試圖調和勞資雙方互相衝突的要求。",
+      "distractors": [
+        "激化衝突",
+        "徹底決裂",
+        "挑撥離間"
+      ],
+      "tags": [
+        "society",
+        "business"
+      ]
+    },
+    {
+      "word": "rectify",
+      "phonetic": "/ˈrek.tə.faɪ/",
+      "partOfSpeech": "v.",
+      "translation": "糾正；修正；補救（錯誤或缺失）",
+      "answer": "糾正修正",
+      "example": "The software company issued an urgent update to rectify the security vulnerability.",
+      "exampleTranslation": "這家軟體公司發布了緊急更新，以修正這項安全漏洞。",
+      "distractors": [
+        "掩蓋隱瞞",
+        "刻意忽略",
+        "惡化擴大"
+      ],
+      "tags": [
+        "logic",
+        "business"
+      ]
+    },
+    {
+      "word": "redundant",
+      "phonetic": "/rɪˈdʌn.dənt/",
+      "partOfSpeech": "adj.",
+      "translation": "多餘的；冗贅的；被裁員的",
+      "answer": "多餘冗贅的",
+      "example": "The editor removed several redundant paragraphs to make the policy brief more concise.",
+      "exampleTranslation": "編輯刪除了幾段多餘的文字，使這份政策簡報更加簡潔。",
+      "distractors": [
+        "不可或缺的",
+        "簡潔扼要的",
+        "精準到位的"
+      ],
+      "tags": [
+        "academic",
+        "business"
+      ]
+    },
+    {
+      "word": "referendum",
+      "phonetic": "/ˌref.əˈren.dəm/",
+      "partOfSpeech": "n.",
+      "translation": "公民投票；全民公投",
+      "answer": "公民投票",
+      "example": "The government decided to hold a national referendum on whether to phase out nuclear power.",
+      "exampleTranslation": "政府決定針對是否逐步淘汰核電舉行全國性公民投票。",
+      "distractors": [
+        "行政命令",
+        "內閣改組",
+        "秘密協商"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "reform",
+      "phonetic": "/rɪˈfɔːrm/",
+      "partOfSpeech": "n./v.",
+      "translation": "改革；革新；改善制度",
+      "answer": "改革",
+      "example": "Public pressure has accelerated calls for comprehensive healthcare reform.",
+      "exampleTranslation": "公眾壓力加速了要求全面醫療改革的呼聲。",
+      "distractors": [
+        "復辟",
+        "停滯",
+        "壟斷"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "refugee",
+      "phonetic": "/ˌref.juˈdʒiː/",
+      "partOfSpeech": "n.",
+      "translation": "難民；逃亡者",
+      "answer": "難民",
+      "example": "International relief agencies set up temporary shelters to assist every refugee crossing the border.",
+      "exampleTranslation": "國際救援機構設立了臨時避難所，以協助每一位越過邊境的難民。",
+      "distractors": [
+        "外交官",
+        "觀光客",
+        "投資客"
+      ],
+      "tags": [
+        "society"
+      ]
+    },
+    {
+      "word": "refute",
+      "phonetic": "/rɪˈfjuːt/",
+      "partOfSpeech": "v.",
+      "translation": "反駁；駁斥；證明……有誤",
+      "answer": "反駁",
+      "example": "The scientist presented new experimental evidence to refute the flawed theory.",
+      "exampleTranslation": "這位科學家提出了新的實驗證據，以反駁這個有瑕疵的理論。",
+      "distractors": [
+        "附和",
+        "承認",
+        "背書"
+      ],
+      "tags": [
+        "logic",
+        "academic"
+      ]
+    },
+    {
+      "word": "regime",
+      "phonetic": "/reɪˈʒiːm/",
+      "partOfSpeech": "n.",
+      "translation": "政權；統治制度；管理體制",
+      "answer": "政權",
+      "example": "Sanctions were imposed to pressure the authoritarian regime into respecting human rights.",
+      "exampleTranslation": "實施制裁是為了向該威權政權施壓，迫使其尊重人權。",
+      "distractors": [
+        "選區",
+        "憲法",
+        "商會"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "regulate",
+      "phonetic": "/ˈreɡ.jə.leɪt/",
+      "partOfSpeech": "v.",
+      "translation": "管制；規範；調節",
+      "answer": "管制規範",
+      "example": "Lawmakers are debating how best to regulate artificial intelligence without stifling innovation.",
+      "exampleTranslation": "立法者正在辯論如何在不扼殺創新的情況下妥善規範人工智慧。",
+      "distractors": [
+        "放任不管",
+        "全面開放",
+        "私下包庇"
+      ],
+      "tags": [
+        "law",
+        "econ"
+      ]
+    },
+    {
+      "word": "rehabilitate",
+      "phonetic": "/ˌriː.həˈbɪl.ɪ.teɪt/",
+      "partOfSpeech": "v.",
+      "translation": "使康復；使重返社會；修復名譽",
+      "answer": "使復原重返",
+      "example": "The prison program focuses on education and job training to rehabilitate nonviolent offenders.",
+      "exampleTranslation": "這項監獄計畫著重於教育和職業訓練，以協助非暴力受刑人重返社會。",
+      "distractors": [
+        "永久隔離",
+        "加重處罰",
+        "公開羞辱"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "relevant",
+      "phonetic": "/ˈrel.ə.vənt/",
+      "partOfSpeech": "adj.",
+      "translation": "相關的；切題的；有實際意義的",
+      "answer": "相關切題的",
+      "example": "Please ensure that all cited statistics are directly relevant to the central argument.",
+      "exampleTranslation": "請確保所有引用的統計數據都與核心論點直接相關。",
+      "distractors": [
+        "毫不相干的",
+        "模稜兩可的",
+        "過時失效的"
+      ],
+      "tags": [
+        "academic",
+        "logic"
+      ]
+    },
+    {
+      "word": "reluctant",
+      "phonetic": "/rɪˈlʌk.tənt/",
+      "partOfSpeech": "adj.",
+      "translation": "不情願的；勉強的；猶豫的",
+      "answer": "不情願的",
+      "example": "Many small businesses were reluctant to adopt the new digital system due to high upfront costs.",
+      "exampleTranslation": "由於前期成本高昂，許多小型企業不情願採用這套新的數位系統。",
+      "distractors": [
+        "熱切積極的",
+        "欣然同意的",
+        "果斷堅決的"
+      ],
+      "tags": [
+        "mindset",
+        "business"
+      ]
+    },
+    {
+      "word": "remedy",
+      "phonetic": "/ˈrem.ə.di/",
+      "partOfSpeech": "n./v.",
+      "translation": "補救辦法；治療方法；糾正改善",
+      "answer": "補救辦法",
+      "example": "Higher interest rates alone may not be an effective remedy for supply-chain inflation.",
+      "exampleTranslation": "單靠提高利率可能不是解決供應鏈通膨的有效補救辦法。",
+      "distractors": [
+        "根本病因",
+        "潛在風險",
+        "附帶損害"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "renewable",
+      "phonetic": "/rɪˈnuː.ə.bəl/",
+      "partOfSpeech": "adj.",
+      "translation": "可再生的；可續約的",
+      "answer": "可再生的",
+      "example": "Expanding solar and wind capacity is vital for transitioning to renewable energy.",
+      "exampleTranslation": "擴大太陽能和風能發電量對於轉型至可再生能源至關重要。",
+      "distractors": [
+        "耗竭性的",
+        "一次性的",
+        "高污染的"
+      ],
+      "tags": [
+        "env",
+        "science"
+      ]
+    },
+    {
+      "word": "repeal",
+      "phonetic": "/rɪˈpiːl/",
+      "partOfSpeech": "v./n.",
+      "translation": "廢除；撤銷（法律或規定）",
+      "answer": "廢除法律",
+      "example": "Civil rights advocates campaigned for decades to repeal the discriminatory statute.",
+      "exampleTranslation": "民權倡議者奔走數十年，致力於廢除這項歧視性的法規。",
+      "distractors": [
+        "制定頒布",
+        "嚴格執行",
+        "延長效期"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "repercussion",
+      "phonetic": "/ˌriː.pərˈkʌʃ.ən/",
+      "partOfSpeech": "n.",
+      "translation": "（行為或事件的）間接後果；餘波；深遠影響",
+      "answer": "餘波後果",
+      "example": "A sudden interest rate hike could trigger a serious economic repercussion across emerging markets.",
+      "exampleTranslation": "突然升息可能會在新興市場引發嚴重的經濟餘波。",
+      "distractors": [
+        "先決條件",
+        "起始動機",
+        "預期收益"
+      ],
+      "tags": [
+        "econ",
+        "society"
+      ]
+    },
+    {
+      "word": "repress",
+      "phonetic": "/rɪˈpres/",
+      "partOfSpeech": "v.",
+      "translation": "鎮壓；壓制；抑鬱（情感、抗議或自由）",
+      "answer": "鎮壓壓制",
+      "example": "Censorship laws were used to repress independent journalism and peaceful assembly.",
+      "exampleTranslation": "審查法被用來壓制獨立新聞報導與和平集會。",
+      "distractors": [
+        "保障扶持",
+        "公開倡議",
+        "完全解放"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    },
+    {
+      "word": "restrain",
+      "phonetic": "/rɪˈstreɪn/",
+      "partOfSpeech": "v.",
+      "translation": "克制；抑制；約束",
+      "answer": "克制約束",
+      "example": "Central banks often raise borrowing costs to restrain excessive consumer spending.",
+      "exampleTranslation": "央行經常提高借貸成本，以抑制過度的消費支出。",
+      "distractors": [
+        "放縱刺激",
+        "刻意挑動",
+        "全面鬆綁"
+      ],
+      "tags": [
+        "mindset",
+        "econ"
+      ]
+    },
+    {
+      "word": "restrict",
+      "phonetic": "/rɪˈstrɪkt/",
+      "partOfSpeech": "v.",
+      "translation": "限制；限定（範圍、數量或自由）",
+      "answer": "限制",
+      "example": "The city plans to restrict heavy truck traffic in the downtown core during peak hours.",
+      "exampleTranslation": "該市計畫在尖峰時段限制重型卡車進入市中心核心區。",
+      "distractors": [
+        "擴張",
+        "豁免",
+        "獎勵"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "retaliate",
+      "phonetic": "/rɪˈtæl.i.eɪt/",
+      "partOfSpeech": "v.",
+      "translation": "報復；反擊；回敬",
+      "answer": "報復反擊",
+      "example": "Analysts warned that the trading partner might retaliate with higher tariffs on agricultural exports.",
+      "exampleTranslation": "分析師警告，該貿易夥伴可能會對農產品出口加徵更高關稅作為報復。",
+      "distractors": [
+        "主動讓步",
+        "善意協商",
+        "單方撤軍"
+      ],
+      "tags": [
+        "society",
+        "econ"
+      ]
+    },
+    {
+      "word": "revenue",
+      "phonetic": "/ˈrev.ə.nuː/",
+      "partOfSpeech": "n.",
+      "translation": "營收；稅收；財政收入",
+      "answer": "營收收入",
+      "example": "Tourism remains a vital source of tax revenue for many island nations.",
+      "exampleTranslation": "觀光業對許多島國而言仍是至關重要的稅收來源。",
+      "distractors": [
+        "債務赤字",
+        "營運成本",
+        "資本損失"
+      ],
+      "tags": [
+        "econ",
+        "business"
+      ]
+    },
+    {
+      "word": "revoke",
+      "phonetic": "/rɪˈvoʊk/",
+      "partOfSpeech": "v.",
+      "translation": "撤銷；吊銷；廢止（執照、許可或權利）",
+      "answer": "撤銷吊銷",
+      "example": "Regulators threatened to revoke the airline's operating license after repeated safety violations.",
+      "exampleTranslation": "在屢次違反安全規定後，監管機構威脅要吊銷該航空公司的營運執照。",
+      "distractors": [
+        "核發授予",
+        "自動續約",
+        "破格晉升"
+      ],
+      "tags": [
+        "law",
+        "business"
+      ]
+    },
+    {
+      "word": "rhetoric",
+      "phonetic": "/ˈret.ər.ɪk/",
+      "partOfSpeech": "n.",
+      "translation": "修辭；花言巧語；誇張缺乏實質的言辭",
+      "answer": "修辭空談",
+      "example": "Voters looked past the candidate's fiery rhetoric and asked for concrete policy details.",
+      "exampleTranslation": "選民看穿了候選人激昂的修辭，要求提出具體的政策細節。",
+      "distractors": [
+        "實證數據",
+        "執行細則",
+        "財務報表"
+      ],
+      "tags": [
+        "media",
+        "academic"
+      ]
+    },
+    {
+      "word": "rigorous",
+      "phonetic": "/ˈrɪɡ.ər.əs/",
+      "partOfSpeech": "adj.",
+      "translation": "嚴謹的；嚴格的；徹底周密的",
+      "answer": "嚴謹嚴格的",
+      "example": "Every clinical trial must pass a rigorous peer-review process before publication.",
+      "exampleTranslation": "每項臨床試驗在發表前都必須通過嚴謹的同儕審查程序。",
+      "distractors": [
+        "草率敷衍的",
+        "寬鬆隨便的",
+        "主觀武斷的"
+      ],
+      "tags": [
+        "academic",
+        "science"
+      ]
+    },
+    {
+      "word": "robust",
+      "phonetic": "/roʊˈbʌst/",
+      "partOfSpeech": "adj.",
+      "translation": "強健的；穩健有力的；經得起考驗的",
+      "answer": "穩健強韌的",
+      "example": "A robust cybersecurity framework is essential for protecting critical hospital networks.",
+      "exampleTranslation": "穩健的網路安全架構對於保護關鍵的醫院網路系統至關重要。",
+      "distractors": [
+        "脆弱不堪的",
+        "搖搖欲墜的",
+        "虛有其表的"
+      ],
+      "tags": [
+        "tech",
+        "econ"
+      ]
+    },
+    {
+      "word": "sabotage",
+      "phonetic": "/ˈsæb.ə.tɑːʒ/",
+      "partOfSpeech": "v./n.",
+      "translation": "蓄意破壞；暗中阻撓；破壞行動",
+      "answer": "蓄意破壞",
+      "example": "Authorities are investigating whether the power outage was caused by technical failure or sabotage.",
+      "exampleTranslation": "當局正在調查這起停電究竟是技術故障還是蓄意破壞所致。",
+      "distractors": [
+        "例行維修",
+        "緊急救援",
+        "技術升級"
+      ],
+      "tags": [
+        "law",
+        "society"
+      ]
+    },
+    {
+      "word": "sanction",
+      "phonetic": "/ˈsæŋk.ʃən/",
+      "partOfSpeech": "n./v.",
+      "translation": "制裁；懲罰性措施；正式批准",
+      "answer": "制裁",
+      "example": "The council voted to impose an economic sanction on exports of dual-use technology.",
+      "exampleTranslation": "理事會投票決定對軍民兩用技術的出口實施經濟制裁。",
+      "distractors": [
+        "補貼",
+        "減稅",
+        "特赦"
+      ],
+      "tags": [
+        "law",
+        "econ"
+      ]
+    },
+    {
+      "word": "scandal",
+      "phonetic": "/ˈskæn.dəl/",
+      "partOfSpeech": "n.",
+      "translation": "醜聞；公憤事件",
+      "answer": "醜聞",
+      "example": "The bribery scandal forced two senior cabinet ministers to resign within a week.",
+      "exampleTranslation": "這起賄賂醜聞迫使兩名資深內閣部長在一週內辭職。",
+      "distractors": [
+        "政績",
+        "典範",
+        "嘉獎"
+      ],
+      "tags": [
+        "society",
+        "media"
+      ]
+    },
+    {
+      "word": "scarcity",
+      "phonetic": "/ˈsker.sə.ti/",
+      "partOfSpeech": "n.",
+      "translation": "匱乏；稀缺；供不應求",
+      "answer": "匱乏稀缺",
+      "example": "Prolonged drought has worsened water scarcity across several agricultural provinces.",
+      "exampleTranslation": "長期的乾旱加劇了多個農業省份的水資源匱乏。",
+      "distractors": [
+        "產能過剩",
+        "供過於求",
+        "資源浪費"
+      ],
+      "tags": [
+        "econ",
+        "env"
+      ]
+    },
+    {
+      "word": "scrutiny",
+      "phonetic": "/ˈskruː.tən.i/",
+      "partOfSpeech": "n.",
+      "translation": "仔細審查；嚴密檢視；監督",
+      "answer": "嚴密審查",
+      "example": "Major tech platforms are facing intense public scrutiny over how they handle user data.",
+      "exampleTranslation": "大型科技平台在處理用戶數據的方式上正面臨嚴密的公眾檢視。",
+      "distractors": [
+        "公眾冷漠",
+        "高度共識",
+        "無條件信任"
+      ],
+      "tags": [
+        "media",
+        "law"
+      ]
+    },
+    {
+      "word": "segregate",
+      "phonetic": "/ˈseɡ.rɪ.ɡeɪt/",
+      "partOfSpeech": "v.",
+      "translation": "隔離；分開；實行種族或群體隔離",
+      "answer": "隔離分開",
+      "example": "Laws enacted in the 1960s made it illegal to segregate students in public schools by race.",
+      "exampleTranslation": "1960 年代頒布的法律規定，在公立學校中依種族隔離學生屬違法行為。",
+      "distractors": [
+        "融合包容",
+        "平等對待",
+        "隨機編班"
+      ],
+      "tags": [
+        "society",
+        "law"
+      ]
+    }
+  ]
+}

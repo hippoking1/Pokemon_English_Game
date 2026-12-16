@@ -185,7 +185,7 @@ describe('QuestionEngine', () => {
     expect(buildClozeRegex('a').test('Cats sleep all day.')).toBe(false);
   });
 
-  it('consolidates all core and MOE 1200 words into unified Lv.1-Lv.10 builtin packs without duplicates', () => {
+  it('consolidates all core, MOE 1200, and advanced Lv.7-Lv.10 words into unified Lv.1-Lv.10 builtin packs without duplicates', () => {
     expect(BUILTIN_QUESTION_PACKS.map((p) => p.levelTier)).toEqual([
       1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
     ]);
@@ -197,18 +197,22 @@ describe('QuestionEngine', () => {
     for (const pack of BUILTIN_QUESTION_PACKS) {
       expect(pack.isBuiltin).toBe(true);
       expect(pack.id).toBe(`builtin-lv${pack.levelTier}`);
+      expect(pack.entries.length).toBeGreaterThanOrEqual(160);
+      if (pack.levelTier >= 7) {
+        expect(pack.entries.length).toBe(200);
+      }
       for (const entry of pack.entries) {
         total += 1;
         expect(allIds.has(entry.id)).toBe(false);
         expect(allWords.has(entry.word)).toBe(false);
         allIds.add(entry.id);
         allWords.add(entry.word);
-        if (entry.id.startsWith('moe-')) {
+        if (entry.id.startsWith('moe-') || entry.id.startsWith('adv-')) {
           expect(buildClozeRegex(entry.word).test(entry.example)).toBe(true);
         }
       }
     }
 
-    expect(total).toBe(1324);
+    expect(total).toBe(2044);
   });
 });
