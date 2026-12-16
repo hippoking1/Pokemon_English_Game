@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BUILTIN_QUESTION_PACKS, MOE_1200_PACKS } from '../../data/packs';
+import { BUILTIN_QUESTION_PACKS } from '../../data/packs';
 import { GRAMMAR_TEMPLATES } from '../../data/packs/grammar-templates';
 import {
   buildClozeRegex,
@@ -185,22 +185,30 @@ describe('QuestionEngine', () => {
     expect(buildClozeRegex('a').test('Cats sleep all day.')).toBe(false);
   });
 
-  it('includes all 1200 MOE vocabulary entries across Lv.1-Lv.6 with valid cloze examples and unique IDs', () => {
-    expect(MOE_1200_PACKS.length).toBe(6);
+  it('consolidates all core and MOE 1200 words into unified Lv.1-Lv.10 builtin packs without duplicates', () => {
+    expect(BUILTIN_QUESTION_PACKS.map((p) => p.levelTier)).toEqual([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
+    ]);
+
     const allIds = new Set<string>();
+    const allWords = new Set<string>();
     let total = 0;
 
-    for (const pack of MOE_1200_PACKS) {
+    for (const pack of BUILTIN_QUESTION_PACKS) {
       expect(pack.isBuiltin).toBe(true);
-      expect(pack.entries.length).toBeGreaterThan(100);
+      expect(pack.id).toBe(`builtin-lv${pack.levelTier}`);
       for (const entry of pack.entries) {
         total += 1;
         expect(allIds.has(entry.id)).toBe(false);
+        expect(allWords.has(entry.word)).toBe(false);
         allIds.add(entry.id);
-        expect(buildClozeRegex(entry.word).test(entry.example)).toBe(true);
+        allWords.add(entry.word);
+        if (entry.id.startsWith('moe-')) {
+          expect(buildClozeRegex(entry.word).test(entry.example)).toBe(true);
+        }
       }
     }
 
-    expect(total).toBe(1200);
+    expect(total).toBe(1324);
   });
 });

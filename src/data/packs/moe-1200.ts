@@ -1,6 +1,4 @@
 import type { QuestionPack, VocabEntry } from '../../types/domain';
-import { CORE_PACKS_LV1_5 } from './core-lv1-5';
-import { CORE_PACKS_LV6_10 } from './core-lv6-10';
 import moeLv1 from './moe-1200/moe-lv1.json';
 import moeLv2 from './moe-1200/moe-lv2.json';
 import moeLv3 from './moe-1200/moe-lv3.json';
@@ -27,61 +25,67 @@ interface RawMoePack {
   readonly entries: readonly RawMoeEntry[];
 }
 
-// 與既有核心題庫共用相同 wordId，避免同時啟用時重複出題並共享 Leitner SRS 記憶紀錄
-const CORE_ID_BY_WORD = new Map<string, string>();
-for (const pack of [...CORE_PACKS_LV1_5, ...CORE_PACKS_LV6_10]) {
-  for (const entry of pack.entries) {
-    CORE_ID_BY_WORD.set(entry.word, entry.id);
+const RAW_MOE_BY_TIER: Readonly<Record<number, RawMoePack>> = {
+  1: moeLv1,
+  2: moeLv2,
+  3: moeLv3,
+  4: moeLv4,
+  5: moeLv5,
+  6: moeLv6,
+};
+
+/**
+ * 將教育部 1200 基本英語字彙（Lv.1–Lv.6）去重後直接整合進既有的 Lv.1–Lv.10 內建核心題庫，
+ * 讓題庫工作坊維持精簡的 10 個分級題庫包，同時保留既有 core-* wordId 與 SRS 記憶紀錄相容性。
+ */
+export function mergeMoeIntoBuiltinPacks(
+  corePacks: readonly QuestionPack[],
+): readonly QuestionPack[] {
+  const existingWords = new Set<string>();
+  const usedIds = new Set<string>();
+
+  for (const pack of corePacks) {
+    for (const entry of pack.entries) {
+      existingWords.add(entry.word);
+      usedIds.add(entry.id);
+    }
   }
-}
 
-const usedMoeIds = new Set<string>();
+  return corePacks.map((pack) => {
+    const rawMoe = RAW_MOE_BY_TIER[pack.levelTier];
+    if (!rawMoe) return pack;
 
-function toBuiltinPack(id: string, raw: RawMoePack): QuestionPack {
-  const entries: VocabEntry[] = raw.entries.map((item) => {
-    let entryId = CORE_ID_BY_WORD.get(item.word);
-    if (!entryId) {
+    const appended: VocabEntry[] = [];
+    for (const item of rawMoe.entries) {
+      if (existingWords.has(item.word)) continue;
+      existingWords.add(item.word);
+
       const slug = item.word
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
         .replace(/^-|-$/g, '');
       const baseId = `moe-${slug}`;
-      entryId = usedMoeIds.has(baseId) ? `${baseId}-cap` : baseId;
+      const id = usedIds.has(baseId) ? `${baseId}-cap` : baseId;
+      usedIds.add(id);
+
+      appended.push({
+        id,
+        word: item.word,
+        phonetic: item.phonetic,
+        partOfSpeech: item.partOfSpeech,
+        translation: item.translation,
+        answer: item.answer,
+        example: item.example,
+        exampleTranslation: item.exampleTranslation,
+        distractors: item.distractors,
+        tags: item.tags,
+      });
     }
-    usedMoeIds.add(entryId);
 
     return {
-      id: entryId,
-      word: item.word,
-      phonetic: item.phonetic,
-      partOfSpeech: item.partOfSpeech,
-      translation: item.translation,
-      answer: item.answer,
-      example: item.example,
-      exampleTranslation: item.exampleTranslation,
-      distractors: item.distractors,
-      tags: item.tags,
+      ...pack,
+      description: `${pack.description}｜含教育部 1200 基本字彙`,
+      entries: [...pack.entries, ...appended],
     };
   });
-
-  return {
-    id,
-    name: raw.name,
-    description: raw.description,
-    levelTier: raw.levelTier,
-    isBuiltin: true,
-    enabled: true,
-    author: '教育部基本英語字彙 1200',
-    createdAt: '2026-12-16',
-    entries,
-  };
 }
-
-export const MOE_1200_PACKS: readonly QuestionPack[] = [
-  toBuiltinPack('builtin-moe-lv1', moeLv1),
-  toBuiltinPack('builtin-moe-lv2', moeLv2),
-  toBuiltinPack('builtin-moe-lv3', moeLv3),
-  toBuiltinPack('builtin-moe-lv4', moeLv4),
-  toBuiltinPack('builtin-moe-lv5', moeLv5),
-  toBuiltinPack('builtin-moe-lv6', moeLv6),
-];

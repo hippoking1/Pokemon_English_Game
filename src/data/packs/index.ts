@@ -1,15 +1,10 @@
 import type { QuestionPack } from '../../types/domain';
 import { CORE_PACKS_LV1_5 } from './core-lv1-5';
 import { CORE_PACKS_LV6_10 } from './core-lv6-10';
-import { MOE_1200_PACKS } from './moe-1200';
+import { mergeMoeIntoBuiltinPacks } from './moe-1200';
 
-export { MOE_1200_PACKS };
-
-export const BUILTIN_QUESTION_PACKS: readonly QuestionPack[] = [
-  ...CORE_PACKS_LV1_5,
-  ...CORE_PACKS_LV6_10,
-  ...MOE_1200_PACKS,
-];
+export const BUILTIN_QUESTION_PACKS: readonly QuestionPack[] =
+  mergeMoeIntoBuiltinPacks([...CORE_PACKS_LV1_5, ...CORE_PACKS_LV6_10]);
 
 export const SAMPLE_CUSTOM_PACK_TEMPLATE: QuestionPack = {
   id: 'custom-school-unit1',
