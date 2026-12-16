@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import { BUILTIN_QUESTION_PACKS, MOE_1200_PACKS } from '../../data/packs';
 import { GRAMMAR_TEMPLATES } from '../../data/packs/grammar-templates';
 import {
+  buildClozeRegex,
   generateNextQuestion,
   getWrongOrDueWordIds,
   stripJsonCodeFence,
@@ -117,16 +119,88 @@ describe('QuestionEngine', () => {
     };
 
     const hits = new Set<string>();
+    const disabledLowTier = BUILTIN_QUESTION_PACKS.filter(
+      (p) => p.levelTier <= 2,
+    ).map((p) => p.id);
     for (let i = 0; i < 60; i++) {
       const q = generateNextQuestion({
         levelTier: 1,
         masteryMap: {},
         customPacks: [customPack],
-        disabledPackIds: ['builtin-lv1', 'builtin-lv2'],
+        disabledPackIds: disabledLowTier,
         preferredModes: ['en-to-zh'],
       });
       hits.add(q.sourceWordId);
     }
     expect(hits.has('custom-xylophone')).toBe(true);
+  });
+
+  it('supports cloze blanking for period-terminated abbreviations, hyphens, and apostrophes without false inflection matches', () => {
+    const cases = [
+      {
+        word: 'a.m.',
+        example: 'Our school bus arrives at 7:30 a.m.',
+        expected: 'Our school bus arrives at 7:30 _____',
+      },
+      {
+        word: 'p.m.',
+        example: 'Our English class starts at two p.m. every Tuesday.',
+        expected: 'Our English class starts at two _____ every Tuesday.',
+      },
+      {
+        word: 'Mr.',
+        example: 'Mr. Chen is our new math teacher this year.',
+        expected: '_____ Chen is our new math teacher this year.',
+      },
+      {
+        word: 'Mrs.',
+        example: 'Mrs. Wang always bakes cookies for her neighbors.',
+        expected: '_____ Wang always bakes cookies for her neighbors.',
+      },
+      {
+        word: 'Ms.',
+        example: 'Ms. Lin gave us a lot of helpful advice.',
+        expected: '_____ Lin gave us a lot of helpful advice.',
+      },
+      {
+        word: "o'clock",
+        example: 'Our first class starts at eight o\'clock.',
+        expected: 'Our first class starts at eight _____.',
+      },
+      {
+        word: 'T-shirt',
+        example: 'He wears a clean white T-shirt to school.',
+        expected: 'He wears a clean white _____ to school.',
+      },
+    ];
+
+    for (const c of cases) {
+      const re = buildClozeRegex(c.word);
+      expect(re.test(c.example)).toBe(true);
+      expect(c.example.replace(re, '_____')).toBe(c.expected);
+    }
+
+    // 不可誤配對詞形變化或子字串
+    expect(buildClozeRegex('run').test('She is running fast.')).toBe(false);
+    expect(buildClozeRegex('a').test('Cats sleep all day.')).toBe(false);
+  });
+
+  it('includes all 1200 MOE vocabulary entries across Lv.1-Lv.6 with valid cloze examples and unique IDs', () => {
+    expect(MOE_1200_PACKS.length).toBe(6);
+    const allIds = new Set<string>();
+    let total = 0;
+
+    for (const pack of MOE_1200_PACKS) {
+      expect(pack.isBuiltin).toBe(true);
+      expect(pack.entries.length).toBeGreaterThan(100);
+      for (const entry of pack.entries) {
+        total += 1;
+        expect(allIds.has(entry.id)).toBe(false);
+        allIds.add(entry.id);
+        expect(buildClozeRegex(entry.word).test(entry.example)).toBe(true);
+      }
+    }
+
+    expect(total).toBe(1200);
   });
 });

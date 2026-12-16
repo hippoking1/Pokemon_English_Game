@@ -1,0 +1,3614 @@
+{
+  "name": "教育部 1200 字 Lv.4 進階銜接",
+  "description": "國小進階至國一銜接字彙：頻率副詞、助動詞、連接詞與高頻日常核心動詞",
+  "levelTier": 4,
+  "entries": [
+    {
+      "word": "a few",
+      "phonetic": "/ə ˈfjuː/",
+      "partOfSpeech": "phr.",
+      "translation": "一些（接可數名詞複數）",
+      "answer": "一些",
+      "example": "There are a few apples on the table.",
+      "exampleTranslation": "桌上有一些蘋果。",
+      "distractors": [
+        "許多",
+        "全部",
+        "沒有"
+      ],
+      "tags": [
+        "grammar",
+        "number"
+      ]
+    },
+    {
+      "word": "a little",
+      "phonetic": "/ə ˈlɪt.əl/",
+      "partOfSpeech": "phr.",
+      "translation": "一些；一點點",
+      "answer": "一些",
+      "example": "Please give me a little water.",
+      "exampleTranslation": "請給我一些水。",
+      "distractors": [
+        "很多",
+        "全部",
+        "太少"
+      ],
+      "tags": [
+        "grammar",
+        "daily"
+      ]
+    },
+    {
+      "word": "across",
+      "phonetic": "/əˈkrɔːs/",
+      "partOfSpeech": "prep.",
+      "translation": "在…對面；橫越",
+      "answer": "在對面",
+      "example": "The park is across from our school.",
+      "exampleTranslation": "公園在我們學校的對面。",
+      "distractors": [
+        "在後面",
+        "在裡面",
+        "在上方"
+      ],
+      "tags": [
+        "place",
+        "travel"
+      ]
+    },
+    {
+      "word": "again",
+      "phonetic": "/əˈɡen/",
+      "partOfSpeech": "adv.",
+      "translation": "再一次；又",
+      "answer": "再一次",
+      "example": "Can you say that again, please?",
+      "exampleTranslation": "請問你可以再說一次嗎？",
+      "distractors": [
+        "從不",
+        "馬上",
+        "已經"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "ago",
+      "phonetic": "/əˈɡoʊ/",
+      "partOfSpeech": "adv.",
+      "translation": "以前",
+      "answer": "以前",
+      "example": "I visited Japan two years ago.",
+      "exampleTranslation": "我兩年前去過日本。",
+      "distractors": [
+        "以後",
+        "現在",
+        "剛才"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "almost",
+      "phonetic": "/ˈɔːl.moʊst/",
+      "partOfSpeech": "adv.",
+      "translation": "幾乎；差不多",
+      "answer": "幾乎",
+      "example": "Dinner is almost ready, so wash your hands.",
+      "exampleTranslation": "晚餐幾乎準備好了，去洗手吧。",
+      "distractors": [
+        "完全",
+        "從不",
+        "偶爾"
+      ],
+      "tags": [
+        "grammar",
+        "daily"
+      ]
+    },
+    {
+      "word": "already",
+      "phonetic": "/ɔːlˈred.i/",
+      "partOfSpeech": "adv.",
+      "translation": "已經",
+      "answer": "已經",
+      "example": "I already finished my homework.",
+      "exampleTranslation": "我已經完成我的功課了。",
+      "distractors": [
+        "尚未",
+        "即將",
+        "永遠"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "also",
+      "phonetic": "/ˈɔːl.soʊ/",
+      "partOfSpeech": "adv.",
+      "translation": "也；同樣地",
+      "answer": "也",
+      "example": "Tom likes music, and he also likes art.",
+      "exampleTranslation": "湯姆喜歡音樂，他也喜歡美術。",
+      "distractors": [
+        "僅僅",
+        "反而",
+        "依舊"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "always",
+      "phonetic": "/ˈɔːl.weɪz/",
+      "partOfSpeech": "adv.",
+      "translation": "總是；一直",
+      "answer": "總是",
+      "example": "She always brushes her teeth before bed.",
+      "exampleTranslation": "她睡前總是會刷牙。",
+      "distractors": [
+        "從不",
+        "偶爾",
+        "很少"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "American",
+      "phonetic": "/əˈmer.ɪ.kən/",
+      "partOfSpeech": "n./adj.",
+      "translation": "美國人；美國的",
+      "answer": "美國人",
+      "example": "My English teacher is American.",
+      "exampleTranslation": "我的英文老師是美國人。",
+      "distractors": [
+        "日本人",
+        "英國人",
+        "韓國人"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "another",
+      "phonetic": "/əˈnʌð.ɚ/",
+      "partOfSpeech": "adj.",
+      "translation": "另一個的；再一個",
+      "answer": "另一個的",
+      "example": "May I have another cup of tea?",
+      "exampleTranslation": "我可以再來一杯茶嗎？",
+      "distractors": [
+        "相同的",
+        "最後的",
+        "唯一的"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "answer",
+      "phonetic": "/ˈæn.sɚ/",
+      "partOfSpeech": "v./n.",
+      "translation": "回答；答案",
+      "answer": "回答",
+      "example": "Please answer the teacher's question.",
+      "exampleTranslation": "請回答老師的問題。",
+      "distractors": [
+        "發問",
+        "忽略",
+        "複習"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "any",
+      "phonetic": "/ˈen.i/",
+      "partOfSpeech": "adj.",
+      "translation": "任何的；一些",
+      "answer": "任何的",
+      "example": "Do you have any questions about the homework?",
+      "exampleTranslation": "你對功課有任何問題嗎？",
+      "distractors": [
+        "特定的",
+        "唯一的",
+        "部分的"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "anyone",
+      "phonetic": "/ˈen.i.wʌn/",
+      "partOfSpeech": "pron.",
+      "translation": "任何人",
+      "answer": "任何人",
+      "example": "Is anyone in the classroom right now?",
+      "exampleTranslation": "現在教室裡有人嗎？",
+      "distractors": [
+        "沒有人",
+        "每個人",
+        "某個人"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "anything",
+      "phonetic": "/ˈen.i.θɪŋ/",
+      "partOfSpeech": "pron.",
+      "translation": "任何事物；任何東西",
+      "answer": "任何事物",
+      "example": "You can ask me anything you want.",
+      "exampleTranslation": "你可以問我任何你想問的事。",
+      "distractors": [
+        "沒有東西",
+        "每件事物",
+        "某些東西"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "around",
+      "phonetic": "/əˈraʊnd/",
+      "partOfSpeech": "prep.",
+      "translation": "在…四周；圍繞；大約",
+      "answer": "在四周",
+      "example": "The kids are running around the tree.",
+      "exampleTranslation": "孩子們正在樹的四周跑來跑去。",
+      "distractors": [
+        "在裡面",
+        "在上面",
+        "在對面"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "arrive",
+      "phonetic": "/əˈraɪv/",
+      "partOfSpeech": "v.",
+      "translation": "到達；抵達",
+      "answer": "到達",
+      "example": "The train will arrive in five minutes.",
+      "exampleTranslation": "火車再五分鐘就會到達。",
+      "distractors": [
+        "出發",
+        "迷路",
+        "停留"
+      ],
+      "tags": [
+        "travel",
+        "action"
+      ]
+    },
+    {
+      "word": "ask",
+      "phonetic": "/æsk/",
+      "partOfSpeech": "v.",
+      "translation": "問；請求",
+      "answer": "詢問",
+      "example": "Feel free to ask me any question.",
+      "exampleTranslation": "有任何問題儘管問我。",
+      "distractors": [
+        "回答",
+        "拒絕",
+        "忘記"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "away",
+      "phonetic": "/əˈweɪ/",
+      "partOfSpeech": "adv.",
+      "translation": "遠離；離開",
+      "answer": "遠離",
+      "example": "Keep away from the hot stove.",
+      "exampleTranslation": "遠離那個很燙的火爐。",
+      "distractors": [
+        "靠近",
+        "留下",
+        "進入"
+      ],
+      "tags": [
+        "action",
+        "place"
+      ]
+    },
+    {
+      "word": "bean",
+      "phonetic": "/biːn/",
+      "partOfSpeech": "n.",
+      "translation": "豆；豆子",
+      "answer": "豆",
+      "example": "There is a green bean on my dinner plate.",
+      "exampleTranslation": "我的晚餐盤子裡有一顆綠色的豆子。",
+      "distractors": [
+        "米",
+        "麵",
+        "肉"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "because",
+      "phonetic": "/bɪˈkɔːz/",
+      "partOfSpeech": "conj.",
+      "translation": "因為",
+      "answer": "因為",
+      "example": "I stayed home today because I had a cold.",
+      "exampleTranslation": "我今天待在家裡，因為我感冒了。",
+      "distractors": [
+        "所以",
+        "但是",
+        "雖然"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "begin",
+      "phonetic": "/bɪˈɡɪn/",
+      "partOfSpeech": "v.",
+      "translation": "開始",
+      "answer": "開始",
+      "example": "The movie will begin in ten minutes.",
+      "exampleTranslation": "電影將在十分鐘後開始。",
+      "distractors": [
+        "結束",
+        "停止",
+        "等待"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "believe",
+      "phonetic": "/bɪˈliːv/",
+      "partOfSpeech": "v.",
+      "translation": "相信；認為",
+      "answer": "相信",
+      "example": "I believe you can pass the English test.",
+      "exampleTranslation": "我相信你能通過英文考試。",
+      "distractors": [
+        "懷疑",
+        "拒絕",
+        "忘記"
+      ],
+      "tags": [
+        "emotion",
+        "action"
+      ]
+    },
+    {
+      "word": "borrow",
+      "phonetic": "/ˈbɑːr.oʊ/",
+      "partOfSpeech": "v.",
+      "translation": "借入；借用",
+      "answer": "借入",
+      "example": "Can I borrow your eraser for a minute?",
+      "exampleTranslation": "我可以跟你借一下橡皮擦嗎？",
+      "distractors": [
+        "歸還",
+        "購買",
+        "贈送"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "both",
+      "phonetic": "/boʊθ/",
+      "partOfSpeech": "pron./adj.",
+      "translation": "兩者都；雙方",
+      "answer": "兩者都",
+      "example": "Both of my parents like to drink tea.",
+      "exampleTranslation": "我的父母兩位都喜歡喝茶。",
+      "distractors": [
+        "全部",
+        "沒有一個",
+        "其中之一"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "bottle",
+      "phonetic": "/ˈbɑː.təl/",
+      "partOfSpeech": "n.",
+      "translation": "瓶子",
+      "answer": "瓶子",
+      "example": "Don't forget to bring a bottle of water for the hike.",
+      "exampleTranslation": "去健行時別忘了帶一瓶水。",
+      "distractors": [
+        "盤子",
+        "湯匙",
+        "筷子"
+      ],
+      "tags": [
+        "daily",
+        "food"
+      ]
+    },
+    {
+      "word": "break",
+      "phonetic": "/breɪk/",
+      "partOfSpeech": "v.",
+      "translation": "打破；弄壞",
+      "answer": "打破",
+      "example": "Be careful not to break the glass cup.",
+      "exampleTranslation": "小心不要打破玻璃杯。",
+      "distractors": [
+        "修理",
+        "建造",
+        "保護"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "bring",
+      "phonetic": "/brɪŋ/",
+      "partOfSpeech": "v.",
+      "translation": "帶來；攜帶",
+      "answer": "帶來",
+      "example": "Remember to bring an umbrella because it might rain.",
+      "exampleTranslation": "記得帶一把傘，因為可能會下雨。",
+      "distractors": [
+        "帶走",
+        "遺忘",
+        "寄送"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "build",
+      "phonetic": "/bɪld/",
+      "partOfSpeech": "v.",
+      "translation": "建造；建築",
+      "answer": "建造",
+      "example": "The workers will build a new library next year.",
+      "exampleTranslation": "工人明年將會建造一座新圖書館。",
+      "distractors": [
+        "拆除",
+        "粉刷",
+        "搬遷"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "by",
+      "phonetic": "/baɪ/",
+      "partOfSpeech": "prep.",
+      "translation": "藉著；透過；在…旁邊",
+      "answer": "藉著",
+      "example": "We go to school by MRT every weekday.",
+      "exampleTranslation": "我們每個平日都搭捷運上學。",
+      "distractors": [
+        "為了",
+        "關於",
+        "沒有"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "partOfSpeech": "aux.",
+      "translation": "能夠、可以",
+      "answer": "能夠",
+      "example": "I can swim very fast in the pool.",
+      "exampleTranslation": "我可以在泳池裡游得很快。",
+      "distractors": [
+        "必須",
+        "應該",
+        "願意"
+      ],
+      "tags": [
+        "grammar",
+        "action"
+      ]
+    },
+    {
+      "word": "carry",
+      "phonetic": "/ˈkær.i/",
+      "partOfSpeech": "v.",
+      "translation": "攜帶、搬運",
+      "answer": "攜帶",
+      "example": "Can you help me carry this heavy box?",
+      "exampleTranslation": "你可以幫我搬這個重箱子嗎？",
+      "distractors": [
+        "丟棄",
+        "借用",
+        "歸還"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "catch",
+      "phonetic": "/kætʃ/",
+      "partOfSpeech": "v.",
+      "translation": "趕上、接住",
+      "answer": "趕上",
+      "example": "Run fast, or we will not catch the bus!",
+      "exampleTranslation": "跑快一點，否則我們會趕不上公車！",
+      "distractors": [
+        "錯過",
+        "等待",
+        "離開"
+      ],
+      "tags": [
+        "action",
+        "travel"
+      ]
+    },
+    {
+      "word": "celebrate",
+      "phonetic": "/ˈsel.ə.breɪt/",
+      "partOfSpeech": "v.",
+      "translation": "慶祝",
+      "answer": "慶祝",
+      "example": "We will celebrate Grandma's birthday tonight.",
+      "exampleTranslation": "我們今晚要慶祝奶奶的生日。",
+      "distractors": [
+        "舉辦",
+        "參加",
+        "準備"
+      ],
+      "tags": [
+        "holiday",
+        "action"
+      ]
+    },
+    {
+      "word": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "partOfSpeech": "v./n.",
+      "translation": "交換、改變；零錢",
+      "answer": "交換或零錢",
+      "example": "Let's change seats after you count your change.",
+      "exampleTranslation": "你數完你的零錢後，我們來交換座位吧。",
+      "distractors": [
+        "借出或歸還",
+        "購買或退貨",
+        "計算或付款"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "check",
+      "phonetic": "/tʃek/",
+      "partOfSpeech": "v.",
+      "translation": "檢查、核對",
+      "answer": "檢查",
+      "example": "Always check your answers before handing in your test.",
+      "exampleTranslation": "交考卷前一定要先檢查你的答案。",
+      "distractors": [
+        "修改",
+        "抄寫",
+        "刪除"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "child",
+      "phonetic": "/tʃaɪld/",
+      "partOfSpeech": "n.",
+      "translation": "小孩、兒童",
+      "answer": "小孩",
+      "example": "Every child in our class loves story time.",
+      "exampleTranslation": "我們班上的每個小孩都喜歡聽故事時間。",
+      "distractors": [
+        "大人",
+        "老人",
+        "嬰兒"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "word": "choose",
+      "phonetic": "/tʃuːz/",
+      "partOfSpeech": "v.",
+      "translation": "選擇、挑選",
+      "answer": "選擇",
+      "example": "You can choose any book you like from the shelf.",
+      "exampleTranslation": "你可以從書架上選擇任何你喜歡的書。",
+      "distractors": [
+        "放棄",
+        "拒絕",
+        "交換"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "climb",
+      "phonetic": "/klaɪm/",
+      "partOfSpeech": "v.",
+      "translation": "爬、攀登",
+      "answer": "爬",
+      "example": "Monkeys can climb tall trees very quickly.",
+      "exampleTranslation": "猴子可以很快地爬上高大的樹。",
+      "distractors": [
+        "跳",
+        "跑",
+        "飛"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "collect",
+      "phonetic": "/kəˈlɛkt/",
+      "partOfSpeech": "v.",
+      "translation": "收集、蒐集",
+      "answer": "收集",
+      "example": "Tom likes to collect old stamps and coins.",
+      "exampleTranslation": "湯姆喜歡收集舊郵票和硬幣。",
+      "distractors": [
+        "丟棄",
+        "修理",
+        "借用"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "copy",
+      "phonetic": "/ˈkɑː.pi/",
+      "partOfSpeech": "v.",
+      "translation": "抄寫、複製",
+      "answer": "抄寫",
+      "example": "Please copy these new words into your notebook.",
+      "exampleTranslation": "請把這些新單字抄寫到你的筆記本裡。",
+      "distractors": [
+        "刪除",
+        "朗讀",
+        "翻譯"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "cost",
+      "phonetic": "/kɔːst/",
+      "partOfSpeech": "v./n.",
+      "translation": "價值、花費",
+      "answer": "花費",
+      "example": "How much does this new bicycle cost?",
+      "exampleTranslation": "這台新腳踏車要花費多少錢？",
+      "distractors": [
+        "賺取",
+        "儲蓄",
+        "贈送"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "count",
+      "phonetic": "/kaʊnt/",
+      "partOfSpeech": "v.",
+      "translation": "計算、數數",
+      "answer": "計算",
+      "example": "My little brother can count from one to twenty.",
+      "exampleTranslation": "我的小弟弟會從一數到二十。",
+      "distractors": [
+        "猜測",
+        "忘記",
+        "畫圖"
+      ],
+      "tags": [
+        "school",
+        "number"
+      ]
+    },
+    {
+      "word": "cross",
+      "phonetic": "/krɔːs/",
+      "partOfSpeech": "v.",
+      "translation": "越過、穿過",
+      "answer": "越過",
+      "example": "Look both ways before you cross the street.",
+      "exampleTranslation": "過馬路前要左右看看。",
+      "distractors": [
+        "躲藏",
+        "停留",
+        "後退"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "daughter",
+      "phonetic": "/ˈdɔː.tɚ/",
+      "partOfSpeech": "n.",
+      "translation": "女兒",
+      "answer": "女兒",
+      "example": "Mrs. Lin walked to the park with her young daughter.",
+      "exampleTranslation": "林太太和她年幼的女兒一起走路去公園。",
+      "distractors": [
+        "兒子",
+        "姑姑",
+        "外婆"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "word": "dear",
+      "phonetic": "/dɪr/",
+      "partOfSpeech": "adj.",
+      "translation": "親愛的",
+      "answer": "親愛的",
+      "example": "She started her letter with the words Dear Mom.",
+      "exampleTranslation": "她用「親愛的媽媽」作為信件的開頭。",
+      "distractors": [
+        "討厭的",
+        "陌生的",
+        "生氣的"
+      ],
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "word": "decide",
+      "phonetic": "/dɪˈsaɪd/",
+      "partOfSpeech": "v.",
+      "translation": "決定",
+      "answer": "決定",
+      "example": "We need to decide what to eat for lunch.",
+      "exampleTranslation": "我們需要決定午餐要吃什麼。",
+      "distractors": [
+        "猶豫",
+        "放棄",
+        "拒絕"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "drop",
+      "phonetic": "/drɑːp/",
+      "partOfSpeech": "v.",
+      "translation": "掉落；落下；使滴下",
+      "answer": "掉落",
+      "example": "Hold the glass tightly so you do not drop it.",
+      "exampleTranslation": "緊緊握住玻璃杯，才不會讓它掉落。",
+      "distractors": [
+        "撿起",
+        "舉起",
+        "接住"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "each",
+      "phonetic": "/itʃ/",
+      "partOfSpeech": "pron./adj.",
+      "translation": "每一個；各自的",
+      "answer": "每一個",
+      "example": "The teacher gave a sticker to each student.",
+      "exampleTranslation": "老師發給每一位學生一張貼紙。",
+      "distractors": [
+        "全部的",
+        "其他的",
+        "許多的"
+      ],
+      "tags": [
+        "grammar",
+        "number"
+      ]
+    },
+    {
+      "word": "early",
+      "phonetic": "/ˈɜːr.li/",
+      "partOfSpeech": "adj./adv.",
+      "translation": "早的；提早地",
+      "answer": "早的",
+      "example": "We took the early bus to school this morning.",
+      "exampleTranslation": "我們今天早上搭早班公車去學校。",
+      "distractors": [
+        "晚的",
+        "慢的",
+        "久的"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "east",
+      "phonetic": "/ist/",
+      "partOfSpeech": "n./adj./adv.",
+      "translation": "東方；東邊；向東",
+      "answer": "東方",
+      "example": "The sun rises in the east every morning.",
+      "exampleTranslation": "太陽每天早上從東方升起。",
+      "distractors": [
+        "西方",
+        "南方",
+        "北方"
+      ],
+      "tags": [
+        "place",
+        "nature"
+      ]
+    },
+    {
+      "word": "either",
+      "phonetic": "/ˈiː.ðər/",
+      "partOfSpeech": "adv.",
+      "translation": "也不（用於否定句尾）",
+      "answer": "也不",
+      "example": "Tom cannot swim, and I cannot swim either.",
+      "exampleTranslation": "湯姆不會游泳，我也不會。",
+      "distractors": [
+        "也是",
+        "已經",
+        "還沒"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "end",
+      "phonetic": "/ɛnd/",
+      "partOfSpeech": "v./n.",
+      "translation": "結束；末端",
+      "answer": "結束",
+      "example": "What time does the movie end tonight?",
+      "exampleTranslation": "今晚的電影幾點結束？",
+      "distractors": [
+        "開始",
+        "繼續",
+        "暫停"
+      ],
+      "tags": [
+        "time",
+        "action"
+      ]
+    },
+    {
+      "word": "enjoy",
+      "phonetic": "/ɪnˈdʒɔɪ/",
+      "partOfSpeech": "v.",
+      "translation": "喜愛；享受",
+      "answer": "喜愛",
+      "example": "I really enjoy reading comic books on weekends.",
+      "exampleTranslation": "我真的很喜歡在週末看漫畫書。",
+      "distractors": [
+        "討厭",
+        "忘記",
+        "害怕"
+      ],
+      "tags": [
+        "emotion",
+        "daily"
+      ]
+    },
+    {
+      "word": "enough",
+      "phonetic": "/ɪˈnʌf/",
+      "partOfSpeech": "adj.",
+      "translation": "足夠的",
+      "answer": "足夠的",
+      "example": "Do we have enough food for the picnic?",
+      "exampleTranslation": "我們野餐的食物夠嗎？",
+      "distractors": [
+        "太少的",
+        "多餘的",
+        "昂貴的"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "enter",
+      "phonetic": "/ˈɛn.tɚ/",
+      "partOfSpeech": "v.",
+      "translation": "進入",
+      "answer": "進入",
+      "example": "Please knock before you enter the room.",
+      "exampleTranslation": "進入房間前請先敲門。",
+      "distractors": [
+        "離開",
+        "等待",
+        "關閉"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "every",
+      "phonetic": "/ˈɛv.ri/",
+      "partOfSpeech": "adj.",
+      "translation": "每一個的；所有的",
+      "answer": "每一個的",
+      "example": "I brush my teeth every morning and night.",
+      "exampleTranslation": "我每天早晚都會刷牙。",
+      "distractors": [
+        "某些的",
+        "沒有的",
+        "另一個的"
+      ],
+      "tags": [
+        "grammar",
+        "daily"
+      ]
+    },
+    {
+      "word": "everyone",
+      "phonetic": "/ˈɛv.ri.wʌn/",
+      "partOfSpeech": "pron.",
+      "translation": "每一個人；大家",
+      "answer": "每一個人",
+      "example": "Everyone in our class likes playing basketball.",
+      "exampleTranslation": "我們班上的每一個人都喜歡打籃球。",
+      "distractors": [
+        "沒有人",
+        "某個人",
+        "任何人"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "everything",
+      "phonetic": "/ˈɛv.ri.θɪŋ/",
+      "partOfSpeech": "pron.",
+      "translation": "每件事；一切事物",
+      "answer": "每件事",
+      "example": "Everything in this store is very cheap.",
+      "exampleTranslation": "這家店裡的每樣東西都很便宜。",
+      "distractors": [
+        "沒東西",
+        "某件事",
+        "一點點"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "exercise",
+      "phonetic": "/ˈɛk.sɚ.saɪz/",
+      "partOfSpeech": "n./v.",
+      "translation": "運動；練習",
+      "answer": "運動",
+      "example": "Doing morning exercise keeps us healthy and strong.",
+      "exampleTranslation": "做晨間運動讓我們保持健康又強壯。",
+      "distractors": [
+        "睡覺",
+        "讀書",
+        "工作"
+      ],
+      "tags": [
+        "sport",
+        "daily"
+      ]
+    },
+    {
+      "word": "feed",
+      "phonetic": "/fiːd/",
+      "partOfSpeech": "v.",
+      "translation": "餵；飼養",
+      "answer": "餵",
+      "example": "Remember to feed the puppy before you leave.",
+      "exampleTranslation": "出門前記得餵小狗吃東西。",
+      "distractors": [
+        "洗",
+        "追",
+        "抱"
+      ],
+      "tags": [
+        "action",
+        "animal"
+      ]
+    },
+    {
+      "word": "feel",
+      "phonetic": "/fiːl/",
+      "partOfSpeech": "v.",
+      "translation": "覺得；感覺",
+      "answer": "覺得",
+      "example": "I feel happy when the sun is shining.",
+      "exampleTranslation": "陽光普照的時候我覺得很開心。",
+      "distractors": [
+        "聽到",
+        "看見",
+        "猜測"
+      ],
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "word": "few",
+      "phonetic": "/fjuː/",
+      "partOfSpeech": "adj.",
+      "translation": "少數的；很少的",
+      "answer": "少數的",
+      "example": "Only a few students knew the answer to the riddle.",
+      "exampleTranslation": "只有少數幾位學生知道這個謎語的答案。",
+      "distractors": [
+        "許多的",
+        "全部的",
+        "一半的"
+      ],
+      "tags": [
+        "grammar",
+        "number"
+      ]
+    },
+    {
+      "word": "fight",
+      "phonetic": "/faɪt/",
+      "partOfSpeech": "v./n.",
+      "translation": "打架；戰鬥",
+      "answer": "打架",
+      "example": "My little brothers often fight over toys.",
+      "exampleTranslation": "我的弟弟們常為了玩具打架。",
+      "distractors": [
+        "哭泣",
+        "跑步",
+        "睡覺"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "fill",
+      "phonetic": "/fɪl/",
+      "partOfSpeech": "v.",
+      "translation": "裝滿；填滿",
+      "answer": "裝滿",
+      "example": "Please fill this bottle with warm water.",
+      "exampleTranslation": "請把這個瓶子裝滿溫水。",
+      "distractors": [
+        "倒空",
+        "打開",
+        "打破"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "finally",
+      "phonetic": "/ˈfaɪ.nəl.i/",
+      "partOfSpeech": "adv.",
+      "translation": "最後；終於",
+      "answer": "最後",
+      "example": "We finally arrived at the train station.",
+      "exampleTranslation": "我們終於抵達火車站了。",
+      "distractors": [
+        "起初",
+        "通常",
+        "突然"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "find",
+      "phonetic": "/faɪnd/",
+      "partOfSpeech": "v.",
+      "translation": "找到；發現",
+      "answer": "找到",
+      "example": "I cannot find my English notebook.",
+      "exampleTranslation": "我找不到我的英文筆記本。",
+      "distractors": [
+        "遺失",
+        "忘記",
+        "借出"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "finish",
+      "phonetic": "/ˈfɪn.ɪʃ/",
+      "partOfSpeech": "v.",
+      "translation": "完成；結束",
+      "answer": "完成",
+      "example": "I need to finish my homework before dinner.",
+      "exampleTranslation": "我需要在晚餐前完成作業。",
+      "distractors": [
+        "開始",
+        "放棄",
+        "延後"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "fire",
+      "phonetic": "/faɪr/",
+      "partOfSpeech": "n./v.",
+      "translation": "火焰；開火",
+      "answer": "火焰",
+      "example": "Stay away from the fire in the kitchen.",
+      "exampleTranslation": "請遠離廚房裡的火源。",
+      "distractors": [
+        "流水",
+        "煙霧",
+        "冰塊"
+      ],
+      "tags": [
+        "nature",
+        "daily"
+      ]
+    },
+    {
+      "word": "fix",
+      "phonetic": "/fɪks/",
+      "partOfSpeech": "v.",
+      "translation": "修理；固定",
+      "answer": "修理",
+      "example": "Dad can fix my broken bicycle.",
+      "exampleTranslation": "爸爸會修理我壞掉的腳踏車。",
+      "distractors": [
+        "弄壞",
+        "丟棄",
+        "購買"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "follow",
+      "phonetic": "/ˈfɑː.loʊ/",
+      "partOfSpeech": "v.",
+      "translation": "遵循；跟隨",
+      "answer": "跟隨",
+      "example": "Please follow the teacher into the museum.",
+      "exampleTranslation": "請跟著老師走進博物館。",
+      "distractors": [
+        "帶領",
+        "離開",
+        "躲藏"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "forget",
+      "phonetic": "/fɚˈɡet/",
+      "partOfSpeech": "v.",
+      "translation": "忘記",
+      "answer": "忘記",
+      "example": "Don't forget to bring your umbrella today.",
+      "exampleTranslation": "今天別忘了帶雨傘。",
+      "distractors": [
+        "記得",
+        "提醒",
+        "相信"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "grow",
+      "phonetic": "/ɡroʊ/",
+      "partOfSpeech": "v.",
+      "translation": "種植；生長",
+      "answer": "種植",
+      "example": "Farmers grow rice and corn in this valley.",
+      "exampleTranslation": "農夫在這個山谷裡種植稻米和玉米。",
+      "distractors": [
+        "採收",
+        "砍伐",
+        "購買"
+      ],
+      "tags": [
+        "action",
+        "nature"
+      ]
+    },
+    {
+      "word": "guess",
+      "phonetic": "/ɡes/",
+      "partOfSpeech": "v.",
+      "translation": "猜想；猜測",
+      "answer": "猜想",
+      "example": "Can you guess what is inside this box?",
+      "exampleTranslation": "你能猜想這個盒子裡面是什麼嗎？",
+      "distractors": [
+        "決定",
+        "忘記",
+        "解釋"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "happen",
+      "phonetic": "/ˈhæp.ən/",
+      "partOfSpeech": "v.",
+      "translation": "發生；碰巧",
+      "answer": "發生",
+      "example": "What will happen if we forget to water the plants?",
+      "exampleTranslation": "如果我們忘記幫植物澆水會發生什麼事？",
+      "distractors": [
+        "結束",
+        "停止",
+        "消失"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "hate",
+      "phonetic": "/heɪt/",
+      "partOfSpeech": "v.",
+      "translation": "討厭、憎恨",
+      "answer": "討厭",
+      "example": "I hate getting up early on rainy days.",
+      "exampleTranslation": "我討厭在下雨天早起。",
+      "distractors": [
+        "喜歡",
+        "期待",
+        "忘記"
+      ],
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "word": "hear",
+      "phonetic": "/hɪr/",
+      "partOfSpeech": "v.",
+      "translation": "聽、聽見",
+      "answer": "聽見",
+      "example": "Can you hear the birds singing outside?",
+      "exampleTranslation": "你聽得到外面小鳥在唱歌嗎？",
+      "distractors": [
+        "看見",
+        "聞到",
+        "觸摸"
+      ],
+      "tags": [
+        "action",
+        "body"
+      ]
+    },
+    {
+      "word": "help",
+      "phonetic": "/help/",
+      "partOfSpeech": "v./n.",
+      "translation": "幫忙、協助",
+      "answer": "幫忙",
+      "example": "Could you help me carry these books?",
+      "exampleTranslation": "你可以幫我拿這些書嗎？",
+      "distractors": [
+        "拒絕",
+        "打擾",
+        "阻擋"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "hide",
+      "phonetic": "/haɪd/",
+      "partOfSpeech": "v.",
+      "translation": "隱藏、躲藏",
+      "answer": "隱藏",
+      "example": "The cat likes to hide under the bed.",
+      "exampleTranslation": "那隻貓喜歡躲在床底下。",
+      "distractors": [
+        "展示",
+        "尋找",
+        "追趕"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "hit",
+      "phonetic": "/hɪt/",
+      "partOfSpeech": "v./n.",
+      "translation": "打擊、擊中",
+      "answer": "打擊",
+      "example": "He swung the bat to hit the baseball.",
+      "exampleTranslation": "他揮動球棒去打棒球。",
+      "distractors": [
+        "接住",
+        "踢開",
+        "投擲"
+      ],
+      "tags": [
+        "action",
+        "sport"
+      ]
+    },
+    {
+      "word": "hold",
+      "phonetic": "/hoʊld/",
+      "partOfSpeech": "v.",
+      "translation": "拿著、握住",
+      "answer": "拿著",
+      "example": "Please hold this bag for a second.",
+      "exampleTranslation": "請幫我拿著這個袋子一下。",
+      "distractors": [
+        "放下",
+        "推開",
+        "丟掉"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "hope",
+      "phonetic": "/hoʊp/",
+      "partOfSpeech": "v./n.",
+      "translation": "希望、期盼",
+      "answer": "希望",
+      "example": "I hope it will be sunny tomorrow.",
+      "exampleTranslation": "我希望明天會是晴天。",
+      "distractors": [
+        "擔心",
+        "後悔",
+        "忘記"
+      ],
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "word": "hurry",
+      "phonetic": "/ˈhɜːr.i/",
+      "partOfSpeech": "v.",
+      "translation": "趕忙；匆忙",
+      "answer": "趕忙",
+      "example": "We have to hurry or we will miss the school bus.",
+      "exampleTranslation": "我們得趕快，不然會錯過校車。",
+      "distractors": [
+        "等待",
+        "休息",
+        "迷路"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "hurt",
+      "phonetic": "/hɜːrt/",
+      "partOfSpeech": "v.",
+      "translation": "受傷；感到疼痛",
+      "answer": "受傷",
+      "example": "Be careful with the scissors so you do not hurt your fingers.",
+      "exampleTranslation": "用剪刀要小心，才不會傷到手指。",
+      "distractors": [
+        "治癒",
+        "保護",
+        "清洗"
+      ],
+      "tags": [
+        "body",
+        "action"
+      ]
+    },
+    {
+      "word": "husband",
+      "phonetic": "/ˈhʌz.bənd/",
+      "partOfSpeech": "n.",
+      "translation": "丈夫；先生",
+      "answer": "丈夫",
+      "example": "My aunt and her husband like to cook dinner together.",
+      "exampleTranslation": "我阿姨和她的丈夫喜歡一起做晚餐。",
+      "distractors": [
+        "妻子",
+        "哥哥",
+        "鄰居"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "word": "if",
+      "phonetic": "/ɪf/",
+      "partOfSpeech": "conj.",
+      "translation": "如果；假如",
+      "answer": "如果",
+      "example": "Take an umbrella if it rains this afternoon.",
+      "exampleTranslation": "如果今天下午下雨的話，就帶一把傘吧。",
+      "distractors": [
+        "因為",
+        "雖然",
+        "但是"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "invite",
+      "phonetic": "/ɪnˈvaɪt/",
+      "partOfSpeech": "v.",
+      "translation": "邀請；招待",
+      "answer": "邀請",
+      "example": "We want to invite all our classmates to the birthday party.",
+      "exampleTranslation": "我們想邀請所有同學參加這場生日派對。",
+      "distractors": [
+        "拒絕",
+        "忘記",
+        "原諒"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "join",
+      "phonetic": "/dʒɔɪn/",
+      "partOfSpeech": "v.",
+      "translation": "加入；參加",
+      "answer": "加入",
+      "example": "Do you want to join our basketball club this semester?",
+      "exampleTranslation": "你這學期想加入我們的籃球社嗎？",
+      "distractors": [
+        "離開",
+        "取消",
+        "錯過"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "just",
+      "phonetic": "/dʒʌst/",
+      "partOfSpeech": "adv.",
+      "translation": "只是；剛才；正好",
+      "answer": "剛才",
+      "example": "I just finished my math homework five minutes ago.",
+      "exampleTranslation": "我五分鐘前剛才寫完我的數學作業。",
+      "distractors": [
+        "永遠",
+        "從不",
+        "未來"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "keep",
+      "phonetic": "/kiːp/",
+      "partOfSpeech": "v.",
+      "translation": "保持；維持；保留",
+      "answer": "保持",
+      "example": "Please keep quiet when you are inside the library.",
+      "exampleTranslation": "在圖書館裡面時請保持安靜。",
+      "distractors": [
+        "放棄",
+        "破壞",
+        "遺失"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "kick",
+      "phonetic": "/kɪk/",
+      "partOfSpeech": "v.",
+      "translation": "踢；踢球",
+      "answer": "踢",
+      "example": "Do not kick the soccer ball inside the classroom.",
+      "exampleTranslation": "不要在教室裡面踢足球。",
+      "distractors": [
+        "丟",
+        "接",
+        "推"
+      ],
+      "tags": [
+        "action",
+        "sport"
+      ]
+    },
+    {
+      "word": "knock",
+      "phonetic": "/nɑːk/",
+      "partOfSpeech": "v.",
+      "translation": "敲；敲打",
+      "answer": "敲",
+      "example": "Always knock on the door before you enter a room.",
+      "exampleTranslation": "進房間之前一定要先敲門。",
+      "distractors": [
+        "推",
+        "拉",
+        "鎖"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "know",
+      "phonetic": "/noʊ/",
+      "partOfSpeech": "v.",
+      "translation": "知道；認識；了解",
+      "answer": "知道",
+      "example": "Do you know where the nearest train station is?",
+      "exampleTranslation": "你知道最近的火車站是在哪裡嗎？",
+      "distractors": [
+        "忘記",
+        "猜測",
+        "懷疑"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "late",
+      "phonetic": "/leɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "晚的；遲到的",
+      "answer": "晚的",
+      "example": "Hurry up, or we will be late for school.",
+      "exampleTranslation": "快點，不然我們上學要遲到了。",
+      "distractors": [
+        "早的",
+        "準時的",
+        "快速的"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "later",
+      "phonetic": "/ˈleɪ.tɚ/",
+      "partOfSpeech": "adv.",
+      "translation": "稍後；以後",
+      "answer": "稍後",
+      "example": "I am busy right now, so I will call you later.",
+      "exampleTranslation": "我現在很忙，所以稍後再打給你。",
+      "distractors": [
+        "剛才",
+        "現在",
+        "永遠"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "laugh",
+      "phonetic": "/læf/",
+      "partOfSpeech": "v.",
+      "translation": "笑；大笑",
+      "answer": "笑",
+      "example": "The funny joke made everyone laugh out loud.",
+      "exampleTranslation": "這個好笑的笑話讓大家都大笑起來。",
+      "distractors": [
+        "哭",
+        "喊",
+        "睡"
+      ],
+      "tags": [
+        "emotion",
+        "action"
+      ]
+    },
+    {
+      "word": "learn",
+      "phonetic": "/lɝːn/",
+      "partOfSpeech": "v.",
+      "translation": "學習；學會",
+      "answer": "學習",
+      "example": "We learn many new English words in class.",
+      "exampleTranslation": "我們在課堂上學習很多新的英文單字。",
+      "distractors": [
+        "忘記",
+        "教導",
+        "休息"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "leave",
+      "phonetic": "/liːv/",
+      "partOfSpeech": "v.",
+      "translation": "離開；出發",
+      "answer": "離開",
+      "example": "We have to leave home early to catch the train.",
+      "exampleTranslation": "我們必須早點離開家去趕火車。",
+      "distractors": [
+        "到達",
+        "停留",
+        "回來"
+      ],
+      "tags": [
+        "action",
+        "travel"
+      ]
+    },
+    {
+      "word": "lend",
+      "phonetic": "/lend/",
+      "partOfSpeech": "v.",
+      "translation": "借出",
+      "answer": "借出",
+      "example": "Can you lend me your eraser for a minute?",
+      "exampleTranslation": "你可以借我一下你的橡皮擦嗎？",
+      "distractors": [
+        "歸還",
+        "購買",
+        "遺失"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "let",
+      "phonetic": "/let/",
+      "partOfSpeech": "v.",
+      "translation": "讓；允許",
+      "answer": "讓",
+      "example": "My parents let me play video games on weekends.",
+      "exampleTranslation": "我爸媽讓我週末可以玩電玩。",
+      "distractors": [
+        "阻止",
+        "逼迫",
+        "拒絕"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "listen",
+      "phonetic": "/ˈlɪs.ən/",
+      "partOfSpeech": "v.",
+      "translation": "聽；傾聽",
+      "answer": "聽",
+      "example": "Please listen carefully to what the teacher says.",
+      "exampleTranslation": "請仔細聽老師說的話。",
+      "distractors": [
+        "說",
+        "看",
+        "寫"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "live",
+      "phonetic": "/lɪv/",
+      "partOfSpeech": "v./adj.",
+      "translation": "居住；活的；現場實況的",
+      "answer": "居住",
+      "example": "My grandparents live in a quiet town near the sea.",
+      "exampleTranslation": "我的祖父母住在海邊一個安靜的小鎮。",
+      "distractors": [
+        "搬家",
+        "旅行",
+        "工作"
+      ],
+      "tags": [
+        "daily",
+        "place"
+      ]
+    },
+    {
+      "word": "lose",
+      "phonetic": "/luːz/",
+      "partOfSpeech": "v.",
+      "translation": "遺失；輸掉",
+      "answer": "遺失",
+      "example": "Be careful not to lose your house key.",
+      "exampleTranslation": "小心不要把家裡的鑰匙弄丟了。",
+      "distractors": [
+        "找到",
+        "保存",
+        "修理"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "map",
+      "phonetic": "/mæp/",
+      "partOfSpeech": "n.",
+      "translation": "地圖",
+      "answer": "地圖",
+      "example": "We need a map to find the museum.",
+      "exampleTranslation": "我們需要一張地圖來找博物館。",
+      "distractors": [
+        "課本",
+        "照片",
+        "車票"
+      ],
+      "tags": [
+        "travel",
+        "place"
+      ]
+    },
+    {
+      "word": "mark",
+      "phonetic": "/mɑːrk/",
+      "partOfSpeech": "v.",
+      "translation": "做記號、標記",
+      "answer": "做記號",
+      "example": "Please mark the right answer on your paper.",
+      "exampleTranslation": "請在考卷上把正確答案做記號。",
+      "distractors": [
+        "擦掉",
+        "朗讀",
+        "抄寫"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "may",
+      "phonetic": "/meɪ/",
+      "partOfSpeech": "aux.",
+      "translation": "可能、也許",
+      "answer": "可能",
+      "example": "It may rain this afternoon, so take an umbrella.",
+      "exampleTranslation": "今天下午可能會下雨，所以帶把傘吧。",
+      "distractors": [
+        "必須",
+        "禁止",
+        "絕不"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "maybe",
+      "phonetic": "/ˈmeɪ.bi/",
+      "partOfSpeech": "adv.",
+      "translation": "也許、大概",
+      "answer": "也許",
+      "example": "Maybe we can go to the zoo tomorrow.",
+      "exampleTranslation": "也許我們明天可以去動物園。",
+      "distractors": [
+        "一定",
+        "從來不",
+        "立刻"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "meet",
+      "phonetic": "/miːt/",
+      "partOfSpeech": "v.",
+      "translation": "遇見、見面",
+      "answer": "遇見",
+      "example": "Nice to meet you at the new school.",
+      "exampleTranslation": "很高興在新學校遇見你。",
+      "distractors": [
+        "離開",
+        "錯過",
+        "忘記"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "miss",
+      "phonetic": "/mɪs/",
+      "partOfSpeech": "v.",
+      "translation": "想念、思念",
+      "answer": "想念",
+      "example": "I miss my grandparents when they go on a trip.",
+      "exampleTranslation": "爺爺奶奶去旅行時，我很想念他們。",
+      "distractors": [
+        "討厭",
+        "忘記",
+        "害怕"
+      ],
+      "tags": [
+        "emotion",
+        "action"
+      ]
+    },
+    {
+      "word": "money",
+      "phonetic": "/ˈmʌn.i/",
+      "partOfSpeech": "n.",
+      "translation": "錢、金錢",
+      "answer": "錢",
+      "example": "I save my pocket money in a piggy bank.",
+      "exampleTranslation": "我把零用錢存進小豬撲滿裡。",
+      "distractors": [
+        "時間",
+        "禮物",
+        "分數"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "more",
+      "phonetic": "/mɔːr/",
+      "partOfSpeech": "adj./adv.",
+      "translation": "更多的；更",
+      "answer": "更多的",
+      "example": "I need more time to finish my homework.",
+      "exampleTranslation": "我需要更多的時間來完成作業。",
+      "distractors": [
+        "更少的",
+        "一樣的",
+        "足夠的"
+      ],
+      "tags": [
+        "number",
+        "grammar"
+      ]
+    },
+    {
+      "word": "most",
+      "phonetic": "/moʊst/",
+      "partOfSpeech": "adj./pron.",
+      "translation": "大部分的、大多數的",
+      "answer": "大部分的",
+      "example": "Most students in our class like playing basketball.",
+      "exampleTranslation": "我們班上大部分的學生都喜歡打籃球。",
+      "distractors": [
+        "少數的",
+        "沒有的",
+        "唯一的"
+      ],
+      "tags": [
+        "number",
+        "grammar"
+      ]
+    },
+    {
+      "word": "move",
+      "phonetic": "/muːv/",
+      "partOfSpeech": "v.",
+      "translation": "移動、搬動",
+      "answer": "移動",
+      "example": "Please help me move this heavy table to the corner.",
+      "exampleTranslation": "請幫我把這張重桌子移動到角落。",
+      "distractors": [
+        "停止",
+        "跳躍",
+        "舉起"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "much",
+      "phonetic": "/mʌtʃ/",
+      "partOfSpeech": "adj./adv.",
+      "translation": "許多的（接不可數名詞）、非常",
+      "answer": "許多",
+      "example": "There is not much juice left in the bottle.",
+      "exampleTranslation": "瓶子裡沒有剩下多少果汁了。",
+      "distractors": [
+        "很少",
+        "全部",
+        "沒有"
+      ],
+      "tags": [
+        "grammar",
+        "number"
+      ]
+    },
+    {
+      "word": "must",
+      "phonetic": "/mʌst/",
+      "partOfSpeech": "aux.",
+      "translation": "必須、一定得",
+      "answer": "必須",
+      "example": "You must wear a helmet when you ride a bike.",
+      "exampleTranslation": "你騎腳踏車時必須戴安全帽。",
+      "distractors": [
+        "可以",
+        "也許",
+        "曾經"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "need",
+      "phonetic": "/niːd/",
+      "partOfSpeech": "v.",
+      "translation": "需要",
+      "answer": "需要",
+      "example": "We need more water for our long hike today.",
+      "exampleTranslation": "我們今天的長途健行需要更多水。",
+      "distractors": [
+        "忘記",
+        "放棄",
+        "借出"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "never",
+      "phonetic": "/ˈnɛv.ɚ/",
+      "partOfSpeech": "adv.",
+      "translation": "從不、絕不",
+      "answer": "從不",
+      "example": "Tom is a good student and is never late for class.",
+      "exampleTranslation": "湯姆是個好學生，上課從不遲到。",
+      "distractors": [
+        "總是",
+        "經常",
+        "有時候"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "nobody",
+      "phonetic": "/ˈnoʊ.bɑː.di/",
+      "partOfSpeech": "pron.",
+      "translation": "沒有人、無人",
+      "answer": "沒有人",
+      "example": "Nobody was in the library when I arrived.",
+      "exampleTranslation": "我到的時候圖書館裡沒有人。",
+      "distractors": [
+        "每個人",
+        "某個人",
+        "任何人"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "nothing",
+      "phonetic": "/ˈnʌθ.ɪŋ/",
+      "partOfSpeech": "pron.",
+      "translation": "沒有東西、沒事",
+      "answer": "沒有東西",
+      "example": "I opened the old box, and there was nothing inside.",
+      "exampleTranslation": "我打開那個舊盒子，裡面沒有東西。",
+      "distractors": [
+        "所有東西",
+        "某個東西",
+        "很多東西"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "number",
+      "phonetic": "/ˈnʌm.bɚ/",
+      "partOfSpeech": "n.",
+      "translation": "號碼、數字",
+      "answer": "號碼",
+      "example": "What is your phone number so I can call you?",
+      "exampleTranslation": "你的電話號碼是多少，這樣我才能打給你？",
+      "distractors": [
+        "名字",
+        "住址",
+        "生日"
+      ],
+      "tags": [
+        "number",
+        "daily"
+      ]
+    },
+    {
+      "word": "often",
+      "phonetic": "/ˈɔː.fən/",
+      "partOfSpeech": "adv.",
+      "translation": "時常；經常",
+      "answer": "時常",
+      "example": "We often ride bikes in the park on Sundays.",
+      "exampleTranslation": "我們星期天時常在公園騎腳踏車。",
+      "distractors": [
+        "從不",
+        "偶爾",
+        "剛才"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "once",
+      "phonetic": "/wʌns/",
+      "partOfSpeech": "adv.",
+      "translation": "一次；曾經",
+      "answer": "一次",
+      "example": "I brush my teeth more than once a day.",
+      "exampleTranslation": "我每天刷牙不只一次。",
+      "distractors": [
+        "兩次",
+        "每天",
+        "永遠"
+      ],
+      "tags": [
+        "time",
+        "number"
+      ]
+    },
+    {
+      "word": "only",
+      "phonetic": "/ˈoʊn.li/",
+      "partOfSpeech": "adv.",
+      "translation": "只有；僅僅",
+      "answer": "只有",
+      "example": "There is only one cookie left in the jar.",
+      "exampleTranslation": "罐子裡只剩下一塊餅乾了。",
+      "distractors": [
+        "全部",
+        "總是",
+        "已經"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "order",
+      "phonetic": "/ˈɔːr.dər/",
+      "partOfSpeech": "v./n.",
+      "translation": "點餐；訂購；秩序；命令",
+      "answer": "點餐",
+      "example": "We are ready to order our lunch now.",
+      "exampleTranslation": "我們現在準備好要點午餐了。",
+      "distractors": [
+        "結帳",
+        "煮飯",
+        "打包"
+      ],
+      "tags": [
+        "food",
+        "daily"
+      ]
+    },
+    {
+      "word": "other",
+      "phonetic": "/ˈʌð.ər/",
+      "partOfSpeech": "adj./pron.",
+      "translation": "其他的；另外的",
+      "answer": "其他的",
+      "example": "Where is my other sock?",
+      "exampleTranslation": "我的另一隻襪子在哪裡？",
+      "distractors": [
+        "相同的",
+        "全部的",
+        "最後的"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "over",
+      "phonetic": "/ˈoʊ.vər/",
+      "partOfSpeech": "adv./adj.",
+      "translation": "結束；完結；在…上方",
+      "answer": "結束",
+      "example": "The math class is over at three thirty.",
+      "exampleTranslation": "數學課在三點半結束。",
+      "distractors": [
+        "開始",
+        "繼續",
+        "暫停"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "pack",
+      "phonetic": "/pæk/",
+      "partOfSpeech": "v./n.",
+      "translation": "打包；收拾行李；包；一群",
+      "answer": "打包",
+      "example": "Don't forget to pack your toothbrush for the trip.",
+      "exampleTranslation": "別忘了為這趟旅行打包你的牙刷。",
+      "distractors": [
+        "拆開",
+        "遺忘",
+        "丟掉"
+      ],
+      "tags": [
+        "action",
+        "travel"
+      ]
+    },
+    {
+      "word": "page",
+      "phonetic": "/peɪdʒ/",
+      "partOfSpeech": "n.",
+      "translation": "頁；頁面",
+      "answer": "頁",
+      "example": "Please read the story on page twelve.",
+      "exampleTranslation": "請閱讀第十二頁的故事。",
+      "distractors": [
+        "行",
+        "章",
+        "段"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "paint",
+      "phonetic": "/peɪnt/",
+      "partOfSpeech": "v./n.",
+      "translation": "繪畫；油漆；顏料",
+      "answer": "繪畫",
+      "example": "We like to paint pictures in art class.",
+      "exampleTranslation": "我們喜歡在美術課畫畫。",
+      "distractors": [
+        "唱歌",
+        "跳舞",
+        "寫字"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "pair",
+      "phonetic": "/per/",
+      "partOfSpeech": "n.",
+      "translation": "一雙；一對",
+      "answer": "一雙",
+      "example": "I need a new pair of running shoes.",
+      "exampleTranslation": "我需要一雙新的慢跑鞋。",
+      "distractors": [
+        "一群",
+        "一打",
+        "一片"
+      ],
+      "tags": [
+        "number",
+        "clothing"
+      ]
+    },
+    {
+      "word": "parent",
+      "phonetic": "/ˈper.ənt/",
+      "partOfSpeech": "n.",
+      "translation": "父親或母親；雙親之一",
+      "answer": "父母",
+      "example": "A parent must sign this permission slip.",
+      "exampleTranslation": "家長必須在這張同意書上簽名。",
+      "distractors": [
+        "祖父母",
+        "兄弟",
+        "表親"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "word": "pass",
+      "phonetic": "/pæs/",
+      "partOfSpeech": "v.",
+      "translation": "通過；傳遞；及格",
+      "answer": "通過",
+      "example": "Study hard so you can pass the English test.",
+      "exampleTranslation": "努力讀書，這樣你才能通過英文考試。",
+      "distractors": [
+        "失敗",
+        "放棄",
+        "停留"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "past",
+      "phonetic": "/pæst/",
+      "partOfSpeech": "prep.",
+      "translation": "經過；超過；過去的",
+      "answer": "經過",
+      "example": "Walk past the bakery and turn left.",
+      "exampleTranslation": "經過那家麵包店然後左轉。",
+      "distractors": [
+        "進入",
+        "離開",
+        "停在"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "paste",
+      "phonetic": "/peɪst/",
+      "partOfSpeech": "v./n.",
+      "translation": "黏貼；漿糊；糊狀物",
+      "answer": "黏貼",
+      "example": "Cut out the star and paste it on the card.",
+      "exampleTranslation": "把星星剪下來並黏貼在卡片上。",
+      "distractors": [
+        "剪開",
+        "擦掉",
+        "折疊"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "pay",
+      "phonetic": "/peɪ/",
+      "partOfSpeech": "v.",
+      "translation": "付錢；支付",
+      "answer": "付錢",
+      "example": "How much did you pay for that cool backpack?",
+      "exampleTranslation": "你買那個很酷的背包付了多少錢？",
+      "distractors": [
+        "借錢",
+        "存錢",
+        "找錢"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "person",
+      "phonetic": "/ˈpɜːr.sən/",
+      "partOfSpeech": "n.",
+      "translation": "人；個人",
+      "answer": "人",
+      "example": "Uncle Tom is a very kind person.",
+      "exampleTranslation": "湯姆叔叔是一個非常親切的人。",
+      "distractors": [
+        "物",
+        "事",
+        "地"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "pick",
+      "phonetic": "/pɪk/",
+      "partOfSpeech": "v.",
+      "translation": "撿拾",
+      "answer": "撿拾",
+      "example": "Please pick up the trash on the floor.",
+      "exampleTranslation": "請把地板上的垃圾撿起來。",
+      "distractors": [
+        "丟棄",
+        "推動",
+        "打破"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "place",
+      "phonetic": "/pleɪs/",
+      "partOfSpeech": "n.",
+      "translation": "地方",
+      "answer": "地方",
+      "example": "This quiet library is my favorite place to read.",
+      "exampleTranslation": "這間安靜的圖書館是我最喜歡看書的地方。",
+      "distractors": [
+        "時間",
+        "方法",
+        "原因"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "plan",
+      "phonetic": "/plæn/",
+      "partOfSpeech": "n./v.",
+      "translation": "計畫",
+      "answer": "計畫",
+      "example": "Do you have a good plan for the summer vacation?",
+      "exampleTranslation": "你對暑假有什麼好計畫嗎？",
+      "distractors": [
+        "夢想",
+        "規則",
+        "故事"
+      ],
+      "tags": [
+        "daily",
+        "school"
+      ]
+    },
+    {
+      "word": "point",
+      "phonetic": "/pɔɪnt/",
+      "partOfSpeech": "v./n.",
+      "translation": "指著、得分",
+      "answer": "指著",
+      "example": "It is rude to point at strangers on the street.",
+      "exampleTranslation": "在街上指著陌生人是很不禮貌的。",
+      "distractors": [
+        "看著",
+        "聽著",
+        "聞著"
+      ],
+      "tags": [
+        "action",
+        "sport"
+      ]
+    },
+    {
+      "word": "practice",
+      "phonetic": "/ˈpræk.tɪs/",
+      "partOfSpeech": "v./n.",
+      "translation": "練習",
+      "answer": "練習",
+      "example": "You should practice speaking English every day.",
+      "exampleTranslation": "你應該每天練習說英文。",
+      "distractors": [
+        "放棄",
+        "忘記",
+        "休息"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "prepare",
+      "phonetic": "/prɪˈpɛr/",
+      "partOfSpeech": "v.",
+      "translation": "準備",
+      "answer": "準備",
+      "example": "Let us prepare some snacks for the road trip.",
+      "exampleTranslation": "我們來為公路旅行準備一些點心吧。",
+      "distractors": [
+        "取消",
+        "破壞",
+        "延遲"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "question",
+      "phonetic": "/ˈkwes.tʃən/",
+      "partOfSpeech": "n.",
+      "translation": "問題",
+      "answer": "問題",
+      "example": "Raise your hand if you have a question.",
+      "exampleTranslation": "如果你有問題請舉手。",
+      "distractors": [
+        "答案",
+        "故事",
+        "規則"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "quiz",
+      "phonetic": "/kwɪz/",
+      "partOfSpeech": "n.",
+      "translation": "小考",
+      "answer": "小考",
+      "example": "We have an English quiz every Friday.",
+      "exampleTranslation": "我們每個星期五都有英文小考。",
+      "distractors": [
+        "作業",
+        "筆記",
+        "報告"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "ready",
+      "phonetic": "/ˈred.i/",
+      "partOfSpeech": "adj.",
+      "translation": "準備好的",
+      "answer": "準備好的",
+      "example": "Are you ready for the big game tomorrow?",
+      "exampleTranslation": "你準備好迎接明天的大比賽了嗎？",
+      "distractors": [
+        "緊張的",
+        "疲倦的",
+        "遲到的"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "really",
+      "phonetic": "/ˈriː.ə.li/",
+      "partOfSpeech": "adv.",
+      "translation": "真地",
+      "answer": "真地",
+      "example": "I really enjoy playing basketball with friends.",
+      "exampleTranslation": "我真地很喜歡和朋友打籃球。",
+      "distractors": [
+        "大概",
+        "差點",
+        "稍微"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "remember",
+      "phonetic": "/rɪˈmem.bɚ/",
+      "partOfSpeech": "v.",
+      "translation": "記得",
+      "answer": "記得",
+      "example": "Remember to lock the door when you leave.",
+      "exampleTranslation": "離開時記得鎖門。",
+      "distractors": [
+        "忘記",
+        "懷疑",
+        "猜測"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "repeat",
+      "phonetic": "/rɪˈpiːt/",
+      "partOfSpeech": "v.",
+      "translation": "重複",
+      "answer": "重複",
+      "example": "Could you please repeat that sentence slowly?",
+      "exampleTranslation": "可以請你慢慢地重複那句話嗎？",
+      "distractors": [
+        "停止",
+        "跳過",
+        "改變"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "rest",
+      "phonetic": "/rest/",
+      "partOfSpeech": "v./n.",
+      "translation": "休息",
+      "answer": "休息",
+      "example": "You look tired, so you should rest for a while.",
+      "exampleTranslation": "你看起來很累，所以應該休息一下。",
+      "distractors": [
+        "工作",
+        "運動",
+        "旅行"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "ride",
+      "phonetic": "/raɪd/",
+      "partOfSpeech": "v.",
+      "translation": "騎",
+      "answer": "騎",
+      "example": "I ride my bicycle to school every morning.",
+      "exampleTranslation": "我每天早上騎腳踏車去上學。",
+      "distractors": [
+        "開",
+        "走",
+        "跑"
+      ],
+      "tags": [
+        "action",
+        "travel"
+      ]
+    },
+    {
+      "word": "save",
+      "phonetic": "/seɪv/",
+      "partOfSpeech": "v.",
+      "translation": "節省；挽救",
+      "answer": "節省",
+      "example": "We should save water and electricity every day.",
+      "exampleTranslation": "我們每天都應該節約用水和用電。",
+      "distractors": [
+        "浪費",
+        "花費",
+        "破壞"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "seldom",
+      "phonetic": "/ˈsel.dəm/",
+      "partOfSpeech": "adv.",
+      "translation": "很少；不常",
+      "answer": "很少",
+      "example": "He seldom eats fast food because he wants to stay healthy.",
+      "exampleTranslation": "他很少吃速食，因為他想保持健康。",
+      "distractors": [
+        "總是",
+        "經常",
+        "有時候"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "sell",
+      "phonetic": "/sel/",
+      "partOfSpeech": "v.",
+      "translation": "賣；販賣",
+      "answer": "賣",
+      "example": "They sell fresh apples at the market.",
+      "exampleTranslation": "他們在市場賣新鮮的蘋果。",
+      "distractors": [
+        "買",
+        "借",
+        "送"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "send",
+      "phonetic": "/send/",
+      "partOfSpeech": "v.",
+      "translation": "寄；送出",
+      "answer": "寄",
+      "example": "I will send a birthday card to my friend.",
+      "exampleTranslation": "我要寄一張生日卡片給我的朋友。",
+      "distractors": [
+        "收",
+        "寫",
+        "畫"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "share",
+      "phonetic": "/ʃer/",
+      "partOfSpeech": "v.",
+      "translation": "分享；共用",
+      "answer": "分享",
+      "example": "Good friends always share snacks with each other.",
+      "exampleTranslation": "好朋友總是會彼此分享點心。",
+      "distractors": [
+        "隱藏",
+        "拒絕",
+        "拿走"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "should",
+      "phonetic": "/ʃʊd/",
+      "partOfSpeech": "aux.",
+      "translation": "應該；應當",
+      "answer": "應該",
+      "example": "You should brush your teeth before going to bed.",
+      "exampleTranslation": "你睡覺前應該要刷牙。",
+      "distractors": [
+        "可以",
+        "必須",
+        "想要"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "shout",
+      "phonetic": "/ʃaʊt/",
+      "partOfSpeech": "v.",
+      "translation": "喊叫；大叫",
+      "answer": "喊叫",
+      "example": "Please do not shout in the library.",
+      "exampleTranslation": "請不要在圖書館裡大喊大叫。",
+      "distractors": [
+        "低語",
+        "微笑",
+        "點頭"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "show",
+      "phonetic": "/ʃoʊ/",
+      "partOfSpeech": "v./n.",
+      "translation": "展示；指示；表演；節目",
+      "answer": "表演",
+      "example": "We watched a magic show at school today.",
+      "exampleTranslation": "我們今天在學校看了一場魔術表演。",
+      "distractors": [
+        "練習",
+        "休息",
+        "比賽"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "since",
+      "phonetic": "/sɪns/",
+      "partOfSpeech": "prep./conj.",
+      "translation": "自從；從……以來",
+      "answer": "自從",
+      "example": "I have lived in Taipei since 2020.",
+      "exampleTranslation": "我自從 2020 年起就住在台北。",
+      "distractors": [
+        "直到",
+        "雖然",
+        "如果"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "smell",
+      "phonetic": "/smel/",
+      "partOfSpeech": "v.",
+      "translation": "聞起來；嗅",
+      "answer": "聞起來",
+      "example": "The fresh cookies smell wonderful!",
+      "exampleTranslation": "剛出爐的餅乾聞起來真香！",
+      "distractors": [
+        "看起來",
+        "聽起來",
+        "吃起來"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "smile",
+      "phonetic": "/smaɪl/",
+      "partOfSpeech": "v./n.",
+      "translation": "微笑；笑容",
+      "answer": "微笑",
+      "example": "Always give a warm smile when you meet friends.",
+      "exampleTranslation": "遇見朋友時總是要給一個溫暖的微笑。",
+      "distractors": [
+        "哭泣",
+        "皺眉",
+        "生氣"
+      ],
+      "tags": [
+        "emotion",
+        "action"
+      ]
+    },
+    {
+      "word": "someone",
+      "phonetic": "/ˈsʌm.wʌn/",
+      "partOfSpeech": "pron.",
+      "translation": "某人；有人",
+      "answer": "某人",
+      "example": "Someone is knocking at the front door.",
+      "exampleTranslation": "有人正在敲前門。",
+      "distractors": [
+        "無人",
+        "大家",
+        "自己"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "something",
+      "phonetic": "/ˈsʌm.θɪŋ/",
+      "partOfSpeech": "pron.",
+      "translation": "某事；某物",
+      "answer": "某事",
+      "example": "I have something important to tell you.",
+      "exampleTranslation": "我有一件重要的事要告訴你。",
+      "distractors": [
+        "無事",
+        "一切",
+        "什麼"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "sometimes",
+      "phonetic": "/ˈsʌm.taɪmz/",
+      "partOfSpeech": "adv.",
+      "translation": "有時候；偶爾",
+      "answer": "有時候",
+      "example": "We sometimes ride bikes to school on sunny days.",
+      "exampleTranslation": "晴天的時候，我們有時候會騎腳踏車去上學。",
+      "distractors": [
+        "總是",
+        "從不",
+        "立刻"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "soon",
+      "phonetic": "/suːn/",
+      "partOfSpeech": "adv.",
+      "translation": "不久；很快；即將",
+      "answer": "不久",
+      "example": "The winter vacation will begin very soon.",
+      "exampleTranslation": "寒假很快就要開始了。",
+      "distractors": [
+        "剛才",
+        "已經",
+        "永遠"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "speak",
+      "phonetic": "/spiːk/",
+      "partOfSpeech": "v.",
+      "translation": "說；講（語言）；說話",
+      "answer": "說話",
+      "example": "Can you speak English with our new classmate?",
+      "exampleTranslation": "你能跟我們的新同學說英語嗎？",
+      "distractors": [
+        "聆聽",
+        "書寫",
+        "閱讀"
+      ],
+      "tags": [
+        "action",
+        "school"
+      ]
+    },
+    {
+      "word": "spell",
+      "phonetic": "/spɛl/",
+      "partOfSpeech": "v.",
+      "translation": "拼寫；拼字",
+      "answer": "拼字",
+      "example": "How do you spell your last name?",
+      "exampleTranslation": "你的姓氏怎麼拼？",
+      "distractors": [
+        "朗讀",
+        "翻譯",
+        "畫畫"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "spend",
+      "phonetic": "/spɛnd/",
+      "partOfSpeech": "v.",
+      "translation": "花費（金錢、時間）；度過",
+      "answer": "花費",
+      "example": "I usually spend two hours doing my homework every night.",
+      "exampleTranslation": "我每天晚上通常花兩個小時寫功課。",
+      "distractors": [
+        "節省",
+        "賺取",
+        "借出"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "start",
+      "phonetic": "/stɑːrt/",
+      "partOfSpeech": "v./n.",
+      "translation": "開始；出發",
+      "answer": "開始",
+      "example": "Our English class will start at nine o'clock.",
+      "exampleTranslation": "我們的英文課將在九點開始。",
+      "distractors": [
+        "結束",
+        "暫停",
+        "離開"
+      ],
+      "tags": [
+        "action",
+        "time"
+      ]
+    },
+    {
+      "word": "stay",
+      "phonetic": "/steɪ/",
+      "partOfSpeech": "v.",
+      "translation": "停留；待在；保持",
+      "answer": "停留",
+      "example": "It is raining hard, so let us stay at home today.",
+      "exampleTranslation": "雨下得好大，所以我們今天待在家裡吧。",
+      "distractors": [
+        "離開",
+        "出發",
+        "抵達"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "still",
+      "phonetic": "/stɪl/",
+      "partOfSpeech": "adv.",
+      "translation": "仍然；還是",
+      "answer": "仍然",
+      "example": "It is midnight, but he is still awake.",
+      "exampleTranslation": "已經半夜了，但他仍然醒著。",
+      "distractors": [
+        "已經",
+        "不再",
+        "立刻"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "stop",
+      "phonetic": "/stɑːp/",
+      "partOfSpeech": "v./n.",
+      "translation": "停止；停下來；車站",
+      "answer": "停止",
+      "example": "All cars must stop when the traffic light turns red.",
+      "exampleTranslation": "當紅綠燈變紅燈時，所有車子都必須停下來。",
+      "distractors": [
+        "前進",
+        "加速",
+        "轉彎"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "study",
+      "phonetic": "/ˈstʌd.i/",
+      "partOfSpeech": "v./n.",
+      "translation": "研讀；學習；書房",
+      "answer": "學習",
+      "example": "We should study hard before the final exam.",
+      "exampleTranslation": "我們在期末考前應該認真讀書學習。",
+      "distractors": [
+        "玩耍",
+        "睡覺",
+        "忘記"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "talk",
+      "phonetic": "/tɔːk/",
+      "partOfSpeech": "v.",
+      "translation": "說話",
+      "answer": "說話",
+      "example": "Let us talk about our weekend plans.",
+      "exampleTranslation": "我們來聊聊週末的計畫吧。",
+      "distractors": [
+        "聽寫",
+        "閱讀",
+        "歌唱"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "taste",
+      "phonetic": "/teɪst/",
+      "partOfSpeech": "v.",
+      "translation": "品嚐",
+      "answer": "品嚐",
+      "example": "Please taste this hot soup first.",
+      "exampleTranslation": "請先品嚐看看這碗熱湯。",
+      "distractors": [
+        "烹煮",
+        "攪拌",
+        "清洗"
+      ],
+      "tags": [
+        "food",
+        "action"
+      ]
+    },
+    {
+      "word": "teach",
+      "phonetic": "/tiːtʃ/",
+      "partOfSpeech": "v.",
+      "translation": "教導",
+      "answer": "教導",
+      "example": "Miss Lin will teach us English songs.",
+      "exampleTranslation": "林老師將會教我們唱英文歌。",
+      "distractors": [
+        "學習",
+        "複習",
+        "考試"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "tell",
+      "phonetic": "/tel/",
+      "partOfSpeech": "v.",
+      "translation": "告訴",
+      "answer": "告訴",
+      "example": "Please tell me your phone number.",
+      "exampleTranslation": "請告訴我你的電話號碼。",
+      "distractors": [
+        "詢問",
+        "忘記",
+        "隱藏"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "than",
+      "phonetic": "/ðæn/",
+      "partOfSpeech": "conj./prep.",
+      "translation": "比…",
+      "answer": "比",
+      "example": "My sister is taller than me.",
+      "exampleTranslation": "我姊姊比我高。",
+      "distractors": [
+        "和",
+        "但是",
+        "因為"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "then",
+      "phonetic": "/ðen/",
+      "partOfSpeech": "adv.",
+      "translation": "那時",
+      "answer": "那時",
+      "example": "I lived in Tainan back then.",
+      "exampleTranslation": "我那時住在臺南。",
+      "distractors": [
+        "現在",
+        "永遠",
+        "從不"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "think",
+      "phonetic": "/θɪŋk/",
+      "partOfSpeech": "v.",
+      "translation": "想、思考",
+      "answer": "思考",
+      "example": "I think this math problem is easy.",
+      "exampleTranslation": "我覺得這題數學很簡單。",
+      "distractors": [
+        "睡覺",
+        "奔跑",
+        "大笑"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "throw",
+      "phonetic": "/θroʊ/",
+      "partOfSpeech": "v.",
+      "translation": "丟；投擲",
+      "answer": "丟",
+      "example": "Please throw the ball to me.",
+      "exampleTranslation": "請把球丟給我。",
+      "distractors": [
+        "接住",
+        "推開",
+        "拉起"
+      ],
+      "tags": [
+        "action",
+        "sport"
+      ]
+    },
+    {
+      "word": "though",
+      "phonetic": "/ðoʊ/",
+      "partOfSpeech": "conj.",
+      "translation": "雖然；儘管",
+      "answer": "雖然",
+      "example": "Though it was raining, we still walked to school.",
+      "exampleTranslation": "雖然當時正在下雨，我們還是走路去上學。",
+      "distractors": [
+        "因為",
+        "但是",
+        "如果"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "together",
+      "phonetic": "/təˈɡeð.ər/",
+      "partOfSpeech": "adv.",
+      "translation": "一起；共同",
+      "answer": "一起",
+      "example": "Let us clean the classroom together after school.",
+      "exampleTranslation": "我們放學後一起打掃教室吧。",
+      "distractors": [
+        "獨自",
+        "輪流",
+        "分開"
+      ],
+      "tags": [
+        "daily",
+        "action"
+      ]
+    },
+    {
+      "word": "touch",
+      "phonetic": "/tʌtʃ/",
+      "partOfSpeech": "v.",
+      "translation": "碰觸；摸",
+      "answer": "碰觸",
+      "example": "Please do not touch the wet paint on the wall.",
+      "exampleTranslation": "請不要碰觸牆上還沒乾的油漆。",
+      "distractors": [
+        "敲打",
+        "拉扯",
+        "踢開"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "try",
+      "phonetic": "/traɪ/",
+      "partOfSpeech": "v.",
+      "translation": "嘗試；試圖",
+      "answer": "嘗試",
+      "example": "You should try this mango cake because it is delicious.",
+      "exampleTranslation": "你應該試試這個芒果蛋糕，它超好吃的。",
+      "distractors": [
+        "放棄",
+        "完成",
+        "忘記"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "turn",
+      "phonetic": "/tɜːrn/",
+      "partOfSpeech": "v.",
+      "translation": "轉動、轉彎",
+      "answer": "轉彎",
+      "example": "Turn left at the corner to find the library.",
+      "exampleTranslation": "在轉角處左轉就能找到圖書館。",
+      "distractors": [
+        "跳躍",
+        "停止",
+        "推開"
+      ],
+      "tags": [
+        "action",
+        "travel"
+      ]
+    },
+    {
+      "word": "twice",
+      "phonetic": "/twaɪs/",
+      "partOfSpeech": "adv.",
+      "translation": "兩次",
+      "answer": "兩次",
+      "example": "I brush my teeth twice a day.",
+      "exampleTranslation": "我一天刷兩次牙。",
+      "distractors": [
+        "一次",
+        "三次",
+        "常常"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "understand",
+      "phonetic": "/ˌʌn.dərˈstænd/",
+      "partOfSpeech": "v.",
+      "translation": "了解",
+      "answer": "了解",
+      "example": "I do not understand this math question.",
+      "exampleTranslation": "我不了解這道數學題目。",
+      "distractors": [
+        "忘記",
+        "猜測",
+        "誤會"
+      ],
+      "tags": [
+        "school",
+        "action"
+      ]
+    },
+    {
+      "word": "until",
+      "phonetic": "/ʌnˈtɪl/",
+      "partOfSpeech": "prep./conj.",
+      "translation": "直到",
+      "answer": "直到",
+      "example": "Wait here until the heavy rain stops.",
+      "exampleTranslation": "在這裡等到大雨停下來為止。",
+      "distractors": [
+        "自從",
+        "因為",
+        "雖然"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "use",
+      "phonetic": "/juːz/",
+      "partOfSpeech": "v.",
+      "translation": "使用",
+      "answer": "使用",
+      "example": "May I use your pencil for a minute?",
+      "exampleTranslation": "我可以借用你的鉛筆一分鐘嗎？",
+      "distractors": [
+        "修理",
+        "丟掉",
+        "製造"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "usually",
+      "phonetic": "/ˈjuː.ʒu.ə.li/",
+      "partOfSpeech": "adv.",
+      "translation": "通常",
+      "answer": "通常",
+      "example": "I usually go to school by bus.",
+      "exampleTranslation": "我通常搭公車去上學。",
+      "distractors": [
+        "從不",
+        "很少",
+        "立刻"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "very",
+      "phonetic": "/ˈvɛr.i/",
+      "partOfSpeech": "adv.",
+      "translation": "非常",
+      "answer": "非常",
+      "example": "This chocolate cake is very delicious.",
+      "exampleTranslation": "這塊巧克力蛋糕非常美味。",
+      "distractors": [
+        "稍微",
+        "幾乎",
+        "剛好"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "visit",
+      "phonetic": "/ˈvɪz.ɪt/",
+      "partOfSpeech": "v.",
+      "translation": "參觀；拜訪",
+      "answer": "參觀",
+      "example": "We plan to visit the science museum this Sunday.",
+      "exampleTranslation": "我們計畫這個星期天去參觀科學博物館。",
+      "distractors": [
+        "離開",
+        "躲藏",
+        "搬家"
+      ],
+      "tags": [
+        "travel",
+        "action"
+      ]
+    },
+    {
+      "word": "wait",
+      "phonetic": "/weɪt/",
+      "partOfSpeech": "v.",
+      "translation": "等待",
+      "answer": "等待",
+      "example": "Please wait for me at the school gate.",
+      "exampleTranslation": "請在校門口等我。",
+      "distractors": [
+        "追趕",
+        "逃跑",
+        "跳過"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "wake",
+      "phonetic": "/weɪk/",
+      "partOfSpeech": "v.",
+      "translation": "醒來",
+      "answer": "醒來",
+      "example": "I usually wake up at six thirty in the morning.",
+      "exampleTranslation": "我通常早上六點半醒來。",
+      "distractors": [
+        "睡著",
+        "做夢",
+        "昏倒"
+      ],
+      "tags": [
+        "daily",
+        "action"
+      ]
+    },
+    {
+      "word": "want",
+      "phonetic": "/wɑːnt/",
+      "partOfSpeech": "v.",
+      "translation": "想要",
+      "answer": "想要",
+      "example": "I want a cold glass of juice after running.",
+      "exampleTranslation": "跑完步後我想要一杯冰果汁。",
+      "distractors": [
+        "討厭",
+        "拒絕",
+        "贈送"
+      ],
+      "tags": [
+        "emotion",
+        "daily"
+      ]
+    },
+    {
+      "word": "watch",
+      "phonetic": "/wɑːtʃ/",
+      "partOfSpeech": "v.",
+      "translation": "看；觀看",
+      "answer": "觀看",
+      "example": "Let us watch a funny movie together tonight.",
+      "exampleTranslation": "我們今晚一起看一部有趣的電影吧。",
+      "distractors": [
+        "聆聽",
+        "觸摸",
+        "聞到"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "wear",
+      "phonetic": "/wɛr/",
+      "partOfSpeech": "v.",
+      "translation": "穿；戴",
+      "answer": "穿戴",
+      "example": "You should wear a thick coat on cold days.",
+      "exampleTranslation": "寒冷的日子裡你應該穿一件厚外套。",
+      "distractors": [
+        "脫下",
+        "摺好",
+        "買下"
+      ],
+      "tags": [
+        "clothing",
+        "action"
+      ]
+    },
+    {
+      "word": "when",
+      "phonetic": "/wen/",
+      "partOfSpeech": "adv.",
+      "translation": "何時；什麼時候",
+      "answer": "何時",
+      "example": "When does the movie start?",
+      "exampleTranslation": "電影什麼時候開始？",
+      "distractors": [
+        "何處",
+        "為何",
+        "如何"
+      ],
+      "tags": [
+        "grammar",
+        "time"
+      ]
+    },
+    {
+      "word": "will",
+      "phonetic": "/wɪl/",
+      "partOfSpeech": "aux.",
+      "translation": "將會；將要",
+      "answer": "將會",
+      "example": "I will call you after school.",
+      "exampleTranslation": "放學後我會打電話給你。",
+      "distractors": [
+        "應該",
+        "可以",
+        "必須"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "win",
+      "phonetic": "/wɪn/",
+      "partOfSpeech": "v.",
+      "translation": "贏；獲勝",
+      "answer": "贏",
+      "example": "Our team hopes to win the soccer game.",
+      "exampleTranslation": "我們隊希望能贏得這場足球賽。",
+      "distractors": [
+        "輸",
+        "躲",
+        "找"
+      ],
+      "tags": [
+        "sport",
+        "action"
+      ]
+    },
+    {
+      "word": "wish",
+      "phonetic": "/wɪʃ/",
+      "partOfSpeech": "v.",
+      "translation": "祝福；希望",
+      "answer": "祝福",
+      "example": "I wish you a happy birthday.",
+      "exampleTranslation": "我祝你生日快樂。",
+      "distractors": [
+        "感謝",
+        "原諒",
+        "邀請"
+      ],
+      "tags": [
+        "emotion",
+        "holiday"
+      ]
+    },
+    {
+      "word": "work",
+      "phonetic": "/wɝːk/",
+      "partOfSpeech": "n./v.",
+      "translation": "工作",
+      "answer": "工作",
+      "example": "My father goes to work by train every morning.",
+      "exampleTranslation": "我爸爸每天早上搭火車去工作。",
+      "distractors": [
+        "休息",
+        "玩耍",
+        "睡覺"
+      ],
+      "tags": [
+        "job",
+        "daily"
+      ]
+    },
+    {
+      "word": "worry",
+      "phonetic": "/ˈwɝː.i/",
+      "partOfSpeech": "v./n.",
+      "translation": "擔心；煩惱",
+      "answer": "擔心",
+      "example": "Do not worry about the test tomorrow.",
+      "exampleTranslation": "別擔心明天的考試。",
+      "distractors": [
+        "開心",
+        "期待",
+        "忘記"
+      ],
+      "tags": [
+        "emotion"
+      ]
+    },
+    {
+      "word": "yet",
+      "phonetic": "/jet/",
+      "partOfSpeech": "adv.",
+      "translation": "尚未；還未",
+      "answer": "尚未",
+      "example": "I have not finished my homework yet.",
+      "exampleTranslation": "我的功課尚未寫完。",
+      "distractors": [
+        "已經",
+        "總是",
+        "馬上"
+      ],
+      "tags": [
+        "grammar",
+        "time"
+      ]
+    }
+  ]
+}

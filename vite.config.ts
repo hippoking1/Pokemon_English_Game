@@ -7,10 +7,20 @@ export default defineConfig({
     sourcemap: false,
     rollupOptions: {
       output: {
-        manualChunks: {
-          'firebase-core': ['firebase/app', 'firebase/auth'],
-          'firebase-db': ['firebase/firestore'],
-          gsap: ['gsap'],
+        manualChunks(id) {
+          if (id.includes('firebase/app') || id.includes('firebase/auth')) {
+            return 'firebase-core';
+          }
+          if (id.includes('firebase/firestore')) {
+            return 'firebase-db';
+          }
+          if (id.includes('node_modules/gsap')) {
+            return 'gsap';
+          }
+          if (id.includes('src/data/packs/moe-1200/')) {
+            return 'moe-1200-vocab';
+          }
+          return undefined;
         },
       },
     },

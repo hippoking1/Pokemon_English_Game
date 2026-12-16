@@ -48,6 +48,11 @@ function escapeRegExp(str: string): string {
   return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+export function buildClozeRegex(word: string): RegExp {
+  const escaped = escapeRegExp(word.trim());
+  return new RegExp(`(?<![A-Za-z0-9])${escaped}(?![A-Za-z0-9])`, 'i');
+}
+
 export function getAllActivePacks(
   customPacks: readonly QuestionPack[],
   disabledPackIds: readonly string[] = [],
@@ -230,7 +235,7 @@ function isModeEligible(
     return /^[a-zA-Z]{3,10}$/.test(clean);
   }
   if (mode === 'cloze') {
-    const regex = new RegExp(`\\b${escapeRegExp(entry.word)}\\b`, 'i');
+    const regex = buildClozeRegex(entry.word);
     return Boolean(entry.example && regex.test(entry.example));
   }
   return true;
@@ -331,7 +336,7 @@ export function generateNextQuestion(
 
   // 3. 情境例句挖空
   if (mode === 'cloze' && isModeEligible('cloze', entry, options.levelTier)) {
-    const regex = new RegExp(`\\b${escapeRegExp(entry.word)}\\b`, 'i');
+    const regex = buildClozeRegex(entry.word);
     const blankedSentence = entry.example.replace(regex, '_____');
     const distractors = collectDistractors(
       entry.word,

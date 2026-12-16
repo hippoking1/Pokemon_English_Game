@@ -1,0 +1,3357 @@
+{
+  "name": "教育部 1200 字 Lv.3 校園與社區",
+  "description": "國小高年級實用字彙：月份時間、社區場所、職業、運動樂器、節慶與介系詞",
+  "levelTier": 3,
+  "entries": [
+    {
+      "word": "a lot",
+      "phonetic": "/ə ˈlɑːt/",
+      "partOfSpeech": "phr.",
+      "translation": "許多；非常",
+      "answer": "許多",
+      "example": "I have a lot to do today.",
+      "exampleTranslation": "我今天有許多事要做。",
+      "distractors": [
+        "一點",
+        "幾乎",
+        "很少"
+      ],
+      "tags": [
+        "grammar",
+        "daily"
+      ]
+    },
+    {
+      "word": "about",
+      "phonetic": "/əˈbaʊt/",
+      "partOfSpeech": "prep.",
+      "translation": "關於；大約",
+      "answer": "關於",
+      "example": "This book is about animals.",
+      "exampleTranslation": "這本書是關於動物的。",
+      "distractors": [
+        "為了",
+        "經過",
+        "除了"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "after",
+      "phonetic": "/ˈæf.tɚ/",
+      "partOfSpeech": "prep.",
+      "translation": "在…之後",
+      "answer": "在之後",
+      "example": "We play basketball after school.",
+      "exampleTranslation": "我們放學後打籃球。",
+      "distractors": [
+        "在之前",
+        "在期間",
+        "在旁邊"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "afternoon",
+      "phonetic": "/ˌæf.tɚˈnuːn/",
+      "partOfSpeech": "n.",
+      "translation": "下午",
+      "answer": "下午",
+      "example": "Let's meet at two in the afternoon.",
+      "exampleTranslation": "我們下午兩點見面吧。",
+      "distractors": [
+        "早上",
+        "晚上",
+        "中午"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "airport",
+      "phonetic": "/ˈer.pɔːrt/",
+      "partOfSpeech": "n.",
+      "translation": "機場",
+      "answer": "機場",
+      "example": "My dad drove us to the airport early.",
+      "exampleTranslation": "我爸爸一早開車載我們去機場。",
+      "distractors": [
+        "車站",
+        "港口",
+        "飯店"
+      ],
+      "tags": [
+        "place",
+        "travel"
+      ]
+    },
+    {
+      "word": "all",
+      "phonetic": "/ɔːl/",
+      "partOfSpeech": "adj.",
+      "translation": "全部的；所有的",
+      "answer": "全部的",
+      "example": "All the students are in the classroom.",
+      "exampleTranslation": "全部的學生都在教室裡。",
+      "distractors": [
+        "部分的",
+        "少數的",
+        "單獨的"
+      ],
+      "tags": [
+        "grammar",
+        "number"
+      ]
+    },
+    {
+      "word": "a.m.",
+      "phonetic": "/ˌeɪˈem/",
+      "partOfSpeech": "adv.",
+      "translation": "上午；午前",
+      "answer": "上午",
+      "example": "Our school bus arrives at 7:30 a.m.",
+      "exampleTranslation": "我們的校車在上午七點半到達。",
+      "distractors": [
+        "下午",
+        "半夜",
+        "黃昏"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "America",
+      "phonetic": "/əˈmer.ɪ.kə/",
+      "partOfSpeech": "n.",
+      "translation": "美國；美洲",
+      "answer": "美國",
+      "example": "My uncle lives in America now.",
+      "exampleTranslation": "我叔叔現在住在美國。",
+      "distractors": [
+        "日本",
+        "英國",
+        "法國"
+      ],
+      "tags": [
+        "place",
+        "travel"
+      ]
+    },
+    {
+      "word": "April",
+      "phonetic": "/ˈeɪ.prəl/",
+      "partOfSpeech": "n.",
+      "translation": "四月",
+      "answer": "四月",
+      "example": "Spring rain often falls in April.",
+      "exampleTranslation": "春雨常常在四月落下。",
+      "distractors": [
+        "三月",
+        "五月",
+        "六月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "art",
+      "phonetic": "/ɑːrt/",
+      "partOfSpeech": "n.",
+      "translation": "美術；藝術",
+      "answer": "美術",
+      "example": "My favorite subject at school is art.",
+      "exampleTranslation": "我在學校最喜歡的科目是美術。",
+      "distractors": [
+        "數學",
+        "歷史",
+        "體育"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "August",
+      "phonetic": "/ˈɔː.ɡəst/",
+      "partOfSpeech": "n.",
+      "translation": "八月",
+      "answer": "八月",
+      "example": "School starts in late August every year.",
+      "exampleTranslation": "學校每年八月底開學。",
+      "distractors": [
+        "七月",
+        "九月",
+        "十月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "back",
+      "phonetic": "/bæk/",
+      "partOfSpeech": "adv./prep.",
+      "translation": "在…後面；在後方",
+      "answer": "在後面",
+      "example": "There is a small garden in back of our house.",
+      "exampleTranslation": "我們房子後面有一個小花園。",
+      "distractors": [
+        "在前面",
+        "在上面",
+        "在裡面"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "badminton",
+      "phonetic": "/ˈbæd.mɪn.tən/",
+      "partOfSpeech": "n.",
+      "translation": "羽毛球",
+      "answer": "羽毛球",
+      "example": "We play badminton in the park every Sunday.",
+      "exampleTranslation": "我們每個星期天都在公園打羽毛球。",
+      "distractors": [
+        "網球",
+        "桌球",
+        "排球"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "bakery",
+      "phonetic": "/ˈbeɪ.kər.i/",
+      "partOfSpeech": "n.",
+      "translation": "麵包店；烘焙坊",
+      "answer": "麵包店",
+      "example": "I bought a chocolate cake at the bakery.",
+      "exampleTranslation": "我在麵包店買了一個巧克力蛋糕。",
+      "distractors": [
+        "書店",
+        "花店",
+        "藥局"
+      ],
+      "tags": [
+        "place",
+        "food"
+      ]
+    },
+    {
+      "word": "bank",
+      "phonetic": "/bæŋk/",
+      "partOfSpeech": "n.",
+      "translation": "銀行",
+      "answer": "銀行",
+      "example": "My father works at a big bank downtown.",
+      "exampleTranslation": "我爸爸在市中心的一家大銀行工作。",
+      "distractors": [
+        "郵局",
+        "醫院",
+        "車站"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "baseball",
+      "phonetic": "/ˈbeɪs.bɔːl/",
+      "partOfSpeech": "n.",
+      "translation": "棒球",
+      "answer": "棒球",
+      "example": "Tom and his friends play baseball after school.",
+      "exampleTranslation": "湯姆和他的朋友們放學後打棒球。",
+      "distractors": [
+        "籃球",
+        "足球",
+        "排球"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "basketball",
+      "phonetic": "/ˈbæs.kɪt.bɔːl/",
+      "partOfSpeech": "n.",
+      "translation": "籃球",
+      "answer": "籃球",
+      "example": "He is tall and very good at basketball.",
+      "exampleTranslation": "他個子很高，而且很擅長打籃球。",
+      "distractors": [
+        "棒球",
+        "足球",
+        "網球"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "bath",
+      "phonetic": "/bæθ/",
+      "partOfSpeech": "n.",
+      "translation": "洗澡；泡澡",
+      "answer": "洗澡",
+      "example": "I take a warm bath before going to bed.",
+      "exampleTranslation": "我睡覺前會洗個溫暖的澡。",
+      "distractors": [
+        "睡覺",
+        "刷牙",
+        "吃飯"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "beach",
+      "phonetic": "/biːtʃ/",
+      "partOfSpeech": "n.",
+      "translation": "海灘；沙灘",
+      "answer": "海灘",
+      "example": "We built a big sandcastle on the beach.",
+      "exampleTranslation": "我們在海灘上堆了一座大沙堡。",
+      "distractors": [
+        "森林",
+        "沙漠",
+        "山谷"
+      ],
+      "tags": [
+        "nature",
+        "place"
+      ]
+    },
+    {
+      "word": "before",
+      "phonetic": "/bɪˈfɔːr/",
+      "partOfSpeech": "prep.",
+      "translation": "在…之前",
+      "answer": "在之前",
+      "example": "Always brush your teeth before dinner.",
+      "exampleTranslation": "晚餐前一定要刷牙。",
+      "distractors": [
+        "在之後",
+        "在旁邊",
+        "在裡面"
+      ],
+      "tags": [
+        "time",
+        "grammar"
+      ]
+    },
+    {
+      "word": "behind",
+      "phonetic": "/bɪˈhaɪnd/",
+      "partOfSpeech": "prep.",
+      "translation": "在…後面",
+      "answer": "在後面",
+      "example": "The cat is hiding behind the sofa.",
+      "exampleTranslation": "那隻貓躲在沙發後面。",
+      "distractors": [
+        "在前面",
+        "在上面",
+        "在旁邊"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "beside",
+      "phonetic": "/bɪˈsaɪd/",
+      "partOfSpeech": "prep.",
+      "translation": "在…旁邊",
+      "answer": "在旁邊",
+      "example": "Come and sit beside me on the grass.",
+      "exampleTranslation": "過來坐在我旁邊的草地上。",
+      "distractors": [
+        "在上面",
+        "在裡面",
+        "在遠處"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "between",
+      "phonetic": "/bɪˈtwiːn/",
+      "partOfSpeech": "prep.",
+      "translation": "在…之間",
+      "answer": "介於之間",
+      "example": "The library is between the school and the park.",
+      "exampleTranslation": "圖書館在學校和公園之間。",
+      "distractors": [
+        "在外面",
+        "在上方",
+        "在背後"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "birthday",
+      "phonetic": "/ˈbɜːrθ.deɪ/",
+      "partOfSpeech": "n.",
+      "translation": "生日",
+      "answer": "生日",
+      "example": "Happy birthday! Here is a gift for you.",
+      "exampleTranslation": "生日快樂！這是送給你的禮物。",
+      "distractors": [
+        "假期",
+        "週末",
+        "季節"
+      ],
+      "tags": [
+        "holiday",
+        "time"
+      ]
+    },
+    {
+      "word": "bookstore",
+      "phonetic": "/ˈbʊk.stɔːr/",
+      "partOfSpeech": "n.",
+      "translation": "書店",
+      "answer": "書店",
+      "example": "Let us go to the bookstore to buy a dictionary.",
+      "exampleTranslation": "我們去書店買一本字典吧。",
+      "distractors": [
+        "麵包店",
+        "超市",
+        "醫院"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "butter",
+      "phonetic": "/ˈbʌt.ər/",
+      "partOfSpeech": "n.",
+      "translation": "奶油；牛油",
+      "answer": "奶油",
+      "example": "Put some butter on the warm toast.",
+      "exampleTranslation": "在溫熱的吐司上塗一點奶油。",
+      "distractors": [
+        "醬油",
+        "蜂蜜",
+        "胡椒"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "call",
+      "phonetic": "/kɔːl/",
+      "partOfSpeech": "v.",
+      "translation": "打電話；呼叫",
+      "answer": "打電話",
+      "example": "Please call me when you arrive at the station.",
+      "exampleTranslation": "你到車站的時候請打電話給我。",
+      "distractors": [
+        "寫信",
+        "傳簡訊",
+        "拜訪"
+      ],
+      "tags": [
+        "action",
+        "daily"
+      ]
+    },
+    {
+      "word": "camp",
+      "phonetic": "/kæmp/",
+      "partOfSpeech": "v./n.",
+      "translation": "露營",
+      "answer": "露營",
+      "example": "We often camp in the mountains during summer.",
+      "exampleTranslation": "我們夏天常在山裡露營。",
+      "distractors": [
+        "爬山",
+        "游泳",
+        "野餐"
+      ],
+      "tags": [
+        "travel",
+        "nature"
+      ]
+    },
+    {
+      "word": "cell phone",
+      "phonetic": "/ˈsel ˌfoʊn/",
+      "partOfSpeech": "n.",
+      "translation": "手機、行動電話",
+      "answer": "手機",
+      "example": "Please turn off your cell phone in the library.",
+      "exampleTranslation": "在圖書館裡請把你的手機關掉。",
+      "distractors": [
+        "電腦",
+        "電視",
+        "平板"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "cheese",
+      "phonetic": "/tʃiːz/",
+      "partOfSpeech": "n.",
+      "translation": "乳酪、起司",
+      "answer": "乳酪",
+      "example": "I like to put a slice of cheese on my sandwich.",
+      "exampleTranslation": "我喜歡在三明治裡放一片乳酪。",
+      "distractors": [
+        "奶油",
+        "優格",
+        "火腿"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "chess",
+      "phonetic": "/tʃes/",
+      "partOfSpeech": "n.",
+      "translation": "西洋棋",
+      "answer": "西洋棋",
+      "example": "My brother and I often play chess after dinner.",
+      "exampleTranslation": "我哥哥和我常在晚餐後下西洋棋。",
+      "distractors": [
+        "撲克牌",
+        "跳棋",
+        "圍棋"
+      ],
+      "tags": [
+        "sport",
+        "daily"
+      ]
+    },
+    {
+      "word": "China",
+      "phonetic": "/ˈtʃaɪ.nə/",
+      "partOfSpeech": "n.",
+      "translation": "中國",
+      "answer": "中國",
+      "example": "Pandas mainly live in the mountains of China.",
+      "exampleTranslation": "熊貓主要棲息在中國的山區。",
+      "distractors": [
+        "日本",
+        "韓國",
+        "美國"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "Chinese",
+      "phonetic": "/ˌtʃaɪˈniːz/",
+      "partOfSpeech": "n.",
+      "translation": "中國人、中文",
+      "answer": "中文或中國人",
+      "example": "She can speak both English and Chinese very well.",
+      "exampleTranslation": "她的英文和中文都說得非常好。",
+      "distractors": [
+        "英文或英國人",
+        "日文或日本人",
+        "韓文或韓國人"
+      ],
+      "tags": [
+        "school",
+        "place"
+      ]
+    },
+    {
+      "word": "chopsticks",
+      "phonetic": "/ˈtʃɑːp.stɪks/",
+      "partOfSpeech": "n.",
+      "translation": "筷子",
+      "answer": "筷子",
+      "example": "We usually eat noodles and rice with chopsticks.",
+      "exampleTranslation": "我們通常用筷子吃麵和飯。",
+      "distractors": [
+        "湯匙",
+        "叉子",
+        "盤子"
+      ],
+      "tags": [
+        "food",
+        "daily"
+      ]
+    },
+    {
+      "word": "Christmas",
+      "phonetic": "/ˈkrɪs.məs/",
+      "partOfSpeech": "n.",
+      "translation": "聖誕節",
+      "answer": "聖誕節",
+      "example": "People give gifts to their family on Christmas.",
+      "exampleTranslation": "人們在聖誕節時會送禮物給家人。",
+      "distractors": [
+        "萬聖節",
+        "中秋節",
+        "端午節"
+      ],
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "word": "city",
+      "phonetic": "/ˈsɪt.i/",
+      "partOfSpeech": "n.",
+      "translation": "城市",
+      "answer": "城市",
+      "example": "Taipei is a busy city with many tall buildings.",
+      "exampleTranslation": "台北是一個有許多高樓大廈的熱鬧城市。",
+      "distractors": [
+        "鄉村",
+        "小鎮",
+        "島嶼"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "classmate",
+      "phonetic": "/ˈklæs.meɪt/",
+      "partOfSpeech": "n.",
+      "translation": "同班同學",
+      "answer": "同班同學",
+      "example": "Kevin is my classmate, and he sits next to me.",
+      "exampleTranslation": "凱文是我的同班同學，他坐在我旁邊。",
+      "distractors": [
+        "室友",
+        "鄰居",
+        "學長"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "clerk",
+      "phonetic": "/klɜːrk/",
+      "partOfSpeech": "n.",
+      "translation": "店員、職員",
+      "answer": "店員",
+      "example": "The friendly clerk at the store helped me find my size.",
+      "exampleTranslation": "店裡親切的店員幫我找到了我的尺寸。",
+      "distractors": [
+        "顧客",
+        "廚師",
+        "司機"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "computer",
+      "phonetic": "/kəmˈpjuː.tɚ/",
+      "partOfSpeech": "n.",
+      "translation": "電腦",
+      "answer": "電腦",
+      "example": "I use my computer to do homework every night.",
+      "exampleTranslation": "我每天晚上用電腦寫作業。",
+      "distractors": [
+        "電視",
+        "冰箱",
+        "電話"
+      ],
+      "tags": [
+        "daily",
+        "school"
+      ]
+    },
+    {
+      "word": "December",
+      "phonetic": "/dɪˈsɛm.bɚ/",
+      "partOfSpeech": "n.",
+      "translation": "十二月",
+      "answer": "十二月",
+      "example": "Christmas comes at the end of December.",
+      "exampleTranslation": "聖誕節在十二月底來臨。",
+      "distractors": [
+        "一月",
+        "六月",
+        "九月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "dentist",
+      "phonetic": "/ˈdɛn.tɪst/",
+      "partOfSpeech": "n.",
+      "translation": "牙醫",
+      "answer": "牙醫",
+      "example": "You should visit a dentist twice a year to check your teeth.",
+      "exampleTranslation": "你應該每年看兩次牙醫來檢查牙齒。",
+      "distractors": [
+        "廚師",
+        "老師",
+        "畫家"
+      ],
+      "tags": [
+        "job",
+        "body"
+      ]
+    },
+    {
+      "word": "doctor",
+      "phonetic": "/ˈdɑːk.tər/",
+      "partOfSpeech": "n.",
+      "translation": "醫生；醫師",
+      "answer": "醫生",
+      "example": "You should see a doctor if you have a fever.",
+      "exampleTranslation": "如果你發燒了，應該去看醫生。",
+      "distractors": [
+        "護理師",
+        "老師",
+        "警察"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "dodge ball",
+      "phonetic": "/ˈdɑːdʒ ˌbɔːl/",
+      "partOfSpeech": "n.",
+      "translation": "躲避球",
+      "answer": "躲避球",
+      "example": "The students love to play dodge ball during break time.",
+      "exampleTranslation": "學生們喜歡在下課時間玩躲避球。",
+      "distractors": [
+        "籃球",
+        "棒球",
+        "羽球"
+      ],
+      "tags": [
+        "sport",
+        "school"
+      ]
+    },
+    {
+      "word": "dollar",
+      "phonetic": "/ˈdɑː.lər/",
+      "partOfSpeech": "n.",
+      "translation": "元（貨幣單位）",
+      "answer": "元",
+      "example": "This cute eraser costs only one dollar.",
+      "exampleTranslation": "這個可愛的橡皮擦只要一元。",
+      "distractors": [
+        "分",
+        "公斤",
+        "公分"
+      ],
+      "tags": [
+        "daily",
+        "number"
+      ]
+    },
+    {
+      "word": "drive",
+      "phonetic": "/draɪv/",
+      "partOfSpeech": "v.",
+      "translation": "駕駛；開車",
+      "answer": "駕駛",
+      "example": "My father can drive a car very well.",
+      "exampleTranslation": "我爸爸很會駕駛汽車。",
+      "distractors": [
+        "騎乘",
+        "修理",
+        "推開"
+      ],
+      "tags": [
+        "action",
+        "travel"
+      ]
+    },
+    {
+      "word": "driver",
+      "phonetic": "/ˈdraɪ.vər/",
+      "partOfSpeech": "n.",
+      "translation": "駕駛人；司機",
+      "answer": "駕駛人",
+      "example": "The bus driver always greets us with a smile.",
+      "exampleTranslation": "那位公車駕駛人總是微笑著向我們打招呼。",
+      "distractors": [
+        "乘客",
+        "站長",
+        "修理工"
+      ],
+      "tags": [
+        "job",
+        "travel"
+      ]
+    },
+    {
+      "word": "drum",
+      "phonetic": "/drʌm/",
+      "partOfSpeech": "n.",
+      "translation": "鼓；大鼓",
+      "answer": "鼓",
+      "example": "He can play the drum in the school band.",
+      "exampleTranslation": "他會在學校樂隊裡打鼓。",
+      "distractors": [
+        "鋼琴",
+        "小提琴",
+        "吉他"
+      ],
+      "tags": [
+        "school",
+        "daily"
+      ]
+    },
+    {
+      "word": "dumpling",
+      "phonetic": "/ˈdʌm.plɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "餃子；水餃；包餡食物",
+      "answer": "餃子",
+      "example": "I ate a big pork dumpling with soy sauce.",
+      "exampleTranslation": "我配著醬油吃了一顆大豬肉餃子。",
+      "distractors": [
+        "麵條",
+        "麵包",
+        "漢堡"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "Easter",
+      "phonetic": "/ˈiː.stər/",
+      "partOfSpeech": "n.",
+      "translation": "復活節",
+      "answer": "復活節",
+      "example": "Children love hunting for colorful eggs on Easter.",
+      "exampleTranslation": "孩子們喜歡在復活節尋找彩色蛋。",
+      "distractors": [
+        "聖誕節",
+        "萬聖節",
+        "感恩節"
+      ],
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "word": "eighth",
+      "phonetic": "/eɪtθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第八；第八個",
+      "answer": "第八",
+      "example": "August is the eighth month of the year.",
+      "exampleTranslation": "八月是一年中的第八個月。",
+      "distractors": [
+        "第七",
+        "第九",
+        "第十"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "eleventh",
+      "phonetic": "/ɪˈlɛv.ənθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十一（的）",
+      "answer": "第十一",
+      "example": "My birthday is on the eleventh of May.",
+      "exampleTranslation": "我的生日在五月十一日。",
+      "distractors": [
+        "第十",
+        "第十二",
+        "第九"
+      ],
+      "tags": [
+        "number",
+        "time"
+      ]
+    },
+    {
+      "word": "evening",
+      "phonetic": "/ˈiːv.nɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "傍晚；晚上",
+      "answer": "傍晚",
+      "example": "We like to walk our dog in the evening.",
+      "exampleTranslation": "我們喜歡在傍晚去遛狗。",
+      "distractors": [
+        "清晨",
+        "中午",
+        "半夜"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "far",
+      "phonetic": "/fɑːr/",
+      "partOfSpeech": "adj./adv.",
+      "translation": "遠的；遙遠地",
+      "answer": "遠的",
+      "example": "Is your school far from your house?",
+      "exampleTranslation": "你的學校離你家很遠嗎？",
+      "distractors": [
+        "近的",
+        "高的",
+        "寬的"
+      ],
+      "tags": [
+        "place",
+        "travel"
+      ]
+    },
+    {
+      "word": "farm",
+      "phonetic": "/fɑːrm/",
+      "partOfSpeech": "n.",
+      "translation": "農田；農場",
+      "answer": "農田",
+      "example": "There are many cows and sheep on the farm.",
+      "exampleTranslation": "農場上有許多牛和羊。",
+      "distractors": [
+        "海灘",
+        "機場",
+        "市場"
+      ],
+      "tags": [
+        "place",
+        "nature"
+      ]
+    },
+    {
+      "word": "farmer",
+      "phonetic": "/ˈfɑːr.mɚ/",
+      "partOfSpeech": "n.",
+      "translation": "農夫",
+      "answer": "農夫",
+      "example": "The farmer grows rice and fresh vegetables.",
+      "exampleTranslation": "這位農夫種植稻米和新鮮蔬菜。",
+      "distractors": [
+        "漁夫",
+        "廚師",
+        "警察"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "favorite",
+      "phonetic": "/ˈfeɪ.vər.ɪt/",
+      "partOfSpeech": "adj.",
+      "translation": "最喜愛的",
+      "answer": "最喜愛的",
+      "example": "Strawberry ice cream is my favorite dessert.",
+      "exampleTranslation": "草莓冰淇淋是我最喜愛的甜點。",
+      "distractors": [
+        "最討厭的",
+        "最新的",
+        "最困難的"
+      ],
+      "tags": [
+        "emotion",
+        "daily"
+      ]
+    },
+    {
+      "word": "February",
+      "phonetic": "/ˈfɛb.ru.ɛr.i/",
+      "partOfSpeech": "n.",
+      "translation": "二月",
+      "answer": "二月",
+      "example": "February is the shortest month of the year.",
+      "exampleTranslation": "二月是一年當中最短的月份。",
+      "distractors": [
+        "一月",
+        "三月",
+        "十二月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "fifteenth",
+      "phonetic": "/ˌfɪfˈtiːnθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十五（的）",
+      "answer": "第十五",
+      "example": "Today is the fifteenth day of May.",
+      "exampleTranslation": "今天是五月的第十五天。",
+      "distractors": [
+        "第十四",
+        "第十六",
+        "第五十"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "fifth",
+      "phonetic": "/fɪfθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第五（的）",
+      "answer": "第五",
+      "example": "She lives on the fifth floor.",
+      "exampleTranslation": "她住在五樓。",
+      "distractors": [
+        "第四",
+        "第六",
+        "第十五"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "first",
+      "phonetic": "/fɝːst/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第一（的）；首先",
+      "answer": "第一",
+      "example": "He won first prize in the race.",
+      "exampleTranslation": "他在這場比賽中贏得第一名。",
+      "distractors": [
+        "第二",
+        "第三",
+        "最後"
+      ],
+      "tags": [
+        "number",
+        "time"
+      ]
+    },
+    {
+      "word": "flute",
+      "phonetic": "/fluːt/",
+      "partOfSpeech": "n.",
+      "translation": "笛；長笛",
+      "answer": "笛",
+      "example": "Amy practices playing the flute every evening.",
+      "exampleTranslation": "艾咪每天晚上都練習吹長笛。",
+      "distractors": [
+        "鋼琴",
+        "小提琴",
+        "鼓"
+      ],
+      "tags": [
+        "school",
+        "daily"
+      ]
+    },
+    {
+      "word": "for",
+      "phonetic": "/fɔːr/",
+      "partOfSpeech": "prep.",
+      "translation": "為了；給",
+      "answer": "為了",
+      "example": "I bought a birthday gift for my mom.",
+      "exampleTranslation": "我為媽媽買了一份生日禮物。",
+      "distractors": [
+        "從",
+        "關於",
+        "沒有"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "fourteenth",
+      "phonetic": "/ˌfɔːrˈtiːnθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十四（的）",
+      "answer": "第十四",
+      "example": "Our school fair is on the fourteenth of June.",
+      "exampleTranslation": "我們學校的園遊會在六月十四日。",
+      "distractors": [
+        "第十三",
+        "第十五",
+        "第四十"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "fourth",
+      "phonetic": "/fɔːrθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第四（的）",
+      "answer": "第四",
+      "example": "My classroom is on the fourth floor.",
+      "exampleTranslation": "我的教室在四樓。",
+      "distractors": [
+        "第三",
+        "第五",
+        "第十四"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "frisbee",
+      "phonetic": "/ˈfrɪz.bi/",
+      "partOfSpeech": "n.",
+      "translation": "飛盤",
+      "answer": "飛盤",
+      "example": "Let's play with a frisbee in the park.",
+      "exampleTranslation": "我們去公園玩飛盤吧。",
+      "distractors": [
+        "風箏",
+        "籃球",
+        "跳繩"
+      ],
+      "tags": [
+        "sport",
+        "daily"
+      ]
+    },
+    {
+      "word": "from",
+      "phonetic": "/frʌm/",
+      "partOfSpeech": "prep.",
+      "translation": "從；來自",
+      "answer": "從",
+      "example": "I walk from home to school every morning.",
+      "exampleTranslation": "我每天早上都從家裡走路去學校。",
+      "distractors": [
+        "往",
+        "在裡面",
+        "在上面"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "front",
+      "phonetic": "/frʌnt/",
+      "partOfSpeech": "n./adj.",
+      "translation": "前面；前面的",
+      "answer": "前面",
+      "example": "The teacher stands in front of the blackboard.",
+      "exampleTranslation": "老師站在黑板前面。",
+      "distractors": [
+        "後面",
+        "旁邊",
+        "裡面"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "guava",
+      "phonetic": "/ˈɡwɑː.və/",
+      "partOfSpeech": "n.",
+      "translation": "番石榴；芭樂",
+      "answer": "番石榴",
+      "example": "My mom bought a fresh green guava at the market.",
+      "exampleTranslation": "我媽媽在市場買了一顆新鮮的綠番石榴。",
+      "distractors": [
+        "木瓜",
+        "芒果",
+        "鳳梨"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "guitar",
+      "phonetic": "/ɡɪˈtɑːr/",
+      "partOfSpeech": "n.",
+      "translation": "吉他",
+      "answer": "吉他",
+      "example": "My cousin knows how to play the guitar well.",
+      "exampleTranslation": "我表哥很會彈吉他。",
+      "distractors": [
+        "鋼琴",
+        "小提琴",
+        "長笛"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "half",
+      "phonetic": "/hæf/",
+      "partOfSpeech": "n.",
+      "translation": "一半；半數",
+      "answer": "一半",
+      "example": "He ate half of the apple and saved the rest.",
+      "exampleTranslation": "他吃了一半的蘋果，把剩下的留起來。",
+      "distractors": [
+        "全部",
+        "兩倍",
+        "零頭"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "Halloween",
+      "phonetic": "/ˌhæl.əˈwiːn/",
+      "partOfSpeech": "n.",
+      "translation": "萬聖節",
+      "answer": "萬聖節",
+      "example": "Kids wear funny costumes and ask for candy on Halloween.",
+      "exampleTranslation": "孩子們在萬聖節會穿有趣的服裝並要糖果。",
+      "distractors": [
+        "聖誕節",
+        "端午節",
+        "中秋節"
+      ],
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "word": "high",
+      "phonetic": "/haɪ/",
+      "partOfSpeech": "adj.",
+      "translation": "高的",
+      "answer": "高的",
+      "example": "That mountain is very high.",
+      "exampleTranslation": "那座山非常高。",
+      "distractors": [
+        "低的",
+        "寬的",
+        "深的"
+      ],
+      "tags": [
+        "daily",
+        "nature"
+      ]
+    },
+    {
+      "word": "hike",
+      "phonetic": "/haɪk/",
+      "partOfSpeech": "v./n.",
+      "translation": "徒步旅行、健行",
+      "answer": "徒步旅行",
+      "example": "We plan to hike up the mountain this Sunday.",
+      "exampleTranslation": "我們計畫這個星期天去爬山健行。",
+      "distractors": [
+        "游泳",
+        "露營",
+        "騎車"
+      ],
+      "tags": [
+        "sport",
+        "travel"
+      ]
+    },
+    {
+      "word": "hill",
+      "phonetic": "/hɪl/",
+      "partOfSpeech": "n.",
+      "translation": "小山、山丘",
+      "answer": "小山",
+      "example": "There is an old temple on the top of the hill.",
+      "exampleTranslation": "小山頂上有一座古老的寺廟。",
+      "distractors": [
+        "河流",
+        "森林",
+        "海灘"
+      ],
+      "tags": [
+        "nature",
+        "place"
+      ]
+    },
+    {
+      "word": "holiday",
+      "phonetic": "/ˈhɑː.lə.deɪ/",
+      "partOfSpeech": "n.",
+      "translation": "假日、節日",
+      "answer": "假日",
+      "example": "Next Monday is a national holiday.",
+      "exampleTranslation": "下星期一是國定假日。",
+      "distractors": [
+        "工作日",
+        "夜晚",
+        "課堂"
+      ],
+      "tags": [
+        "holiday",
+        "time"
+      ]
+    },
+    {
+      "word": "hospital",
+      "phonetic": "/ˈhɑː.spɪ.təl/",
+      "partOfSpeech": "n.",
+      "translation": "醫院",
+      "answer": "醫院",
+      "example": "My aunt works as a nurse at the hospital.",
+      "exampleTranslation": "我阿姨在醫院擔任護理師。",
+      "distractors": [
+        "銀行",
+        "郵局",
+        "圖書館"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "hotel",
+      "phonetic": "/hoʊˈtel/",
+      "partOfSpeech": "n.",
+      "translation": "旅社、飯店",
+      "answer": "飯店",
+      "example": "We stayed at a cozy hotel near the beach.",
+      "exampleTranslation": "我們住在海灘附近一間舒適的飯店。",
+      "distractors": [
+        "餐廳",
+        "機場",
+        "博物館"
+      ],
+      "tags": [
+        "place",
+        "travel"
+      ]
+    },
+    {
+      "word": "hour",
+      "phonetic": "/ˈaʊ.ər/",
+      "partOfSpeech": "n.",
+      "translation": "小時",
+      "answer": "小時",
+      "example": "It takes one hour to get there by train.",
+      "exampleTranslation": "搭火車到那裡需要一個小時。",
+      "distractors": [
+        "分鐘",
+        "星期",
+        "月份"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "hundred",
+      "phonetic": "/ˈhʌn.drəd/",
+      "partOfSpeech": "num.",
+      "translation": "百、一百",
+      "answer": "百",
+      "example": "There are one hundred pages in this storybook.",
+      "exampleTranslation": "這本故事書有一百頁。",
+      "distractors": [
+        "十",
+        "千",
+        "萬"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "inside",
+      "phonetic": "/ˌɪnˈsaɪd/",
+      "partOfSpeech": "prep./adv.",
+      "translation": "在…內部；在裡面",
+      "answer": "在內部",
+      "example": "It is raining hard, so let us play games inside the house.",
+      "exampleTranslation": "雨下得很大，所以我們在屋子裡面玩遊戲吧。",
+      "distractors": [
+        "在外面",
+        "在對面",
+        "在旁邊"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "into",
+      "phonetic": "/ˈɪn.tuː/",
+      "partOfSpeech": "prep.",
+      "translation": "到…之內；進入…裡面",
+      "answer": "進入裡面",
+      "example": "The cat jumped into the cardboard box to take a nap.",
+      "exampleTranslation": "那隻貓跳進紙箱裡睡午覺。",
+      "distractors": [
+        "離開外面",
+        "穿過中間",
+        "繞過旁邊"
+      ],
+      "tags": [
+        "grammar",
+        "place"
+      ]
+    },
+    {
+      "word": "January",
+      "phonetic": "/ˈdʒæn.ju.er.i/",
+      "partOfSpeech": "n.",
+      "translation": "一月",
+      "answer": "一月",
+      "example": "The new year begins on the first day of January.",
+      "exampleTranslation": "新的一年從一月的第一天開始。",
+      "distractors": [
+        "二月",
+        "六月",
+        "十二月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "jog",
+      "phonetic": "/dʒɑːɡ/",
+      "partOfSpeech": "v.",
+      "translation": "慢跑",
+      "answer": "慢跑",
+      "example": "My grandparents jog in the park every morning to stay healthy.",
+      "exampleTranslation": "我的祖父母每天早上都在公園慢跑以保持健康。",
+      "distractors": [
+        "游泳",
+        "滑雪",
+        "攀岩"
+      ],
+      "tags": [
+        "sport",
+        "action"
+      ]
+    },
+    {
+      "word": "July",
+      "phonetic": "/dʒuˈlaɪ/",
+      "partOfSpeech": "n.",
+      "translation": "七月",
+      "answer": "七月",
+      "example": "Summer vacation usually starts in July for elementary students.",
+      "exampleTranslation": "小學生的暑假通常在七月開始。",
+      "distractors": [
+        "五月",
+        "八月",
+        "十月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "June",
+      "phonetic": "/dʒuːn/",
+      "partOfSpeech": "n.",
+      "translation": "六月",
+      "answer": "六月",
+      "example": "The weather gets warm and sunny in June.",
+      "exampleTranslation": "六月的時候天氣變得溫暖又晴朗。",
+      "distractors": [
+        "三月",
+        "七月",
+        "九月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "kangaroo",
+      "phonetic": "/ˌkæŋ.ɡəˈruː/",
+      "partOfSpeech": "n.",
+      "translation": "袋鼠",
+      "answer": "袋鼠",
+      "example": "A kangaroo carries its baby in a pouch on its belly.",
+      "exampleTranslation": "袋鼠會把寶寶放在腹部的育兒袋裡。",
+      "distractors": [
+        "無尾熊",
+        "長頸鹿",
+        "斑馬"
+      ],
+      "tags": [
+        "animal"
+      ]
+    },
+    {
+      "word": "knee",
+      "phonetic": "/niː/",
+      "partOfSpeech": "n.",
+      "translation": "膝蓋",
+      "answer": "膝蓋",
+      "example": "Ben fell off his bike and scraped his left knee.",
+      "exampleTranslation": "班從腳踏車上摔下來，擦傷了左邊膝蓋。",
+      "distractors": [
+        "手肘",
+        "腳踝",
+        "肩膀"
+      ],
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "word": "knife",
+      "phonetic": "/naɪf/",
+      "partOfSpeech": "n.",
+      "translation": "刀子；小刀",
+      "answer": "刀子",
+      "example": "Use a butter knife to spread jam on your toast.",
+      "exampleTranslation": "用奶油刀把果醬塗在吐司上。",
+      "distractors": [
+        "叉子",
+        "湯匙",
+        "筷子"
+      ],
+      "tags": [
+        "food",
+        "daily"
+      ]
+    },
+    {
+      "word": "koala",
+      "phonetic": "/koʊˈɑː.lə/",
+      "partOfSpeech": "n.",
+      "translation": "無尾熊",
+      "answer": "無尾熊",
+      "example": "The cute koala sleeps in the tree all day.",
+      "exampleTranslation": "那隻可愛的無尾熊整天在樹上睡覺。",
+      "distractors": [
+        "袋鼠",
+        "熊貓",
+        "猴子"
+      ],
+      "tags": [
+        "animal"
+      ]
+    },
+    {
+      "word": "last",
+      "phonetic": "/læst/",
+      "partOfSpeech": "adj.",
+      "translation": "最後的；上一個的",
+      "answer": "最後的",
+      "example": "Today is the last day of our summer vacation.",
+      "exampleTranslation": "今天是我們暑假的最後一天。",
+      "distractors": [
+        "最初的",
+        "中間的",
+        "下一個"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "left",
+      "phonetic": "/left/",
+      "partOfSpeech": "n./adj.",
+      "translation": "左邊；左邊的",
+      "answer": "左邊",
+      "example": "Turn left at the corner, and you will see the park.",
+      "exampleTranslation": "在轉角向左轉，你就會看到公園。",
+      "distractors": [
+        "右邊",
+        "前面",
+        "後面"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "library",
+      "phonetic": "/ˈlaɪ.brer.i/",
+      "partOfSpeech": "n.",
+      "translation": "圖書館",
+      "answer": "圖書館",
+      "example": "We must be quiet when studying in the library.",
+      "exampleTranslation": "我們在圖書館讀書時必須保持安靜。",
+      "distractors": [
+        "博物館",
+        "電影院",
+        "餐廳"
+      ],
+      "tags": [
+        "school",
+        "place"
+      ]
+    },
+    {
+      "word": "light",
+      "phonetic": "/laɪt/",
+      "partOfSpeech": "n./adj.",
+      "translation": "燈光；光線；輕的",
+      "answer": "燈光",
+      "example": "The morning light came through the bedroom window.",
+      "exampleTranslation": "早晨的光線照進了臥室的窗戶。",
+      "distractors": [
+        "黑暗",
+        "聲音",
+        "氣味"
+      ],
+      "tags": [
+        "daily",
+        "nature"
+      ]
+    },
+    {
+      "word": "lip",
+      "phonetic": "/lɪp/",
+      "partOfSpeech": "n.",
+      "translation": "嘴唇",
+      "answer": "嘴唇",
+      "example": "She bit her lip while thinking about the math problem.",
+      "exampleTranslation": "她在思考數學題時咬了咬嘴唇。",
+      "distractors": [
+        "眉毛",
+        "耳朵",
+        "下巴"
+      ],
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "word": "mailman",
+      "phonetic": "/ˈmeɪl.mæn/",
+      "partOfSpeech": "n.",
+      "translation": "郵差",
+      "answer": "郵差",
+      "example": "The mailman brings letters to our house every morning.",
+      "exampleTranslation": "郵差每天早上都會送來我們家的信。",
+      "distractors": [
+        "警察",
+        "司機",
+        "老師"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "March",
+      "phonetic": "/mɑːrtʃ/",
+      "partOfSpeech": "n.",
+      "translation": "三月",
+      "answer": "三月",
+      "example": "My birthday is in March.",
+      "exampleTranslation": "我的生日在三月。",
+      "distractors": [
+        "一月",
+        "五月",
+        "十月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "market",
+      "phonetic": "/ˈmɑːr.kɪt/",
+      "partOfSpeech": "n.",
+      "translation": "市場",
+      "answer": "市場",
+      "example": "My grandma buys fresh fruit at the market.",
+      "exampleTranslation": "我奶奶在市場買新鮮水果。",
+      "distractors": [
+        "醫院",
+        "公園",
+        "圖書館"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "mask",
+      "phonetic": "/mæsk/",
+      "partOfSpeech": "n.",
+      "translation": "面具、口罩",
+      "answer": "面具",
+      "example": "He wore a funny lion mask at the party.",
+      "exampleTranslation": "他在派對上戴了一個有趣的獅子面具。",
+      "distractors": [
+        "帽子",
+        "眼鏡",
+        "手套"
+      ],
+      "tags": [
+        "clothing",
+        "holiday"
+      ]
+    },
+    {
+      "word": "math",
+      "phonetic": "/mæθ/",
+      "partOfSpeech": "n.",
+      "translation": "數學",
+      "answer": "數學",
+      "example": "Math is my favorite subject at school.",
+      "exampleTranslation": "數學是我在學校最喜歡的科目。",
+      "distractors": [
+        "英文",
+        "歷史",
+        "體育"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "May",
+      "phonetic": "/meɪ/",
+      "partOfSpeech": "n.",
+      "translation": "五月",
+      "answer": "五月",
+      "example": "Mother's Day is in May.",
+      "exampleTranslation": "母親節在五月。",
+      "distractors": [
+        "三月",
+        "七月",
+        "九月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "minute",
+      "phonetic": "/ˈmɪn.ɪt/",
+      "partOfSpeech": "n.",
+      "translation": "分鐘",
+      "answer": "分鐘",
+      "example": "Wait a minute, I am coming right now.",
+      "exampleTranslation": "等一分鐘，我馬上就來。",
+      "distractors": [
+        "小時",
+        "秒鐘",
+        "星期"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "month",
+      "phonetic": "/mʌnθ/",
+      "partOfSpeech": "n.",
+      "translation": "月份、月",
+      "answer": "月份",
+      "example": "Which month of the year do you like best?",
+      "exampleTranslation": "一年當中你最喜歡哪個月份？",
+      "distractors": [
+        "年份",
+        "季節",
+        "星期"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "morning",
+      "phonetic": "/ˈmɔːr.nɪŋ/",
+      "partOfSpeech": "n.",
+      "translation": "早上、早晨",
+      "answer": "早上",
+      "example": "I brush my teeth and wash my face every morning.",
+      "exampleTranslation": "我每天早上都會刷牙洗臉。",
+      "distractors": [
+        "下午",
+        "晚上",
+        "半夜"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "motorcycle",
+      "phonetic": "/ˈmoʊ.t̬ɚˌsaɪ.kəl/",
+      "partOfSpeech": "n.",
+      "translation": "機車、摩托車",
+      "answer": "機車",
+      "example": "My uncle rides a motorcycle to work every day.",
+      "exampleTranslation": "我叔叔每天騎機車去上班。",
+      "distractors": [
+        "腳踏車",
+        "公車",
+        "火車"
+      ],
+      "tags": [
+        "travel",
+        "daily"
+      ]
+    },
+    {
+      "word": "movie",
+      "phonetic": "/ˈmuː.vi/",
+      "partOfSpeech": "n.",
+      "translation": "電影",
+      "answer": "電影",
+      "example": "Let's watch a funny movie together tonight.",
+      "exampleTranslation": "我們今晚一起看一部有趣的電影吧。",
+      "distractors": [
+        "小說",
+        "新聞",
+        "卡通"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "MRT",
+      "phonetic": "/ˌɛm.ɑːrˈtiː/",
+      "partOfSpeech": "n.",
+      "translation": "捷運（大眾捷運系統）",
+      "answer": "捷運",
+      "example": "I take the MRT to school every morning.",
+      "exampleTranslation": "我每天早上搭捷運去上學。",
+      "distractors": [
+        "高鐵",
+        "公車",
+        "計程車"
+      ],
+      "tags": [
+        "travel",
+        "place"
+      ]
+    },
+    {
+      "word": "museum",
+      "phonetic": "/mjuːˈziː.əm/",
+      "partOfSpeech": "n.",
+      "translation": "博物館",
+      "answer": "博物館",
+      "example": "Our class visited the science museum last Friday.",
+      "exampleTranslation": "我們班上週五參觀了科學博物館。",
+      "distractors": [
+        "圖書館",
+        "電影院",
+        "體育館"
+      ],
+      "tags": [
+        "place",
+        "school"
+      ]
+    },
+    {
+      "word": "music",
+      "phonetic": "/ˈmjuː.zɪk/",
+      "partOfSpeech": "n.",
+      "translation": "音樂",
+      "answer": "音樂",
+      "example": "She likes to listen to soft music before sleeping.",
+      "exampleTranslation": "她喜歡在睡前聽輕柔的音樂。",
+      "distractors": [
+        "美術",
+        "體育",
+        "歷史"
+      ],
+      "tags": [
+        "school",
+        "daily"
+      ]
+    },
+    {
+      "word": "near",
+      "phonetic": "/nɪr/",
+      "partOfSpeech": "prep.",
+      "translation": "在…附近、靠近",
+      "answer": "在附近",
+      "example": "There is a convenience store near my home.",
+      "exampleTranslation": "我家附近有一間便利商店。",
+      "distractors": [
+        "在裡面",
+        "在對面",
+        "在上面"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "next",
+      "phonetic": "/nɛkst/",
+      "partOfSpeech": "adj./adv.",
+      "translation": "下一個的、緊接著",
+      "answer": "下一個",
+      "example": "We will visit the zoo next Saturday.",
+      "exampleTranslation": "我們下週六要去參觀動物園。",
+      "distractors": [
+        "上一個",
+        "最後的",
+        "以前的"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "nineteenth",
+      "phonetic": "/ˌnaɪnˈtiːnθ/",
+      "partOfSpeech": "num.",
+      "translation": "第十九",
+      "answer": "第十九",
+      "example": "Today is the nineteenth day of May.",
+      "exampleTranslation": "今天是五月十九日。",
+      "distractors": [
+        "第九十",
+        "第九",
+        "第十六"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "ninth",
+      "phonetic": "/naɪnθ/",
+      "partOfSpeech": "num.",
+      "translation": "第九",
+      "answer": "第九",
+      "example": "September is the ninth month of the year.",
+      "exampleTranslation": "九月是一年中的第九個月。",
+      "distractors": [
+        "第八",
+        "第十",
+        "第十九"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "noon",
+      "phonetic": "/nuːn/",
+      "partOfSpeech": "n.",
+      "translation": "中午、正午",
+      "answer": "中午",
+      "example": "The students eat lunch in the classroom at noon.",
+      "exampleTranslation": "學生們中午在教室裡吃午餐。",
+      "distractors": [
+        "清晨",
+        "傍晚",
+        "午夜"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "notebook",
+      "phonetic": "/ˈnoʊt.bʊk/",
+      "partOfSpeech": "n.",
+      "translation": "筆記本、筆記型電腦",
+      "answer": "筆記本",
+      "example": "I bought a blue notebook for my English class.",
+      "exampleTranslation": "我為我的英文課買了一本藍色筆記本。",
+      "distractors": [
+        "鉛筆盒",
+        "橡皮擦",
+        "訂書機"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "November",
+      "phonetic": "/noʊˈvɛm.bɚ/",
+      "partOfSpeech": "n.",
+      "translation": "十一月",
+      "answer": "十一月",
+      "example": "The weather starts to get cool in November.",
+      "exampleTranslation": "天氣在十一月開始變涼。",
+      "distractors": [
+        "九月",
+        "十月",
+        "十二月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "nurse",
+      "phonetic": "/nɜːrs/",
+      "partOfSpeech": "n.",
+      "translation": "護士；護理師",
+      "answer": "護士",
+      "example": "The nurse checks my temperature at the clinic.",
+      "exampleTranslation": "護士在診所幫我量體溫。",
+      "distractors": [
+        "醫生",
+        "老師",
+        "警衛"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "o'clock",
+      "phonetic": "/əˈklɑːk/",
+      "partOfSpeech": "adv.",
+      "translation": "點鐘",
+      "answer": "點鐘",
+      "example": "Our first class starts at eight o'clock.",
+      "exampleTranslation": "我們的第一堂課在八點鐘開始。",
+      "distractors": [
+        "早上",
+        "下午",
+        "晚上"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "October",
+      "phonetic": "/ɑːkˈtoʊ.bər/",
+      "partOfSpeech": "n.",
+      "translation": "十月",
+      "answer": "十月",
+      "example": "My birthday is in October.",
+      "exampleTranslation": "我的生日在十月。",
+      "distractors": [
+        "九月",
+        "十一月",
+        "十二月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "off",
+      "phonetic": "/ɔːf/",
+      "partOfSpeech": "prep./adv.",
+      "translation": "自…離開；離開",
+      "answer": "離開",
+      "example": "The cat jumped off the wall.",
+      "exampleTranslation": "那隻貓從牆上跳了下來。",
+      "distractors": [
+        "進入",
+        "靠近",
+        "經過"
+      ],
+      "tags": [
+        "grammar",
+        "action"
+      ]
+    },
+    {
+      "word": "office",
+      "phonetic": "/ˈɔː.fɪs/",
+      "partOfSpeech": "n.",
+      "translation": "辦公室",
+      "answer": "辦公室",
+      "example": "My mom is in her office now.",
+      "exampleTranslation": "我媽媽現在在她的辦公室裡。",
+      "distractors": [
+        "教室",
+        "廚房",
+        "臥室"
+      ],
+      "tags": [
+        "place",
+        "job"
+      ]
+    },
+    {
+      "word": "outside",
+      "phonetic": "/ˌaʊtˈsaɪd/",
+      "partOfSpeech": "prep./adv.",
+      "translation": "在…外部；在外面",
+      "answer": "在外面",
+      "example": "The kids are playing soccer outside the house.",
+      "exampleTranslation": "孩子們正在房子外面踢足球。",
+      "distractors": [
+        "在裡面",
+        "在中間",
+        "在上面"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "park",
+      "phonetic": "/pɑːrk/",
+      "partOfSpeech": "n.",
+      "translation": "公園；停車場",
+      "answer": "公園",
+      "example": "Many people walk their dogs in the park.",
+      "exampleTranslation": "許多人在公園裡遛狗。",
+      "distractors": [
+        "學校",
+        "醫院",
+        "市場"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "party",
+      "phonetic": "/ˈpɑːr.ti/",
+      "partOfSpeech": "n.",
+      "translation": "派對；聚會；政黨",
+      "answer": "派對",
+      "example": "Are you coming to my birthday party this Saturday?",
+      "exampleTranslation": "這星期六你要來參加我的生日派對嗎？",
+      "distractors": [
+        "會議",
+        "考試",
+        "比賽"
+      ],
+      "tags": [
+        "holiday",
+        "daily"
+      ]
+    },
+    {
+      "word": "PE",
+      "phonetic": "/ˌpiːˈiː/",
+      "partOfSpeech": "n.",
+      "translation": "體育；體育課",
+      "answer": "體育",
+      "example": "We play basketball together in PE class.",
+      "exampleTranslation": "我們在體育課一起打籃球。",
+      "distractors": [
+        "數學",
+        "美術",
+        "音樂"
+      ],
+      "tags": [
+        "school",
+        "sport"
+      ]
+    },
+    {
+      "word": "photo",
+      "phonetic": "/ˈfoʊ.toʊ/",
+      "partOfSpeech": "n.",
+      "translation": "相片",
+      "answer": "相片",
+      "example": "Let us take a photo together.",
+      "exampleTranslation": "我們一起拍張相片吧。",
+      "distractors": [
+        "畫作",
+        "海報",
+        "信封"
+      ],
+      "tags": [
+        "daily",
+        "art"
+      ]
+    },
+    {
+      "word": "piano",
+      "phonetic": "/piˈæn.oʊ/",
+      "partOfSpeech": "n.",
+      "translation": "鋼琴",
+      "answer": "鋼琴",
+      "example": "My sister can play the piano well.",
+      "exampleTranslation": "我姊姊鋼琴彈得很好。",
+      "distractors": [
+        "吉他",
+        "小提琴",
+        "長笛"
+      ],
+      "tags": [
+        "music",
+        "school"
+      ]
+    },
+    {
+      "word": "picnic",
+      "phonetic": "/ˈpɪk.nɪk/",
+      "partOfSpeech": "n./v.",
+      "translation": "野餐",
+      "answer": "野餐",
+      "example": "We will have a picnic in the park on Sunday.",
+      "exampleTranslation": "我們星期天要去公園野餐。",
+      "distractors": [
+        "露營",
+        "烤肉",
+        "派對"
+      ],
+      "tags": [
+        "food",
+        "nature"
+      ]
+    },
+    {
+      "word": "player",
+      "phonetic": "/ˈpleɪ.ɚ/",
+      "partOfSpeech": "n.",
+      "translation": "球員、玩家",
+      "answer": "球員",
+      "example": "He is the fastest player on our baseball team.",
+      "exampleTranslation": "他是我們棒球隊上跑得最快的球員。",
+      "distractors": [
+        "裁判",
+        "觀眾",
+        "教練"
+      ],
+      "tags": [
+        "sport",
+        "job"
+      ]
+    },
+    {
+      "word": "playground",
+      "phonetic": "/ˈpleɪ.ɡraʊnd/",
+      "partOfSpeech": "n.",
+      "translation": "操場",
+      "answer": "操場",
+      "example": "Students run and jump on the school playground.",
+      "exampleTranslation": "學生們在學校操場上奔跑和跳躍。",
+      "distractors": [
+        "教室",
+        "餐廳",
+        "圖書館"
+      ],
+      "tags": [
+        "school",
+        "place"
+      ]
+    },
+    {
+      "word": "p.m.",
+      "phonetic": "/ˌpiˈɛm/",
+      "partOfSpeech": "adv.",
+      "translation": "下午",
+      "answer": "下午",
+      "example": "Our English class starts at two p.m. every Tuesday.",
+      "exampleTranslation": "我們的英文課每週二下午兩點開始。",
+      "distractors": [
+        "上午",
+        "中午",
+        "半夜"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "police",
+      "phonetic": "/pəˈlis/",
+      "partOfSpeech": "n.",
+      "translation": "警察",
+      "answer": "警察",
+      "example": "You can ask the police for help if you get lost.",
+      "exampleTranslation": "如果你迷路了，可以向警察求助。",
+      "distractors": [
+        "醫生",
+        "老師",
+        "廚師"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "post office",
+      "phonetic": "/ˈpoʊst ˌɔ.fɪs/",
+      "partOfSpeech": "n.",
+      "translation": "郵局",
+      "answer": "郵局",
+      "example": "I need to go to the post office to send a package.",
+      "exampleTranslation": "我需要去郵局寄一個包裹。",
+      "distractors": [
+        "銀行",
+        "醫院",
+        "車站"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "present",
+      "phonetic": "/ˈprɛz.ənt/",
+      "partOfSpeech": "n.",
+      "translation": "禮物",
+      "answer": "禮物",
+      "example": "Thank you for the lovely birthday present.",
+      "exampleTranslation": "謝謝你送我這麼棒的生日禮物。",
+      "distractors": [
+        "功課",
+        "帳單",
+        "罰單"
+      ],
+      "tags": [
+        "holiday",
+        "daily"
+      ]
+    },
+    {
+      "word": "pull",
+      "phonetic": "/pʊl/",
+      "partOfSpeech": "v.",
+      "translation": "拉",
+      "answer": "拉",
+      "example": "Please pull the door open for me.",
+      "exampleTranslation": "請幫我把門拉開。",
+      "distractors": [
+        "推",
+        "舉起",
+        "丟"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "push",
+      "phonetic": "/pʊʃ/",
+      "partOfSpeech": "v.",
+      "translation": "推",
+      "answer": "推",
+      "example": "Do not push your classmates in the hallway.",
+      "exampleTranslation": "不要在走廊推你的同學。",
+      "distractors": [
+        "拉",
+        "踢",
+        "抱"
+      ],
+      "tags": [
+        "action"
+      ]
+    },
+    {
+      "word": "restaurant",
+      "phonetic": "/ˈres.tə.rɑːnt/",
+      "partOfSpeech": "n.",
+      "translation": "餐館",
+      "answer": "餐館",
+      "example": "Our family had dinner at an Italian restaurant.",
+      "exampleTranslation": "我們全家在一家義大利餐館吃晚餐。",
+      "distractors": [
+        "圖書館",
+        "超市",
+        "郵局"
+      ],
+      "tags": [
+        "place",
+        "food"
+      ]
+    },
+    {
+      "word": "restroom",
+      "phonetic": "/ˈrest.ruːm/",
+      "partOfSpeech": "n.",
+      "translation": "洗手間",
+      "answer": "洗手間",
+      "example": "Excuse me, where is the nearest restroom?",
+      "exampleTranslation": "請問一下，最近的洗手間在哪裡？",
+      "distractors": [
+        "教室",
+        "廚房",
+        "臥室"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "right",
+      "phonetic": "/raɪt/",
+      "partOfSpeech": "n./adj./adv.",
+      "translation": "右邊",
+      "answer": "右邊",
+      "example": "Turn right at the next traffic light.",
+      "exampleTranslation": "在下一個紅綠燈向右轉。",
+      "distractors": [
+        "左邊",
+        "前面",
+        "後面"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "roller-skate",
+      "phonetic": "/ˈroʊ.lɚ.skeɪt/",
+      "partOfSpeech": "v.",
+      "translation": "溜冰",
+      "answer": "溜冰",
+      "example": "My friends and I roller-skate in the park on Sundays.",
+      "exampleTranslation": "我跟朋友星期天會在公園溜冰。",
+      "distractors": [
+        "游泳",
+        "爬山",
+        "騎車"
+      ],
+      "tags": [
+        "sport",
+        "action"
+      ]
+    },
+    {
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "partOfSpeech": "n.",
+      "translation": "學校",
+      "answer": "學校",
+      "example": "Our school has a big library.",
+      "exampleTranslation": "我們學校有一座很大的圖書館。",
+      "distractors": [
+        "醫院",
+        "銀行",
+        "公園"
+      ],
+      "tags": [
+        "school",
+        "place"
+      ]
+    },
+    {
+      "word": "science",
+      "phonetic": "/ˈsaɪ.əns/",
+      "partOfSpeech": "n.",
+      "translation": "科學；自然科學",
+      "answer": "科學",
+      "example": "Science is my favorite subject at school.",
+      "exampleTranslation": "科學是我在學校最喜歡的科目。",
+      "distractors": [
+        "歷史",
+        "數學",
+        "音樂"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "second",
+      "phonetic": "/ˈsek.ənd/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第二的；第二",
+      "answer": "第二",
+      "example": "Her classroom is on the second floor.",
+      "exampleTranslation": "她的教室在二樓。",
+      "distractors": [
+        "第一",
+        "第三",
+        "第五"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "September",
+      "phonetic": "/sepˈtem.bɚ/",
+      "partOfSpeech": "n.",
+      "translation": "九月",
+      "answer": "九月",
+      "example": "The new school year begins in September.",
+      "exampleTranslation": "新學年在九月開始。",
+      "distractors": [
+        "七月",
+        "八月",
+        "十月"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "seventeenth",
+      "phonetic": "/ˌsev.ənˈtiːnθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十七的；第十七",
+      "answer": "第十七",
+      "example": "Today is the seventeenth day of the month.",
+      "exampleTranslation": "今天是這個月的第十七天。",
+      "distractors": [
+        "第十五",
+        "第十六",
+        "第十八"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "seventh",
+      "phonetic": "/ˈsev.ənθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第七的；第七",
+      "answer": "第七",
+      "example": "Saturday is the seventh day of the week.",
+      "exampleTranslation": "星期六是一星期的第七天。",
+      "distractors": [
+        "第五",
+        "第六",
+        "第八"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "shop",
+      "phonetic": "/ʃɑːp/",
+      "partOfSpeech": "n.",
+      "translation": "商店；店鋪",
+      "answer": "商店",
+      "example": "There is a small flower shop near my school.",
+      "exampleTranslation": "我家學校附近有一間小花店。",
+      "distractors": [
+        "醫院",
+        "銀行",
+        "公園"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "singer",
+      "phonetic": "/ˈsɪŋ.ɚ/",
+      "partOfSpeech": "n.",
+      "translation": "歌手；歌唱家",
+      "answer": "歌手",
+      "example": "My favorite singer will hold a concert next month.",
+      "exampleTranslation": "我最喜歡的歌手下個月要舉辦演唱會。",
+      "distractors": [
+        "演員",
+        "畫家",
+        "舞者"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "sir",
+      "phonetic": "/sɜːr/",
+      "partOfSpeech": "n.",
+      "translation": "先生；長官（尊稱）",
+      "answer": "先生",
+      "example": "Excuse me, sir, may I ask you a question?",
+      "exampleTranslation": "不好意思，先生，請問我可以問您一個問題嗎？",
+      "distractors": [
+        "女士",
+        "小孩",
+        "同學"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "sixteenth",
+      "phonetic": "/ˌsɪkˈstiːnθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十六（的）",
+      "answer": "第十六",
+      "example": "Today is the sixteenth day of May.",
+      "exampleTranslation": "今天是五月的第十六天。",
+      "distractors": [
+        "第六",
+        "第十五",
+        "第十七"
+      ],
+      "tags": [
+        "number",
+        "time"
+      ]
+    },
+    {
+      "word": "sixth",
+      "phonetic": "/sɪksθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第六（的）",
+      "answer": "第六",
+      "example": "He finished in sixth place in the race.",
+      "exampleTranslation": "他在賽跑中獲得第六名。",
+      "distractors": [
+        "第四",
+        "第五",
+        "第七"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "skate",
+      "phonetic": "/skeɪt/",
+      "partOfSpeech": "v.",
+      "translation": "溜冰；滑冰",
+      "answer": "溜冰",
+      "example": "We can skate on the ice rink in winter.",
+      "exampleTranslation": "我們冬天可以在溜冰場上溜冰。",
+      "distractors": [
+        "滑雪",
+        "衝浪",
+        "爬山"
+      ],
+      "tags": [
+        "sport",
+        "action"
+      ]
+    },
+    {
+      "word": "snowman",
+      "phonetic": "/ˈsnoʊ.mæn/",
+      "partOfSpeech": "n.",
+      "translation": "雪人",
+      "answer": "雪人",
+      "example": "The children built a tall snowman in the yard.",
+      "exampleTranslation": "孩子們在院子裡堆了一個高高的雪人。",
+      "distractors": [
+        "稻草人",
+        "沙堡",
+        "風箏"
+      ],
+      "tags": [
+        "weather",
+        "daily"
+      ]
+    },
+    {
+      "word": "soccer",
+      "phonetic": "/ˈsɑː.kɚ/",
+      "partOfSpeech": "n.",
+      "translation": "足球（運動）",
+      "answer": "足球",
+      "example": "My brother plays soccer with his friends every Sunday.",
+      "exampleTranslation": "我哥哥每個星期天都和朋友踢足球。",
+      "distractors": [
+        "籃球",
+        "棒球",
+        "網球"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "song",
+      "phonetic": "/sɔːŋ/",
+      "partOfSpeech": "n.",
+      "translation": "歌曲；歌",
+      "answer": "歌曲",
+      "example": "Let us sing a happy birthday song for Amy.",
+      "exampleTranslation": "我們一起為艾咪唱一首生日快樂歌吧。",
+      "distractors": [
+        "電影",
+        "故事",
+        "圖畫"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "south",
+      "phonetic": "/saʊθ/",
+      "partOfSpeech": "n.",
+      "translation": "南方；南邊",
+      "answer": "南方",
+      "example": "Many birds fly to the south before winter comes.",
+      "exampleTranslation": "許多鳥兒在冬天來臨前會飛往南方。",
+      "distractors": [
+        "北方",
+        "東方",
+        "西方"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "sport",
+      "phonetic": "/spɔːrt/",
+      "partOfSpeech": "n.",
+      "translation": "運動",
+      "answer": "運動",
+      "example": "Basketball is my favorite sport at school.",
+      "exampleTranslation": "籃球是我在學校最喜歡的運動。",
+      "distractors": [
+        "音樂",
+        "美術",
+        "遊戲"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "square",
+      "phonetic": "/skwɛr/",
+      "partOfSpeech": "adj.",
+      "translation": "正方形的；方形的",
+      "answer": "正方形的",
+      "example": "We bought a square clock for the kitchen.",
+      "exampleTranslation": "我們買了一個正方形的時鐘放在廚房。",
+      "distractors": [
+        "圓形的",
+        "三角形的",
+        "長條形的"
+      ],
+      "tags": [
+        "daily"
+      ]
+    },
+    {
+      "word": "station",
+      "phonetic": "/ˈsteɪ.ʃən/",
+      "partOfSpeech": "n.",
+      "translation": "車站；站；局（如警察局、消防局）",
+      "answer": "車站",
+      "example": "The train station is just five minutes away on foot.",
+      "exampleTranslation": "火車站走路只要五分鐘就到了。",
+      "distractors": [
+        "機場",
+        "醫院",
+        "公園"
+      ],
+      "tags": [
+        "place",
+        "travel"
+      ]
+    },
+    {
+      "word": "store",
+      "phonetic": "/stɔːr/",
+      "partOfSpeech": "n.",
+      "translation": "商店；店家",
+      "answer": "商店",
+      "example": "I went to the convenience store to buy some milk.",
+      "exampleTranslation": "我去便利商店買了一些牛奶。",
+      "distractors": [
+        "銀行",
+        "學校",
+        "郵局"
+      ],
+      "tags": [
+        "place",
+        "daily"
+      ]
+    },
+    {
+      "word": "strawberry",
+      "phonetic": "/ˈstrɔːˌbɛr.i/",
+      "partOfSpeech": "n.",
+      "translation": "草莓",
+      "answer": "草莓",
+      "example": "This sweet strawberry tastes very fresh and juicy.",
+      "exampleTranslation": "這顆甜美的草莓吃起來非常新鮮多汁。",
+      "distractors": [
+        "香蕉",
+        "西瓜",
+        "葡萄"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "student",
+      "phonetic": "/ˈstuː.dənt/",
+      "partOfSpeech": "n.",
+      "translation": "學生",
+      "answer": "學生",
+      "example": "Every student in our class likes the new math teacher.",
+      "exampleTranslation": "我們班上每個學生都喜歡新來的數學老師。",
+      "distractors": [
+        "老師",
+        "校長",
+        "家長"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "Taiwan",
+      "phonetic": "/ˌtaɪˈwɑːn/",
+      "partOfSpeech": "n.",
+      "translation": "臺灣",
+      "answer": "臺灣",
+      "example": "Taiwan is a beautiful island in Asia.",
+      "exampleTranslation": "臺灣是亞洲一座美麗的島嶼。",
+      "distractors": [
+        "日本",
+        "韓國",
+        "泰國"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "teacher",
+      "phonetic": "/ˈtiː.tʃɚ/",
+      "partOfSpeech": "n.",
+      "translation": "教師",
+      "answer": "教師",
+      "example": "Our math teacher is kind and patient.",
+      "exampleTranslation": "我們的數學老師既親切又有耐心。",
+      "distractors": [
+        "學生",
+        "醫生",
+        "警察"
+      ],
+      "tags": [
+        "school",
+        "job"
+      ]
+    },
+    {
+      "word": "team",
+      "phonetic": "/tiːm/",
+      "partOfSpeech": "n.",
+      "translation": "團隊",
+      "answer": "團隊",
+      "example": "Our baseball team won the game yesterday.",
+      "exampleTranslation": "我們的棒球隊昨天贏得了比賽。",
+      "distractors": [
+        "觀眾",
+        "裁判",
+        "教練"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "tennis",
+      "phonetic": "/ˈten.ɪs/",
+      "partOfSpeech": "n.",
+      "translation": "網球",
+      "answer": "網球",
+      "example": "She plays tennis after school every Friday.",
+      "exampleTranslation": "她每個星期五放學後都會打網球。",
+      "distractors": [
+        "籃球",
+        "羽球",
+        "排球"
+      ],
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "word": "tenth",
+      "phonetic": "/tenθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十(的)",
+      "answer": "第十",
+      "example": "Today is the tenth day of October.",
+      "exampleTranslation": "今天是十月的第十天。",
+      "distractors": [
+        "第一",
+        "第五",
+        "第八"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "test",
+      "phonetic": "/test/",
+      "partOfSpeech": "n./v.",
+      "translation": "考試、測試",
+      "answer": "考試",
+      "example": "We have an English test tomorrow morning.",
+      "exampleTranslation": "我們明天早上有英文考試。",
+      "distractors": [
+        "作業",
+        "課本",
+        "筆記"
+      ],
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "word": "theater",
+      "phonetic": "/ˈθiː.ə.tɚ/",
+      "partOfSpeech": "n.",
+      "translation": "戲院",
+      "answer": "戲院",
+      "example": "We went to the movie theater last night.",
+      "exampleTranslation": "我們昨晚去了電影院。",
+      "distractors": [
+        "公園",
+        "動物園",
+        "餐廳"
+      ],
+      "tags": [
+        "place"
+      ]
+    },
+    {
+      "word": "third",
+      "phonetic": "/θɜːrd/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第三（的）",
+      "answer": "第三",
+      "example": "Our classroom is on the third floor.",
+      "exampleTranslation": "我們的教室在三樓。",
+      "distractors": [
+        "第一",
+        "第二",
+        "第四"
+      ],
+      "tags": [
+        "number",
+        "school"
+      ]
+    },
+    {
+      "word": "thirteenth",
+      "phonetic": "/ˌθɜːrˈtiːnθ/",
+      "partOfSpeech": "num.",
+      "translation": "第十三",
+      "answer": "第十三",
+      "example": "Today is my sister's thirteenth birthday.",
+      "exampleTranslation": "今天是我妹妹的十三歲生日。",
+      "distractors": [
+        "第十二",
+        "第十四",
+        "第三十"
+      ],
+      "tags": [
+        "number",
+        "time"
+      ]
+    },
+    {
+      "word": "thousand",
+      "phonetic": "/ˈθaʊ.zənd/",
+      "partOfSpeech": "num.",
+      "translation": "千；一千",
+      "answer": "千",
+      "example": "More than one thousand people visited the zoo today.",
+      "exampleTranslation": "今天有超過一千人去動物園參觀。",
+      "distractors": [
+        "百",
+        "萬",
+        "十"
+      ],
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "word": "ticket",
+      "phonetic": "/ˈtɪk.ɪt/",
+      "partOfSpeech": "n.",
+      "translation": "票券；車票；門票",
+      "answer": "票券",
+      "example": "Do not lose your train ticket before getting on.",
+      "exampleTranslation": "上車前別把你的火車票弄丟了。",
+      "distractors": [
+        "護照",
+        "地圖",
+        "收據"
+      ],
+      "tags": [
+        "travel",
+        "daily"
+      ]
+    },
+    {
+      "word": "time",
+      "phonetic": "/taɪm/",
+      "partOfSpeech": "n.",
+      "translation": "時間；時刻",
+      "answer": "時間",
+      "example": "What time does the movie start tonight?",
+      "exampleTranslation": "今晚的電影幾點開始？",
+      "distractors": [
+        "地點",
+        "距離",
+        "速度"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "today",
+      "phonetic": "/təˈdeɪ/",
+      "partOfSpeech": "n./adv.",
+      "translation": "今天",
+      "answer": "今天",
+      "example": "The weather is sunny and warm today.",
+      "exampleTranslation": "今天天氣晴朗又溫暖。",
+      "distractors": [
+        "昨天",
+        "明天",
+        "今晚"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "tomorrow",
+      "phonetic": "/təˈmɑːr.oʊ/",
+      "partOfSpeech": "n./adv.",
+      "translation": "明天",
+      "answer": "明天",
+      "example": "We will have an English test tomorrow morning.",
+      "exampleTranslation": "我們明天早上有英文考試。",
+      "distractors": [
+        "今天",
+        "昨天",
+        "週末"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "tonight",
+      "phonetic": "/təˈnaɪt/",
+      "partOfSpeech": "n./adv.",
+      "translation": "今晚；今天晚上",
+      "answer": "今晚",
+      "example": "Our family is going to eat pizza tonight.",
+      "exampleTranslation": "我們家今晚要去吃披薩。",
+      "distractors": [
+        "今早",
+        "明晚",
+        "昨晚"
+      ],
+      "tags": [
+        "time",
+        "daily"
+      ]
+    },
+    {
+      "word": "twelfth",
+      "phonetic": "/twɛlfθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第十二（的）",
+      "answer": "第十二",
+      "example": "December is the twelfth month of the year.",
+      "exampleTranslation": "十二月是一年當中的第十二個月。",
+      "distractors": [
+        "第十一",
+        "第十三",
+        "第二十"
+      ],
+      "tags": [
+        "number",
+        "time"
+      ]
+    },
+    {
+      "word": "twentieth",
+      "phonetic": "/ˈtwɛn.ti.əθ/",
+      "partOfSpeech": "num./adj.",
+      "translation": "第二十（的）",
+      "answer": "第二十",
+      "example": "Today is my sister's twentieth birthday.",
+      "exampleTranslation": "今天是我姊姊的二十歲生日。",
+      "distractors": [
+        "第十二",
+        "第三十",
+        "第十"
+      ],
+      "tags": [
+        "number",
+        "time"
+      ]
+    },
+    {
+      "word": "uncle",
+      "phonetic": "/ˈʌŋ.kəl/",
+      "partOfSpeech": "n.",
+      "translation": "伯父；叔叔；舅舅",
+      "answer": "叔叔",
+      "example": "My uncle lives in Taipei and works as a doctor.",
+      "exampleTranslation": "我的叔叔住在台北，是一位醫生。",
+      "distractors": [
+        "阿姨",
+        "表哥",
+        "爺爺"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "word": "under",
+      "phonetic": "/ˈʌn.dər/",
+      "partOfSpeech": "prep.",
+      "translation": "在…之下",
+      "answer": "在下面",
+      "example": "The cat is sleeping under the wooden table.",
+      "exampleTranslation": "那隻貓正在木桌下面睡覺。",
+      "distractors": [
+        "在上面",
+        "在裡面",
+        "在旁邊"
+      ],
+      "tags": [
+        "place",
+        "grammar"
+      ]
+    },
+    {
+      "word": "violin",
+      "phonetic": "/ˌvaɪ.əˈlɪn/",
+      "partOfSpeech": "n.",
+      "translation": "小提琴",
+      "answer": "小提琴",
+      "example": "She practices playing the violin every afternoon.",
+      "exampleTranslation": "她每天下午都練習拉小提琴。",
+      "distractors": [
+        "鋼琴",
+        "吉他",
+        "長笛"
+      ],
+      "tags": [
+        "daily",
+        "school"
+      ]
+    },
+    {
+      "word": "waiter",
+      "phonetic": "/ˈweɪ.tər/",
+      "partOfSpeech": "n.",
+      "translation": "男服務生",
+      "answer": "男服務生",
+      "example": "The waiter brought our drinks quickly.",
+      "exampleTranslation": "那位男服務生很快就把我們的飲料送來了。",
+      "distractors": [
+        "男廚師",
+        "警衛",
+        "司機"
+      ],
+      "tags": [
+        "job",
+        "food"
+      ]
+    },
+    {
+      "word": "watermelon",
+      "phonetic": "/ˈwɔː.tərˌmɛl.ən/",
+      "partOfSpeech": "n.",
+      "translation": "西瓜",
+      "answer": "西瓜",
+      "example": "Eating cold watermelon in summer feels great.",
+      "exampleTranslation": "夏天吃冰西瓜感覺真棒。",
+      "distractors": [
+        "香蕉",
+        "蘋果",
+        "草莓"
+      ],
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "word": "week",
+      "phonetic": "/wiːk/",
+      "partOfSpeech": "n.",
+      "translation": "星期；週",
+      "answer": "星期",
+      "example": "There are seven days in a week.",
+      "exampleTranslation": "一個星期有七天。",
+      "distractors": [
+        "月份",
+        "年份",
+        "小時"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "weekend",
+      "phonetic": "/ˈwiːk.end/",
+      "partOfSpeech": "n.",
+      "translation": "週末",
+      "answer": "週末",
+      "example": "We are going camping this weekend.",
+      "exampleTranslation": "我們這個週末要去露營。",
+      "distractors": [
+        "平日",
+        "中午",
+        "午夜"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "west",
+      "phonetic": "/west/",
+      "partOfSpeech": "n.",
+      "translation": "西方；西邊",
+      "answer": "西方",
+      "example": "The sun goes down in the west.",
+      "exampleTranslation": "太陽從西方落下。",
+      "distractors": [
+        "東方",
+        "南方",
+        "北方"
+      ],
+      "tags": [
+        "place",
+        "nature"
+      ]
+    },
+    {
+      "word": "which",
+      "phonetic": "/wɪtʃ/",
+      "partOfSpeech": "pron.",
+      "translation": "哪一個；哪一些",
+      "answer": "哪一個",
+      "example": "Which bag do you like better?",
+      "exampleTranslation": "你比較喜歡哪一個包包？",
+      "distractors": [
+        "誰的",
+        "什麼",
+        "多少"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "why",
+      "phonetic": "/waɪ/",
+      "partOfSpeech": "adv.",
+      "translation": "為什麼",
+      "answer": "為什麼",
+      "example": "Why are you laughing so hard?",
+      "exampleTranslation": "你為什麼笑得這麼開心？",
+      "distractors": [
+        "什麼時候",
+        "哪裡",
+        "如何"
+      ],
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "word": "worker",
+      "phonetic": "/ˈwɝː.kɚ/",
+      "partOfSpeech": "n.",
+      "translation": "工人；工作者",
+      "answer": "工人",
+      "example": "The worker wears a yellow helmet on the site.",
+      "exampleTranslation": "那位工人在工地戴著黃色安全帽。",
+      "distractors": [
+        "學生",
+        "醫生",
+        "司機"
+      ],
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "word": "year",
+      "phonetic": "/jɪr/",
+      "partOfSpeech": "n.",
+      "translation": "年；年份",
+      "answer": "年",
+      "example": "Next year I will be in seventh grade.",
+      "exampleTranslation": "明年我就要升上七年級了。",
+      "distractors": [
+        "月",
+        "日",
+        "週"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "yesterday",
+      "phonetic": "/ˈjes.tɚ.deɪ/",
+      "partOfSpeech": "adv./n.",
+      "translation": "昨天",
+      "answer": "昨天",
+      "example": "We visited the museum yesterday.",
+      "exampleTranslation": "我們昨天去參觀了博物館。",
+      "distractors": [
+        "今天",
+        "明天",
+        "現在"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "word": "zoo",
+      "phonetic": "/zuː/",
+      "partOfSpeech": "n.",
+      "translation": "動物園",
+      "answer": "動物園",
+      "example": "We saw monkeys and bears at the zoo.",
+      "exampleTranslation": "我們在動物園看到了猴子和熊。",
+      "distractors": [
+        "公園",
+        "博物館",
+        "圖書館"
+      ],
+      "tags": [
+        "place",
+        "animal"
+      ]
+    }
+  ]
+}

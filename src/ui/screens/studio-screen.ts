@@ -2,6 +2,7 @@ import {
   BUILTIN_QUESTION_PACKS,
   SAMPLE_CUSTOM_PACK_TEMPLATE,
 } from '../../data/packs';
+import { GRAMMAR_TEMPLATES } from '../../data/packs/grammar-templates';
 import {
   stripJsonCodeFence,
   validateQuestionPack,
@@ -295,6 +296,10 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
     `;
   };
 
+  const totalBuiltinWords = new Set(
+    BUILTIN_QUESTION_PACKS.flatMap((p) => p.entries.map((e) => e.id)),
+  ).size;
+
   container.innerHTML = `
     <div class="page-header">
       <div>
@@ -323,7 +328,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
     </section>
 
     <section>
-      <h2 class="section-title">內建分級核心題庫（Lv.1 ~ Lv.10，共 200 單字 + 16 組動態文法）</h2>
+      <h2 class="section-title">內建分級核心題庫（Lv.1 ~ Lv.10，共 ${totalBuiltinWords.toLocaleString('zh-TW')} 單字 + ${GRAMMAR_TEMPLATES.length} 組動態文法）</h2>
       <div class="list-stack">
         ${BUILTIN_QUESTION_PACKS.map(renderPackRow).join('')}
       </div>
