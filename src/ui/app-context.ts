@@ -1,13 +1,16 @@
 import type { DataRepository } from '../storage/repository';
 import type {
   BattleMode,
+  LanguageId,
   PublicTrainerSummary,
   QuestionPack,
   TrainerProfile,
 } from '../types/domain';
 
 export type AppRoute =
+  | 'atlas'
   | 'hub'
+  | 'beginner'
   | 'battle'
   | 'pokedex'
   | 'arena'
@@ -25,6 +28,8 @@ export interface StartBattleRequest {
 export interface AppContext {
   readonly repo: DataRepository;
   getProfile(): TrainerProfile;
+  getActiveLanguage(): LanguageId;
+  switchLanguage(lang: LanguageId, targetRoute?: AppRoute): Promise<void>;
   getCustomPacks(): QuestionPack[];
   setCustomPacks(packs: QuestionPack[]): void;
   persistProfile(immediate?: boolean): Promise<void>;

@@ -1,0 +1,1914 @@
+{
+  "id": "builtin-it-lv8",
+  "language": "it",
+  "name": "義語 CILS B2 進階（Lv.8）",
+  "description": "CILS B2 進階核心字彙：正式商務書信、道地慣用語、藝術設計與細膩形容詞",
+  "levelTier": 8,
+  "entries": [
+    {
+      "id": "it-lv8-001",
+      "word": "destinatario",
+      "phonetic": "/de.sti.naˈta.rjo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "收件人；受領人",
+      "answer": "收件人",
+      "example": "Controlla l'indirizzo del destinatario prima di inviare la raccomandata.",
+      "exampleTranslation": "寄出掛號信前請確認收件人的地址。",
+      "distractors": [
+        "寄件人",
+        "郵差",
+        "見證人"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-002",
+      "word": "mittente",
+      "phonetic": "/mitˈtɛn.te/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "寄件人",
+      "answer": "寄件人",
+      "example": "Sul retro della busta manca il nome del mittente.",
+      "exampleTranslation": "信封背面漏寫了寄件人的名字。",
+      "distractors": [
+        "收件人",
+        "翻譯員",
+        "代理人"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-003",
+      "word": "allegato",
+      "phonetic": "/al.leˈɡa.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "附件",
+      "answer": "附件",
+      "example": "Troverà il preventivo dettagliato nell'allegato in formato PDF.",
+      "exampleTranslation": "您可以在 PDF 格式的附件中查閱詳細報價單。",
+      "distractors": [
+        "標題",
+        "簽名檔",
+        "回條"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-004",
+      "word": "oggetto",
+      "phonetic": "/odˈdʒɛt.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "信件主旨；對象",
+      "answer": "信件主旨",
+      "example": "Nell'oggetto dell'e-mail conviene indicare il codice della pratica.",
+      "exampleTranslation": "在電子郵件主旨中最好標明案件編號。",
+      "distractors": [
+        "落款",
+        "頁尾",
+        "郵戳"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-005",
+      "word": "candidatura",
+      "phonetic": "/kan.di.daˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "應徵申請；候選資格",
+      "answer": "應徵申請",
+      "example": "Ho inviato la mia candidatura per la posizione di progettista.",
+      "exampleTranslation": "我已寄出設計師職位的應徵申請。",
+      "distractors": [
+        "辭呈",
+        "請假單",
+        "調職令"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-006",
+      "word": "reclamo",
+      "phonetic": "/reˈkla.mo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "客訴；正式申訴",
+      "answer": "正式申訴",
+      "example": "Il cliente ha presentato un reclamo scritto per la consegna danneggiata.",
+      "exampleTranslation": "客戶就包裹受損提出了書面申訴。",
+      "distractors": [
+        "表揚信",
+        "推薦函",
+        "感謝狀"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-007",
+      "word": "riscontro",
+      "phonetic": "/riˈskon.tro/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "回覆；反饋；核對結果",
+      "answer": "回覆反饋",
+      "example": "Restiamo in attesa di un Suo gentile riscontro entro venerdì.",
+      "exampleTranslation": "我們靜候您於星期五前惠予回覆。",
+      "distractors": [
+        "拒絕",
+        "催繳",
+        "結案"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-008",
+      "word": "sollecito",
+      "phonetic": "/solˈle.tʃi.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "催辦通知；提醒函",
+      "answer": "催辦通知",
+      "example": "Dopo due settimane di silenzio abbiamo spedito un secondo sollecito.",
+      "exampleTranslation": "在兩週毫無音訊後，我們寄出了第二次催辦通知。",
+      "distractors": [
+        "邀請函",
+        "賀卡",
+        "收據"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-009",
+      "word": "delega",
+      "phonetic": "/ˈdɛ.le.ɡa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "委託書；授權",
+      "answer": "委託授權",
+      "example": "Per ritirare il documento al posto mio serve una delega firmata.",
+      "exampleTranslation": "代我領取這份文件需要一份親筆簽名的委託書。",
+      "distractors": [
+        "罰單",
+        "收條",
+        "名片"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-010",
+      "word": "attestato",
+      "phonetic": "/at.teˈsta.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "證明書；結業證書",
+      "answer": "證明書",
+      "example": "Al termine del corso ogni partecipante riceve un attestato ufficiale.",
+      "exampleTranslation": "課程結束時，每位學員都會獲得一份官方證明書。",
+      "distractors": [
+        "講義",
+        "課表",
+        "考卷"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-011",
+      "word": "proroga",
+      "phonetic": "/ˈprɔ.ro.ɡa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "延期；期限展延",
+      "answer": "期限展延",
+      "example": "L'ufficio ha concesso una proroga di quindici giorni per la consegna.",
+      "exampleTranslation": "辦公室核准將繳交期限展延十五天。",
+      "distractors": [
+        "提前",
+        "撤銷",
+        "罰款"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-012",
+      "word": "convocazione",
+      "phonetic": "/koɱ.vo.katˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "開會通知；召集令",
+      "answer": "召集通知",
+      "example": "La segreteria ha inviato la convocazione per l'assemblea ordinaria.",
+      "exampleTranslation": "秘書處已寄發常會的召集通知。",
+      "distractors": [
+        "取消函",
+        "帳單",
+        "履歷"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-013",
+      "word": "verbale",
+      "phonetic": "/verˈba.le/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "會議紀錄；官方筆錄",
+      "answer": "會議紀錄",
+      "example": "Il segretario redige il verbale al termine di ogni consiglio.",
+      "exampleTranslation": "秘書在每次理事會結束後撰寫會議紀錄。",
+      "distractors": [
+        "演講稿",
+        "海報",
+        "簡報"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-014",
+      "word": "inoltrare",
+      "phonetic": "/i.nolˈtra.re/",
+      "partOfSpeech": "v.",
+      "translation": "轉寄；正式遞交",
+      "answer": "轉寄遞交",
+      "example": "Può inoltrare la richiesta direttamente all'ufficio amministrativo.",
+      "exampleTranslation": "您可以直接將申請轉寄至行政辦公室。",
+      "distractors": [
+        "撤銷",
+        "退回",
+        "封存"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-015",
+      "word": "allegare",
+      "phonetic": "/al.leˈɡa.re/",
+      "partOfSpeech": "v.",
+      "translation": "隨函附上；附加檔案",
+      "answer": "附上檔案",
+      "example": "La preghiamo di allegare una copia del documento d'identità.",
+      "exampleTranslation": "請您隨函附上一份身分證明文件影本。",
+      "distractors": [
+        "移除",
+        "拆封",
+        "影印"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-016",
+      "word": "porgere",
+      "phonetic": "/ˈpɔr.dʒe.re/",
+      "partOfSpeech": "v.",
+      "translation": "致上（問候／敬意）；遞交",
+      "answer": "致上",
+      "example": "Desideriamo porgere i nostri più cordiali saluti a tutto lo staff.",
+      "exampleTranslation": "謹向全體員工致上我們最誠摯的問候。",
+      "distractors": [
+        "收回",
+        "索取",
+        "拒絕"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-017",
+      "word": "confermare",
+      "phonetic": "/koɱ.ferˈma.re/",
+      "partOfSpeech": "v.",
+      "translation": "確認；證實",
+      "answer": "確認",
+      "example": "La invitiamo a confermare la Sua presenza entro domani sera.",
+      "exampleTranslation": "敬請您於明晚前確認出席與否。",
+      "distractors": [
+        "質疑",
+        "推翻",
+        "延後"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-018",
+      "word": "disdire",
+      "phonetic": "/diˈzdi.re/",
+      "partOfSpeech": "v.",
+      "translation": "取消（預約／訂閱）",
+      "answer": "取消預約",
+      "example": "In caso di imprevisti è possibile disdire l'appuntamento senza penali.",
+      "exampleTranslation": "若遇突發狀況，可無須違約金取消預約。",
+      "distractors": [
+        "續約",
+        "預訂",
+        "加購"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-019",
+      "word": "rettificare",
+      "phonetic": "/ret.ti.fiˈka.re/",
+      "partOfSpeech": "v.",
+      "translation": "更正；訂正",
+      "answer": "更正",
+      "example": "Scriviamo per rettificare l'importo errato indicato nella fattura.",
+      "exampleTranslation": "特此來函更正發票上標示錯誤的金額。",
+      "distractors": [
+        "重複",
+        "隱匿",
+        "凍結"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-020",
+      "word": "avvisare",
+      "phonetic": "/av.viˈza.re/",
+      "partOfSpeech": "v.",
+      "translation": "通知；事先告知",
+      "answer": "通知",
+      "example": "Vi preghiamo di avvisare la segreteria in caso di ritardo.",
+      "exampleTranslation": "如有遲到情形，敬請事先通知秘書處。",
+      "distractors": [
+        "瞞報",
+        "等候",
+        "忽略"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-021",
+      "word": "sottoscrivere",
+      "phonetic": "/sot.toˈskri.ve.re/",
+      "partOfSpeech": "v.",
+      "translation": "簽署；認同支持",
+      "answer": "簽署",
+      "example": "Entrambe le aziende devono sottoscrivere l'accordo di riservatezza.",
+      "exampleTranslation": "兩家公司都必須簽署保密協議。",
+      "distractors": [
+        "作廢",
+        "撕毀",
+        "塗改"
+      ],
+      "tags": [
+        "correspondence",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv8-022",
+      "word": "cortesemente",
+      "phonetic": "/kor.te.zeˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "懇請；禮貌地",
+      "answer": "懇請禮貌地",
+      "example": "Le chiediamo cortesemente di compilare il modulo allegato.",
+      "exampleTranslation": "懇請您填寫隨附的表單。",
+      "distractors": [
+        "粗魯地",
+        "倉促地",
+        "勉強地"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-023",
+      "word": "egregio",
+      "phonetic": "/eˈɡrɛ.dʒo/",
+      "partOfSpeech": "adj.",
+      "translation": "敬啟的；尊貴的（正式稱謂）",
+      "answer": "尊貴敬啟的",
+      "example": "Egregio Direttore, Le sottopongo la relazione del trimestre.",
+      "exampleTranslation": "敬愛的處長：謹向您呈報本季報告。",
+      "distractors": [
+        "隨意的",
+        "匿名的",
+        "陌生的"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-024",
+      "word": "spettabile",
+      "phonetic": "/spetˈta.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "敬啟的（稱呼公司機關）",
+      "answer": "貴公司敬啟",
+      "example": "Spettabile Ditta, richiediamo informazioni sui tempi di consegna.",
+      "exampleTranslation": "敬啟貴公司：謹此洽詢交貨時程資訊。",
+      "distractors": [
+        "私人的",
+        "臨時的",
+        "過期的"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-025",
+      "word": "cordiale",
+      "phonetic": "/korˈdja.le/",
+      "partOfSpeech": "adj.",
+      "translation": "誠摯的；親切友善的",
+      "answer": "誠摯親切的",
+      "example": "L'incontro si è svolto in un clima cordiale e collaborativo.",
+      "exampleTranslation": "這場會面在誠摯且合作的氣氛中進行。",
+      "distractors": [
+        "冷淡的",
+        "敵對的",
+        "緊張的"
+      ],
+      "tags": [
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-026",
+      "word": "in fin dei conti",
+      "phonetic": "/in fin dei ˈkon.ti/",
+      "partOfSpeech": "phr.",
+      "translation": "歸根究柢；說到底",
+      "answer": "歸根究柢",
+      "example": "In fin dei conti la soluzione più semplice si è rivelata la migliore.",
+      "exampleTranslation": "歸根究柢，最簡單的解法證明是最好的。",
+      "distractors": [
+        "順便一提",
+        "毫不相干",
+        "恰恰相反"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-027",
+      "word": "a lungo andare",
+      "phonetic": "/a ˈluŋ.ɡo anˈda.re/",
+      "partOfSpeech": "phr.",
+      "translation": "長此以往；久而久之",
+      "answer": "長此以往",
+      "example": "Dormire poco nuoce alla concentrazione a lungo andare.",
+      "exampleTranslation": "睡眠不足長此以往會損害專注力。",
+      "distractors": [
+        "立刻馬上",
+        "偶爾一次",
+        "過去曾經"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-028",
+      "word": "tutto sommato",
+      "phonetic": "/ˈtut.to somˈma.to/",
+      "partOfSpeech": "phr.",
+      "translation": "總的來說；大體上",
+      "answer": "總的來說",
+      "example": "Nonostante qualche ritardo, tutto sommato la mostra è riuscita bene.",
+      "exampleTranslation": "儘管有些許延誤，總的來說這場展覽辦得很成功。",
+      "distractors": [
+        "完全失敗",
+        "無從得知",
+        "絕無可能"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-029",
+      "word": "a prescindere da",
+      "phonetic": "/a preʃˈʃin.de.re da/",
+      "partOfSpeech": "phr.",
+      "translation": "無論；不計；不管",
+      "answer": "無論不計",
+      "example": "A prescindere da ogni difficoltà, manterremo la qualità promessa.",
+      "exampleTranslation": "無論面臨任何困難，我們都會維持承諾的品質。",
+      "distractors": [
+        "完全取決於",
+        "僅限於",
+        "由於缺乏"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-030",
+      "word": "mettere in luce",
+      "phonetic": "/ˈmet.te.re in ˈlu.tʃe/",
+      "partOfSpeech": "phr.",
+      "translation": "突顯；揭示",
+      "answer": "突顯揭示",
+      "example": "Il restauro riesce a mettere in luce i colori originali dell'affresco.",
+      "exampleTranslation": "這次修復成功揭示了壁畫原本的色彩。",
+      "distractors": [
+        "刻意遮掩",
+        "淡化處理",
+        "擱置一旁"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-031",
+      "word": "prendere atto",
+      "phonetic": "/ˈprɛn.de.re ˈat.to/",
+      "partOfSpeech": "phr.",
+      "translation": "獲悉確認；正視既成事實",
+      "answer": "獲悉正視",
+      "example": "Il consiglio deve prendere atto delle dimissioni del presidente.",
+      "exampleTranslation": "理事會必須正式獲悉並確認主席的辭職。",
+      "distractors": [
+        "假裝沒看見",
+        "主動提出",
+        "大聲反駁"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-032",
+      "word": "venire meno",
+      "phonetic": "/veˈni.re ˈme.no/",
+      "partOfSpeech": "phr.",
+      "translation": "缺乏；未履行；失效",
+      "answer": "失效未履行",
+      "example": "Non possiamo venire meno agli impegni assunti con i partner.",
+      "exampleTranslation": "我們不能違背對合作夥伴所承擔的承諾。",
+      "distractors": [
+        "超額完成",
+        "提前到達",
+        "重新簽約"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-033",
+      "word": "stare al passo",
+      "phonetic": "/ˈsta.re al ˈpas.so/",
+      "partOfSpeech": "phr.",
+      "translation": "跟上腳步；與時俱進",
+      "answer": "跟上腳步",
+      "example": "Le aziende si aggiornano continuamente per stare al passo con il design.",
+      "exampleTranslation": "企業持續更新以跟上設計潮流的腳步。",
+      "distractors": [
+        "原地踏步",
+        "半途而廢",
+        "遠遠落後"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-034",
+      "word": "tagliare corto",
+      "phonetic": "/taʎˈʎa.re ˈkor.to/",
+      "partOfSpeech": "phr.",
+      "translation": "長話短說；直截了當",
+      "answer": "長話短說",
+      "example": "Visto che il tempo stringe, conviene tagliare corto e passare ai voti.",
+      "exampleTranslation": "既然時間緊迫，不如長話短說直接進入表決。",
+      "distractors": [
+        "滔滔不絕",
+        "拐彎抹角",
+        "反覆拖延"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-035",
+      "word": "fare capo a",
+      "phonetic": "/ˈfa.re ˈka.po a/",
+      "partOfSpeech": "phr.",
+      "translation": "歸屬於；向…負責彙報",
+      "answer": "歸屬彙報",
+      "example": "Per questioni tecniche bisogna fare capo a questo ufficio centrale.",
+      "exampleTranslation": "技術相關問題須向這個中央辦公室彙報。",
+      "distractors": [
+        "脫離管轄",
+        "自行決定",
+        "轉交外包"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-036",
+      "word": "di punto in bianco",
+      "phonetic": "/di ˈpun.to im ˈbjaŋ.ko/",
+      "partOfSpeech": "phr.",
+      "translation": "突然間；毫無預警地",
+      "answer": "突然毫無預警",
+      "example": "Il regista ha cambiato scenografia di punto in bianco.",
+      "exampleTranslation": "導演毫無預警地突然更換了舞台佈景。",
+      "distractors": [
+        "按部就班",
+        "深思熟慮",
+        "循序漸進"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-037",
+      "word": "in men che non si dica",
+      "phonetic": "/im meŋ ke non si ˈdi.ka/",
+      "partOfSpeech": "phr.",
+      "translation": "轉眼之間；一眨眼工夫",
+      "answer": "轉眼之間",
+      "example": "I biglietti per la mostra sono andati esauriti in men che non si dica.",
+      "exampleTranslation": "展覽門票轉眼之間就銷售一空。",
+      "distractors": [
+        "歷經數月",
+        "遙遙無期",
+        "緩慢進行"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-038",
+      "word": "a prima vista",
+      "phonetic": "/a ˈpri.ma ˈvi.sta/",
+      "partOfSpeech": "phr.",
+      "translation": "乍看之下；一見之下",
+      "answer": "乍看之下",
+      "example": "A prima vista l'edificio sembra sobrio, ma gli interni sono ricchissimi.",
+      "exampleTranslation": "乍看之下這棟建築很樸素，但內部裝潢極為華麗。",
+      "distractors": [
+        "深入研究後",
+        "事後回顧",
+        "多年以後"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-039",
+      "word": "a mano a mano",
+      "phonetic": "/a ˈma.no a ˈma.no/",
+      "partOfSpeech": "phr.",
+      "translation": "逐漸地；一步步地",
+      "answer": "逐漸地",
+      "example": "A mano a mano che il progetto avanza, i dettagli diventano più chiari.",
+      "exampleTranslation": "隨著計畫逐漸推進，細節也變得更加清晰。",
+      "distractors": [
+        "一口氣",
+        "突然中斷",
+        "完全停止"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-040",
+      "word": "a malincuore",
+      "phonetic": "/a ma.liŋˈkwɔ.re/",
+      "partOfSpeech": "adv.",
+      "translation": "勉強地；依依不捨地",
+      "answer": "勉強不情願地",
+      "example": "Abbiamo dovuto rinunciare a malincuore alla visita guidata.",
+      "exampleTranslation": "我們只得不情願地放棄這次導覽參觀。",
+      "distractors": [
+        "興高采烈地",
+        "毫不猶豫地",
+        "心滿意足地"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-041",
+      "word": "per lo più",
+      "phonetic": "/per lo ˈpju/",
+      "partOfSpeech": "phr.",
+      "translation": "多半；大多數情況下",
+      "answer": "多半主要地",
+      "example": "Le opere esposte appartengono per lo più al Seicento veneto.",
+      "exampleTranslation": "展出的作品多半屬於十七世紀的威尼斯畫派。",
+      "distractors": [
+        "極少數地",
+        "從來沒有",
+        "完全相反"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-042",
+      "word": "in buona fede",
+      "phonetic": "/im ˈbwɔ.na ˈfe.de/",
+      "partOfSpeech": "phr.",
+      "translation": "出於善意；誠信地",
+      "answer": "出於善意",
+      "example": "Sono convinto che il collega abbia agito in buona fede.",
+      "exampleTranslation": "我確信這位同事是出於善意行事。",
+      "distractors": [
+        "蓄意欺瞞",
+        "敷衍了事",
+        "唯利是圖"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-043",
+      "word": "al di là di",
+      "phonetic": "/al di ˈla di/",
+      "partOfSpeech": "phr.",
+      "translation": "超越；除了…之外",
+      "answer": "超越之外",
+      "example": "Al di là di ogni apparenza, il testo nasconde una forte ironia.",
+      "exampleTranslation": "超越表面現象，這篇文章隱藏著強烈的反諷。",
+      "distractors": [
+        "侷限於",
+        "等同於",
+        "緊鄰著"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-044",
+      "word": "in linea di massima",
+      "phonetic": "/in ˈli.ne.a di ˈmas.si.ma/",
+      "partOfSpeech": "phr.",
+      "translation": "原則上；大體而言",
+      "answer": "原則上",
+      "example": "In linea di massima approviamo il bozzetto, salvo piccole modifiche.",
+      "exampleTranslation": "原則上我們核准這份草圖，只需做些微修改。",
+      "distractors": [
+        "逐字逐句",
+        "堅決反對",
+        "毫無例外"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-045",
+      "word": "fare fronte a",
+      "phonetic": "/ˈfa.re ˈfron.te a/",
+      "partOfSpeech": "phr.",
+      "translation": "應對；承擔面對",
+      "answer": "應對面對",
+      "example": "Il museo ha raccolto fondi per fare fronte a spese impreviste.",
+      "exampleTranslation": "博物館募集資金以應對突發開支。",
+      "distractors": [
+        "逃避退縮",
+        "推卸責任",
+        "視而不見"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-046",
+      "word": "mettere a punto",
+      "phonetic": "/ˈmet.te.re a ˈpun.to/",
+      "partOfSpeech": "phr.",
+      "translation": "調校完善；精心制定",
+      "answer": "調校完善",
+      "example": "I designer stanno per mettere a punto la versione definitiva della sedia.",
+      "exampleTranslation": "設計師們即將把這款椅子的最終版本調校完善。",
+      "distractors": [
+        "草率放棄",
+        "全盤拆毀",
+        "延遲出貨"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-047",
+      "word": "dare per scontato",
+      "phonetic": "/ˈda.re per skonˈta.to/",
+      "partOfSpeech": "phr.",
+      "translation": "視為理所當然",
+      "answer": "視為理所當然",
+      "example": "Non bisogna mai dare per scontato il sostegno del pubblico.",
+      "exampleTranslation": "絕不應該把觀眾的支持視為理所當然。",
+      "distractors": [
+        "深表懷疑",
+        "格外珍惜",
+        "完全否認"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-048",
+      "word": "tenere conto di",
+      "phonetic": "/teˈne.re ˈkon.to di/",
+      "partOfSpeech": "phr.",
+      "translation": "考量到；顧及",
+      "answer": "考量顧及",
+      "example": "Il progetto deve tenere conto di tutti i vincoli paesaggistici.",
+      "exampleTranslation": "這項工程必須考量到所有的景觀規範限制。",
+      "distractors": [
+        "徹底忽略",
+        "刻意違反",
+        "刪除跳過"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-049",
+      "word": "andare a buon fine",
+      "phonetic": "/anˈda.re a ˈbwɔɱ ˈfi.ne/",
+      "partOfSpeech": "phr.",
+      "translation": "順利成功；圓滿完成",
+      "answer": "順利成功",
+      "example": "Ci auguriamo che la trattativa possa andare a buon fine presto.",
+      "exampleTranslation": "我們期盼這場談判能早日順利成功。",
+      "distractors": [
+        "宣告破局",
+        "陷入僵局",
+        "中途腰斬"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-050",
+      "word": "essere all'altezza",
+      "phonetic": "/ˈɛs.se.re al.lalˈtet.tsa/",
+      "partOfSpeech": "phr.",
+      "translation": "勝任；符合水準期待",
+      "answer": "勝任配得上",
+      "example": "L'allestimento deve essere all'altezza di una mostra internazionale.",
+      "exampleTranslation": "佈展設計必須配得上一場國際級展覽的水準。",
+      "distractors": [
+        "力不從心",
+        "名不副實",
+        "低於標準"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv8-051",
+      "word": "capolavoro",
+      "phonetic": "/ka.po.laˈvo.ro/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "傑作；代表作",
+      "answer": "傑作",
+      "example": "La cupola del Brunelleschi è un autentico capolavoro dell'ingegneria.",
+      "exampleTranslation": "布魯內萊斯基的穹頂是名副其實的工程傑作。",
+      "distractors": [
+        "習作",
+        "仿品",
+        "殘骸"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-052",
+      "word": "affresco",
+      "phonetic": "/afˈfre.sko/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "濕壁畫",
+      "answer": "壁畫",
+      "example": "Nella cappella si ammira un magnifico affresco del Quattrocento.",
+      "exampleTranslation": "在禮拜堂內可以欣賞到一幅壯麗的十五世紀壁畫。",
+      "distractors": [
+        "銅像",
+        "瓷器",
+        "織毯"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-053",
+      "word": "scultura",
+      "phonetic": "/skulˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "雕塑；雕刻藝術",
+      "answer": "雕塑",
+      "example": "La scultura in marmo esprime un sorprendente senso di movimento.",
+      "exampleTranslation": "這件大理石雕塑展現出驚人的動感。",
+      "distractors": [
+        "版畫",
+        "素描",
+        "水彩"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-054",
+      "word": "architettura",
+      "phonetic": "/ar.ki.tetˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "建築學；建築風格",
+      "answer": "建築",
+      "example": "L'architettura contemporanea integra spesso materiali riciclati.",
+      "exampleTranslation": "當代建築經常融入再生材料。",
+      "distractors": [
+        "園藝",
+        "攝影",
+        "書法"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-055",
+      "word": "rinascimento",
+      "phonetic": "/ri.naʃ.ʃiˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "文藝復興；復興",
+      "answer": "文藝復興",
+      "example": "Firenze fu il cuore pulsante del rinascimento artistico italiano.",
+      "exampleTranslation": "佛羅倫斯曾是義大利藝術文藝復興的核心。",
+      "distractors": [
+        "中世紀",
+        "工業革命",
+        "啟蒙運動"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-056",
+      "word": "estetica",
+      "phonetic": "/eˈstɛ.ti.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "美學；審美觀",
+      "answer": "美學",
+      "example": "Il design industriale unisce sempre funzionalità ed estetica.",
+      "exampleTranslation": "工業設計總是將功能性與美學結合在一起。",
+      "distractors": [
+        "力學",
+        "統計學",
+        "會計學"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-057",
+      "word": "armonia",
+      "phonetic": "/ar.moˈni.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "和諧；和聲",
+      "answer": "和諧",
+      "example": "La piazza conserva una rara armonia tra edifici di epoche diverse.",
+      "exampleTranslation": "這座廣場在不同時代的建築之間保有罕見的和諧感。",
+      "distractors": [
+        "失衡",
+        "突兀",
+        "雜亂"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-058",
+      "word": "proporzione",
+      "phonetic": "/pro.porˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "比例；勻稱",
+      "answer": "比例",
+      "example": "Gli architetti classici studiavano ogni proporzione con rigore matematico.",
+      "exampleTranslation": "古典建築師以嚴謹的數學方法研究每一項比例。",
+      "distractors": [
+        "材質",
+        "色相",
+        "重量"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-059",
+      "word": "sfumatura",
+      "phonetic": "/sfu.maˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "細微差別；漸層色調",
+      "answer": "細微差別",
+      "example": "Una traduzione curata coglie ogni sfumatura del testo originale.",
+      "exampleTranslation": "精心的翻譯能捕捉原文的每一絲細微差別。",
+      "distractors": [
+        "輪廓",
+        "框架",
+        "主幹"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-060",
+      "word": "allestimento",
+      "phonetic": "/al.le.stiˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "佈展；場地佈置",
+      "answer": "佈展設計",
+      "example": "L'allestimento luminoso valorizza i dettagli delle ceramiche antiche.",
+      "exampleTranslation": "燈光佈展設計突顯了古陶瓷的細節。",
+      "distractors": [
+        "撤展",
+        "拍賣",
+        "典藏"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-061",
+      "word": "restauro",
+      "phonetic": "/reˈstau.ro/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "古蹟修復；整修",
+      "answer": "修復",
+      "example": "Dopo tre anni di restauro il teatro storico ha riaperto al pubblico.",
+      "exampleTranslation": "歷經三年修復後，這座歷史劇院重新對公眾開放。",
+      "distractors": [
+        "拆除",
+        "新建",
+        "封閉"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-062",
+      "word": "artigianato",
+      "phonetic": "/ar.ti.dʒaˈna.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "手工藝；工藝業",
+      "answer": "手工藝",
+      "example": "L'artigianato del vetro di Murano è celebre in tutto il mondo.",
+      "exampleTranslation": "穆拉諾的玻璃手工藝享譽全球。",
+      "distractors": [
+        "量產線",
+        "自動化",
+        "重工業"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-063",
+      "word": "bozzetto",
+      "phonetic": "/bodˈdzet.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "草圖；初步設計稿",
+      "answer": "設計草圖",
+      "example": "L'artista mostra il primo bozzetto prima di iniziare la tela finale.",
+      "exampleTranslation": "藝術家在開始繪製最終畫布前展示了第一張草圖。",
+      "distractors": [
+        "成品",
+        "畫框",
+        "目錄"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-064",
+      "word": "simmetria",
+      "phonetic": "/sim.meˈtri.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "對稱",
+      "answer": "對稱",
+      "example": "La facciata del palazzo colpisce per la sua perfetta simmetria.",
+      "exampleTranslation": "這座宮殿的立面以其完美的對稱令人驚豔。",
+      "distractors": [
+        "傾斜",
+        "扭曲",
+        "錯落"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-065",
+      "word": "prospetto",
+      "phonetic": "/proˈspɛt.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "立面圖；概覽明細",
+      "answer": "立面圖概覽",
+      "example": "L'architetto ha disegnato il prospetto principale in scala ridotta.",
+      "exampleTranslation": "建築師按縮小比例繪製了主立面圖。",
+      "distractors": [
+        "地基",
+        "屋頂",
+        "走廊"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-066",
+      "word": "mecenate",
+      "phonetic": "/me.tʃeˈna.te/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "藝術贊助人",
+      "answer": "藝術贊助人",
+      "example": "Senza il sostegno di un mecenate molti giovani scultori faticherebbero.",
+      "exampleTranslation": "若沒有藝術贊助人的支持，許多年輕雕塑家會舉步維艱。",
+      "distractors": [
+        "評論家",
+        "拍賣官",
+        "保全"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-067",
+      "word": "collezione",
+      "phonetic": "/kol.letˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "收藏；設計系列",
+      "answer": "收藏系列",
+      "example": "La pinacoteca ospita una straordinaria collezione di disegni antichi.",
+      "exampleTranslation": "這座美術館珍藏著非凡的古畫素描收藏。",
+      "distractors": [
+        "倉庫",
+        "廢料",
+        "樣品"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-068",
+      "word": "stile",
+      "phonetic": "/ˈsti.le/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "lo",
+      "translation": "風格；作風",
+      "answer": "風格",
+      "example": "Lo stile essenziale di questo lampadario si adatta a ogni stanza.",
+      "exampleTranslation": "這盞吊燈的簡約風格適合各種房間。",
+      "distractors": [
+        "尺寸",
+        "重量",
+        "產地"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-069",
+      "word": "composizione",
+      "phonetic": "/kom.po.zitˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "構圖；作曲；組成",
+      "answer": "構圖組成",
+      "example": "La composizione del quadro guida lo sguardo verso la figura centrale.",
+      "exampleTranslation": "這幅畫的構圖將視線引導至中央人物。",
+      "distractors": [
+        "顏料",
+        "簽名",
+        "年代"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-070",
+      "word": "scenografia",
+      "phonetic": "/ʃe.no.ɡraˈfi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "舞台設計；佈景藝術",
+      "answer": "舞台設計",
+      "example": "La scenografia dell'opera lirica ha ricevuto un lungo applauso.",
+      "exampleTranslation": "這齣歌劇的舞台設計贏得了經久不息的掌聲。",
+      "distractors": [
+        "樂譜",
+        "台詞",
+        "票價"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-071",
+      "word": "curatore",
+      "phonetic": "/ku.raˈto.re/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "策展人；管理人",
+      "answer": "策展人",
+      "example": "Il curatore della biennale ha scelto artisti da trenta Paesi.",
+      "exampleTranslation": "雙年展策展人挑選了來自三十個國家的藝術家。",
+      "distractors": [
+        "訪客",
+        "售票員",
+        "司機"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-072",
+      "word": "avanguardia",
+      "phonetic": "/a.vaŋˈɡwar.dja/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "前衛藝術；先驅地位",
+      "answer": "前衛先鋒",
+      "example": "Milano è sempre all'avanguardia nel campo del design industriale.",
+      "exampleTranslation": "米蘭在工業設計領域始終處於前衛領先地位。",
+      "distractors": [
+        "保守派",
+        "傳統派",
+        "落後者"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-073",
+      "word": "minimalismo",
+      "phonetic": "/mi.ni.maˈli.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "極簡主義",
+      "answer": "極簡主義",
+      "example": "Il minimalismo elimina ogni ornamento superfluo a favore della purezza.",
+      "exampleTranslation": "極簡主義屏除所有多餘裝飾，追求純粹之美。",
+      "distractors": [
+        "巴洛克風",
+        "繁複主義",
+        "懷舊風"
+      ],
+      "tags": [
+        "arts",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-074",
+      "word": "chiaroscuro",
+      "phonetic": "/kja.roˈsku.ro/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "明暗對照法",
+      "answer": "明暗對照法",
+      "example": "Caravaggio utilizzava il chiaroscuro per creare una tensione drammatica.",
+      "exampleTranslation": "卡拉瓦喬運用明暗對照法營造戲劇張力。",
+      "distractors": [
+        "點描法",
+        "透視法",
+        "拼貼法"
+      ],
+      "tags": [
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-075",
+      "word": "funzionalità",
+      "phonetic": "/fun.tsjo.na.liˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "功能性；實用機能",
+      "answer": "功能性",
+      "example": "Un buon arredo urbano non sacrifica mai la funzionalità alla forma.",
+      "exampleTranslation": "優秀的都市家具從不為了造型而犧牲功能性。",
+      "distractors": [
+        "裝飾性",
+        "稀有度",
+        "收藏價"
+      ],
+      "tags": [
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-076",
+      "word": "ambizioso",
+      "phonetic": "/am.bitˈtsjo.zo/",
+      "partOfSpeech": "adj.",
+      "translation": "雄心勃勃的；宏大的",
+      "answer": "宏大有野心的",
+      "example": "Il piano di riqualificazione del porto è molto ambizioso.",
+      "exampleTranslation": "這項港口再生計畫非常宏大。",
+      "distractors": [
+        "保守的",
+        "渺小的",
+        "消極的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-077",
+      "word": "meticoloso",
+      "phonetic": "/me.ti.koˈlo.zo/",
+      "partOfSpeech": "adj.",
+      "translation": "一絲不苟的；極為細緻的",
+      "answer": "一絲不苟的",
+      "example": "Il restauratore svolge un lavoro meticoloso su ogni centimetro di tela.",
+      "exampleTranslation": "修復師對畫布的每一公分都進行一絲不苟的工作。",
+      "distractors": [
+        "粗心的",
+        "草率的",
+        "馬虎的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-078",
+      "word": "lungimirante",
+      "phonetic": "/lun.dʒi.miˈran.te/",
+      "partOfSpeech": "adj.",
+      "translation": "有遠見的；高瞻遠矚的",
+      "answer": "有遠見的",
+      "example": "Investire nei giovani talenti è un gesto lungimirante.",
+      "exampleTranslation": "投資年輕人才是一項有遠見的舉措。",
+      "distractors": [
+        "短視的",
+        "衝動的",
+        "固執的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-079",
+      "word": "pragmatico",
+      "phonetic": "/praɡˈma.ti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "務實的；講求實際的",
+      "answer": "務實的",
+      "example": "Serve un approccio pragmatico per rispettare tempi e budget.",
+      "exampleTranslation": "需要採取務實的做法以符合時程與預算。",
+      "distractors": [
+        "空想的",
+        "盲目的",
+        "浮華的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-080",
+      "word": "versatile",
+      "phonetic": "/verˈsa.ti.le/",
+      "partOfSpeech": "adj.",
+      "translation": "多才多藝的；多用途的",
+      "answer": "多用途的",
+      "example": "Questo tavolo pieghevole è un elemento davvero versatile.",
+      "exampleTranslation": "這張摺疊桌真是多用途的家具。",
+      "distractors": [
+        "單一的",
+        "笨重的",
+        "受限的"
+      ],
+      "tags": [
+        "adjective",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-081",
+      "word": "autentico",
+      "phonetic": "/auˈtɛn.ti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "真實的；道地的；原創的",
+      "answer": "真實道地的",
+      "example": "Il perito ha confermato che il manoscritto è autentico.",
+      "exampleTranslation": "鑑定專家確認這份手稿是真跡。",
+      "distractors": [
+        "偽造的",
+        "抄襲的",
+        "仿冒的"
+      ],
+      "tags": [
+        "adjective",
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-082",
+      "word": "raffinato",
+      "phonetic": "/raf.fiˈna.to/",
+      "partOfSpeech": "adj.",
+      "translation": "精緻高雅的；考究的",
+      "answer": "精緻高雅的",
+      "example": "Il palazzo vanta un arredo raffinato in legno di noce.",
+      "exampleTranslation": "這座宮殿擁有精緻高雅的胡桃木裝潢。",
+      "distractors": [
+        "粗糙的",
+        "庸俗的",
+        "凌亂的"
+      ],
+      "tags": [
+        "adjective",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-083",
+      "word": "sobrio",
+      "phonetic": "/ˈsɔ.brjo/",
+      "partOfSpeech": "adj.",
+      "translation": "簡樸素雅的；節制的",
+      "answer": "簡約節制的",
+      "example": "Per la lettera formale conviene adottare un tono sobrio e chiaro.",
+      "exampleTranslation": "撰寫正式信函宜採用簡約而清晰的語氣。",
+      "distractors": [
+        "浮誇的",
+        "奢靡的",
+        "激動的"
+      ],
+      "tags": [
+        "adjective",
+        "correspondence"
+      ]
+    },
+    {
+      "id": "it-lv8-084",
+      "word": "suggestivo",
+      "phonetic": "/sud.dʒeˈsti.vo/",
+      "partOfSpeech": "adj.",
+      "translation": "引人入勝的；富有感染力的",
+      "answer": "引人入勝的",
+      "example": "Al tramonto il borgo medievale offre un panorama molto suggestivo.",
+      "exampleTranslation": "日落時分，這座中世紀小鎮呈現出極富感染力的景致。",
+      "distractors": [
+        "乏味的",
+        "單調的",
+        "刺眼的"
+      ],
+      "tags": [
+        "adjective",
+        "arts"
+      ]
+    },
+    {
+      "id": "it-lv8-085",
+      "word": "emblematico",
+      "phonetic": "/em.bleˈma.ti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "具代表性的；象徵性的",
+      "answer": "具代表性的",
+      "example": "Questo edificio è un caso emblematico di architettura razionalista.",
+      "exampleTranslation": "這棟建築是理性主義建築的典型代表案例。",
+      "distractors": [
+        "罕見的",
+        "邊緣的",
+        "無名的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-086",
+      "word": "controverso",
+      "phonetic": "/kon.troˈvɛr.so/",
+      "partOfSpeech": "adj.",
+      "translation": "具爭議性的",
+      "answer": "具爭議的",
+      "example": "Il nuovo monumento ha suscitato un dibattito piuttosto controverso.",
+      "exampleTranslation": "這座新紀念碑引發了頗具爭議的討論。",
+      "distractors": [
+        "一致認可的",
+        "毫無疑問的",
+        "平淡的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-087",
+      "word": "ambiguo",
+      "phonetic": "/amˈbi.ɡwo/",
+      "partOfSpeech": "adj.",
+      "translation": "含糊曖昧的；模稜兩可的",
+      "answer": "含糊曖昧的",
+      "example": "Occorre evitare qualsiasi termine ambiguo nella stesura del contratto.",
+      "exampleTranslation": "起草合約時應避免任何含糊曖昧的措辭。",
+      "distractors": [
+        "明確的",
+        "直白的",
+        "精準的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-088",
+      "word": "superficiale",
+      "phonetic": "/su.per.fiˈtʃa.le/",
+      "partOfSpeech": "adj.",
+      "translation": "膚淺的；表面的",
+      "answer": "膚淺表面的",
+      "example": "Uno sguardo superficiale non basta per capire questo romanzo.",
+      "exampleTranslation": "僅憑膚淺的瀏覽不足以理解這部小說。",
+      "distractors": [
+        "深入的",
+        "透徹的",
+        "嚴謹的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-089",
+      "word": "ridondante",
+      "phonetic": "/ri.donˈdan.te/",
+      "partOfSpeech": "adj.",
+      "translation": "冗餘的；累贅的",
+      "answer": "冗餘的",
+      "example": "Abbiamo eliminato ogni paragrafo ridondante per snellire il testo.",
+      "exampleTranslation": "我們刪除了每個冗餘的段落以精簡文本。",
+      "distractors": [
+        "精簡的",
+        "欠缺的",
+        "核心的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-090",
+      "word": "precario",
+      "phonetic": "/preˈka.rjo/",
+      "partOfSpeech": "adj.",
+      "translation": "不穩定的；岌岌可危的",
+      "answer": "不穩定的",
+      "example": "Il tetto versava in uno stato precario prima dell'intervento urgente.",
+      "exampleTranslation": "屋頂在緊急搶修前處於岌岌可危的狀態。",
+      "distractors": [
+        "穩固的",
+        "永久的",
+        "安全的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-091",
+      "word": "imminente",
+      "phonetic": "/im.miˈnɛn.te/",
+      "partOfSpeech": "adj.",
+      "translation": "迫近的；即將來臨的",
+      "answer": "即將來臨的",
+      "example": "L'inaugurazione della galleria è ormai imminente.",
+      "exampleTranslation": "這座藝廊的開幕式已經迫在眉睫。",
+      "distractors": [
+        "遙遠的",
+        "過去的",
+        "取消的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-092",
+      "word": "duraturo",
+      "phonetic": "/du.raˈtu.ro/",
+      "partOfSpeech": "adj.",
+      "translation": "持久的；長久的",
+      "answer": "持久的",
+      "example": "La fiducia reciproca costruisce un rapporto professionale duraturo.",
+      "exampleTranslation": "互信能建立長久穩固的合作關係。",
+      "distractors": [
+        "短暫的",
+        "瞬間的",
+        "易逝的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-093",
+      "word": "tangibile",
+      "phonetic": "/tanˈdʒi.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "具體可觸的；實質的",
+      "answer": "實質具體的",
+      "example": "Il progetto ha portato un miglioramento tangibile nei servizi.",
+      "exampleTranslation": "這項計畫為服務帶來了實質可見的改善。",
+      "distractors": [
+        "抽象的",
+        "虛幻的",
+        "隱形的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-094",
+      "word": "imprescindibile",
+      "phonetic": "/im.preʃ.ʃinˈdi.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "不可或缺的；必備的",
+      "answer": "不可或缺的",
+      "example": "Il dialogo con gli abitanti è un passo imprescindibile del piano.",
+      "exampleTranslation": "與居民對話是這項計畫不可或缺的一步。",
+      "distractors": [
+        "可有可無的",
+        "次要的",
+        "額外的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-095",
+      "word": "plausibile",
+      "phonetic": "/plauˈzi.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "合理可信的；言之成理的",
+      "answer": "合理可信的",
+      "example": "Lo storico propone un'interpretazione del tutto plausibile.",
+      "exampleTranslation": "這位歷史學家提出了一種完全合理可信的詮釋。",
+      "distractors": [
+        "荒謬的",
+        "矛盾的",
+        "不可能的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-096",
+      "word": "incisivo",
+      "phonetic": "/in.tʃiˈzi.vo/",
+      "partOfSpeech": "adj.",
+      "translation": "精闢有力的；切中要害的",
+      "answer": "精闢有力的",
+      "example": "Il suo intervento breve ma incisivo ha convinto l'intera platea.",
+      "exampleTranslation": "他簡短卻精闢有力的發言說服了全場觀眾。",
+      "distractors": [
+        "冗長的",
+        "含糊的",
+        "軟弱的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-097",
+      "word": "scrupoloso",
+      "phonetic": "/skru.poˈlo.zo/",
+      "partOfSpeech": "adj.",
+      "translation": "嚴謹認真的；謹慎周密的",
+      "answer": "嚴謹周密的",
+      "example": "Serve un controllo scrupoloso prima di spedire l'opera all'estero.",
+      "exampleTranslation": "在將作品運往海外前需要嚴謹周密的檢查。",
+      "distractors": [
+        "敷衍的",
+        "隨便的",
+        "大意的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-098",
+      "word": "disinvolto",
+      "phonetic": "/di.ziɱˈvɔl.to/",
+      "partOfSpeech": "adj.",
+      "translation": "從容自若的；自然大方的",
+      "answer": "從容自若的",
+      "example": "Il giovane relatore risponde alle domande in modo disinvolto.",
+      "exampleTranslation": "這位年輕講者從容自若地回答提問。",
+      "distractors": [
+        "拘謹的",
+        "怯場的",
+        "尷尬的"
+      ],
+      "tags": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "it-lv8-099",
+      "word": "eclettico",
+      "phonetic": "/eˈklɛt.ti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "多元折衷的；博採眾長的",
+      "answer": "多元折衷的",
+      "example": "Il designer ha uno stile eclettico che fonde tradizione e modernità.",
+      "exampleTranslation": "這位設計師擁有融合傳統與現代的多元風格。",
+      "distractors": [
+        "僵化的",
+        "單調的",
+        "狹隘的"
+      ],
+      "tags": [
+        "adjective",
+        "design"
+      ]
+    },
+    {
+      "id": "it-lv8-100",
+      "word": "innovativo",
+      "phonetic": "/in.no.vaˈti.vo/",
+      "partOfSpeech": "adj.",
+      "translation": "創新的；開創性的",
+      "answer": "創新的",
+      "example": "Lo studio ha premiato un materiale innovativo derivato dalle alghe.",
+      "exampleTranslation": "該工作室表揚了一種源自海藻的創新材料。",
+      "distractors": [
+        "陳舊的",
+        "傳統的",
+        "仿製的"
+      ],
+      "tags": [
+        "adjective",
+        "design"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1867 @@
+{
+  "id": "builtin-it-lv10",
+  "language": "it",
+  "name": "義語 CILS C2 大師（Lv.10）",
+  "description": "CILS C2 大師級字彙：文學精粹、高階慣用片語、細微副詞與典雅語篇連接詞",
+  "levelTier": 10,
+  "entries": [
+    {
+      "id": "it-lv10-001",
+      "word": "ineffabile",
+      "phonetic": "/i.nefˈfa.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "難以言喻的；不可名狀的",
+      "answer": "難以言喻的",
+      "example": "Il silenzio della valle innevata suscitava un senso ineffabile di pace.",
+      "exampleTranslation": "白雪覆蓋的山谷寂靜無聲，喚起難以言喻的寧靜感。",
+      "distractors": [
+        "喧鬧的",
+        "平庸的",
+        "直白的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-002",
+      "word": "effimero",
+      "phonetic": "/efˈfi.me.ro/",
+      "partOfSpeech": "adj.",
+      "translation": "轉瞬即逝的；短暫的",
+      "answer": "轉瞬即逝的",
+      "example": "Il successo mediatico rischia spesso di rivelarsi effimero.",
+      "exampleTranslation": "媒體帶來的成功往往可能只是轉瞬即逝。",
+      "distractors": [
+        "永恆的",
+        "穩固的",
+        "深遠的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-003",
+      "word": "imperscrutabile",
+      "phonetic": "/im.per.skruˈta.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "深不可測的；難以窺透的",
+      "answer": "深不可測的",
+      "example": "Il diplomatico mantenne uno sguardo imperscrutabile per tutta la seduta.",
+      "exampleTranslation": "這位外交官在整場會議中始終保持深不可測的神情。",
+      "distractors": [
+        "透明的",
+        "天真的",
+        "顯眼的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-004",
+      "word": "magniloquente",
+      "phonetic": "/maɲ.ɲi.loˈkwɛn.te/",
+      "partOfSpeech": "adj.",
+      "translation": "浮誇華麗的；冠冕堂皇的",
+      "answer": "辭藻浮誇的",
+      "example": "L'oratore scelse uno stile magniloquente che nascondeva poca sostanza.",
+      "exampleTranslation": "演說者採用浮誇華麗的風格，卻掩蓋了空洞的內涵。",
+      "distractors": [
+        "質樸的",
+        "簡練的",
+        "謙遜的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-005",
+      "word": "perentorio",
+      "phonetic": "/pe.renˈtɔ.rjo/",
+      "partOfSpeech": "adj.",
+      "translation": "斷然的；不容置疑的",
+      "answer": "不容置疑的",
+      "example": "Il giudice fissò un termine perentorio per la consegna degli atti.",
+      "exampleTranslation": "法官訂立了不容延展的強制期限來提交卷宗。",
+      "distractors": [
+        "商量的",
+        "彈性的",
+        "猶豫的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-006",
+      "word": "perspicace",
+      "phonetic": "/per.spiˈka.tʃe/",
+      "partOfSpeech": "adj.",
+      "translation": "敏銳洞察的；目光如炬的",
+      "answer": "敏銳洞察的",
+      "example": "Un lettore perspicace coglie subito il sottotesto politico del romanzo.",
+      "exampleTranslation": "敏銳的讀者一眼就能看出這部小說的政治潛台詞。",
+      "distractors": [
+        "遲鈍的",
+        "健忘的",
+        "草率的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-007",
+      "word": "sagace",
+      "phonetic": "/saˈɡa.tʃe/",
+      "partOfSpeech": "adj.",
+      "translation": "精明機智的；有洞見的",
+      "answer": "機智精明的",
+      "example": "Il suo commento sagace ha sbloccato una discussione ormai sterile.",
+      "exampleTranslation": "他精闢機智的評論打破了原本毫無進展的僵局。",
+      "distractors": [
+        "愚鈍的",
+        "魯莽的",
+        "天真的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-008",
+      "word": "lapidario",
+      "phonetic": "/la.piˈda.rjo/",
+      "partOfSpeech": "adj.",
+      "translation": "簡潔精闢如銘文的",
+      "answer": "簡潔精闢的",
+      "example": "Il critico liquidò la pellicola con un giudizio lapidario di due righe.",
+      "exampleTranslation": "影評人僅用兩行簡潔精闢的評語便結束了對該片的評論。",
+      "distractors": [
+        "囉唆的",
+        "含糊的",
+        "溫吞的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-009",
+      "word": "laconico",
+      "phonetic": "/laˈkɔ.ni.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "言簡意賅的；簡短寡言的",
+      "answer": "言簡意賅的",
+      "example": "Il ministro offrì un comunicato laconico privo di ulteriori dettagli.",
+      "exampleTranslation": "部長只發表了一則言簡意賅的聲明，沒有提供更多細節。",
+      "distractors": [
+        "冗長的",
+        "熱情的",
+        "詳盡的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-010",
+      "word": "anacronistico",
+      "phonetic": "/a.na.kroˈni.sti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "時代錯置的；不合時宜的",
+      "answer": "不合時宜的",
+      "example": "Imporre un regolamento simile oggi appare del tutto anacronistico.",
+      "exampleTranslation": "在今天強行推行這樣的規章顯得完全不合時宜。",
+      "distractors": [
+        "前衛的",
+        "及時的",
+        "現代的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-011",
+      "word": "recondito",
+      "phonetic": "/reˈkon.di.to/",
+      "partOfSpeech": "adj.",
+      "translation": "幽微深藏的；隱密的",
+      "answer": "幽微深藏的",
+      "example": "La poesia esplora ogni angolo più recondito della memoria umana.",
+      "exampleTranslation": "這首詩探索了人類記憶中最幽微深藏的角落。",
+      "distractors": [
+        "公開的",
+        "淺顯的",
+        "嘈雜的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-012",
+      "word": "vetusto",
+      "phonetic": "/veˈtu.sto/",
+      "partOfSpeech": "adj.",
+      "translation": "古老滄桑的；年久陳舊的",
+      "answer": "古老滄桑的",
+      "example": "Il codice vetusto è custodito in una teca a temperatura controllata.",
+      "exampleTranslation": "這部古老的抄本保存在恆溫展示櫃之中。",
+      "distractors": [
+        "嶄新的",
+        "時尚的",
+        "量產的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-013",
+      "word": "liminale",
+      "phonetic": "/li.miˈna.le/",
+      "partOfSpeech": "adj.",
+      "translation": "臨界的；過渡邊緣的",
+      "answer": "臨界過渡的",
+      "example": "L'adolescenza è raccontata come uno spazio liminale di metamorfosi.",
+      "exampleTranslation": "青春期被描繪成一個充滿蛻變的臨界過渡空間。",
+      "distractors": [
+        "核心的",
+        "靜止的",
+        "終結的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-014",
+      "word": "diafano",
+      "phonetic": "/ˈdja.fa.no/",
+      "partOfSpeech": "adj.",
+      "translation": "晶瑩剔透的；輕透如紗的",
+      "answer": "晶瑩輕透的",
+      "example": "Un velo diafano filtrava la luce dell'alba sulle colline toscane.",
+      "exampleTranslation": "一層輕透如紗的薄霧濾過托斯卡尼丘陵上的晨光。",
+      "distractors": [
+        "渾濁的",
+        "厚重的",
+        "漆黑的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-015",
+      "word": "sibillino",
+      "phonetic": "/si.bilˈli.no/",
+      "partOfSpeech": "adj.",
+      "translation": "晦澀難解的；神諭般莫測的",
+      "answer": "晦澀莫測的",
+      "example": "L'intervistato rispose con un sorriso sibillino che accese mille ipotesi.",
+      "exampleTranslation": "受訪者報以晦澀莫測的微笑，引發了無數猜測。",
+      "distractors": [
+        "坦率的",
+        "淺白的",
+        "直爽的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-016",
+      "word": "mellifluo",
+      "phonetic": "/melˈli.flu.o/",
+      "partOfSpeech": "adj.",
+      "translation": "甜膩圓滑的；如蜜般討好的",
+      "answer": "甜膩圓滑的",
+      "example": "Diffido del tono mellifluo di chi promette soluzioni miracolose.",
+      "exampleTranslation": "我對那些承諾奇蹟解方之人的甜膩口吻心存戒心。",
+      "distractors": [
+        "嚴厲的",
+        "粗獷的",
+        "直率的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-017",
+      "word": "apocrifo",
+      "phonetic": "/aˈpɔ.kri.fo/",
+      "partOfSpeech": "adj.",
+      "translation": "偽託的；非真跡的",
+      "answer": "偽託非真的",
+      "example": "Gli studiosi hanno dimostrato che quel carteggio è certamente apocrifo.",
+      "exampleTranslation": "學者們已證明那批書信往來確屬偽託之作。",
+      "distractors": [
+        "真跡的",
+        "官方的",
+        "原版的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-018",
+      "word": "esangue",
+      "phonetic": "/eˈzaŋ.ɡwe/",
+      "partOfSpeech": "adj.",
+      "translation": "蒼白無力的；毫無生氣的",
+      "answer": "蒼白無力的",
+      "example": "Dopo tagli continui il dibattito culturale appariva esangue.",
+      "exampleTranslation": "歷經持續刪減預算後，文化討論顯得蒼白無力。",
+      "distractors": [
+        "蓬勃的",
+        "熱烈的",
+        "充沛的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-019",
+      "word": "ineluttabile",
+      "phonetic": "/i.ne.lutˈta.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "無可抗拒的；宿命必然的",
+      "answer": "宿命必然的",
+      "example": "La tragedia greca mette in scena un destino apparentemente ineluttabile.",
+      "exampleTranslation": "希臘悲劇上演著看似無可抗拒的宿命。",
+      "distractors": [
+        "偶然的",
+        "可逆的",
+        "隨意的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-020",
+      "word": "propedeutico",
+      "phonetic": "/pro.peˈdɛu.ti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "預備性的；先修導引的",
+      "answer": "預備先修的",
+      "example": "Lo studio della metrica è un passo propedeutico all'analisi poetica.",
+      "exampleTranslation": "韻律學的學習是邁向詩歌分析的先修步驟。",
+      "distractors": [
+        "終極的",
+        "附帶的",
+        "過時的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-021",
+      "word": "eponimo",
+      "phonetic": "/eˈpɔ.ni.mo/",
+      "partOfSpeech": "adj.",
+      "translation": "同名的；用以命名的",
+      "answer": "同名的",
+      "example": "Il protagonista eponimo del romanzo incarna le contraddizioni del secolo.",
+      "exampleTranslation": "這部小說的同名主角體現了那個世紀的種種矛盾。",
+      "distractors": [
+        "匿名的",
+        "虛構的",
+        "次要的"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-022",
+      "word": "palinsesto",
+      "phonetic": "/pa.linˈsɛ.sto/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "覆寫古卷；層疊文本；節目表",
+      "answer": "覆寫文本",
+      "example": "La città antica si legge come un palinsesto di epoche sovrapposte.",
+      "exampleTranslation": "這座古城讀來宛如一部層層疊疊的時代覆寫古卷。",
+      "distractors": [
+        "空白頁",
+        "孤本",
+        "草稿紙"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-023",
+      "word": "aporia",
+      "phonetic": "/a.poˈri.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "哲學難題；邏輯死結",
+      "answer": "邏輯難題",
+      "example": "Il dialogo socratico si conclude spesso davanti a un'aporia feconda.",
+      "exampleTranslation": "蘇格拉底式對話經常終結於一個引人深思的邏輯難題前。",
+      "distractors": [
+        "捷徑",
+        "公式",
+        "解答"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-024",
+      "word": "anamnesi",
+      "phonetic": "/aˈnam.ne.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "追溯回想；病史回顧",
+      "answer": "追溯回憶",
+      "example": "Il diario intimo diventa uno strumento di anamnesi collettiva.",
+      "exampleTranslation": "這本私密日記成為集體追溯回憶的載體。",
+      "distractors": [
+        "遺忘",
+        "預言",
+        "虛構"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-025",
+      "word": "catarsi",
+      "phonetic": "/kaˈtar.si/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "心靈淨化；情感昇華",
+      "answer": "心靈淨化",
+      "example": "Secondo Aristotele la tragedia conduce lo spettatore alla catarsi.",
+      "exampleTranslation": "根據亞里斯多德，悲劇引導觀眾達到心靈淨化。",
+      "distractors": [
+        "麻木",
+        "沉淪",
+        "困惑"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-026",
+      "word": "cesura",
+      "phonetic": "/tʃeˈzu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "歷史斷裂；詩句停頓",
+      "answer": "斷裂轉折",
+      "example": "La fine della guerra segnò una profonda cesura nella letteratura europea.",
+      "exampleTranslation": "戰爭結束在歐洲文學史上劃下了深刻的斷裂轉折。",
+      "distractors": [
+        "延續",
+        "重疊",
+        "循環"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-027",
+      "word": "chiosa",
+      "phonetic": "/ˈkjɔ.za/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "評註；簡潔收尾註解",
+      "answer": "精闢評註",
+      "example": "A margine del manoscritto spicca una chiosa autografa del poeta.",
+      "exampleTranslation": "手稿頁邊赫然留有一段詩人親筆的精闢評註。",
+      "distractors": [
+        "序曲",
+        "目錄",
+        "封底"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-028",
+      "word": "epigono",
+      "phonetic": "/eˈpi.ɡo.no/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "後繼模仿者；追隨者",
+      "answer": "後繼追隨者",
+      "example": "Pur ammirando il maestro, lo scrittore non fu mai un semplice epigono.",
+      "exampleTranslation": "儘管欽佩大師，這位作家從未只是單純的後繼模仿者。",
+      "distractors": [
+        "開創者",
+        "反叛者",
+        "批評家"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-029",
+      "word": "filologia",
+      "phonetic": "/fi.lo.loˈdʒi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "文獻學；語文學",
+      "answer": "文獻學",
+      "example": "La filologia italiana vanta una tradizione secolare nello studio di Dante.",
+      "exampleTranslation": "義大利文獻學在但丁研究上擁有數百年的傳統。",
+      "distractors": [
+        "天文學",
+        "地質學",
+        "植物學"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-030",
+      "word": "esegesi",
+      "phonetic": "/e.zeˈdʒɛ.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "深度詮釋；經典考釋",
+      "answer": "深度詮釋",
+      "example": "Il volume raccoglie decenni di esegesi sui canti del Paradiso.",
+      "exampleTranslation": "這部著作彙集了數十年來對《天堂篇》詩章的深度詮釋。",
+      "distractors": [
+        "抄錄",
+        "節選",
+        "改編"
+      ],
+      "tags": [
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-031",
+      "word": "vagheggiare",
+      "phonetic": "/va.ɡedˈdʒa.re/",
+      "partOfSpeech": "v.",
+      "translation": "憧憬；心馳神往地幻想",
+      "answer": "憧憬神往",
+      "example": "È inutile vagheggiare un passato ideale che non è mai esistito.",
+      "exampleTranslation": "徒然憧憬一個從未存在過的理想過去毫無意義。",
+      "distractors": [
+        "厭惡",
+        "摒棄",
+        "遺忘"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-032",
+      "word": "anelare",
+      "phonetic": "/a.neˈla.re/",
+      "partOfSpeech": "v.",
+      "translation": "熱切渴望；殷切期盼",
+      "answer": "熱切渴望",
+      "example": "I protagonisti del poema sembrano anelare a una libertà assoluta.",
+      "exampleTranslation": "這首長詩的主角們似乎熱切渴望著絕對的自由。",
+      "distractors": [
+        "畏懼",
+        "抗拒",
+        "漠視"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-033",
+      "word": "paventare",
+      "phonetic": "/pa.venˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "憂慮畏懼；擔憂發生",
+      "answer": "憂慮畏懼",
+      "example": "Gli analisti tendono a paventare un irrigidimento delle tensioni commerciali.",
+      "exampleTranslation": "分析師傾向擔憂貿易緊張局勢進一步僵化。",
+      "distractors": [
+        "慶賀",
+        "期盼",
+        "促成"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-034",
+      "word": "deplorare",
+      "phonetic": "/de.ploˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "痛惜；嚴辭譴責",
+      "answer": "痛惜譴責",
+      "example": "Tutti i firmatari hanno voluto deplorare l'abbandono dei siti archeologici.",
+      "exampleTranslation": "所有連署人一致痛惜並譴責考古遺址遭到荒廢。",
+      "distractors": [
+        "讚揚",
+        "默許",
+        "獎勵"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-035",
+      "word": "stigmatizzare",
+      "phonetic": "/stiɡ.ma.tidˈdza.re/",
+      "partOfSpeech": "v.",
+      "translation": "嚴厲譴責；貼標籤批判",
+      "answer": "嚴厲批判",
+      "example": "Occorre stigmatizzare ogni linguaggio che inciti all'esclusione sociale.",
+      "exampleTranslation": "必須嚴厲批判任何煽動社會排斥的言論。",
+      "distractors": [
+        "美化",
+        "縱容",
+        "歌頌"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-036",
+      "word": "riverberare",
+      "phonetic": "/ri.ver.beˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "迴響；折射餘韻",
+      "answer": "迴響折射",
+      "example": "Le decisioni odierne possono riverberare effetti profondi per decenni.",
+      "exampleTranslation": "今日的決定可能會在未來數十年持續迴響深遠影響。",
+      "distractors": [
+        "消音",
+        "隔絕",
+        "終止"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-037",
+      "word": "dipanare",
+      "phonetic": "/di.paˈna.re/",
+      "partOfSpeech": "v.",
+      "translation": "抽絲剝繭；釐清頭緒",
+      "answer": "抽絲剝繭",
+      "example": "Ci vorrà pazienza per dipanare una vicenda giuridica tanto intricata.",
+      "exampleTranslation": "要釐清如此錯綜複雜的法律事件需要極大耐心。",
+      "distractors": [
+        "糾纏",
+        "攪渾",
+        "掩埋"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-038",
+      "word": "diradare",
+      "phonetic": "/di.raˈda.re/",
+      "partOfSpeech": "v.",
+      "translation": "驅散（迷霧疑雲）；使稀疏",
+      "answer": "驅散疑雲",
+      "example": "Le nuove lettere d'archivio aiutano a diradare il mistero biografico.",
+      "exampleTranslation": "這批新出土的檔案書信有助於驅散生平謎團。",
+      "distractors": [
+        "凝聚",
+        "加深",
+        "遮蔽"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-039",
+      "word": "sopire",
+      "phonetic": "/soˈpi.re/",
+      "partOfSpeech": "v.",
+      "translation": "平息；使沉寂緩和",
+      "answer": "平息沉寂",
+      "example": "Le rassicurazioni ufficiali non sono bastate a sopire il malcontento.",
+      "exampleTranslation": "官方的安撫保證並不足以平息不滿情緒。",
+      "distractors": [
+        "點燃",
+        "激化",
+        "喚醒"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-040",
+      "word": "esautorare",
+      "phonetic": "/e.zau.toˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "架空；剝奪職權威信",
+      "answer": "架空削權",
+      "example": "Nessun decreto può esautorare il ruolo di controllo del parlamento.",
+      "exampleTranslation": "任何政令都不能架空國會的監督職權。",
+      "distractors": [
+        "授權",
+        "委任",
+        "擁護"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-041",
+      "word": "evincere",
+      "phonetic": "/eˈvin.tʃe.re/",
+      "partOfSpeech": "v.",
+      "translation": "推斷得出；從中看出",
+      "answer": "推斷看出",
+      "example": "Dalla lettura dei verbali si può evincere la reale portata dell'accordo.",
+      "exampleTranslation": "從閱讀會議紀錄中可以推斷出這項協議的真正規模。",
+      "distractors": [
+        "遮掩",
+        "杜撰",
+        "忽略"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-042",
+      "word": "trascendere",
+      "phonetic": "/traʃˈʃɛn.de.re/",
+      "partOfSpeech": "v.",
+      "translation": "超越；凌駕於…之上",
+      "answer": "超越凌駕",
+      "example": "I veri classici riescono a trascendere i confini della propria epoca.",
+      "exampleTranslation": "真正的經典能夠超越自身時代的界限。",
+      "distractors": [
+        "受困於",
+        "屈服於",
+        "停滯於"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-043",
+      "word": "prefigurare",
+      "phonetic": "/pre.fi.ɡuˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "預示；預先勾勒藍圖",
+      "answer": "預示勾勒",
+      "example": "Questi scenari sembrano prefigurare un profondo mutamento demografico.",
+      "exampleTranslation": "這些情境似乎預示著一場深刻的人口結構劇變。",
+      "distractors": [
+        "追憶",
+        "否認",
+        "抹除"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-044",
+      "word": "perpetuare",
+      "phonetic": "/per.pe.tuˈa.re/",
+      "partOfSpeech": "v.",
+      "translation": "使延續；使長期固化",
+      "answer": "延續固化",
+      "example": "Le istituzioni dovrebbero correggere, non perpetuare, i divari territoriali.",
+      "exampleTranslation": "各機構應該矯正而非延續區域之間的落差。",
+      "distractors": [
+        "終結",
+        "革新",
+        "打破"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-045",
+      "word": "scalfire",
+      "phonetic": "/skalˈfi.re/",
+      "partOfSpeech": "v.",
+      "translation": "輕微損及；動搖表層",
+      "answer": "輕微動搖",
+      "example": "Nemmeno le polemiche più aspre riescono a scalfire la sua autorevolezza.",
+      "exampleTranslation": "就連最激烈的爭議也無法動搖他的權威地位。",
+      "distractors": [
+        "鞏固",
+        "重建",
+        "吹捧"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-046",
+      "word": "suffragare",
+      "phonetic": "/suf.fraˈɡa.re/",
+      "partOfSpeech": "v.",
+      "translation": "提供有力證據佐證",
+      "answer": "舉證佐證",
+      "example": "Nuovi documenti d'archivio vengono a suffragare la ricostruzione storica.",
+      "exampleTranslation": "新發現的檔案文件進一步佐證了這份歷史還原。",
+      "distractors": [
+        "反駁",
+        "削弱",
+        "懷疑"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-047",
+      "word": "inficiare",
+      "phonetic": "/iɱ.fiˈtʃa.re/",
+      "partOfSpeech": "v.",
+      "translation": "損害效力；使無效受損",
+      "answer": "損害效力",
+      "example": "Un vizio procedurale grave può inficiare la validità dell'intero bando.",
+      "exampleTranslation": "嚴重的程序瑕疵可能損害整個招標案的效力。",
+      "distractors": [
+        "保障",
+        "強化",
+        "核准"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-048",
+      "word": "vanificare",
+      "phonetic": "/va.ni.fiˈka.re/",
+      "partOfSpeech": "v.",
+      "translation": "使徒勞無功；使化為泡影",
+      "answer": "使徒勞落空",
+      "example": "Una scelta affrettata rischierebbe di vanificare anni di diplomazia.",
+      "exampleTranslation": "草率的決定可能會讓數年的外交努力化為泡影。",
+      "distractors": [
+        "促成",
+        "圓滿",
+        "倍增"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-049",
+      "word": "sconfessare",
+      "phonetic": "/skoɱ.fesˈsa.re/",
+      "partOfSpeech": "v.",
+      "translation": "公開否認；推翻先前立場",
+      "answer": "推翻否認",
+      "example": "Il comitato non ha potuto sconfessare le linee guida approvate in precedenza.",
+      "exampleTranslation": "委員會無法推翻先前已經批准的指導方針。",
+      "distractors": [
+        "背書",
+        "延續",
+        "採納"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-050",
+      "word": "patrocinare",
+      "phonetic": "/pa.tro.tʃiˈna.re/",
+      "partOfSpeech": "v.",
+      "translation": "贊助倡導；代理辯護",
+      "answer": "贊助倡導",
+      "example": "La fondazione intende patrocinare giovani ricercatori nel campo umanistico.",
+      "exampleTranslation": "該基金會打算贊助人文領域的年輕研究者。",
+      "distractors": [
+        "抵制",
+        "裁撤",
+        "控訴"
+      ],
+      "tags": [
+        "literary",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv10-051",
+      "word": "in ultima analisi",
+      "phonetic": "/in ˈul.ti.ma aˈna.li.zi/",
+      "partOfSpeech": "phr.",
+      "translation": "歸根結柢；就最終分析而言",
+      "answer": "就最終分析而言",
+      "example": "In ultima analisi la credibilità di un giornale dipende dalla sua indipendenza.",
+      "exampleTranslation": "就最終分析而言，一家報紙的公信力取決於它的獨立性。",
+      "distractors": [
+        "從表面上看",
+        "順帶一提",
+        "暫且不論"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-052",
+      "word": "a discapito di",
+      "phonetic": "/a diˈska.pi.to di/",
+      "partOfSpeech": "phr.",
+      "translation": "以犧牲…為代價；有損於",
+      "answer": "以犧牲為代價",
+      "example": "La velocità della produzione non deve crescere a discapito di chi lavora.",
+      "exampleTranslation": "生產速度不應以犧牲勞動者權益為代價而提升。",
+      "distractors": [
+        "為了造福",
+        "有賴於",
+        "相輔相成"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-053",
+      "word": "alla luce di",
+      "phonetic": "/al.la ˈlu.tʃe di/",
+      "partOfSpeech": "phr.",
+      "translation": "鑑於；根據…來看",
+      "answer": "鑑於根據",
+      "example": "Alla luce di tali scoperte occorre rileggere l'intero epistolario.",
+      "exampleTranslation": "鑑於這些發現，有必要重新解讀整部書信集。",
+      "distractors": [
+        "無視於",
+        "背離於",
+        "隱藏於"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-054",
+      "word": "farsi carico",
+      "phonetic": "/ˈfar.si ˈka.ri.ko/",
+      "partOfSpeech": "phr.",
+      "translation": "承擔起（責任／重任）",
+      "answer": "承擔起責任",
+      "example": "Le istituzioni devono farsi carico della tutela delle lingue minoritarie.",
+      "exampleTranslation": "各機構必須承擔起保護少數民族語言的責任。",
+      "distractors": [
+        "推卸責任",
+        "袖手旁觀",
+        "置身事外"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-055",
+      "word": "senza ombra di dubbio",
+      "phonetic": "/ˈsɛn.tsa ˈom.bra di ˈdub.bjo/",
+      "partOfSpeech": "phr.",
+      "translation": "毫無疑問地；千真萬確",
+      "answer": "毫無疑問地",
+      "example": "Si tratta senza ombra di dubbio del testo più maturo dell'autore.",
+      "exampleTranslation": "這毫無疑問是這位作者最成熟的作品。",
+      "distractors": [
+        "模稜兩可地",
+        "姑且猜測",
+        "難以斷言"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-056",
+      "word": "a fronte di",
+      "phonetic": "/a ˈfron.te di/",
+      "partOfSpeech": "phr.",
+      "translation": "面對；相對於",
+      "answer": "面對相對於",
+      "example": "A fronte di costi modesti, il beneficio culturale risulta enorme.",
+      "exampleTranslation": "相對於適中的成本，其文化效益極為龐大。",
+      "distractors": [
+        "脫離於",
+        "遠離於",
+        "取代了"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-057",
+      "word": "in virtù di",
+      "phonetic": "/iɱ virˈtu di/",
+      "partOfSpeech": "phr.",
+      "translation": "憑藉；依據",
+      "answer": "憑藉依據",
+      "example": "In virtù di una clausola speciale l'accordo si rinnova automaticamente.",
+      "exampleTranslation": "依據一項特別條款，該協議會自動續約。",
+      "distractors": [
+        "違反了",
+        "不顧及",
+        "失去了"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-058",
+      "word": "al netto di",
+      "phonetic": "/al ˈnet.to di/",
+      "partOfSpeech": "phr.",
+      "translation": "扣除…後；撇開…不論",
+      "answer": "撇開扣除",
+      "example": "Al netto di qualche esagerazione retorica, l'analisi coglie il punto.",
+      "exampleTranslation": "撇開些許修辭誇張不談，這份分析切中要害。",
+      "distractors": [
+        "加上全部",
+        "混同於",
+        "只著眼於"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-059",
+      "word": "per antonomasia",
+      "phonetic": "/per an.to.noˈma.zja/",
+      "partOfSpeech": "phr.",
+      "translation": "名副其實地；堪稱典範代表",
+      "answer": "堪稱典範地",
+      "example": "Venezia è considerata la città lagunare per antonomasia.",
+      "exampleTranslation": "威尼斯被公認為名副其實的潟湖之城典範。",
+      "distractors": [
+        "徒有虛名地",
+        "勉強算作",
+        "毫無關聯地"
+      ],
+      "tags": [
+        "idiom",
+        "literary"
+      ]
+    },
+    {
+      "id": "it-lv10-060",
+      "word": "a ben vedere",
+      "phonetic": "/a bɛɱ veˈde.re/",
+      "partOfSpeech": "phr.",
+      "translation": "仔細看來；深入推敲",
+      "answer": "仔細推敲",
+      "example": "A ben vedere le due posizioni divergono più nella forma che nella sostanza.",
+      "exampleTranslation": "仔細推敲之下，兩種立場的差異多在形式而非實質。",
+      "distractors": [
+        "粗略一瞥",
+        "閉目塞聽",
+        "草率斷定"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-061",
+      "word": "a ragion veduta",
+      "phonetic": "/a raˈdʒoɱ veˈdu.ta/",
+      "partOfSpeech": "phr.",
+      "translation": "深思熟慮地；有充分根據地",
+      "answer": "深思熟慮地",
+      "example": "La commissione ha deliberato a ragion veduta dopo aver letto ogni perizia.",
+      "exampleTranslation": "委員會在詳閱每份鑑定報告後深思熟慮地作出決議。",
+      "distractors": [
+        "貿然衝動地",
+        "盲目跟風地",
+        "憑空猜測地"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-062",
+      "word": "a titolo esemplificativo",
+      "phonetic": "/a ˈti.to.lo e.zem.pli.fi.kaˈti.vo/",
+      "partOfSpeech": "phr.",
+      "translation": "僅作為舉例說明之用",
+      "answer": "舉例說明之用",
+      "example": "I casi citati nel bando valgono esclusivamente a titolo esemplificativo.",
+      "exampleTranslation": "公告中列舉的案例僅作為舉例說明之用。",
+      "distractors": [
+        "作為唯一標準",
+        "具強制效力",
+        "嚴禁引用"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-063",
+      "word": "di gran lunga",
+      "phonetic": "/di ɡraŋ ˈluŋ.ɡa/",
+      "partOfSpeech": "phr.",
+      "translation": "遠遠地；大幅度地",
+      "answer": "遠遠大幅度地",
+      "example": "Questa edizione critica è di gran lunga la più accurata mai pubblicata.",
+      "exampleTranslation": "這個校勘評註版遠遠是迄今出版過最精準的版本。",
+      "distractors": [
+        "略微一點",
+        "勉強相當",
+        "幾乎落後"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-064",
+      "word": "per filo e per segno",
+      "phonetic": "/per ˈfi.lo e per ˈseɲ.ɲo/",
+      "partOfSpeech": "phr.",
+      "translation": "巨細靡遺地；詳盡無遺地",
+      "answer": "巨細靡遺地",
+      "example": "Il testimone ricostruì l'intera sequenza degli eventi per filo e per segno.",
+      "exampleTranslation": "目擊者巨細靡遺地還原了整個事件的經過。",
+      "distractors": [
+        "語焉不詳地",
+        "隻字片語地",
+        "胡亂拼湊地"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-065",
+      "word": "toccare con mano",
+      "phonetic": "/tokˈka.re koŋ ˈma.no/",
+      "partOfSpeech": "phr.",
+      "translation": "親身體驗；切實驗證",
+      "answer": "親身切實體驗",
+      "example": "Visitando il laboratorio abbiamo potuto toccare con mano la qualità artigianale.",
+      "exampleTranslation": "造訪工坊時，我們得以親身感受手工藝的卓越品質。",
+      "distractors": [
+        "道聽塗說",
+        "紙上談兵",
+        "隔岸觀火"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-066",
+      "word": "cogliere nel segno",
+      "phonetic": "/ˈkɔʎ.ʎe.re nel ˈseɲ.ɲo/",
+      "partOfSpeech": "phr.",
+      "translation": "一針見血；切中要害",
+      "answer": "一針見血",
+      "example": "La domanda della studentessa è riuscita a cogliere nel segno fin da subito.",
+      "exampleTranslation": "這位女學生的提問一開始便一針見血地切中要害。",
+      "distractors": [
+        "答非所問",
+        "離題萬里",
+        "避重就輕"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-067",
+      "word": "passare in secondo piano",
+      "phonetic": "/pasˈsa.re in seˈkon.do ˈpja.no/",
+      "partOfSpeech": "phr.",
+      "translation": "退居次要地位；不再受重視",
+      "answer": "退居次要地位",
+      "example": "Di fronte all'emergenza climatica i tecnicismi devono passare in secondo piano.",
+      "exampleTranslation": "面對氣候緊急狀況，繁瑣細節必須退居次要地位。",
+      "distractors": [
+        "躍升為首要",
+        "佔據主導權",
+        "成為焦點"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-068",
+      "word": "lasciare il tempo che trova",
+      "phonetic": "/laʃˈʃa.re il ˈtɛm.po ke ˈtrɔ.va/",
+      "partOfSpeech": "phr.",
+      "translation": "毫無實質意義；無足輕重",
+      "answer": "無足輕重",
+      "example": "Le polemiche prive di proposte finiscono per lasciare il tempo che trova.",
+      "exampleTranslation": "缺乏具體建議的爭論最終只是無足輕重的空談。",
+      "distractors": [
+        "產生深遠影響",
+        "一舉定江山",
+        "具有決定性"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-069",
+      "word": "avere luogo",
+      "phonetic": "/aˈve.re ˈlwɔ.ɡo/",
+      "partOfSpeech": "phr.",
+      "translation": "舉行；發生（正式用語）",
+      "answer": "舉行發生",
+      "example": "La cerimonia inaugurale dovrà avere luogo nella sala storica del palazzo.",
+      "exampleTranslation": "開幕典禮將於宮殿的歷史大廳舉行。",
+      "distractors": [
+        "無限延期",
+        "臨時取消",
+        "悄然結束"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-070",
+      "word": "fare leva su",
+      "phonetic": "/ˈfa.re ˈlɛ.va su/",
+      "partOfSpeech": "phr.",
+      "translation": "藉助；以…為槓桿推進",
+      "answer": "藉助發揮槓桿",
+      "example": "La strategia punta a fare leva su competenze locali già consolidate.",
+      "exampleTranslation": "這項策略旨在藉助既有且穩固的在地專業實力。",
+      "distractors": [
+        "完全捨棄",
+        "刻意打壓",
+        "毫無依賴"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-071",
+      "word": "dare adito a",
+      "phonetic": "/ˈda.re ˈa.di.to a/",
+      "partOfSpeech": "phr.",
+      "translation": "引發；招致（猜疑／誤解）",
+      "answer": "引發招致",
+      "example": "Un silenzio prolungato rischia di dare adito a interpretazioni distorte.",
+      "exampleTranslation": "長時間的沉默可能會引發扭曲的解讀。",
+      "distractors": [
+        "徹底消除",
+        "平息化解",
+        "杜絕防止"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-072",
+      "word": "porre in essere",
+      "phonetic": "/ˈpor.re in ˈɛs.se.re/",
+      "partOfSpeech": "phr.",
+      "translation": "付諸實施；建立落實",
+      "answer": "付諸實施",
+      "example": "L'ente intende porre in essere misure concrete di sostegno ai ricercatori.",
+      "exampleTranslation": "該機構打算將支援研究人員的具體措施付諸實施。",
+      "distractors": [
+        "紙上擱置",
+        "宣告廢棄",
+        "無限拖延"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-073",
+      "word": "venire a capo di",
+      "phonetic": "/veˈni.re a ˈka.po di/",
+      "partOfSpeech": "phr.",
+      "translation": "弄明白；徹底解決難題",
+      "answer": "徹底弄明解決",
+      "example": "Solo un'équipe multidisciplinare potrà venire a capo di questo enigma.",
+      "exampleTranslation": "唯有跨領域團隊才能徹底解開這個謎團。",
+      "distractors": [
+        "束手無策",
+        "中途放棄",
+        "愈弄愈亂"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-074",
+      "word": "fare tesoro di",
+      "phonetic": "/ˈfa.re teˈzɔ.ro di/",
+      "partOfSpeech": "phr.",
+      "translation": "珍視汲取（經驗／建言）",
+      "answer": "珍視汲取",
+      "example": "È saggio fare tesoro di ogni errore commesso durante la sperimentazione.",
+      "exampleTranslation": "珍視並汲取實驗過程中每次失誤的教訓是明智之舉。",
+      "distractors": [
+        "拋諸腦後",
+        "重蹈覆轍",
+        "嗤之以鼻"
+      ],
+      "tags": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "it-lv10-075",
+      "word": "al pari di",
+      "phonetic": "/al ˈpa.ri di/",
+      "partOfSpeech": "phr.",
+      "translation": "與…同樣；媲美",
+      "answer": "與之同等媲美",
+      "example": "La musica da camera va tutelata al pari di ogni altra arte classica.",
+      "exampleTranslation": "室內樂應當與其他所有古典藝術同樣受到保護。",
+      "distractors": [
+        "遠遜於",
+        "截然不同於",
+        "獨立於"
+      ],
+      "tags": [
+        "idiom",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-076",
+      "word": "nondimeno",
+      "phonetic": "/non.diˈme.no/",
+      "partOfSpeech": "adv.",
+      "translation": "儘管如此；依然",
+      "answer": "儘管如此",
+      "example": "L'impresa presentava rischi notevoli; nondimeno fu portata a compimento.",
+      "exampleTranslation": "這項事業伴隨顯著風險；儘管如此仍順利完成。",
+      "distractors": [
+        "因此之故",
+        "換言之",
+        "總而言之"
+      ],
+      "tags": [
+        "discourse",
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-077",
+      "word": "ciononostante",
+      "phonetic": "/tʃo.no.noˈstan.te/",
+      "partOfSpeech": "adv.",
+      "translation": "即便如此；仍然",
+      "answer": "即便如此",
+      "example": "Le risorse erano esigue; ciononostante l'orchestra tenne una stagione memorabile.",
+      "exampleTranslation": "資源相當拮据；即便如此，樂團仍獻上了令人難忘的樂季。",
+      "distractors": [
+        "順理成章地",
+        "不僅如此",
+        "恰好相反"
+      ],
+      "tags": [
+        "discourse",
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-078",
+      "word": "altresì",
+      "phonetic": "/al.treˈsi/",
+      "partOfSpeech": "adv.",
+      "translation": "同時亦；此外還",
+      "answer": "同時亦",
+      "example": "Il regolamento disciplina le iscrizioni e stabilisce altresì i criteri di merito.",
+      "exampleTranslation": "該規章規範報名程序，同時亦訂定了評優標準。",
+      "distractors": [
+        "唯獨排除",
+        "反之則否",
+        "絕不允許"
+      ],
+      "tags": [
+        "discourse",
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-079",
+      "word": "laddove",
+      "phonetic": "/ladˈdo.ve/",
+      "partOfSpeech": "conj.",
+      "translation": "而在…的情況下；凡在…之處",
+      "answer": "而在…情況下",
+      "example": "Il testo privilegia la chiarezza, laddove altri autori scelgono l'oscurità.",
+      "exampleTranslation": "這篇文章注重明晰，而其他作者則偏好晦澀風格。",
+      "distractors": [
+        "直到何時",
+        "為何之故",
+        "免得發生"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-080",
+      "word": "qualora",
+      "phonetic": "/kwaˈlo.ra/",
+      "partOfSpeech": "conj.",
+      "translation": "倘若；萬一（正式條件詞）",
+      "answer": "倘若萬一",
+      "example": "Qualora emergano nuovi elementi, la commissione riaprirà l'istruttoria.",
+      "exampleTranslation": "倘若出現新證據，委員會將重啟調查程序。",
+      "distractors": [
+        "既然已經",
+        "雖然早就",
+        "自從那時"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-081",
+      "word": "giacché",
+      "phonetic": "/dʒakˈke/",
+      "partOfSpeech": "conj.",
+      "translation": "既然；鑑於；因為",
+      "answer": "既然由於",
+      "example": "Sospendiamo il dibattito, giacché mancano ancora le relazioni tecniche.",
+      "exampleTranslation": "既然技術報告尚未齊備，我們先暫停辯論。",
+      "distractors": [
+        "除非否則",
+        "縱使如此",
+        "以便能夠"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-082",
+      "word": "benché",
+      "phonetic": "/beŋˈke/",
+      "partOfSpeech": "conj.",
+      "translation": "雖然；縱然",
+      "answer": "雖然縱然",
+      "example": "Benché la traduzione sia complessa, conserva intatta la musicalità del verso.",
+      "exampleTranslation": "雖然翻譯難度極高，仍完整保留了詩句的音樂性。",
+      "distractors": [
+        "所以導致",
+        "只要滿足",
+        "因為缺乏"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-083",
+      "word": "anziché",
+      "phonetic": "/an.tsiˈke/",
+      "partOfSpeech": "conj.",
+      "translation": "而不是；與其…不如",
+      "answer": "而不是",
+      "example": "Anziché moltiplicare le norme, conviene rendere più chiare quelle esistenti.",
+      "exampleTranslation": "與其不斷增加法規，不如把現有條文寫得更清楚。",
+      "distractors": [
+        "正如同",
+        "不僅而且",
+        "緊接著"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-084",
+      "word": "ovvero",
+      "phonetic": "/ovˈve.ro/",
+      "partOfSpeech": "conj.",
+      "translation": "也就是說；亦即",
+      "answer": "亦即也就是說",
+      "example": "Il bando riguarda gli atenei statali, ovvero le università pubbliche italiane.",
+      "exampleTranslation": "該公告適用於國立高等學府，亦即義大利公立大學。",
+      "distractors": [
+        "唯獨除外",
+        "然而卻",
+        "反之不然"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-085",
+      "word": "ossia",
+      "phonetic": "/osˈsi.a/",
+      "partOfSpeech": "conj.",
+      "translation": "換言之；即",
+      "answer": "換言之",
+      "example": "Il progetto adotta un approccio olistico, ossia considera il sistema nel suo insieme.",
+      "exampleTranslation": "這項計畫採取整體論途徑，換言之，從系統全局加以考量。",
+      "distractors": [
+        "否則的話",
+        "縱然如此",
+        "順帶一提"
+      ],
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-086",
+      "word": "vieppiù",
+      "phonetic": "/vjepˈpju/",
+      "partOfSpeech": "adv.",
+      "translation": "越發；更加（高雅書面語）",
+      "answer": "越發更加",
+      "example": "La crisi idrica rende vieppiù urgente il rinnovamento degli acquedotti.",
+      "exampleTranslation": "水資源危機使輸水系統的翻新變得越發迫切。",
+      "distractors": [
+        "絲毫不",
+        "漸漸減少",
+        "偶爾略微"
+      ],
+      "tags": [
+        "adverb",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-087",
+      "word": "segnatamente",
+      "phonetic": "/seɲ.ɲa.taˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "特別是；尤指",
+      "answer": "尤指特別是",
+      "example": "L'indagine analizza il tessuto industriale, segnatamente le medie imprese.",
+      "exampleTranslation": "這項調查分析產業結構，特別是中型企業。",
+      "distractors": [
+        "大致模糊地",
+        "完全排除地",
+        "無關痛癢地"
+      ],
+      "tags": [
+        "adverb",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-088",
+      "word": "precipuamente",
+      "phonetic": "/pre.tʃi.pwaˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "首要地；主要地",
+      "answer": "首要主要地",
+      "example": "Il fondo nasce precipuamente per sostenere la ricerca di base.",
+      "exampleTranslation": "這筆基金的設立首要目的是支持基礎研究。",
+      "distractors": [
+        "次要地",
+        "附帶地",
+        "意外地"
+      ],
+      "tags": [
+        "adverb",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-089",
+      "word": "indistintamente",
+      "phonetic": "/in.di.stin.taˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "無差別地；一視同仁地",
+      "answer": "無差別地",
+      "example": "La norma si applica indistintamente a tutti gli istituti accreditati.",
+      "exampleTranslation": "這項規範無差別地適用於所有獲認證的機構。",
+      "distractors": [
+        "選擇性地",
+        "偏頗地",
+        "例外地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-090",
+      "word": "inequivocabilmente",
+      "phonetic": "/i.ne.kwi.vo.ka.bilˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "無可置疑地；毫不含糊地",
+      "answer": "毫不含糊地",
+      "example": "Le prove documentali confermano inequivocabilmente la datazione dell'opera.",
+      "exampleTranslation": "文獻證據毫不含糊地確認了這件作品的創作年代。",
+      "distractors": [
+        "含糊不清地",
+        "勉強推測地",
+        "存疑地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-091",
+      "word": "surrettiziamente",
+      "phonetic": "/sur.ret.tit.tsjaˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "暗中偷渡地；悄然蒙混地",
+      "answer": "暗中偷渡地",
+      "example": "Una clausola restrittiva era stata inserita surrettiziamente nell'allegato finale.",
+      "exampleTranslation": "一條限制性條款被暗中夾帶在最終附件裡。",
+      "distractors": [
+        "公開透明地",
+        "光明正大地",
+        "明文宣告地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-092",
+      "word": "pedissequamente",
+      "phonetic": "/pe.dis.se.kwaˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "一味照搬地；墨守成規地",
+      "answer": "一味照搬地",
+      "example": "Un buon traduttore non ricalca mai pedissequamente la sintassi originale.",
+      "exampleTranslation": "優秀的譯者絕不會一味照搬原文的句法結構。",
+      "distractors": [
+        "靈活創變地",
+        "獨創性地",
+        "大膽重塑地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-093",
+      "word": "sommessamente",
+      "phonetic": "/som.mes.saˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "低聲謙抑地；含蓄婉轉地",
+      "answer": "含蓄謙抑地",
+      "example": "Mi permetto sommessamente di segnalare una lieve imprecisione nel testo.",
+      "exampleTranslation": "請容我含蓄謙抑地指出文中的一處輕微不準確之處。",
+      "distractors": [
+        "大聲咆哮地",
+        "傲慢強硬地",
+        "張揚炫耀地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-094",
+      "word": "specularmente",
+      "phonetic": "/spe.ku.larˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "鏡像對稱地；相對應地",
+      "answer": "相對稱對應地",
+      "example": "Al calo delle vendite cartacee corrisponde specularmente la crescita digitale.",
+      "exampleTranslation": "紙本銷量下滑與數位閱讀成長形成鏡像般的對應。",
+      "distractors": [
+        "毫無關聯地",
+        "雜亂無章地",
+        "單向孤立地"
+      ],
+      "tags": [
+        "adverb",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-095",
+      "word": "contestualmente",
+      "phonetic": "/kon.te.stwalˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "同時一併地；在同期脈絡下",
+      "answer": "同時一併地",
+      "example": "La domanda va inviata contestualmente alla copia del diploma universitario.",
+      "exampleTranslation": "申請表須與大學畢業證書影本同時一併寄出。",
+      "distractors": [
+        "分開延後地",
+        "事後補交地",
+        "完全無關地"
+      ],
+      "tags": [
+        "adverb",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-096",
+      "word": "presuntivamente",
+      "phonetic": "/pre.zun.ti.vaˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "推定地；據推測地",
+      "answer": "據推測推定地",
+      "example": "Il manoscritto risale presuntivamente alla seconda metà del Cinquecento.",
+      "exampleTranslation": "這份手稿據推測可追溯至十六世紀下半葉。",
+      "distractors": [
+        "鐵證如山地",
+        "確鑿無誤地",
+        "親眼目睹地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-097",
+      "word": "verosimilmente",
+      "phonetic": "/ve.ro.si.milˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "極有可能地；看來合理地",
+      "answer": "極有可能地",
+      "example": "La riforma entrerà verosimilmente in vigore all'inizio del prossimo anno.",
+      "exampleTranslation": "這項改革極有可能於明年年初正式生效。",
+      "distractors": [
+        "絕無可能地",
+        "荒誕不經地",
+        "確定取消地"
+      ],
+      "tags": [
+        "adverb",
+        "discourse"
+      ]
+    },
+    {
+      "id": "it-lv10-098",
+      "word": "precipitosamente",
+      "phonetic": "/pre.tʃi.pi.to.zaˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "倉促草率地；急遽地",
+      "answer": "倉促草率地",
+      "example": "Non conviene trarre conclusioni precipitosamente prima della verifica finale.",
+      "exampleTranslation": "在最終核實之前，不宜倉促草率地妄下結論。",
+      "distractors": [
+        "從容謹慎地",
+        "深思熟慮地",
+        "按部就班地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-099",
+      "word": "tacitamente",
+      "phonetic": "/ta.tʃi.taˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "默許地；心照不宣地",
+      "answer": "默許心照不宣",
+      "example": "Le parti hanno tacitamente rinnovato la collaborazione per un altro biennio.",
+      "exampleTranslation": "雙方心照不宣地將合作關係再延續兩年。",
+      "distractors": [
+        "公開抗議地",
+        "明文拒絕地",
+        "高調宣布地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "it-lv10-100",
+      "word": "palesemente",
+      "phonetic": "/pa.le.zeˈmen.te/",
+      "partOfSpeech": "adv.",
+      "translation": "顯而易見地；公然地",
+      "answer": "顯而易見地",
+      "example": "Quella clausola risulta palesemente in contrasto con i principi costituzionali.",
+      "exampleTranslation": "該條款顯而易見地與憲法原則相牴觸。",
+      "distractors": [
+        "隱晦難察地",
+        "暗中隱蔽地",
+        "微不可見地"
+      ],
+      "tags": [
+        "adverb"
+      ]
+    }
+  ]
+}

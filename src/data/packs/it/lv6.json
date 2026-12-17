@@ -1,0 +1,1945 @@
+{
+  "id": "builtin-it-lv6",
+  "language": "it",
+  "name": "義語 CILS B1 進階（Lv.6）",
+  "description": "CILS B1 進階核心字彙：觀點表達、邏輯連接詞、媒體資訊、環境永續與實用動詞",
+  "levelTier": 6,
+  "entries": [
+    {
+      "id": "it-lv6-001",
+      "word": "parere",
+      "phonetic": "/paˈre.re/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "意見；評議看法",
+      "answer": "意見看法",
+      "example": "Ognuno può esprimere il proprio parere durante la riunione.",
+      "exampleTranslation": "每個人都可以在會議中表達自己的看法。",
+      "distractors": [
+        "命令",
+        "秘密",
+        "藉口"
+      ],
+      "tags": [
+        "opinion",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-002",
+      "word": "argomento",
+      "phonetic": "/ar.ɡoˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "論點；議題",
+      "answer": "論點",
+      "example": "Questo argomento merita una discussione molto approfondita.",
+      "exampleTranslation": "這個論點值得非常深入的討論。",
+      "distractors": [
+        "工具",
+        "設備",
+        "地點"
+      ],
+      "tags": [
+        "opinion",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-003",
+      "word": "dibattito",
+      "phonetic": "/diˈbat.ti.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "辯論；公開討論",
+      "answer": "辯論",
+      "example": "Il dibattito televisivo ha coinvolto quattro esperti del settore.",
+      "exampleTranslation": "這場電視辯論邀請了四位領域專家參與。",
+      "distractors": [
+        "演講",
+        "慶典",
+        "展覽"
+      ],
+      "tags": [
+        "opinion",
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-004",
+      "word": "intesa",
+      "phonetic": "/inˈte.za/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "協議；默契共識",
+      "answer": "協議默契",
+      "example": "Le due parti hanno finalmente raggiunto un'intesa soddisfacente.",
+      "exampleTranslation": "雙方終於達成了一項令人滿意的協議。",
+      "distractors": [
+        "衝突",
+        "誤解",
+        "罰款"
+      ],
+      "tags": [
+        "opinion",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-005",
+      "word": "disaccordo",
+      "phonetic": "/di.zakˈkɔr.do/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "分歧；意見不合",
+      "answer": "分歧",
+      "example": "C'è un profondo disaccordo sulla gestione dei fondi pubblici.",
+      "exampleTranslation": "關於公共資金的管理存在深刻的分歧。",
+      "distractors": [
+        "合作",
+        "默契",
+        "進展"
+      ],
+      "tags": [
+        "opinion",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-006",
+      "word": "dubbio",
+      "phonetic": "/ˈdub.bjo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "懷疑；疑問",
+      "answer": "懷疑",
+      "example": "Rimane ancora qualche dubbio sull'efficacia di questa misura.",
+      "exampleTranslation": "對於這項措施的成效仍然存在一些疑問。",
+      "distractors": [
+        "承諾",
+        "獎勵",
+        "規則"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-007",
+      "word": "certezza",
+      "phonetic": "/tʃerˈtet.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "確定性；把握",
+      "answer": "確定性",
+      "example": "Non abbiamo ancora la certezza che il piano funzionerà.",
+      "exampleTranslation": "我們還沒有把握這個計畫一定會奏效。",
+      "distractors": [
+        "風險",
+        "假設",
+        "巧合"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-008",
+      "word": "raccomandazione",
+      "phonetic": "/rak.ko.man.datˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "建言；推薦",
+      "answer": "建言",
+      "example": "Seguiamo la raccomandazione degli scienziati sul risparmio idrico.",
+      "exampleTranslation": "我們遵循科學家關於節約用水的建言。",
+      "distractors": [
+        "抗議",
+        "指控",
+        "傳聞"
+      ],
+      "tags": [
+        "opinion",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-009",
+      "word": "proposta",
+      "phonetic": "/proˈpɔ.sta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "提案；提議",
+      "answer": "提案",
+      "example": "La tua proposta per ridurre la plastica è molto concreta.",
+      "exampleTranslation": "你減少塑膠使用的提案非常具體。",
+      "distractors": [
+        "處罰",
+        "義務",
+        "限制"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-010",
+      "word": "critica",
+      "phonetic": "/ˈkri.ti.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "批評；評論",
+      "answer": "批評",
+      "example": "Una critica costruttiva aiuta a migliorare il lavoro di squadra.",
+      "exampleTranslation": "具建設性的批評有助於改善團隊合作。",
+      "distractors": [
+        "讚賞",
+        "妥協",
+        "許可"
+      ],
+      "tags": [
+        "opinion",
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-011",
+      "word": "elogio",
+      "phonetic": "/eˈlɔ.dʒo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "讚美；表揚",
+      "answer": "讚美",
+      "example": "Il volontario ha ricevuto un sincero elogio dal sindaco.",
+      "exampleTranslation": "這位志工獲得了市長誠摯的讚美。",
+      "distractors": [
+        "責備",
+        "警告",
+        "懷疑"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-012",
+      "word": "dialogo",
+      "phonetic": "/ˈdja.lo.ɡo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "對話；溝通交流",
+      "answer": "對話",
+      "example": "Il dialogo aperto è essenziale per superare i conflitti.",
+      "exampleTranslation": "開放的對話對於克服衝突至關重要。",
+      "distractors": [
+        "沉默",
+        "對立",
+        "孤立"
+      ],
+      "tags": [
+        "opinion",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-013",
+      "word": "paragone",
+      "phonetic": "/pa.raˈɡo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "比較；比擬",
+      "answer": "比較比擬",
+      "example": "Dal paragone tra i due rapporti emergono dati interessanti.",
+      "exampleTranslation": "從兩份報告的比較中浮現出有趣的數據。",
+      "distractors": [
+        "合併",
+        "省略",
+        "重複"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-014",
+      "word": "commento",
+      "phonetic": "/komˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "評論；留言",
+      "answer": "評論",
+      "example": "Ogni lettore può lasciare un commento sotto l'articolo.",
+      "exampleTranslation": "每位讀者都可以在文章下方留下評論。",
+      "distractors": [
+        "簽名",
+        "密碼",
+        "附件"
+      ],
+      "tags": [
+        "opinion",
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-015",
+      "word": "giudizio",
+      "phonetic": "/dʒuˈdit.tsjo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "判斷；評價",
+      "answer": "判斷",
+      "example": "Preferisco conoscere tutti i fatti prima di esprimere un giudizio.",
+      "exampleTranslation": "我傾向先了解所有事實再做出判斷。",
+      "distractors": [
+        "習慣",
+        "記憶",
+        "情緒"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-016",
+      "word": "impressione",
+      "phonetic": "/im.presˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "印象；感覺",
+      "answer": "印象",
+      "example": "Ho l'impressione che il pubblico apprezzi questo formato.",
+      "exampleTranslation": "我感覺觀眾很喜歡這種形式。",
+      "distractors": [
+        "證據",
+        "結果",
+        "目標"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-017",
+      "word": "convinzione",
+      "phonetic": "/koɱ.vinˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "信念；確信",
+      "answer": "信念",
+      "example": "Difende le proprie idee con grande convinzione e rispetto.",
+      "exampleTranslation": "他懷著堅定的信念與尊重捍衛自己的想法。",
+      "distractors": [
+        "猶豫",
+        "冷漠",
+        "恐懼"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-018",
+      "word": "ragionamento",
+      "phonetic": "/ra.dʒo.naˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "推理；論述邏輯",
+      "answer": "推理",
+      "example": "Il tuo ragionamento è chiaro ma manca di esempi pratici.",
+      "exampleTranslation": "你的推理很清楚，但缺乏實際例子。",
+      "distractors": [
+        "直覺",
+        "幻想",
+        "運氣"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-019",
+      "word": "ripercussione",
+      "phonetic": "/ri.per.kusˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "連帶後果；連鎖影響",
+      "answer": "連帶後果",
+      "example": "Ogni scelta energetica ha una ripercussione diretta sul clima.",
+      "exampleTranslation": "每一項能源選擇都對氣候有直接的連帶後果。",
+      "distractors": [
+        "前提",
+        "起源",
+        "動機"
+      ],
+      "tags": [
+        "opinion",
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-020",
+      "word": "prospettiva",
+      "phonetic": "/pro.spetˈti.va/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "視角；前景",
+      "answer": "視角",
+      "example": "Analizzare il tema da un'altra prospettiva apre nuove soluzioni.",
+      "exampleTranslation": "從另一個視角分析這個主題會開啟新的解法。",
+      "distractors": [
+        "障礙",
+        "邊界",
+        "缺陷"
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-021",
+      "word": "malgrado",
+      "phonetic": "/malˈɡra.do/",
+      "partOfSpeech": "prep.",
+      "translation": "儘管；不顧",
+      "answer": "儘管不顧",
+      "example": "Il progetto è avanzato bene malgrado le difficoltà iniziali.",
+      "exampleTranslation": "儘管初期困難重重，這項計畫仍順利推進。",
+      "distractors": [
+        "因此",
+        "此外",
+        "例如"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-022",
+      "word": "oltretutto",
+      "phonetic": "/ol.treˈtut.to/",
+      "partOfSpeech": "adv.",
+      "translation": "況且；再說；而且",
+      "answer": "況且再說",
+      "example": "Il treno è puntuale e oltretutto inquina molto meno dell'auto.",
+      "exampleTranslation": "火車很準時，況且它的污染比汽車少得多。",
+      "distractors": [
+        "相反",
+        "否則",
+        "儘管"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-023",
+      "word": "nonostante",
+      "phonetic": "/no.noˈstan.te/",
+      "partOfSpeech": "prep.",
+      "translation": "儘管；不顧",
+      "answer": "儘管",
+      "example": "Hanno completato la marcia nonostante il maltempo improvviso.",
+      "exampleTranslation": "儘管天候突變，他們還是完成了遊行。",
+      "distractors": [
+        "因為",
+        "根據",
+        "除了"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-024",
+      "word": "pertanto",
+      "phonetic": "/perˈtan.to/",
+      "partOfSpeech": "adv.",
+      "translation": "因此；所以",
+      "answer": "因此",
+      "example": "I dati sono incompleti, pertanto dobbiamo ripetere il test.",
+      "exampleTranslation": "數據不完整，因此我們必須重做測試。",
+      "distractors": [
+        "不過",
+        "甚至",
+        "反而"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-025",
+      "word": "tuttora",
+      "phonetic": "/tutˈto.ra/",
+      "partOfSpeech": "adv.",
+      "translation": "至今仍然；目前仍",
+      "answer": "至今仍然",
+      "example": "Quel vecchio regolamento è tuttora in vigore nel nostro comune.",
+      "exampleTranslation": "那項舊規章在我們市政府內至今仍然有效。",
+      "distractors": [
+        "從未",
+        "早已不",
+        "偶爾"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-026",
+      "word": "eppure",
+      "phonetic": "/epˈpu.re/",
+      "partOfSpeech": "conj.",
+      "translation": "然而卻；可是",
+      "answer": "然而卻",
+      "example": "La soluzione sembrava semplice, eppure nessuno ci aveva pensato.",
+      "exampleTranslation": "解法看似簡單，然而卻沒有人想到。",
+      "distractors": [
+        "所以",
+        "只要",
+        "以便"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-027",
+      "word": "anzi",
+      "phonetic": "/ˈan.tsi/",
+      "partOfSpeech": "conj.",
+      "translation": "反而；甚至；確切說",
+      "answer": "反而",
+      "example": "Non mi dispiace attendere, anzi ne approfitto per leggere.",
+      "exampleTranslation": "我不介意等待，反而趁機看點書。",
+      "distractors": [
+        "否則",
+        "因此",
+        "雖然"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-028",
+      "word": "dunque",
+      "phonetic": "/ˈduŋ.kwe/",
+      "partOfSpeech": "conj.",
+      "translation": "那麼；所以",
+      "answer": "所以",
+      "example": "Tutti sono presenti, dunque possiamo aprire la seduta.",
+      "exampleTranslation": "大家都到齊了，所以我們可以宣布開會。",
+      "distractors": [
+        "但是",
+        "除非",
+        "哪怕"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-029",
+      "word": "infatti",
+      "phonetic": "/iɱˈfat.ti/",
+      "partOfSpeech": "adv.",
+      "translation": "事實上；的確",
+      "answer": "事實上",
+      "example": "È un ottimo giornalista: infatti i suoi articoli sono sempre verificati.",
+      "exampleTranslation": "他是位優秀的記者：事實上他的報導總是經過查證。",
+      "distractors": [
+        "可惜",
+        "大概",
+        "偶爾"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-030",
+      "word": "invece",
+      "phonetic": "/iɱˈve.tʃe/",
+      "partOfSpeech": "adv.",
+      "translation": "相反地；反而",
+      "answer": "相反地",
+      "example": "Pensavamo che avrebbe piovuto, invece è uscito il sole.",
+      "exampleTranslation": "我們以為會下雨，相反地太陽出來了。",
+      "distractors": [
+        "同樣地",
+        "同時",
+        "立刻"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-031",
+      "word": "piuttosto",
+      "phonetic": "/pjutˈtɔ.sto/",
+      "partOfSpeech": "adv.",
+      "translation": "相當；寧願",
+      "answer": "相當",
+      "example": "L'intervista di ieri sera è stata piuttosto interessante.",
+      "exampleTranslation": "昨晚的訪談相當有趣。",
+      "distractors": [
+        "完全不",
+        "從未",
+        "勉強"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-032",
+      "word": "soprattutto",
+      "phonetic": "/so.pratˈtut.to/",
+      "partOfSpeech": "adv.",
+      "translation": "尤其是；特別是",
+      "answer": "尤其是",
+      "example": "Apprezzo i documentari, soprattutto quelli sulla fauna marina.",
+      "exampleTranslation": "我喜歡紀錄片，尤其是關於海洋生物的。",
+      "distractors": [
+        "幾乎不",
+        "偶爾",
+        "唯獨不"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-033",
+      "word": "altrimenti",
+      "phonetic": "/al.triˈmen.ti/",
+      "partOfSpeech": "adv.",
+      "translation": "否則；不然",
+      "answer": "否則",
+      "example": "Dobbiamo agire subito, altrimenti i danni saranno irreversibili.",
+      "exampleTranslation": "我們必須立即行動，否則損害將無法挽回。",
+      "distractors": [
+        "另外",
+        "順便",
+        "總共"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-034",
+      "word": "purché",
+      "phonetic": "/purˈke/",
+      "partOfSpeech": "conj.",
+      "translation": "只要",
+      "answer": "只要",
+      "example": "Accetto la collaborazione purché i criteri siano trasparenti.",
+      "exampleTranslation": "只要標準透明，我就接受這項合作。",
+      "distractors": [
+        "除非",
+        "即使",
+        "因為"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-035",
+      "word": "affinché",
+      "phonetic": "/af.fiŋˈke/",
+      "partOfSpeech": "conj.",
+      "translation": "以便；為了讓",
+      "answer": "以便",
+      "example": "Scriviamo in modo semplice affinché tutti possano comprendere.",
+      "exampleTranslation": "我們用淺顯的方式書寫，以便每個人都能理解。",
+      "distractors": [
+        "雖然",
+        "自從",
+        "直到"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-036",
+      "word": "sebbene",
+      "phonetic": "/sebˈbɛ.ne/",
+      "partOfSpeech": "conj.",
+      "translation": "雖然；儘管",
+      "answer": "雖然",
+      "example": "Sebbene il budget sia limitato, il festival avrà molti ospiti.",
+      "exampleTranslation": "雖然預算有限，這場藝術節仍會有許多嘉賓。",
+      "distractors": [
+        "假如",
+        "因此",
+        "只要"
+      ],
+      "tags": [
+        "connector"
+      ]
+    },
+    {
+      "id": "it-lv6-037",
+      "word": "inchiesta",
+      "phonetic": "/iŋˈkjɛ.sta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "調查報導；深入調查",
+      "answer": "調查報導",
+      "example": "L'inchiesta giornalistica ha rivelato gravi sprechi idrici.",
+      "exampleTranslation": "這篇新聞調查報導揭露了嚴重的水資源浪費。",
+      "distractors": [
+        "小說",
+        "詩歌",
+        "食譜"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-038",
+      "word": "editoriale",
+      "phonetic": "/e.di.toˈrja.le/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "社論",
+      "answer": "社論",
+      "example": "Nell'editoriale di oggi il direttore analizza la crisi energetica.",
+      "exampleTranslation": "在今天的社論中，總編輯分析了能源危機。",
+      "distractors": [
+        "廣告",
+        "目錄",
+        "附錄"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-039",
+      "word": "giornalista",
+      "phonetic": "/dʒor.naˈli.sta/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "記者",
+      "answer": "記者",
+      "example": "Il giornalista ha intervistato i residenti colpiti dall'alluvione.",
+      "exampleTranslation": "這位記者採訪了受洪水影響的居民。",
+      "distractors": [
+        "建築師",
+        "藥劑師",
+        "司機"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-040",
+      "word": "intervista",
+      "phonetic": "/in.terˈvi.sta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "專訪；採訪",
+      "answer": "採訪",
+      "example": "Durante l'intervista l'autrice ha parlato del suo nuovo saggio.",
+      "exampleTranslation": "在採訪過程中，作者談到了她的新散文集。",
+      "distractors": [
+        "考試",
+        "拍賣",
+        "典禮"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-041",
+      "word": "trasmissione",
+      "phonetic": "/tra.zmisˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "廣播／電視節目；播送",
+      "answer": "節目",
+      "example": "Questa trasmissione radiofonica approfondisce temi di attualità.",
+      "exampleTranslation": "這個廣播節目深入探討時事議題。",
+      "distractors": [
+        "票券",
+        "劇本",
+        "字幕"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-042",
+      "word": "pubblicità",
+      "phonetic": "/pub.bli.tʃiˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "廣告；宣傳",
+      "answer": "廣告",
+      "example": "La pubblicità eccessiva interrompe spesso la visione del film.",
+      "exampleTranslation": "過多的廣告經常打斷電影的觀看體驗。",
+      "distractors": [
+        "新聞稿",
+        "紀錄片",
+        "預告片"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-043",
+      "word": "redazione",
+      "phonetic": "/re.datˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "編輯部",
+      "answer": "編輯部",
+      "example": "La redazione controlla ogni dato prima di andare in stampa.",
+      "exampleTranslation": "編輯部在付印前會核對每一筆數據。",
+      "distractors": [
+        "印刷廠",
+        "圖書館",
+        "戲院"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-044",
+      "word": "fonte",
+      "phonetic": "/ˈfon.te/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "來源；消息來源",
+      "answer": "來源",
+      "example": "È sempre prudente verificare la fonte di una notizia online.",
+      "exampleTranslation": "查證網路新聞的來源總是明智之舉。",
+      "distractors": [
+        "結尾",
+        "副本",
+        "標籤"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-045",
+      "word": "spettatore",
+      "phonetic": "/spet.taˈto.re/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "lo",
+      "translation": "觀眾",
+      "answer": "觀眾",
+      "example": "Lo spettatore moderno sceglie spesso contenuti in streaming.",
+      "exampleTranslation": "現代觀眾經常選擇串流影音內容。",
+      "distractors": [
+        "導演",
+        "演員",
+        "攝影師"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-046",
+      "word": "abbonamento",
+      "phonetic": "/ab.bo.naˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "訂閱；定期票",
+      "answer": "訂閱",
+      "example": "Ho rinnovato l'abbonamento digitale al quotidiano nazionale.",
+      "exampleTranslation": "我續訂了這份全國性日報的數位訂閱。",
+      "distractors": [
+        "退款",
+        "折扣",
+        "贈品"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-047",
+      "word": "comunicato",
+      "phonetic": "/ko.mu.niˈka.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "公告；新聞稿",
+      "answer": "公告",
+      "example": "L'azienda ha diffuso un comunicato stampa ufficiale stamattina.",
+      "exampleTranslation": "該公司今早發布了一份官方新聞稿。",
+      "distractors": [
+        "合約",
+        "發票",
+        "清單"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-048",
+      "word": "divulgazione",
+      "phonetic": "/di.vul.ɡatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "科普；普及傳播",
+      "answer": "普及傳播",
+      "example": "La divulgazione scientifica aiuta i cittadini a capire il clima.",
+      "exampleTranslation": "科學普及傳播有助於公民理解氣候議題。",
+      "distractors": [
+        "保密",
+        "審查",
+        "封鎖"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-049",
+      "word": "piattaforma",
+      "phonetic": "/pjat.taˈfor.ma/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "平台",
+      "answer": "平台",
+      "example": "La nuova piattaforma raccoglie podcast educativi gratuiti.",
+      "exampleTranslation": "這個新平台彙集了免費的教育播客。",
+      "distractors": [
+        "螢幕",
+        "鍵盤",
+        "耳機"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-050",
+      "word": "contenuto",
+      "phonetic": "/kon.teˈnu.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "內容",
+      "answer": "內容",
+      "example": "La qualità del contenuto conta più del numero di visualizzazioni.",
+      "exampleTranslation": "內容的品質比觀看次數更重要。",
+      "distractors": [
+        "封面",
+        "價格",
+        "長度"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-051",
+      "word": "sondaggio",
+      "phonetic": "/sonˈdad.dʒo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "民調；問卷調查",
+      "answer": "民調",
+      "example": "Secondo un recente sondaggio, molti giovani usano la bici.",
+      "exampleTranslation": "根據最近的一項民調，許多年輕人騎腳踏車。",
+      "distractors": [
+        "選舉",
+        "法令",
+        "判決"
+      ],
+      "tags": [
+        "media",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-052",
+      "word": "aggiornamento",
+      "phonetic": "/ad.dʒor.naˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "更新；最新消息",
+      "answer": "更新",
+      "example": "Attendiamo il prossimo aggiornamento meteo prima di partire.",
+      "exampleTranslation": "我們在出發前等下一次天氣更新。",
+      "distractors": [
+        "刪除",
+        "備份",
+        "故障"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-053",
+      "word": "copertura",
+      "phonetic": "/ko.perˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "報導覆蓋；涵蓋範圍",
+      "answer": "覆蓋範圍",
+      "example": "L'evento sportivo ha avuto una vasta copertura mediatica.",
+      "exampleTranslation": "這場體育賽事獲得了廣泛的媒體報導。",
+      "distractors": [
+        "中斷",
+        "延遲",
+        "缺口"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-054",
+      "word": "cronaca",
+      "phonetic": "/ˈkrɔ.na.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "時事新聞；社會新聞",
+      "answer": "時事新聞",
+      "example": "Leggo sempre la sezione di cronaca locale al mattino.",
+      "exampleTranslation": "我早上總是閱讀地方時事新聞版面。",
+      "distractors": [
+        "漫畫",
+        "占星",
+        "食評"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-055",
+      "word": "rubrica",
+      "phonetic": "/ruˈbri.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "專欄；固定單元",
+      "answer": "專欄",
+      "example": "Ogni domenica scrive una rubrica dedicata ai libri europei.",
+      "exampleTranslation": "她每週日都撰寫一個專門介紹歐洲書籍的專欄。",
+      "distractors": [
+        "海報",
+        "傳單",
+        "信封"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-056",
+      "word": "attendibile",
+      "phonetic": "/at.tenˈdi.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "可靠的；可信的",
+      "answer": "可靠的",
+      "example": "Questo archivio fornisce solo materiale attendibile e citato.",
+      "exampleTranslation": "這個檔案庫只提供可靠且附有出處的資料。",
+      "distractors": [
+        "模糊的",
+        "虛構的",
+        "過時的"
+      ],
+      "tags": [
+        "media",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-057",
+      "word": "territorio",
+      "phonetic": "/ter.riˈtɔ.rjo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "地域；自然領地",
+      "answer": "地域領土",
+      "example": "Tutelare il territorio montano previene frane e dissesti idrogeologici.",
+      "exampleTranslation": "保護山區地域有助於預防土石流與地質災害。",
+      "distractors": [
+        "建築",
+        "交通",
+        "市場"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-058",
+      "word": "contaminazione",
+      "phonetic": "/kon.ta.mi.natˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "汙染；沾染",
+      "answer": "汙染沾染",
+      "example": "Le analisi escludono qualsiasi contaminazione delle falde acquifere.",
+      "exampleTranslation": "檢測排除了地下水層受到任何汙染的可能。",
+      "distractors": [
+        "淨化",
+        "降溫",
+        "植樹"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-059",
+      "word": "riutilizzo",
+      "phonetic": "/ri.u.tiˈlid.dzo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "再利用；重複使用",
+      "answer": "再利用",
+      "example": "Il riutilizzo dei contenitori in vetro riduce i rifiuti urbani.",
+      "exampleTranslation": "玻璃容器的再利用能減少都市垃圾量。",
+      "distractors": [
+        "焚燒",
+        "掩埋",
+        "採礦"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-060",
+      "word": "rifiuto",
+      "phonetic": "/riˈfju.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "廢棄物；拒絕",
+      "answer": "廢棄物",
+      "example": "Ogni rifiuto organico può essere trasformato in compost.",
+      "exampleTranslation": "每一份有機廢棄物都可以轉化為堆肥。",
+      "distractors": [
+        "原料",
+        "產品",
+        "肥料"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-061",
+      "word": "riserva",
+      "phonetic": "/riˈzɛr.va/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "自然保護區；儲備資源",
+      "answer": "保護區儲備",
+      "example": "Questa riserva naturale ospita centinaia di uccelli migratori.",
+      "exampleTranslation": "這座自然保護區棲息著數百種候鳥。",
+      "distractors": [
+        "負擔",
+        "阻礙",
+        "噪音"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-062",
+      "word": "siccità",
+      "phonetic": "/sit.tʃiˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "乾旱",
+      "answer": "乾旱",
+      "example": "La lunga siccità estiva ha danneggiato molti raccolti agricoli.",
+      "exampleTranslation": "漫長的夏季乾旱損害了許多農作物收成。",
+      "distractors": [
+        "降雪",
+        "微風",
+        "晨霧"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-063",
+      "word": "alluvione",
+      "phonetic": "/al.luˈvjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "洪水；氾濫",
+      "answer": "洪水",
+      "example": "Dopo l'alluvione i volontari hanno ripulito le strade dal fango.",
+      "exampleTranslation": "洪水過後，志工們清除了街道上的泥濘。",
+      "distractors": [
+        "地震",
+        "海風",
+        "彩虹"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-064",
+      "word": "ecosistema",
+      "phonetic": "/e.ko.siˈstɛ.ma/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "生態系統",
+      "answer": "生態系統",
+      "example": "La barriera corallina è un ecosistema estremamente delicato.",
+      "exampleTranslation": "珊瑚礁是極為脆弱的生態系統。",
+      "distractors": [
+        "交通網",
+        "工業區",
+        "經濟圈"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-065",
+      "word": "specie",
+      "phonetic": "/ˈspɛ.tʃe/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "物種；種類",
+      "answer": "物種",
+      "example": "Il parco nazionale protegge una specie rara di aquila.",
+      "exampleTranslation": "這座國家公園保護著一種稀有的老鷹物種。",
+      "distractors": [
+        "季節",
+        "氣候",
+        "土壤"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-066",
+      "word": "emissione",
+      "phonetic": "/e.misˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "排放；釋放",
+      "answer": "排放",
+      "example": "Il nuovo motore garantisce un'emissione molto bassa di carbonio.",
+      "exampleTranslation": "這款新引擎保證極低的碳排放。",
+      "distractors": [
+        "吸收",
+        "儲存",
+        "過濾"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-067",
+      "word": "spreco",
+      "phonetic": "/ˈsprɛ.ko/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "lo",
+      "translation": "浪費",
+      "answer": "浪費",
+      "example": "Pianificare la spesa settimanale riduce lo spreco alimentare.",
+      "exampleTranslation": "規劃每週採買能減少食物浪費。",
+      "distractors": [
+        "節約",
+        "累積",
+        "捐贈"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-068",
+      "word": "consumo",
+      "phonetic": "/konˈsu.mo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "消耗；消費",
+      "answer": "消耗",
+      "example": "Le lampadine a LED abbassano notevolmente il consumo elettrico.",
+      "exampleTranslation": "LED 燈泡顯著降低了電力消耗。",
+      "distractors": [
+        "生產",
+        "供應",
+        "庫存"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-069",
+      "word": "tutela",
+      "phonetic": "/tuˈtɛ.la/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "保護；維護",
+      "answer": "保護",
+      "example": "L'associazione lavora per la tutela delle foreste montane.",
+      "exampleTranslation": "這個協會致力於保護山區森林。",
+      "distractors": [
+        "開發",
+        "砍伐",
+        "忽視"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-070",
+      "word": "biodiversità",
+      "phonetic": "/ˌbi.o.di.ver.siˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "生物多樣性",
+      "answer": "生物多樣性",
+      "example": "La perdita di habitat minaccia la biodiversità del pianeta.",
+      "exampleTranslation": "棲息地喪失威脅著地球的生物多樣性。",
+      "distractors": [
+        "都市化",
+        "工業化",
+        "機械化"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-071",
+      "word": "sostenibile",
+      "phonetic": "/so.steˈni.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "永續的；可持續的",
+      "answer": "永續的",
+      "example": "Vogliamo promuovere un turismo sostenibile nelle aree costiere.",
+      "exampleTranslation": "我們希望在沿海地區推廣永續旅遊。",
+      "distractors": [
+        "短暫的",
+        "危險的",
+        "昂貴的"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-072",
+      "word": "rinnovabile",
+      "phonetic": "/rin.noˈva.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "可再生的",
+      "answer": "可再生的",
+      "example": "Il vento è una fonte rinnovabile molto diffusa nel nord Europa.",
+      "exampleTranslation": "風力是北歐非常普及的可再生能源。",
+      "distractors": [
+        "一次性的",
+        "有毒的",
+        "稀缺的"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-073",
+      "word": "ecologico",
+      "phonetic": "/e.koˈlɔ.dʒi.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "生態的；環保的",
+      "answer": "環保的",
+      "example": "Hanno scelto un imballaggio ecologico privo di plastica.",
+      "exampleTranslation": "他們選擇了不含塑膠的環保包裝。",
+      "distractors": [
+        "奢華的",
+        "脆弱的",
+        "複雜的"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-074",
+      "word": "globale",
+      "phonetic": "/ɡloˈba.le/",
+      "partOfSpeech": "adj.",
+      "translation": "全球的；整體的",
+      "answer": "全球的",
+      "example": "Il riscaldamento globale richiede risposte coordinate tra i Paesi.",
+      "exampleTranslation": "全球暖化需要各國協調一致的應對。",
+      "distractors": [
+        "局部的",
+        "私人的",
+        "偶然的"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-075",
+      "word": "impatto",
+      "phonetic": "/imˈpat.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "影響；衝擊",
+      "answer": "衝擊",
+      "example": "Valutiamo sempre l'impatto ambientale dei nuovi cantieri.",
+      "exampleTranslation": "我們總是評估新建工程對環境的衝擊。",
+      "distractors": [
+        "起點",
+        "細節",
+        "補償"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-076",
+      "word": "smaltimento",
+      "phonetic": "/zmal.tiˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "lo",
+      "translation": "廢棄物處理；清運",
+      "answer": "廢棄處理",
+      "example": "Lo smaltimento delle batterie usate richiede contenitori appositi.",
+      "exampleTranslation": "廢電池的處理需要專用的回收容器。",
+      "distractors": [
+        "組裝",
+        "進口",
+        "展示"
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-077",
+      "word": "esprimere",
+      "phonetic": "/eˈspri.me.re/",
+      "partOfSpeech": "v.",
+      "translation": "表達；表述",
+      "answer": "表達",
+      "example": "È importante saper esprimere le proprie idee con calma.",
+      "exampleTranslation": "懂得冷靜地表達自己的想法很重要。",
+      "distractors": [
+        "隱藏",
+        "忘記",
+        "模仿"
+      ],
+      "tags": [
+        "verb",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-078",
+      "word": "condividere",
+      "phonetic": "/kon.diˈvi.de.re/",
+      "partOfSpeech": "v.",
+      "translation": "分享；認同",
+      "answer": "分享",
+      "example": "Posso condividere questo documento con tutto il gruppo.",
+      "exampleTranslation": "我可以把這份文件分享給整個團隊。",
+      "distractors": [
+        "獨佔",
+        "封鎖",
+        "取消"
+      ],
+      "tags": [
+        "verb",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-079",
+      "word": "sostenere",
+      "phonetic": "/so.steˈne.re/",
+      "partOfSpeech": "v.",
+      "translation": "支持；主張；支撐",
+      "answer": "支持",
+      "example": "Molti cittadini vogliono sostenere le energie pulite.",
+      "exampleTranslation": "許多公民希望支持潔淨能源。",
+      "distractors": [
+        "反對",
+        "放棄",
+        "破壞"
+      ],
+      "tags": [
+        "verb",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-080",
+      "word": "rifiutare",
+      "phonetic": "/ri.fjuˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "拒絕",
+      "answer": "拒絕",
+      "example": "Non posso rifiutare un invito così generoso.",
+      "exampleTranslation": "我無法拒絕如此盛情的邀請。",
+      "distractors": [
+        "接受",
+        "期待",
+        "鼓勵"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-081",
+      "word": "accettare",
+      "phonetic": "/at.tʃetˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "接受；同意",
+      "answer": "接受",
+      "example": "Bisogna saper accettare le critiche quando sono sensate.",
+      "exampleTranslation": "當批評言之有理時，必須懂得接受。",
+      "distractors": [
+        "否認",
+        "拖延",
+        "迴避"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-082",
+      "word": "proporre",
+      "phonetic": "/proˈpor.re/",
+      "partOfSpeech": "v.",
+      "translation": "提議；提出",
+      "answer": "提議",
+      "example": "Vorrei proporre un orario più comodo per la riunione.",
+      "exampleTranslation": "我想提議一個更方便的會議時間。",
+      "distractors": [
+        "撤回",
+        "禁止",
+        "結束"
+      ],
+      "tags": [
+        "verb",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-083",
+      "word": "suggerire",
+      "phonetic": "/sud.dʒeˈri.re/",
+      "partOfSpeech": "v.",
+      "translation": "建議；提示",
+      "answer": "建議",
+      "example": "Potresti suggerire un libro chiaro sulla storia italiana?",
+      "exampleTranslation": "你能推薦一本講義大利歷史淺顯易懂的書嗎？",
+      "distractors": [
+        "命令",
+        "質問",
+        "打斷"
+      ],
+      "tags": [
+        "verb",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-084",
+      "word": "convincere",
+      "phonetic": "/koɱˈvin.tʃe.re/",
+      "partOfSpeech": "v.",
+      "translation": "說服",
+      "answer": "說服",
+      "example": "Non è facile convincere gli scettici senza prove concrete.",
+      "exampleTranslation": "沒有具體證據很難說服持懷疑態度的人。",
+      "distractors": [
+        "欺騙",
+        "忽略",
+        "打擾"
+      ],
+      "tags": [
+        "verb",
+        "opinion"
+      ]
+    },
+    {
+      "id": "it-lv6-085",
+      "word": "discutere",
+      "phonetic": "/diˈsku.te.re/",
+      "partOfSpeech": "v.",
+      "translation": "討論；爭論",
+      "answer": "討論",
+      "example": "Dobbiamo discutere i dettagli del viaggio prima di venerdì.",
+      "exampleTranslation": "我們必須在星期五前討論旅行的細節。",
+      "distractors": [
+        "隱瞞",
+        "延後",
+        "簽署"
+      ],
+      "tags": [
+        "verb",
+        "communication"
+      ]
+    },
+    {
+      "id": "it-lv6-086",
+      "word": "confrontare",
+      "phonetic": "/koɱ.fronˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "比較；對照",
+      "answer": "比較",
+      "example": "Conviene confrontare diverse tariffe prima di firmare.",
+      "exampleTranslation": "簽約前最好先比較不同的費率。",
+      "distractors": [
+        "合併",
+        "估算",
+        "複製"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-087",
+      "word": "verificare",
+      "phonetic": "/ve.ri.fiˈka.re/",
+      "partOfSpeech": "v.",
+      "translation": "核實；查證",
+      "answer": "查證",
+      "example": "I cronisti devono verificare ogni notizia prima di pubblicarla.",
+      "exampleTranslation": "記者在發布前必須查證每一則新聞。",
+      "distractors": [
+        "編造",
+        "忽略",
+        "轉發"
+      ],
+      "tags": [
+        "verb",
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-088",
+      "word": "diffondere",
+      "phonetic": "/difˈfon.de.re/",
+      "partOfSpeech": "v.",
+      "translation": "傳播；散播",
+      "answer": "傳播",
+      "example": "Non bisogna diffondere voci prive di fondamento sui social.",
+      "exampleTranslation": "不應該在社群媒體上傳播毫無根據的謠言。",
+      "distractors": [
+        "攔截",
+        "收藏",
+        "壓縮"
+      ],
+      "tags": [
+        "verb",
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-089",
+      "word": "redigere",
+      "phonetic": "/reˈdi.dʒe.re/",
+      "partOfSpeech": "v.",
+      "translation": "撰寫；起草編輯",
+      "answer": "撰寫起草",
+      "example": "L'istituto deve redigere il rapporto ambientale entro giugno.",
+      "exampleTranslation": "該機構必須在六月前起草環境報告。",
+      "distractors": [
+        "銷毀",
+        "借閱",
+        "翻譯"
+      ],
+      "tags": [
+        "verb",
+        "media"
+      ]
+    },
+    {
+      "id": "it-lv6-090",
+      "word": "ridurre",
+      "phonetic": "/riˈdur.re/",
+      "partOfSpeech": "v.",
+      "translation": "減少；降低",
+      "answer": "減少",
+      "example": "Possiamo ridurre gli sprechi usando borracce riutilizzabili.",
+      "exampleTranslation": "我們可以透過使用可重複使用的水壺來減少浪費。",
+      "distractors": [
+        "擴大",
+        "增加",
+        "維持"
+      ],
+      "tags": [
+        "verb",
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-091",
+      "word": "risparmiare",
+      "phonetic": "/ri.sparˈmja.re/",
+      "partOfSpeech": "v.",
+      "translation": "節省；儲蓄",
+      "answer": "節省",
+      "example": "Spegnere le luci inutili aiuta a risparmiare energia.",
+      "exampleTranslation": "關閉不必要的電燈有助於節省能源。",
+      "distractors": [
+        "揮霍",
+        "借貸",
+        "耗盡"
+      ],
+      "tags": [
+        "verb",
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-092",
+      "word": "salvaguardare",
+      "phonetic": "/sal.va.ɡwarˈda.re/",
+      "partOfSpeech": "v.",
+      "translation": "維護；保障守護",
+      "answer": "維護保障",
+      "example": "Occorre salvaguardare le zone umide dall'espansione urbana.",
+      "exampleTranslation": "有必要守護濕地免受都市擴張的影響。",
+      "distractors": [
+        "汙染",
+        "暴露",
+        "攻擊"
+      ],
+      "tags": [
+        "verb",
+        "environment"
+      ]
+    },
+    {
+      "id": "it-lv6-093",
+      "word": "evitare",
+      "phonetic": "/e.viˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "避免",
+      "answer": "避免",
+      "example": "Cerchiamo di evitare gli imballaggi superflui quando facciamo acquisti.",
+      "exampleTranslation": "我們購物時盡量避免多餘的包裝。",
+      "distractors": [
+        "追求",
+        "引發",
+        "重複"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-094",
+      "word": "potenziare",
+      "phonetic": "/po.tenˈtsja.re/",
+      "partOfSpeech": "v.",
+      "translation": "強化；提升效能",
+      "answer": "強化提升",
+      "example": "Nuove piste ciclabili possono potenziare la mobilità cittadina.",
+      "exampleTranslation": "新的自行車道可以強化城市交通流動性。",
+      "distractors": [
+        "惡化",
+        "阻礙",
+        "停滯"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-095",
+      "word": "peggiorare",
+      "phonetic": "/ped.dʒoˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "惡化；變糟",
+      "answer": "惡化",
+      "example": "Ignorare il problema farà solo peggiorare la situazione.",
+      "exampleTranslation": "忽視問題只會讓情況進一步惡化。",
+      "distractors": [
+        "好轉",
+        "緩和",
+        "穩定"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-096",
+      "word": "sviluppare",
+      "phonetic": "/zvi.lupˈpa.re/",
+      "partOfSpeech": "v.",
+      "translation": "發展；開發",
+      "answer": "發展",
+      "example": "Il comune vuole sviluppare reti di trasporto più efficienti.",
+      "exampleTranslation": "市政府希望發展更有效率的運輸網絡。",
+      "distractors": [
+        "拆除",
+        "縮減",
+        "暫停"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-097",
+      "word": "coordinare",
+      "phonetic": "/ko.or.diˈna.re/",
+      "partOfSpeech": "v.",
+      "translation": "協調；統籌安排",
+      "answer": "協調統籌",
+      "example": "Gli studenti vogliono coordinare una giornata di pulizia del parco.",
+      "exampleTranslation": "學生們希望統籌一場公園清潔日活動。",
+      "distractors": [
+        "解散",
+        "取消",
+        "弄亂"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-098",
+      "word": "risolvere",
+      "phonetic": "/riˈzɔl.ve.re/",
+      "partOfSpeech": "v.",
+      "translation": "解決",
+      "answer": "解決",
+      "example": "Collaborando possiamo risolvere questo inconveniente in fretta.",
+      "exampleTranslation": "透過合作，我們可以迅速解決這個不便之處。",
+      "distractors": [
+        "製造",
+        "拖延",
+        "擴大"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-099",
+      "word": "partecipare",
+      "phonetic": "/par.te.tʃiˈpa.re/",
+      "partOfSpeech": "v.",
+      "translation": "參與；參加",
+      "answer": "參與",
+      "example": "Tutti i residenti possono partecipare all'assemblea di quartiere.",
+      "exampleTranslation": "所有居民都可以參與社區大會。",
+      "distractors": [
+        "缺席",
+        "退出",
+        "旁觀"
+      ],
+      "tags": [
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv6-100",
+      "word": "contribuire",
+      "phonetic": "/kon.tri.buˈi.re/",
+      "partOfSpeech": "v.",
+      "translation": "貢獻；促成",
+      "answer": "貢獻",
+      "example": "Ogni piccolo gesto quotidiano può contribuire alla tutela ambientale.",
+      "exampleTranslation": "每個微小的日常舉動都能為環境保護做出貢獻。",
+      "distractors": [
+        "索取",
+        "妨礙",
+        "消耗"
+      ],
+      "tags": [
+        "verb",
+        "environment"
+      ]
+    }
+  ]
+}

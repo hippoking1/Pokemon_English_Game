@@ -1,0 +1,1989 @@
+{
+  "id": "builtin-de-lv10",
+  "language": "de",
+  "name": "德語 Goethe C1+ 大師（Lv.10）",
+  "description": "高階複合名詞、正式論述、文學修辭與歌德 C1+ 大師級字彙",
+  "levelTier": 10,
+  "entries": [
+    {
+      "id": "de-lv10-001",
+      "word": "Paradigmenwechsel",
+      "phonetic": "/paʁaˈdɪɡmənˌvɛksl̩/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "典範轉移；根本思維轉換",
+      "answer": "典範轉移",
+      "example": "Der Übergang zu erneuerbaren Energien markiert einen historischen Paradigmenwechsel.",
+      "exampleTranslation": "轉向再生能源標誌著一場歷史性的典範轉移。",
+      "distractors": [
+        "微幅調整",
+        "日常輪班",
+        "人事異動"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-002",
+      "word": "Handlungsspielraum",
+      "phonetic": "/ˈhandlʊŋsˌʃpiːlʁaʊ̯m/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "行動空間；運作餘地",
+      "answer": "行動餘地",
+      "example": "Knappe Kassen schränken den politischen Handlungsspielraum vieler Gemeinden stark ein.",
+      "exampleTranslation": "財政吃緊大幅壓縮了許多地方政府的政治運作空間。",
+      "distractors": [
+        "辦公面積",
+        "法律禁區",
+        "歷史包袱"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-003",
+      "word": "Spannungsfeld",
+      "phonetic": "/ˈʃpanʊŋsˌfɛlt/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "張力場域；矛盾拉鋸地帶",
+      "answer": "張力拉鋸場域",
+      "example": "Datenschutz bewegt sich stets im Spannungsfeld zwischen Freiheit und Sicherheit.",
+      "exampleTranslation": "個資保護始終處於自由與安全之間的張力場域中。",
+      "distractors": [
+        "共識平台",
+        "和平特區",
+        "休閑空間"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-004",
+      "word": "Gratwanderung",
+      "phonetic": "/ˈɡʁaːtˌvandəʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "走鋼索般的平衡；險峻權衡",
+      "answer": "微妙平衡考驗",
+      "example": "Die Vermittlung zwischen beiden Streitparteien war eine echte diplomatische Gratwanderung.",
+      "exampleTranslation": "在衝突雙方之間居中斡旋是一場真正走鋼索般的外交考驗。",
+      "distractors": [
+        "例行公事",
+        "輕鬆旅程",
+        "單向決策"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-005",
+      "word": "Fingerspitzengefühl",
+      "phonetic": "/ˈfɪŋɐʃpɪtsn̩ɡəˌfyːl/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "敏銳分寸感；圓融細膩的手腕",
+      "answer": "敏銳分寸感",
+      "example": "Heikle Gespräche mit Mitarbeitenden verlangen von Führungskräften viel Fingerspitzengefühl.",
+      "exampleTranslation": "與員工進行棘手談話需要主管具備極高的敏銳分寸感。",
+      "distractors": [
+        "強硬威權",
+        "嚴格考勤",
+        "書面授權"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-006",
+      "word": "Weltanschauung",
+      "phonetic": "/ˈvɛltʔanˌʃaʊ̯ʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "世界觀；人生觀",
+      "answer": "世界觀",
+      "example": "Kunst und Literatur spiegeln oft die vorherrschende Weltanschauung ihrer Epoche wider.",
+      "exampleTranslation": "藝術與文學常反映出所處時代的主流世界觀。",
+      "distractors": [
+        "旅遊見聞",
+        "地圖測繪",
+        "氣象預測"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-007",
+      "word": "Zeitgeist",
+      "phonetic": "/ˈtsaɪ̯tˌɡaɪ̯st/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "時代精神；當代思潮",
+      "answer": "時代精神",
+      "example": "Der Roman traf mit seiner scharfen Gesellschaftskritik genau den Zeitgeist der zwanziger Jahre.",
+      "exampleTranslation": "這部小說以犀利的社會批判精準擊中二十年代的時代精神。",
+      "distractors": [
+        "歷史遺跡",
+        "未來科技",
+        "古老迷信"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-008",
+      "word": "Wertewandel",
+      "phonetic": "/ˈveːɐ̯təˌvandl̩/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "價值觀變遷",
+      "answer": "價值觀變遷",
+      "example": "Der gesellschaftliche Wertewandel zeigt sich deutlich in der höheren Gewichtung von Freizeit.",
+      "exampleTranslation": "社會價值觀的變遷清楚體現在人們對休閒生活的更高度重視。",
+      "distractors": [
+        "匯率波動",
+        "物價上漲",
+        "法規修訂"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-009",
+      "word": "Deutungshoheit",
+      "phonetic": "/ˈdɔɪ̯tʊŋsˌhoːhaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "詮釋主導權；話語定義權",
+      "answer": "詮釋主導權",
+      "example": "In hitzigen Debatten ringen politische Lager oft verbissen um die sprachliche Deutungshoheit.",
+      "exampleTranslation": "在激烈的辯論中，各政治陣營常激烈爭奪語言上的詮釋主導權。",
+      "distractors": [
+        "行政管轄權",
+        "司法審判權",
+        "選舉投票權"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-010",
+      "word": "Urteilsvermögen",
+      "phonetic": "/ˈʊʁtaɪ̯lsfɛɐ̯ˌmøːɡn̩/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "判斷力；鑑別力",
+      "answer": "判斷力",
+      "example": "Im Zeitalter synthetischer Bilder braucht jeder Bürger ein geschultes kritisches Urteilsvermögen.",
+      "exampleTranslation": "在合成影像的時代，每位公民都需要受過訓練的批判判斷力。",
+      "distractors": [
+        "財產總額",
+        "記憶容量",
+        "體能極限"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-011",
+      "word": "Eigenverantwortung",
+      "phonetic": "/ˈaɪ̯ɡn̩fɛɐ̯ˌʔantvɔʁtʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "自主責任；自我負責",
+      "answer": "自我負責",
+      "example": "Freiheit im Studium setzt von Anfang an ein hohes Maß an Eigenverantwortung voraus.",
+      "exampleTranslation": "大學修課的自由從一開始就以高度的自我負責為前提。",
+      "distractors": [
+        "嚴密監管",
+        "集體連坐",
+        "免責條款"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-012",
+      "word": "Rechtsstaatlichkeit",
+      "phonetic": "/ˈʁɛçtsʃtaːtlɪçkaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "法治原則；法治精神",
+      "answer": "法治原則",
+      "example": "Eine unabhängige Justiz bildet das unverrückbare Fundament der demokratischen Rechtsstaatlichkeit.",
+      "exampleTranslation": "獨立的司法構成民主法治原則不可動搖的基石。",
+      "distractors": [
+        "市場壟斷性",
+        "文化排他性",
+        "行政便利性"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-013",
+      "word": "Bürgerbeteiligung",
+      "phonetic": "/ˈbʏʁɡɐbəˌtaɪ̯lɪɡʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "公民參與",
+      "answer": "公民參與",
+      "example": "Durch frühe Bürgerbeteiligung lassen sich Konflikte bei großen Bauvorhaben oft entschärfen.",
+      "exampleTranslation": "透過及早的公民參與，往往能緩和大型建設案的衝突。",
+      "distractors": [
+        "官僚審查",
+        "秘密協商",
+        "強制徵地"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-014",
+      "word": "Meinungsvielfalt",
+      "phonetic": "/ˈmaɪ̯nʊŋsˌfiːlfalt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "意見多元性；言論多樣性",
+      "answer": "言論多元性",
+      "example": "Eine lebendige Presselandschaft sichert die gesellschaftliche Meinungsvielfalt im ganzen Land.",
+      "exampleTranslation": "充滿活力的新聞媒體環境保障了全國的社會言論多元性。",
+      "distractors": [
+        "思想統一",
+        "新聞審查",
+        "單一宣傳"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-015",
+      "word": "Interessenkonflikt",
+      "phonetic": "/ɪntəˈʁɛsn̩kɔnˌflɪkt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "利益衝突",
+      "answer": "利益衝突",
+      "example": "Sobald ein möglicher Interessenkonflikt entsteht, muss der Gutachter das Mandat abgeben.",
+      "exampleTranslation": "一旦出現潛在的利益衝突，鑑定委員就必須辭去委任。",
+      "distractors": [
+        "共同願景",
+        "合作契約",
+        "互惠協議"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-016",
+      "word": "Zerreißprobe",
+      "phonetic": "/tsɛɐ̯ˈʁaɪ̯sˌpʁoːbə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "嚴峻撕裂考驗；臨界考驗",
+      "answer": "嚴峻考驗",
+      "example": "Die jahrelange Finanzkrise stellte den Zusammenhalt der Union auf eine harte Zerreißprobe.",
+      "exampleTranslation": "長年的金融危機讓聯盟的團結面臨嚴峻考驗。",
+      "distractors": [
+        "慶典活動",
+        "例行檢測",
+        "友好競賽"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-017",
+      "word": "Lösungsansatz",
+      "phonetic": "/ˈløːzʊŋsˌʔanzats/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "解決途徑；解題思路",
+      "answer": "解決思路",
+      "example": "Der pragmatische Lösungsansatz der Kommission fand bei fast allen Fraktionen Anklang.",
+      "exampleTranslation": "委員會務實的解決思路獲得幾乎所有黨團的認同。",
+      "distractors": [
+        "問題根源",
+        "爭議焦點",
+        "阻礙因素"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-018",
+      "word": "Wissensgesellschaft",
+      "phonetic": "/ˈvɪsn̩sɡəˌzɛlʃaft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "知識社會",
+      "answer": "知識社會",
+      "example": "In einer modernen Wissensgesellschaft wird die Fähigkeit zum kritischen Filtern immer wichtiger.",
+      "exampleTranslation": "在現代知識社會中，批判性篩選資訊的能力日益重要。",
+      "distractors": [
+        "農業社會",
+        "游牧部落",
+        "封閉社群"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-019",
+      "word": "Zukunftsfähigkeit",
+      "phonetic": "/ˈtsuːkʊnftsfɛːɪçkaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "永續前景；適應未來的能力",
+      "answer": "永續未來能力",
+      "example": "Investitionen in Forschung und Infrastruktur sichern die wirtschaftliche Zukunftsfähigkeit des Landes.",
+      "exampleTranslation": "投資科研與基礎建設能確保國家經濟迎向未來的永續能力。",
+      "distractors": [
+        "歷史懷舊感",
+        "短期投機性",
+        "傳統保守度"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-020",
+      "word": "Daseinsvorsorge",
+      "phonetic": "/ˈdaːzaɪ̯nsfoːɐ̯ˌzɔʁɡə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "公共民生基本保障（水電醫療交通）",
+      "answer": "公共民生保障",
+      "example": "Trinkwasser, Nahverkehr und Krankenhäuser gehören zum Kernbereich der öffentlichen Daseinsvorsorge.",
+      "exampleTranslation": "飲用水、大眾運輸與醫院屬於公共民生基本保障的核心領域。",
+      "distractors": [
+        "奢侈品消費",
+        "私人投資險",
+        "娛樂產業鏈"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-021",
+      "word": "Bewusstseinswandel",
+      "phonetic": "/bəˈvʊstzaɪ̯nsˌvandl̩/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "意識轉變；觀念覺醒",
+      "answer": "意識轉變",
+      "example": "Langfristiger Klimaschutz gelingt nur durch einen tiefen gesellschaftlichen Bewusstseinswandel.",
+      "exampleTranslation": "長期的氣候保護唯有透過深刻的社會意識轉變才能成功。",
+      "distractors": [
+        "法令鬆綁",
+        "硬體汰換",
+        "人口外移"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-022",
+      "word": "Innovationskraft",
+      "phonetic": "/ɪnovaˈtsjoːnsˌkʁaft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "創新能量；創新力",
+      "answer": "創新能量",
+      "example": "Zu viel Bürokratie kann die wirtschaftliche Innovationskraft junger Unternehmen empfindlich bremsen.",
+      "exampleTranslation": "過多官僚程序會嚴重拖慢年輕企業的經濟創新能量。",
+      "distractors": [
+        "生產過剩",
+        "勞動密集",
+        "資本外流"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-023",
+      "word": "Schlüsselkompetenz",
+      "phonetic": "/ˈʃlʏsl̩kɔmpəˌtɛnts/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "關鍵核心能力",
+      "answer": "關鍵核心能力",
+      "example": "Interkulturelle Kommunikationsfähigkeit gilt in globalen Teams heute als echte Schlüsselkompetenz.",
+      "exampleTranslation": "跨文化溝通能力如今在全球化團隊中被視為真正的關鍵核心能力。",
+      "distractors": [
+        "邊緣專長",
+        "過時技能",
+        "體力負荷"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-024",
+      "word": "Glaubwürdigkeitsverlust",
+      "phonetic": "/ˈɡlaʊ̯pvʏʁdɪçkaɪ̯tsfɛɐ̯ˌlʊst/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "公信力流失；信用破產",
+      "answer": "公信力流失",
+      "example": "Widersprüchliche Aussagen führten bei der Behörde zu einem schweren Glaubwürdigkeitsverlust.",
+      "exampleTranslation": "前後矛盾的說法導致該機關遭遇嚴重的公信力流失。",
+      "distractors": [
+        "聲望飆升",
+        "預算盈餘",
+        "民意支持"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-025",
+      "word": "Entscheidungsträger",
+      "phonetic": "/ɛntˈʃaɪ̯dʊŋsˌtʁɛːɡɐ/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "決策者；掌權決策人物",
+      "answer": "決策者",
+      "example": "Als verantwortlicher Entscheidungsträger muss man auch unpopuläre Maßnahmen sachlich vertreten.",
+      "exampleTranslation": "身為負責任的決策者，即使是不受歡迎的措施也必須理性捍衛。",
+      "distractors": [
+        "旁觀群眾",
+        "基層實習生",
+        "外部記者"
+      ],
+      "tags": [
+        "compound",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-026",
+      "word": "Prämisse",
+      "phonetic": "/pʁɛˈmɪsə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "前提；大前提（邏輯論證）",
+      "answer": "邏輯前提",
+      "example": "Wenn bereits die erste Prämisse fehlerhaft ist, bricht die gesamte Argumentation zusammen.",
+      "exampleTranslation": "如果連第一個邏輯前提就有誤，整套論證就會瓦解。",
+      "distractors": [
+        "附帶例證",
+        "修辭潤飾",
+        "結語致詞"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-027",
+      "word": "Synthese",
+      "phonetic": "/zʏnˈteːzə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "綜合；融合統整；合成",
+      "answer": "綜合統整",
+      "example": "Dem Architekten gelang eine harmonische Synthese aus historischer Fassade und moderner Technik.",
+      "exampleTranslation": "建築師成功實現了歷史立面與現代科技的和諧融合。",
+      "distractors": [
+        "徹底拆解",
+        "單純複製",
+        "兩極對立"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-028",
+      "word": "Dichotomie",
+      "phonetic": "/diçotoˈmiː/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "二分法；兩極對立劃分",
+      "answer": "二分對立",
+      "example": "Die starre Dichotomie zwischen Natur und Kultur wird in der modernen Forschung kritisch gesehen.",
+      "exampleTranslation": "自然與文化之間僵化的二分法在現代研究中受到批判檢視。",
+      "distractors": [
+        "多元光譜",
+        "漸進演變",
+        "有機融合"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-029",
+      "word": "Ambivalenz",
+      "phonetic": "/ambivaˈlɛnts/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "矛盾性；雙重性；愛恨交織",
+      "answer": "矛盾雙重性",
+      "example": "Die Erzählung fängt die innere Ambivalenz der Hauptfigur mit großer sprachlicher Feinheit ein.",
+      "exampleTranslation": "這篇敘事以極為細膩的語言捕捉了主角內心的矛盾雙重性。",
+      "distractors": [
+        "絕對確定性",
+        "單純明快",
+        "毫無猶豫"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-030",
+      "word": "Nuance",
+      "phonetic": "/nyˈɑ̃ːsə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "細微差別；微妙色調／語氣",
+      "answer": "細微差別",
+      "example": "Bei einer guten literarischen Übersetzung darf keine sprachliche Nuance verloren gehen.",
+      "exampleTranslation": "優秀的文學翻譯絕不能遺失任何語言上的細微差別。",
+      "distractors": [
+        "整體大綱",
+        "主要情節",
+        "字數總量"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-031",
+      "word": "Metapher",
+      "phonetic": "/meˈtafɐ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "隱喻；暗喻",
+      "answer": "隱喻",
+      "example": "Die Autorin verwendet das Bild eines brüchigen Damms als eindringliche Metapher für Vertrauen.",
+      "exampleTranslation": "女作者運用脆弱堤防的意象作為信任的深刻隱喻。",
+      "distractors": [
+        "直白定義",
+        "統計表格",
+        "註解編號"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-032",
+      "word": "Rhetorik",
+      "phonetic": "/ʁeˈtoːʁɪk/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "修辭學；演說技巧；話術",
+      "answer": "修辭話術",
+      "example": "Hinter seiner brillanten Rhetorik verbargen sich leider nur wenige konkrete Lösungsvorschläge.",
+      "exampleTranslation": "在他精彩絕倫的修辭背後，很可惜只藏著寥寥無幾的具體解方。",
+      "distractors": [
+        "實質政績",
+        "書面法條",
+        "數據圖表"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-033",
+      "word": "Polemik",
+      "phonetic": "/poˈleːmɪk/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "激烈抨擊；筆戰；煽動性論戰",
+      "answer": "尖銳論戰抨擊",
+      "example": "Statt sachlicher Argumente dominierte in der Talkshow leider eine überzogene Polemik.",
+      "exampleTranslation": "在政論節目中，很可惜取代客觀論點的是過度的尖銳抨擊。",
+      "distractors": [
+        "理性協商",
+        "溫和建言",
+        "中立報導"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-034",
+      "word": "Plädoyer",
+      "phonetic": "/plɛdo̯aˈjeː/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "辯護詞；熱切呼籲與申辯",
+      "answer": "申辯呼籲",
+      "example": "Ihr Essay liest sich als leidenschaftliches Plädoyer für mehr Raum für kulturelle Bildung.",
+      "exampleTranslation": "她的散文讀來如同一篇為文化教育爭取更多空間的熱切呼籲。",
+      "distractors": [
+        "判決書",
+        "起訴狀",
+        "免責聲明"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-035",
+      "word": "Kernaussage",
+      "phonetic": "/ˈkɛʁnˌʔaʊ̯szaːɡə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "核心論述；主旨要義",
+      "answer": "核心主旨",
+      "example": "Trotz vieler literarischer Abschweifungen bleibt die Kernaussage des Werkes stets spürbar.",
+      "exampleTranslation": "儘管有許多文學筆法的枝節旁逸，作品的核心主旨仍始終清晰可感。",
+      "distractors": [
+        "頁碼編排",
+        "出版序言",
+        "錯字勘誤"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-036",
+      "word": "Anspielung",
+      "phonetic": "/ˈanˌʃpiːlʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "影射；暗指；典故暗示",
+      "answer": "暗指影射",
+      "example": "Nur aufmerksame Leser bemerken die ironische Anspielung auf das berühmte Drama von Goethe.",
+      "exampleTranslation": "唯有細心的讀者才會察覺其中對歌德名劇的諷刺暗指。",
+      "distractors": [
+        "直接引文",
+        "明確宣告",
+        "逐字抄錄"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-037",
+      "word": "Zäsur",
+      "phonetic": "/tsɛˈzuːɐ̯/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "歷史轉折點；分水嶺；詩律停頓",
+      "answer": "歷史分水嶺",
+      "example": "Der Fall der Berliner Mauer im Jahr 1989 bildete eine tiefgreifende historische Zäsur.",
+      "exampleTranslation": "一九八九年柏林圍牆倒塌構成了一道深刻的歷史分水嶺。",
+      "distractors": [
+        "緩慢延續",
+        "例行週期",
+        "平淡過渡"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-038",
+      "word": "Legitimation",
+      "phonetic": "/leɡitimaˈtsjoːn/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "正當性；合法性依據",
+      "answer": "正當性依據",
+      "example": "Demokratische Institutionen beziehen ihre politische Legitimation aus freien und geheimen Wahlen.",
+      "exampleTranslation": "民主機構的政治正當性源自自由且秘密的選舉。",
+      "distractors": [
+        "財政收入",
+        "媒體曝光",
+        "軍事力量"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-039",
+      "word": "Souveränität",
+      "phonetic": "/zuvəʁɛniˈtɛːt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "主權；從容自信的氣度",
+      "answer": "主權從容氣度",
+      "example": "Mit bemerkenswerter Souveränität beantwortete die Ministerin selbst provokante Fragen der Presse.",
+      "exampleTranslation": "女部長以令人讚嘆的從容氣度回應了媒體甚至帶有挑釁的提問。",
+      "distractors": [
+        "慌張失措",
+        "盲從附和",
+        "自我懷疑"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-040",
+      "word": "Resilienz",
+      "phonetic": "/ʁeziˈljɛnts/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "韌性；復原力；抗逆力",
+      "answer": "韌性復原力",
+      "example": "Vielfältige Lieferketten erhöhen die wirtschaftliche Resilienz gegenüber unerwarteten Krisen.",
+      "exampleTranslation": "多元化的供應鏈能提高經濟面對突發危機時的韌性。",
+      "distractors": [
+        "脆弱性",
+        "依賴度",
+        "停滯期"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-041",
+      "word": "erörtern",
+      "phonetic": "/ɛɐ̯ˈʔœʁtɐn/",
+      "partOfSpeech": "v.",
+      "translation": "深入探討；剖析討論",
+      "answer": "深入探討",
+      "example": "Auf dem Symposium wollen Fachleute die ethischen Grenzen der Gentechnik ausführlich erörtern.",
+      "exampleTranslation": "在研討會上，專家們想詳盡探討基因工程的倫理界線。",
+      "distractors": [
+        "一筆帶過",
+        "刻意迴避",
+        "草率否決"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-042",
+      "word": "reflektieren",
+      "phonetic": "/ʁeflɛkˈtiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "深刻反思；折射反映",
+      "answer": "反思反映",
+      "example": "Wer Verantwortung trägt, sollte das eigene Handeln regelmäßig selbstkritisch reflektieren.",
+      "exampleTranslation": "身負重任者應該定期以自我批判的態度反思自身作為。",
+      "distractors": [
+        "盲目重複",
+        "立刻遺忘",
+        "推託責怪"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-043",
+      "word": "untermauern",
+      "phonetic": "/ʊntɐˈmaʊ̯ɐn/",
+      "partOfSpeech": "v.",
+      "translation": "以論據夯實支持；佐證鞏固",
+      "answer": "佐證夯實",
+      "example": "Die Historikerin konnte ihre gewagte Deutung mit bislang unbekannten Briefen untermauern.",
+      "exampleTranslation": "這位女歷史學家能以迄今鮮為人知的書信來佐證她大膽的詮釋。",
+      "distractors": [
+        "削弱動搖",
+        "徹底撤回",
+        "隨意改編"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-044",
+      "word": "entkräften",
+      "phonetic": "/ɛntˈkʁɛftn̩/",
+      "partOfSpeech": "v.",
+      "translation": "駁倒消除（指控／論據）；使精疲力竭",
+      "answer": "駁倒化解",
+      "example": "Mit transparenten Prüfberichten ließ sich der schwerwiegende Vorwurf rasch entkräften.",
+      "exampleTranslation": "憑藉透明的查核報告，這項嚴重指控迅速被駁倒化解。",
+      "distractors": [
+        "加以坐實",
+        "火上加油",
+        "默認承認"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-045",
+      "word": "anknüpfen",
+      "phonetic": "/ˈanˌknʏpfn̩/",
+      "partOfSpeech": "v.",
+      "translation": "銜接延續（an + A）；接續討論",
+      "answer": "銜接延續",
+      "example": "An die klugen Bemerkungen meiner Vorrednerin möchte ich unmittelbar anknüpfen.",
+      "exampleTranslation": "我想直接銜接前一位女講者的精闢見解繼續談。",
+      "distractors": [
+        "徹底割裂",
+        "中斷結束",
+        "離題岔開"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-046",
+      "word": "abgrenzen",
+      "phonetic": "/ˈapˌɡʁɛntsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "劃清界線；區隔開來",
+      "answer": "劃清界線",
+      "example": "Im Theorieteil muss man den Begriff sauber von verwandten Konzepten abgrenzen.",
+      "exampleTranslation": "這個術語在理論章節中必須與相近概念清楚劃分界線。",
+      "distractors": [
+        "模糊界線",
+        "隨意混用",
+        "完全等同"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-047",
+      "word": "verankern",
+      "phonetic": "/fɛɐ̯ˈʔaŋkɐn/",
+      "partOfSpeech": "v.",
+      "translation": "牢固確立；明文載入（制度／法條）",
+      "answer": "確立載入",
+      "example": "Die Koalition will den Schutz der Kinderrechte dauerhaft im Grundgesetz verankern.",
+      "exampleTranslation": "執政聯盟希望將兒童權利保障永久確立載入基本法中。",
+      "distractors": [
+        "臨時刪除",
+        "口頭擱置",
+        "任意鬆動"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-048",
+      "word": "aushöhlen",
+      "phonetic": "/ˈaʊ̯sˌhøːlən/",
+      "partOfSpeech": "v.",
+      "translation": "掏空；架空；從內部削弱",
+      "answer": "掏空架空",
+      "example": "Zahlreiche Ausnahmeregelungen können den ursprünglichen Sinn eines Gesetzes schleichend aushöhlen.",
+      "exampleTranslation": "繁多的例外條款可能會逐漸掏空一部法律的原始立法精神。",
+      "distractors": [
+        "充實補強",
+        "嚴格落實",
+        "擴大保障"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-049",
+      "word": "entschärfen",
+      "phonetic": "/ɛntˈʃɛʁfn̩/",
+      "partOfSpeech": "v.",
+      "translation": "緩和化解（危機／衝突）；拆除引信",
+      "answer": "緩和化解",
+      "example": "Durch geschickte Vermittlung konnte die Diplomatin den drohenden Handelskonflikt entschärfen.",
+      "exampleTranslation": "透過巧妙斡旋，這位女外交官成功化解了迫在眉睫的貿易衝突。",
+      "distractors": [
+        "激化升級",
+        "刻意挑起",
+        "放任延燒"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-050",
+      "word": "zuspitzen",
+      "phonetic": "/ˈtsuːˌʃpɪtsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "使尖銳化；使惡化激化（sich）；精煉點出",
+      "answer": "激化尖銳化",
+      "example": "Ohne rechtzeitige Reformen dürfte sich der Fachkräftemangel im Gesundheitswesen weiter zuspitzen.",
+      "exampleTranslation": "若缺乏及時改革，醫療領域的專業人力荒恐怕會進一步惡化激化。",
+      "distractors": [
+        "自然緩解",
+        "徹底消弭",
+        "恢復平靜"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-051",
+      "word": "untergraben",
+      "phonetic": "/ʊntɐˈɡʁaːbn̩/",
+      "partOfSpeech": "v.",
+      "translation": "暗中破壞；動搖侵蝕（信任／權威）",
+      "answer": "動搖侵蝕",
+      "example": "Korruption kann das Vertrauen der Bevölkerung in demokratische Verfahren nachhaltig untergraben.",
+      "exampleTranslation": "貪腐會深遠動搖民眾對民主程序的信任。",
+      "distractors": [
+        "穩固支撐",
+        "誠實建立",
+        "公開捍衛"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-052",
+      "word": "vorantreiben",
+      "phonetic": "/foˈʁanˌtʁaɪ̯bn̩/",
+      "partOfSpeech": "v.",
+      "translation": "大力推進；加速推動",
+      "answer": "大力推進",
+      "example": "Mit vereinten Kräften wollen die Länder den Ausbau schneller Glasfasernetze vorantreiben.",
+      "exampleTranslation": "各邦希望同心協力大力推進高速光纖網路的建設。",
+      "distractors": [
+        "刻意拖延",
+        "喊停封存",
+        "原路退回"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-053",
+      "word": "bewerkstelligen",
+      "phonetic": "/bəˈvɛʁkʃtɛlɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "設法辦成；完成棘手任務",
+      "answer": "設法達成",
+      "example": "Die Umstellung des gesamten Betriebs innerhalb eines Monats ließ sich kaum bewerkstelligen.",
+      "exampleTranslation": "要在一個月內完成整座工廠的系統轉換幾乎難以辦成。",
+      "distractors": [
+        "輕易放棄",
+        "從未嘗試",
+        "交由他人"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-054",
+      "word": "ausschöpfen",
+      "phonetic": "/ˈaʊ̯sˌʃœpfn̩/",
+      "partOfSpeech": "v.",
+      "translation": "充分發揮；用盡（潛力／資源）",
+      "answer": "充分發揮",
+      "example": "Viele Betriebe können das volle Potenzial der Digitalisierung bislang nicht vollständig ausschöpfen.",
+      "exampleTranslation": "許多企業至今仍未能完全發揮數位化的全部潛力。",
+      "distractors": [
+        "閒置浪費",
+        "刻意保留",
+        "提前終止"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-055",
+      "word": "einbüßen",
+      "phonetic": "/ˈaɪ̯nˌbyːsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "喪失；蒙受損失（信譽／優勢）",
+      "answer": "喪失折損",
+      "example": "Durch wiederholte Lieferverzögerungen könnte der Hersteller rasch seinen guten Ruf einbüßen.",
+      "exampleTranslation": "因一再延遲交貨，製造商可能會迅速喪失其良好聲譽。",
+      "distractors": [
+        "額外贏得",
+        "穩健累積",
+        "加倍收回"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-056",
+      "word": "verkennen",
+      "phonetic": "/fɛɐ̯ˈkɛnən/",
+      "partOfSpeech": "v.",
+      "translation": "誤判；低估忽視（風險／價值）",
+      "answer": "誤判低估",
+      "example": "Bei aller Euphorie über neue Technologien sollte man die sozialen Folgen nicht verkennen.",
+      "exampleTranslation": "在對新科技一片樂觀之餘，不該低估其帶來的社會後果。",
+      "distractors": [
+        "精準洞察",
+        "高度重視",
+        "徹底掌握"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-057",
+      "word": "entziehen",
+      "phonetic": "/ɛntˈtsiːən/",
+      "partOfSpeech": "v.",
+      "translation": "剝奪撤銷；逃避（sich + D）",
+      "answer": "剝奪迴避",
+      "example": "Kein großes Unternehmen sollte sich seiner ökologischen Verantwortung dauerhaft entziehen können.",
+      "exampleTranslation": "任何大型企業都不該能夠長期逃避自身的生態責任。",
+      "distractors": [
+        "主動承擔",
+        "熱心履行",
+        "慷慨賦予"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-058",
+      "word": "würdigen",
+      "phonetic": "/ˈvʏʁdɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "高度評價；表彰肯定",
+      "answer": "表彰肯定",
+      "example": "In ihrer Festrede wollte die Präsidentin das Lebenswerk der Übersetzerin angemessen würdigen.",
+      "exampleTranslation": "女校長想在慶典致詞中對這位譯者的畢生志業給予恰如其分的表彰。",
+      "distractors": [
+        "貶低輕視",
+        "嚴厲譴責",
+        "隻字未提"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-059",
+      "word": "anprangern",
+      "phonetic": "/ˈanˌpʁaŋɐn/",
+      "partOfSpeech": "v.",
+      "translation": "公開譴責；嚴詞揭露弊端",
+      "answer": "公開揭露譴責",
+      "example": "Investigative Journalisten wollen Missstände in internationalen Lieferketten mutig anprangern.",
+      "exampleTranslation": "調查記者勇於公開揭露並譴責國際供應鏈中的弊端。",
+      "distractors": [
+        "粉飾太平",
+        "私下包庇",
+        "大力頌揚"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-060",
+      "word": "verharmlosen",
+      "phonetic": "/fɛɐ̯ˈhaʁmloːzn̩/",
+      "partOfSpeech": "v.",
+      "translation": "輕描淡寫；淡化嚴重性",
+      "answer": "淡化輕描淡寫",
+      "example": "Angesichts klarer Messdaten darf niemand die Gefahren extremer Hitzewellen verharmlosen.",
+      "exampleTranslation": "面對明確的測量數據，任何人都不應淡化極端熱浪的危險性。",
+      "distractors": [
+        "嚴肅警覺",
+        "危言聳聽",
+        "如實呈現"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-061",
+      "word": "instrumentalisieren",
+      "phonetic": "/ɪnstʁumɛntaliˈziːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "工具化；操弄利用",
+      "answer": "操弄工具化",
+      "example": "Kulturelle Feste sollten Menschen verbinden und sich nicht für politische Zwecke instrumentalisieren lassen.",
+      "exampleTranslation": "文化慶典應該連結人心，而非淪為政治目的的操弄工具。",
+      "distractors": [
+        "尊重保護",
+        "獨立自主",
+        "無私奉獻"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-062",
+      "word": "legitimieren",
+      "phonetic": "/leɡitiˈmiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "賦予正當性；使合法化",
+      "answer": "賦予正當性",
+      "example": "Selbst ein guter Zweck kann demokratisch bedenkliche Mittel niemals nachträglich legitimieren.",
+      "exampleTranslation": "即使是良善的目的，也絕不能事後為民主上令人憂慮的手段賦予正當性。",
+      "distractors": [
+        "宣告違法",
+        "公開撤銷",
+        "徹底質疑"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-063",
+      "word": "manifestieren",
+      "phonetic": "/manifɛsˈtiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "具體顯現（sich）；明確表現出來",
+      "answer": "具體顯現",
+      "example": "Strukturelle Probleme können sich in einer Wirtschaftskrise besonders drastisch manifestieren.",
+      "exampleTranslation": "結構性問題在經濟危機期間往往會以特別劇烈的方式顯現出來。",
+      "distractors": [
+        "悄然消散",
+        "完全隱藏",
+        "憑空消失"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-064",
+      "word": "etablieren",
+      "phonetic": "/etaˈbliːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "確立建立；站穩腳跟（sich）",
+      "answer": "確立立足",
+      "example": "Das junge Forschungszentrum konnte sich rasch als führende Adresse in Europa etablieren.",
+      "exampleTranslation": "這座年輕的研究中心迅速在歐洲確立了領先地位。",
+      "distractors": [
+        "黯然退場",
+        "被迫解散",
+        "暫時試辦"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-065",
+      "word": "revidieren",
+      "phonetic": "/ʁeviˈdiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "修正；重新審訂；推翻原判",
+      "answer": "修正重審",
+      "example": "Aufgrund neuer archäologischer Funde mussten Historiker ihre bisherige Datierung revidieren.",
+      "exampleTranslation": "根據新的考古發現，歷史學家不得不修正原先的年代判定。",
+      "distractors": [
+        "死守不改",
+        "直接照搬",
+        "永久封存"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-066",
+      "word": "antizipieren",
+      "phonetic": "/antitsiˈpiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "預見；提前預判",
+      "answer": "提前預見",
+      "example": "Weitsichtige Stadtplanung versucht, den Mobilitätsbedarf der nächsten Jahrzehnte früh zu antizipieren.",
+      "exampleTranslation": "具遠見的都市規劃試圖及早預見未來數十年的移動需求。",
+      "distractors": [
+        "事後追悔",
+        "盲目反應",
+        "回顧過去"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-067",
+      "word": "bündeln",
+      "phonetic": "/ˈbʏndl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "匯聚整合；集中（資源／力量）",
+      "answer": "匯聚整合",
+      "example": "Um schneller voranzukommen, wollen drei Hochschulen ihre Forschungsressourcen künftig bündeln.",
+      "exampleTranslation": "為了更快推進，三所大學未來打算匯聚整合彼此的研究資源。",
+      "distractors": [
+        "各自拆散",
+        "平均稀釋",
+        "逐項刪減"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-068",
+      "word": "verlagern",
+      "phonetic": "/fɛɐ̯ˈlaːɡɐn/",
+      "partOfSpeech": "v.",
+      "translation": "轉移；重心移轉",
+      "answer": "重心轉移",
+      "example": "Der Güterverkehr sollte sich langfristig stärker von der Straße auf die Schiene verlagern.",
+      "exampleTranslation": "貨運從長遠來看應該更大幅度從公路轉移到鐵路。",
+      "distractors": [
+        "原地停擺",
+        "徹底中斷",
+        "全面禁運"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-069",
+      "word": "ausloten",
+      "phonetic": "/ˈaʊ̯sˌloːtn̩/",
+      "partOfSpeech": "v.",
+      "translation": "試探摸清（可能性／底線）；測深",
+      "answer": "探測摸清",
+      "example": "In vertraulichen Vorgesprächen wollen beide Seiten zunächst mögliche Kompromisse ausloten.",
+      "exampleTranslation": "在保密的會前協商中，雙方想先探測各種可能的妥協空間。",
+      "distractors": [
+        "強硬下令",
+        "公開決裂",
+        "拒絕溝通"
+      ],
+      "tags": [
+        "idiomatic",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-070",
+      "word": "nachvollziehen",
+      "phonetic": "/ˈnaːxfɔlˌtsiːən/",
+      "partOfSpeech": "v.",
+      "translation": "設身處地理解；推演還原",
+      "answer": "深入理解推演",
+      "example": "Anhand der erhaltenen Skizzen lässt sich der kreative Prozess der Künstlerin genau nachvollziehen.",
+      "exampleTranslation": "透過留存下來的草圖，可以細緻推演還原這位女藝術家的創作歷程。",
+      "distractors": [
+        "徹底遺忘",
+        "拒絕傾聽",
+        "任意篡改"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-071",
+      "word": "trügerisch",
+      "phonetic": "/ˈtʁyːɡəʁɪʃ/",
+      "partOfSpeech": "adj.",
+      "translation": "具有欺騙性的；虛假靠不住的",
+      "answer": "虛假迷惑的",
+      "example": "Die scheinbare Ruhe vor dem wirtschaftlichen Abschwung erwies sich rasch als trügerisch.",
+      "exampleTranslation": "經濟衰退前看似平靜的表象很快就證明是具有欺騙性的。",
+      "distractors": [
+        "堅不可摧的",
+        "貨真價實的",
+        "一目了然的"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-072",
+      "word": "fadenscheinig",
+      "phonetic": "/ˈfaːdn̩ˌʃaɪ̯nɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "牽強蹩腳的（藉口）；磨薄透光的",
+      "answer": "牽強蹩腳的",
+      "example": "Die vorgebrachte Begründung für die verspätete Offenlegung wirkte auf viele Beobachter fadenscheinig.",
+      "exampleTranslation": "針對延遲公開資訊所提出的理由，在許多觀察者看來相當牽強。",
+      "distractors": [
+        "無懈可擊的",
+        "誠懇動人的",
+        "詳盡周延的"
+      ],
+      "tags": [
+        "idiomatic",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-073",
+      "word": "bahnbrechend",
+      "phonetic": "/ˈbaːnˌbʁɛçn̩t/",
+      "partOfSpeech": "adj.",
+      "translation": "劃時代的；開天闢地的",
+      "answer": "劃時代的",
+      "example": "Die Entdeckung der neuen Impfstoffplattform war für die moderne Medizin geradezu bahnbrechend.",
+      "exampleTranslation": "新型疫苗平台的發現對現代醫學而言簡直是劃時代的突破。",
+      "distractors": [
+        "循規蹈矩的",
+        "微不足道的",
+        "陳舊落伍的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-074",
+      "word": "gravierend",
+      "phonetic": "/ɡʁaˈviːʁənt/",
+      "partOfSpeech": "adj.",
+      "translation": "極其嚴重的；重大的",
+      "answer": "極其嚴重的",
+      "example": "Die Folgen einer jahrelangen Unterfinanzierung der Schulen sind gesellschaftlich ausgesprochen gravierend.",
+      "exampleTranslation": "學校長年經費不足所帶來的社會後果極其嚴重。",
+      "distractors": [
+        "無傷大雅的",
+        "輕微短暫的",
+        "令人愉悅的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-075",
+      "word": "prekär",
+      "phonetic": "/pʁeˈkɛːɐ̯/",
+      "partOfSpeech": "adj.",
+      "translation": "岌岌可危的；不穩定的；窘迫的",
+      "answer": "岌岌可危的",
+      "example": "Trotz Vollzeitbeschäftigung bleibt die finanzielle Lage vieler Alleinerziehender weiterhin prekär.",
+      "exampleTranslation": "儘管有全職工作，許多單親家長的財務處境依然不穩定且窘迫。",
+      "distractors": [
+        "寬裕優渥的",
+        "安穩無虞的",
+        "蒸蒸日上的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-076",
+      "word": "substanziell",
+      "phonetic": "/zʊpstanˈtsjɛl/",
+      "partOfSpeech": "adj.",
+      "translation": "實質性的；根本重大的",
+      "answer": "實質重大的",
+      "example": "Die bisherigen Reformvorschläge verändern das Grundproblem leider nicht wirklich substanziell.",
+      "exampleTranslation": "目前的改革提案很可惜並未真正實質性地改變根本問題。",
+      "distractors": [
+        "純屬表面的",
+        "無足輕重的",
+        "裝飾點綴的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-077",
+      "word": "pointiert",
+      "phonetic": "/po̯ɛnˈtiːɐ̯t/",
+      "partOfSpeech": "adj.",
+      "translation": "犀利精闢的；一針見血的",
+      "answer": "犀利一針見血的",
+      "example": "In ihrer Kolumne kommentiert die Autorin aktuelle politische Debatten stets geistreich und pointiert.",
+      "exampleTranslation": "這位女作家在專欄中評論時事政治辯論時總是機智又一針見血。",
+      "distractors": [
+        "平淡無奇的",
+        "語焉不詳的",
+        "冗長拖沓的"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-078",
+      "word": "nuanciert",
+      "phonetic": "/nyɑ̃ˈsiːɐ̯t/",
+      "partOfSpeech": "adj.",
+      "translation": "細膩分明有層次的；不偏頗的",
+      "answer": "細膩有層次的",
+      "example": "Gerade bei historischen Konflikten sollte eine Dokumentation möglichst differenziert und nuanciert bleiben.",
+      "exampleTranslation": "尤其是面對歷史衝突，紀錄片應該盡可能保持細緻且具層次的視角。",
+      "distractors": [
+        "非黑即白的",
+        "粗略武斷的",
+        "片面極端的"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-079",
+      "word": "unverrückbar",
+      "phonetic": "/ˈʊnfɛɐ̯ˌʁʏkbaːɐ̯/",
+      "partOfSpeech": "adj.",
+      "translation": "不可動搖的；堅定不移的",
+      "answer": "不可動搖的",
+      "example": "Die Menschenwürde gilt in der demokratischen Verfassung als absolut unverrückbar.",
+      "exampleTranslation": "人性尊嚴在民主憲法中被視為絕對不可動搖的原則。",
+      "distractors": [
+        "隨時可變的",
+        "搖擺不定的",
+        "模糊鬆散的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-080",
+      "word": "verheerend",
+      "phonetic": "/fɛɐ̯ˈheːʁənt/",
+      "partOfSpeech": "adj.",
+      "translation": "毀滅性的；災難性的",
+      "answer": "毀滅性的",
+      "example": "Für die Küstenregion waren die ökologischen Folgen der Ölkatastrophe schlichtweg verheerend.",
+      "exampleTranslation": "對沿海地區而言，漏油災難帶來的生態後果簡直是毀滅性的。",
+      "distractors": [
+        "大有裨益的",
+        "微乎其微的",
+        "可忽略不計的"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-081",
+      "word": "weitsichtig",
+      "phonetic": "/ˈvaɪ̯tˌzɪçtɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "有遠見的；高瞻遠矚的；遠視的",
+      "answer": "有遠見的",
+      "example": "Das frühzeitige Anlegen städtischer Wasserrückhaltebecken erwies sich im Rückblick als überaus weitsichtig.",
+      "exampleTranslation": "回頭來看，及早興建都市滯洪池被證明極具遠見。",
+      "distractors": [
+        "短視近利的",
+        "草率盲目的",
+        "後知後覺的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-082",
+      "word": "kurzsichtig",
+      "phonetic": "/ˈkʊʁtsˌzɪçtɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "短視近利的；近視的",
+      "answer": "短視近利的",
+      "example": "Ausgerechnet bei Bildung und Forschung zu sparen, halten viele Ökonomen für äußerst kurzsichtig.",
+      "exampleTranslation": "偏偏在教育與研究上削減預算，許多經濟學家認為極為短視。",
+      "distractors": [
+        "深謀遠慮的",
+        "高瞻遠矚的",
+        "穩健長遠的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-083",
+      "word": "abwegig",
+      "phonetic": "/ˈapˌveːɡɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "荒謬離譜的；離題偏頗的",
+      "answer": "荒謬離譜的",
+      "example": "Was vor zwanzig Jahren noch völlig abwegig erschien, ist heute technischer Alltag.",
+      "exampleTranslation": "二十年前看來完全荒謬離譜的事，如今已成為科技日常。",
+      "distractors": [
+        "理所當然的",
+        "顯而易見的",
+        "再平常不過的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-084",
+      "word": "unerlässlich",
+      "phonetic": "/ˈʊnʔɛɐ̯ˌlɛslɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "必不可少的；極為必需的",
+      "answer": "必不可少的",
+      "example": "Für eine gelingende Integration sind offene Begegnungsräume im Stadtteil absolut unerlässlich.",
+      "exampleTranslation": "為了實現成功的融合，社區中開放的交流空間是絕對必不可少的。",
+      "distractors": [
+        "無關痛癢的",
+        "純屬多餘的",
+        "可有可無的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-085",
+      "word": "vielschichtig",
+      "phonetic": "/ˈfiːlˌʃɪçtɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "多層次的；錯綜複雜豐富的",
+      "answer": "多層次豐富的",
+      "example": "Die Ursachen für politische Verdrossenheit sind historisch gewachsen und ausgesprochen vielschichtig.",
+      "exampleTranslation": "政治冷感的成因是歷史累積的，而且極為多層次且錯綜複雜。",
+      "distractors": [
+        "單一扁平的",
+        "淺薄直白的",
+        "一目了然的"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-086",
+      "word": "eindringlich",
+      "phonetic": "/ˈaɪ̯nˌdʁɪŋlɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "語重心長的；迫切深刻的；震撼人心的",
+      "answer": "迫切深刻的",
+      "example": "Der Klimabericht warnt die internationale Gemeinschaft ungewöhnlich eindringlich vor weiterem Zögern.",
+      "exampleTranslation": "這份氣候報告以異常迫切深刻的語氣警告國際社會切勿再猶豫不決。",
+      "distractors": [
+        "輕描淡寫的",
+        "漫不經心的",
+        "輕鬆戲謔的"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-087",
+      "word": "stillschweigend",
+      "phonetic": "/ˈʃtɪlˌʃvaɪ̯ɡn̩t/",
+      "partOfSpeech": "adj.",
+      "translation": "默許的；心照不宣的；不言自明的",
+      "answer": "默許心照不宣的",
+      "example": "Über Jahrzehnte hinweg wurden diese ungeschriebenen Regeln im Verein stillschweigend akzeptiert.",
+      "exampleTranslation": "數十年來，協會裡這些不成文規定一直被心照不宣地默許接受。",
+      "distractors": [
+        "公開抗議的",
+        "明文公告的",
+        "大張旗鼓的"
+      ],
+      "tags": [
+        "idiomatic",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-088",
+      "word": "unweigerlich",
+      "phonetic": "/ʊnˈvaɪ̯ɡɐlɪç/",
+      "partOfSpeech": "adv.",
+      "translation": "無可避免地；勢必",
+      "answer": "無可避免地",
+      "example": "Wer Warnzeichen im Betrieb dauerhaft ignoriert, gerät früher oder später unweigerlich in eine Krise.",
+      "exampleTranslation": "若長期忽視企業內部的警訊，遲早勢必陷入危機。",
+      "distractors": [
+        "極不可能地",
+        "純屬偶然地",
+        "幸運避開地"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-089",
+      "word": "schlechthin",
+      "phonetic": "/ʃlɛçtˈhɪn/",
+      "partOfSpeech": "adv.",
+      "translation": "堪稱典範；簡直就是；絕對地",
+      "answer": "堪稱簡直就是",
+      "example": "Die Berliner Philharmoniker gelten weltweit als das Orchester schlechthin für romantische Sinfonik.",
+      "exampleTranslation": "柏林愛樂在全球被公認為浪漫派交響樂堪稱典範的頂尖樂團。",
+      "distractors": [
+        "勉強算得上",
+        "偶爾客串的",
+        "幾乎不算是"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-090",
+      "word": "geradezu",
+      "phonetic": "/ɡəˈʁaːdəˌtsuː/",
+      "partOfSpeech": "adv.",
+      "translation": "簡直；幾乎可說是",
+      "answer": "簡直幾乎",
+      "example": "Die Geschwindigkeit des technologischen Umbruchs wirkt auf viele Branchen geradezu atemberaubend.",
+      "exampleTranslation": "科技變革的速度對許多產業而言簡直令人屏息。",
+      "distractors": [
+        "絲毫不",
+        "幾乎沒有",
+        "恰恰相反"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-091",
+      "word": "allenfalls",
+      "phonetic": "/ˈalənˌfals/",
+      "partOfSpeech": "adv.",
+      "translation": "頂多；至多；充其量",
+      "answer": "頂多充其量",
+      "example": "Diese kurzfristige Maßnahme kann das strukturelle Problem allenfalls vorübergehend mildern.",
+      "exampleTranslation": "這項短期措施充其量頂多只能暫時緩和結構性問題。",
+      "distractors": [
+        "至少起碼",
+        "徹底根除",
+        "遠遠超出"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-092",
+      "word": "keinesfalls",
+      "phonetic": "/ˈkaɪ̯nəsˌfals/",
+      "partOfSpeech": "adv.",
+      "translation": "絕不；無論如何都不",
+      "answer": "絕不無論如何不",
+      "example": "Die Sicherheit der Patienten darf unter wirtschaftlichem Druck keinesfalls gefährdet werden.",
+      "exampleTranslation": "病患的安全絕不可在經濟壓力之下受到危害。",
+      "distractors": [
+        "理所當然地",
+        "隨時隨地地",
+        "視情況偶爾"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-093",
+      "word": "nichtsdestotrotz",
+      "phonetic": "/nɪçtsdɛstoˈtʁɔts/",
+      "partOfSpeech": "adv.",
+      "translation": "儘管如此；雖然那樣依然",
+      "answer": "儘管如此依然",
+      "example": "Der Weg zu einer klimaneutralen Industrie ist steinig; nichtsdestotrotz bleibt er alternativlos.",
+      "exampleTranslation": "通往氣候中和工業的道路崎嶇難行；儘管如此它依然別無選擇。",
+      "distractors": [
+        "因此自然而然",
+        "正因為這樣",
+        "換言之也就是"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-094",
+      "word": "gewissermaßen",
+      "phonetic": "/ɡəˈvɪsɐˌmaːsn̩/",
+      "partOfSpeech": "adv.",
+      "translation": "在某種意義上；某種程度上可說是",
+      "answer": "某種意義上",
+      "example": "Die kleine Buchhandlung dient dem ganzen Viertel gewissermaßen als kulturelles Wohnzimmer.",
+      "exampleTranslation": "這間小書店在某種意義上成為整個街區的文化客廳。",
+      "distractors": [
+        "嚴格依法地",
+        "絕無可能地",
+        "完全相反地"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-095",
+      "word": "schlichtweg",
+      "phonetic": "/ˈʃlɪçtˌvɛk/",
+      "partOfSpeech": "adv.",
+      "translation": "簡直；乾脆；純粹就是",
+      "answer": "簡直純粹就是",
+      "example": "Ohne verlässliche Quellen ist eine solche Behauptung im Journalismus schlichtweg unhaltbar.",
+      "exampleTranslation": "沒有可靠消息來源的話，這樣的主張在新聞界簡直站不住腳。",
+      "distractors": [
+        "勉強可行地",
+        "稍微有些地",
+        "部分合理地"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-096",
+      "word": "mitunter",
+      "phonetic": "/mɪtˈʔʊntɐ/",
+      "partOfSpeech": "adv.",
+      "translation": "有時；偶爾（書面語）",
+      "answer": "有時偶爾",
+      "example": "Hinter scheinbar nüchternen Gesetzestexten verbergen sich mitunter heftige gesellschaftliche Kämpfe.",
+      "exampleTranslation": "看似冷靜枯燥的法律條文背後，有時隱藏著激烈的社會角力。",
+      "distractors": [
+        "永遠恆常",
+        "絕無僅有",
+        "毫無例外"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-097",
+      "word": "zusehends",
+      "phonetic": "/ˈtsuːˌzeːənts/",
+      "partOfSpeech": "adv.",
+      "translation": "肉眼可見地；越來越明顯地",
+      "answer": "越來越明顯地",
+      "example": "Unter dem Einfluss trockener Sommer verändern sich die heimischen Wälder zusehends.",
+      "exampleTranslation": "在乾燥夏季的影響下，本土森林正肉眼可見地迅速改變。",
+      "distractors": [
+        "毫無察覺地",
+        "停滯靜止地",
+        "緩慢復原地"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-098",
+      "word": "gleichsam",
+      "phonetic": "/ˈɡlaɪ̯çzaːm/",
+      "partOfSpeech": "adv.",
+      "translation": "彷彿；宛如；猶如（高雅書面語）",
+      "answer": "彷彿宛如",
+      "example": "Das alte Tagebuch öffnet dem Leser gleichsam ein Fenster in eine längst vergangene Welt.",
+      "exampleTranslation": "這本舊日記彷彿為讀者開啟了一扇通往早已逝去世界的窗。",
+      "distractors": [
+        "截然不同地",
+        "嚴格禁止地",
+        "反覆否定地"
+      ],
+      "tags": [
+        "literary",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-099",
+      "word": "mutmaßlich",
+      "phonetic": "/ˈmuːtˌmaːslɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "推定的；疑似的；據推測的",
+      "answer": "疑似推定的",
+      "example": "Solange kein Urteil vorliegt, gilt der Verdächtige rechtlich lediglich als mutmaßlich verantwortlich.",
+      "exampleTranslation": "在判決尚未出爐前，該嫌疑人在法律上僅被視為疑似涉案。",
+      "distractors": [
+        "確鑿定罪的",
+        "完全清白的",
+        "早已證實的"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    },
+    {
+      "id": "de-lv10-100",
+      "word": "vorbehaltlich",
+      "phonetic": "/foːɐ̯bəˈhaltlɪç/",
+      "partOfSpeech": "prep.",
+      "translation": "以…為前提保留條件；尚待…（+ Genitiv）",
+      "answer": "保留條件尚待",
+      "example": "Der Vertrag tritt vorbehaltlich der endgültigen Zustimmung des Aufsichtsrats im Juli in Kraft.",
+      "exampleTranslation": "這份合約在保留監事會最終核准的前提下於七月生效。",
+      "distractors": [
+        "無條件立即",
+        "正式廢止後",
+        "完全無視於"
+      ],
+      "tags": [
+        "discourse",
+        "c1+"
+      ]
+    }
+  ]
+}

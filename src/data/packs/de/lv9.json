@@ -1,0 +1,1969 @@
+{
+  "id": "builtin-de-lv9",
+  "language": "de",
+  "name": "德語 Goethe C1 基礎（Lv.9）",
+  "description": "TestDaF 學術德語、實證研究方法與精準動詞副詞字彙",
+  "levelTier": 9,
+  "entries": [
+    {
+      "id": "de-lv9-001",
+      "word": "Hypothese",
+      "phonetic": "/hypoˈteːzə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "假設；研究假說",
+      "answer": "研究假說",
+      "example": "Die aufgestellte Hypothese muss nun in einem Langzeitexperiment geprüft werden.",
+      "exampleTranslation": "所提出的研究假說如今必須在長期實驗中接受檢驗。",
+      "distractors": [
+        "實驗器材",
+        "文獻引用",
+        "樣本誤差"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-002",
+      "word": "Fragestellung",
+      "phonetic": "/ˈfʁaːɡəˌʃtɛlʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "研究問題；提問方向",
+      "answer": "研究問題",
+      "example": "Zu Beginn einer Masterarbeit sollte die zentrale Fragestellung präzise eingegrenzt werden.",
+      "exampleTranslation": "碩士論文開頭應該精確界定核心研究問題。",
+      "distractors": [
+        "參考書目",
+        "致謝辭句",
+        "口試成績"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-003",
+      "word": "Stichprobe",
+      "phonetic": "/ˈʃtɪçˌpʁoːbə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "抽樣樣本；隨機抽查",
+      "answer": "抽樣樣本",
+      "example": "Eine zu kleine Stichprobe verringert die Aussagekraft einer empirischen Untersuchung.",
+      "exampleTranslation": "過小的抽樣樣本會降低實證研究的說服力。",
+      "distractors": [
+        "母體全數",
+        "圖表標題",
+        "理論框架"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-004",
+      "word": "Erhebung",
+      "phonetic": "/ɛɐ̯ˈheːbʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "資料蒐集調查；徵收；隆起",
+      "answer": "資料調查",
+      "example": "Die statistische Erhebung zum Pendelverhalten dauerte insgesamt acht Monate.",
+      "exampleTranslation": "針對通勤行為的統計資料調查總共持續了八個月。",
+      "distractors": [
+        "模型預測",
+        "文獻整理",
+        "結果推翻"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-005",
+      "word": "Befund",
+      "phonetic": "/bəˈfʊnt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "檢測結果；研究發現；診斷報告",
+      "answer": "研究發現",
+      "example": "Der empirische Befund bestätigt den engen Zusammenhang zwischen Bewegung und Gedächtnis.",
+      "exampleTranslation": "實證研究發現證實了運動與記憶力之間的密切關聯。",
+      "distractors": [
+        "實驗預算",
+        "儀器故障",
+        "訪談提綱"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-006",
+      "word": "Korrelation",
+      "phonetic": "/kɔʁelaˈtsjoːn/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "相關性；關聯性",
+      "answer": "相關性",
+      "example": "Eine statistische Korrelation beweist allein noch keine direkte Ursache-Wirkungs-Beziehung.",
+      "exampleTranslation": "單憑統計上的相關性本身並不足以證明直接的因果關係。",
+      "distractors": [
+        "隨機性",
+        "獨立性",
+        "排他性"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-007",
+      "word": "Kausalität",
+      "phonetic": "/kaʊ̯zaliˈtɛːt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "因果關係；因果律",
+      "answer": "因果關係",
+      "example": "Um eine echte Kausalität nachzuweisen, sind kontrollierte Vergleichsgruppen erforderlich.",
+      "exampleTranslation": "為了證明真正的因果關係，必須設置對照控制組。",
+      "distractors": [
+        "巧合現象",
+        "時間重疊",
+        "線性排列"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-008",
+      "word": "Plausibilität",
+      "phonetic": "/plaʊ̯zibiliˈtɛːt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "合理性；可信度",
+      "answer": "合理可信度",
+      "example": "Die Gutachter prüfen vor allem die methodische Plausibilität der vorgelegten Studie.",
+      "exampleTranslation": "審查委員主要檢視所提交研究在方法上的合理性。",
+      "distractors": [
+        "文字長度",
+        "出版日期",
+        "讀者人氣"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-009",
+      "word": "Validität",
+      "phonetic": "/validiˈtɛːt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "效度；有效性",
+      "answer": "效度有效性",
+      "example": "Unklare Fragen im Test beeinträchtigen die Validität der gesamten Messung.",
+      "exampleTranslation": "測驗中含糊不清的題目會損害整體測量的效度。",
+      "distractors": [
+        "難度係數",
+        "作答時間",
+        "報名人數"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-010",
+      "word": "Relevanz",
+      "phonetic": "/ʁeleˈvants/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "相關性；重要意義",
+      "answer": "重要性關聯",
+      "example": "Die gesellschaftliche Relevanz dieser Forschungsarbeit wurde im Fachjournal besonders gewürdigt.",
+      "exampleTranslation": "這篇研究論文的社會重要性在專業期刊中受到特別肯定。",
+      "distractors": [
+        "邊緣性質",
+        "形式規範",
+        "版權歸屬"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-011",
+      "word": "Ansatz",
+      "phonetic": "/ˈanˌzats/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "研究取向；切入點；方法途徑",
+      "answer": "切入途徑",
+      "example": "Ein interdisziplinärer Ansatz verbindet Erkenntnisse aus Biologie, Informatik und Ethik.",
+      "exampleTranslation": "跨領域的研究取向結合了生物學、資訊科學與倫理學的成果。",
+      "distractors": [
+        "最終定論",
+        "歷史附註",
+        "實驗室規則"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-012",
+      "word": "Grundlage",
+      "phonetic": "/ˈɡʁʊntˌlaːɡə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "基礎；依據；根本前提",
+      "answer": "基礎依據",
+      "example": "Diese Langzeitdaten bilden die wissenschaftliche Grundlage für künftige Umweltgesetze.",
+      "exampleTranslation": "這些長期數據構成未來環保法案的科學基礎。",
+      "distractors": [
+        "附屬條件",
+        "補充圖例",
+        "反面案例"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-013",
+      "word": "Rahmenbedingung",
+      "phonetic": "/ˈʁaːmənˌbədɪŋʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "框架條件；大環境前提",
+      "answer": "框架條件",
+      "example": "Ohne eine verlässliche rechtliche Rahmenbedingung zögern Unternehmen bei Investitionen.",
+      "exampleTranslation": "缺乏可靠的法律框架條件時，企業對投資會猶豫不決。",
+      "distractors": [
+        "內部章程",
+        "個人績效",
+        "臨時通知"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-014",
+      "word": "Wechselwirkung",
+      "phonetic": "/ˈvɛksl̩ˌvɪʁkʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "交互作用；相互影響",
+      "answer": "交互作用",
+      "example": "Ärzte achten genau auf eine mögliche Wechselwirkung zwischen verschiedenen Medikamenten.",
+      "exampleTranslation": "醫師會仔細留意不同藥物之間可能產生的交互作用。",
+      "distractors": [
+        "單向傳輸",
+        "獨立反應",
+        "完全免疫"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-015",
+      "word": "Abweichung",
+      "phonetic": "/ˈapˌvaɪ̯çʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "偏差；偏離",
+      "answer": "偏差偏離",
+      "example": "Eine geringe Abweichung vom Mittelwert liegt im normalen statistischen Bereich.",
+      "exampleTranslation": "與平均值之間的微小偏差屬於正常的統計範圍內。",
+      "distractors": [
+        "完全重合",
+        "固定常數",
+        "絕對標準"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-016",
+      "word": "Tatsache",
+      "phonetic": "/ˈtaːtˌzaxə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "事實；實情",
+      "answer": "客觀事實",
+      "example": "Es ist eine unbestrittene Tatsache, dass der Meeresspiegel weltweit langsam ansteigt.",
+      "exampleTranslation": "全球海平面正緩慢上升是一個無可爭議的事實。",
+      "distractors": [
+        "虛構情節",
+        "主觀臆想",
+        "未來願景"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-017",
+      "word": "Gegebenheit",
+      "phonetic": "/ɡəˈɡeːbn̩haɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "現況條件；客觀實情",
+      "answer": "客觀條件",
+      "example": "Stadtplaner müssen jede lokale geografische Gegebenheit in ihre Entwürfe einbeziehen.",
+      "exampleTranslation": "都市規劃師必須將當地的每項地理客觀條件納入設計。",
+      "distractors": [
+        "理想藍圖",
+        "預算上限",
+        "歷史傳說"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-018",
+      "word": "Ausmaß",
+      "phonetic": "/ˈaʊ̯sˌmaːs/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "程度；規模；範圍",
+      "answer": "規模程度",
+      "example": "Erst nach dem Abklingen des Sturms wurde das volle Ausmaß der Schäden sichtbar.",
+      "exampleTranslation": "直到風暴平息後，災損的完整規模才顯現出來。",
+      "distractors": [
+        "發生時刻",
+        "成因來源",
+        "修復順序"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-019",
+      "word": "Tendenz",
+      "phonetic": "/tɛnˈdɛnts/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "趨勢；傾向",
+      "answer": "趨勢傾向",
+      "example": "Seit einigen Jahren lässt sich eine klare Tendenz hin zu kürzeren Arbeitswochen beobachten.",
+      "exampleTranslation": "近幾年可以觀察到朝向縮短每週工時的明顯趨勢。",
+      "distractors": [
+        "靜止不變",
+        "突發中斷",
+        "歷史終點"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-020",
+      "word": "Kluft",
+      "phonetic": "/klʊft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "鴻溝；裂縫；差距",
+      "answer": "鴻溝差距",
+      "example": "Ohne gezielte Förderung wächst die digitale Kluft zwischen Stadt und Land weiter.",
+      "exampleTranslation": "若缺乏針對性扶植，城鄉之間的數位鴻溝將會持續擴大。",
+      "distractors": [
+        "橋梁連結",
+        "共同利益",
+        "區域平衡"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-021",
+      "word": "Stellenwert",
+      "phonetic": "/ˈʃtɛlənˌveːɐ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "地位；重要性；分量",
+      "answer": "地位分量",
+      "example": "Prävention hat im modernen Gesundheitswesen heute einen deutlich höheren Stellenwert.",
+      "exampleTranslation": "預防醫學在現代醫療體系中如今占有顯著更高的地位。",
+      "distractors": [
+        "市價金額",
+        "排序編號",
+        "地理座標"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-022",
+      "word": "Schnittstelle",
+      "phonetic": "/ˈʃnɪtˌʃtɛlə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "介面；交會點；銜接處",
+      "answer": "介面交會點",
+      "example": "Dieses Institut forscht an der Schnittstelle zwischen Neurowissenschaft und Robotik.",
+      "exampleTranslation": "這間研究所專注於神經科學與機器人學的交會領域。",
+      "distractors": [
+        "邊界圍牆",
+        "獨立分支",
+        "起點終點"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-023",
+      "word": "Einschränkung",
+      "phonetic": "/ˈaɪ̯nˌʃʁɛŋkʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "限制；約束；但書",
+      "answer": "限制但書",
+      "example": "Die Ergebnisse gelten mit einer wichtigen Einschränkung nur für städtische Regionen.",
+      "exampleTranslation": "附帶一項重要限制條件，這些結果僅適用於都市地區。",
+      "distractors": [
+        "全面擴張",
+        "無條件適用",
+        "額外獎勵"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-024",
+      "word": "Gewichtung",
+      "phonetic": "/ɡəˈvɪçtʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "權重；側重比例",
+      "answer": "權重配置",
+      "example": "Bei der Gesamtnote spielt die genaue Gewichtung von Klausur und Hausarbeit eine Rolle.",
+      "exampleTranslation": "計算總成績時，筆試與報告的精確權重配置扮演關鍵角色。",
+      "distractors": [
+        "字數限制",
+        "繳交方式",
+        "考試地點"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-025",
+      "word": "Tragweite",
+      "phonetic": "/ˈtʁaːkˌvaɪ̯tə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "深遠影響；重大意義；射程",
+      "answer": "深遠影響",
+      "example": "Vielen Beteiligten war die historische Tragweite dieses Beschlusses zunächst kaum bewusst.",
+      "exampleTranslation": "許多當事人起初幾乎沒意識到這項決議的歷史深遠影響。",
+      "distractors": [
+        "短期成本",
+        "表面裝飾",
+        "字面含義"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-026",
+      "word": "Diskurs",
+      "phonetic": "/dɪsˈkʊʁs/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "論述；公共討論；話語場域",
+      "answer": "公共論述",
+      "example": "Der öffentliche Diskurs über Datenschutz hat sich durch neue KI-Systeme stark verändert.",
+      "exampleTranslation": "因為新的人工智慧系統，關於個資保護的公共論述已大幅轉變。",
+      "distractors": [
+        "私下閒聊",
+        "單方命令",
+        "內部通報"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-027",
+      "word": "Konsens",
+      "phonetic": "/kɔnˈzɛns/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "共識；一致意見",
+      "answer": "共識",
+      "example": "In der Klimaforschung besteht ein breiter wissenschaftlicher Konsens über die Hauptursachen.",
+      "exampleTranslation": "氣候研究領域對主要成因存在廣泛的科學共識。",
+      "distractors": [
+        "分歧",
+        "猜忌",
+        "僵局"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-028",
+      "word": "Kontroverse",
+      "phonetic": "/kɔntʁoˈvɛʁzə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "爭論；爭議風波",
+      "answer": "爭議論戰",
+      "example": "Die geplante Studiengebühr löste an zahlreichen Universitäten eine heftige Kontroverse aus.",
+      "exampleTranslation": "擬議的大學學費制度在眾多大學引發激烈論戰。",
+      "distractors": [
+        "一致贊同",
+        "沉默冷處理",
+        "圓滿落幕"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-029",
+      "word": "Verzerrung",
+      "phonetic": "/fɛɐ̯ˈtsɛʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "扭曲；偏誤（統計／認知）",
+      "answer": "偏誤扭曲",
+      "example": "Unbewusste kognitive Verzerrung kann selbst erfahrene Fachleute bei Urteilen täuschen.",
+      "exampleTranslation": "無意識的認知偏誤連經驗豐富的專家在判斷時也可能受其誤導。",
+      "distractors": [
+        "客觀校正",
+        "精準還原",
+        "等比縮放"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-030",
+      "word": "Gutachten",
+      "phonetic": "/ˈɡuːtˌʔaxtn̩/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "專家鑑定報告；評審意見",
+      "answer": "鑑定報告",
+      "example": "Ein unabhängiges Gutachten bestätigte die statische Sicherheit der renovierten Brücke.",
+      "exampleTranslation": "一份獨立的專家鑑定報告確認了翻修後橋梁的結構安全。",
+      "distractors": [
+        "宣傳簡章",
+        "施工草圖",
+        "購買收據"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-031",
+      "word": "ermitteln",
+      "phonetic": "/ɛɐ̯ˈmɪtl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "調查查明；測算出",
+      "answer": "查明測算",
+      "example": "Mithilfe präziser Sensoren lässt sich der genaue Energiebedarf exakt ermitteln.",
+      "exampleTranslation": "借助精密感測器，可以準確測算出實際的能源需求。",
+      "distractors": [
+        "隨意估猜",
+        "刻意掩蓋",
+        "徹底放棄"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-032",
+      "word": "erheben",
+      "phonetic": "/ɛɐ̯ˈheːbn̩/",
+      "partOfSpeech": "v.",
+      "translation": "蒐集（數據）；徵收；提出（異議）",
+      "answer": "蒐集數據",
+      "example": "Für die Studie sollen die Forschenden Daten in zwölf Bundesländern erheben.",
+      "exampleTranslation": "為了這項研究，研究人員將在十二個聯邦州蒐集數據。",
+      "distractors": [
+        "銷毀檔案",
+        "任意竄改",
+        "封鎖存取"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-033",
+      "word": "übertragen",
+      "phonetic": "/yːbɐˈtʁaːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "套用；轉移；轉播；傳染",
+      "answer": "轉移套用",
+      "example": "Dieses Modell aus der Physik lässt sich nur begrenzt auf soziale Systeme übertragen.",
+      "exampleTranslation": "這個物理學模型僅能有限度地套用到社會系統上。",
+      "distractors": [
+        "徹底封存",
+        "逐字背誦",
+        "直接刪除"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-034",
+      "word": "herleiten",
+      "phonetic": "/ˈheːɐ̯ˌlaɪ̯tn̩/",
+      "partOfSpeech": "v.",
+      "translation": "推導出；溯源得出",
+      "answer": "推導得出",
+      "example": "Die Formel lässt sich Schritt für Schritt aus zwei Grundgesetzen herleiten.",
+      "exampleTranslation": "這個公式可以從兩條基本定律一步步推導出來。",
+      "distractors": [
+        "憑空杜撰",
+        "強制規定",
+        "反覆抄寫"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-035",
+      "word": "ableiten",
+      "phonetic": "/ˈapˌlaɪ̯tn̩/",
+      "partOfSpeech": "v.",
+      "translation": "推論出；導出；引流",
+      "answer": "推論導出",
+      "example": "Aus den Ergebnissen der Umfrage können wir konkrete Empfehlungen für Schulen ableiten.",
+      "exampleTranslation": "我們可以從問卷調查結果推導出給學校的具體建議。",
+      "distractors": [
+        "切斷聯繫",
+        "隱瞞不報",
+        "暫停分析"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-036",
+      "word": "einordnen",
+      "phonetic": "/ˈaɪ̯nˌʔɔʁdnən/",
+      "partOfSpeech": "v.",
+      "translation": "歸類定位；置於脈絡中解讀",
+      "answer": "歸類解讀",
+      "example": "Gute Journalisten helfen dem Publikum, neue Zahlen in einen größeren Zusammenhang einordnen zu können.",
+      "exampleTranslation": "優秀記者能幫助大眾將新數據置於更大脈絡中加以解讀。",
+      "distractors": [
+        "隨意打亂",
+        "孤立看待",
+        "盲目轉載"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-037",
+      "word": "hinterfragen",
+      "phonetic": "/hɪntɐˈfʁaːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "深度質疑；反思檢視",
+      "answer": "反思質疑",
+      "example": "In der Wissenschaft muss man selbst etablierte Annahmen immer wieder kritisch hinterfragen.",
+      "exampleTranslation": "在科學界，即使是已確立的假設也必須反覆以批判眼光質疑檢視。",
+      "distractors": [
+        "無條件遵從",
+        "照單全收",
+        "立刻背書"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-038",
+      "word": "verifizieren",
+      "phonetic": "/veʁifiˈtsiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "驗證；核實真偽",
+      "answer": "驗證核實",
+      "example": "Unabhängige Labore müssen die überraschenden Messwerte zunächst verifizieren.",
+      "exampleTranslation": "獨立實驗室必須先驗證這些令人驚訝的測量數值。",
+      "distractors": [
+        "偽造變造",
+        "直接否決",
+        "擱置不管"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-039",
+      "word": "falsifizieren",
+      "phonetic": "/falzifiˈtsiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "證偽；證明錯誤",
+      "answer": "證偽推翻",
+      "example": "Nach Karl Popper muss sich eine wissenschaftliche Theorie grundsätzlich falsifizieren lassen.",
+      "exampleTranslation": "依照卡爾・波普爾的觀點，科學理論原則上必須具備可證偽性。",
+      "distractors": [
+        "永久神聖化",
+        "加以美化",
+        "擴大宣傳"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-040",
+      "word": "differenzieren",
+      "phonetic": "/dɪfəʁɛnˈtsiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "細分；區別對待；精細區分",
+      "answer": "細分區別",
+      "example": "Bei der Bewertung der Einkommen sollte man nach Regionen und Branchen differenzieren.",
+      "exampleTranslation": "評估收入時應該依照地區與產業進行細分區別。",
+      "distractors": [
+        "一概而論",
+        "粗略合併",
+        "刻意簡化"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-041",
+      "word": "pauschalisieren",
+      "phonetic": "/paʊ̯ʃaliˈziːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "以偏概全；一概而論",
+      "answer": "以偏概全",
+      "example": "In einer sachlichen Analyse darf man einzelne Beobachtungen niemals vorschnell pauschalisieren.",
+      "exampleTranslation": "在客觀分析中，絕不可將單一觀察草率地以偏概全。",
+      "distractors": [
+        "精準分類",
+        "謹慎查證",
+        "逐案討論"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-042",
+      "word": "relativieren",
+      "phonetic": "/ʁelatiˈviːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "相對化；減輕程度；淡化",
+      "answer": "淡化相對化",
+      "example": "Die neuen Vergleichszahlen können den ersten dramatischen Eindruck etwas relativieren.",
+      "exampleTranslation": "新的對照數據可以稍微淡化最初那種戲劇化的印象。",
+      "distractors": [
+        "過度放大",
+        "絕對化",
+        "情緒渲染"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-043",
+      "word": "präzisieren",
+      "phonetic": "/pʁɛtsiˈziːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "使更精確；具體說明",
+      "answer": "精確界定",
+      "example": "Vor Beginn der Debatte möchte ich meinen Standpunkt in zwei Punkten präzisieren.",
+      "exampleTranslation": "在辯論開始前，我想就兩點把我的立場說明得更精確。",
+      "distractors": [
+        "刻意含糊",
+        "完全收回",
+        "轉移焦點"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-044",
+      "word": "eingrenzen",
+      "phonetic": "/ˈaɪ̯nˌɡʁɛntsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "縮小範圍；界定邊界",
+      "answer": "縮小界定",
+      "example": "Um das Thema gut bearbeiten zu können, müssen Sie die Fragestellung sinnvoll eingrenzen.",
+      "exampleTranslation": "為了能好好處理這個題目，您必須合理縮小研究問題的範圍。",
+      "distractors": [
+        "無限擴大",
+        "完全放棄",
+        "隨意發散"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-045",
+      "word": "verknüpfen",
+      "phonetic": "/fɛɐ̯ˈknʏpfn̩/",
+      "partOfSpeech": "v.",
+      "translation": "連結；關聯起來",
+      "answer": "連結關聯",
+      "example": "Moderne Datenbanken können riesige Mengen medizinischer Informationen sinnvoll verknüpfen.",
+      "exampleTranslation": "現代資料庫能將龐大的醫療資訊有意義地連結起來。",
+      "distractors": [
+        "切割分離",
+        "永久封鎖",
+        "逐筆清除"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-046",
+      "word": "beeinträchtigen",
+      "phonetic": "/bəˈʔaɪ̯ntʁɛçtɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "損害；妨礙；對…造成不利影響",
+      "answer": "損害妨礙",
+      "example": "Anhaltender Stress kann die Leistungsfähigkeit des Immunsystems erheblich beeinträchtigen.",
+      "exampleTranslation": "持續的壓力可能會顯著損害免疫系統的運作能力。",
+      "distractors": [
+        "大幅強化",
+        "完全治癒",
+        "提供保護"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-047",
+      "word": "begünstigen",
+      "phonetic": "/bəˈɡʏnstɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "有助於；助長；偏袒",
+      "answer": "助長有利於",
+      "example": "Milde Winter können die rasche Ausbreitung bestimmter Schädlinge im Wald begünstigen.",
+      "exampleTranslation": "暖冬可能會助長特定森林害蟲的快速擴散。",
+      "distractors": [
+        "徹底抑制",
+        "完全阻斷",
+        "毫無影響"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-048",
+      "word": "erschweren",
+      "phonetic": "/ɛɐ̯ˈʃveːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "使困難；增加阻力",
+      "answer": "使變困難",
+      "example": "Fehlende Standards zwischen den Bundesländern können den Datenaustausch unnötig erschweren.",
+      "exampleTranslation": "各邦之間缺乏統一標準可能會不必要地增加資料交換的困難。",
+      "distractors": [
+        "大幅簡化",
+        "加速推進",
+        "輕鬆解決"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-049",
+      "word": "hervorrufen",
+      "phonetic": "/hɛɐ̯ˈfoːɐ̯ˌʁuːfn̩/",
+      "partOfSpeech": "v.",
+      "translation": "引起；引發；喚起",
+      "answer": "引發引起",
+      "example": "Unbedachte Äußerungen in Krisenzeiten können an den Finanzmärkten große Unruhe hervorrufen.",
+      "exampleTranslation": "危機時期欠缺考量的發言可能會在金融市場引發劇烈動盪。",
+      "distractors": [
+        "迅速平息",
+        "有效化解",
+        "事前防範"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-050",
+      "word": "vorbeugen",
+      "phonetic": "/ˈfoːɐ̯ˌbɔɪ̯ɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "預防；防範（+ Dativ）",
+      "answer": "預防防範",
+      "example": "Durch frühzeitige Aufklärung will das Gesundheitsamt chronischen Erkrankungen vorbeugen.",
+      "exampleTranslation": "衛生局希望透過及早宣導來預防慢性疾病。",
+      "distractors": [
+        "事後補救",
+        "放任惡化",
+        "公開隱瞞"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-051",
+      "word": "entgegenwirken",
+      "phonetic": "/ɛntˈɡeːɡn̩ˌvɪʁkn̩/",
+      "partOfSpeech": "v.",
+      "translation": "對抗；抵制；遏止（+ Dativ）",
+      "answer": "對抗遏止",
+      "example": "Mit mehr Grünflächen möchten Städte der sommerlichen Überhitzung gezielt entgegenwirken.",
+      "exampleTranslation": "城市希望透過增加綠地來有針對性地遏止夏季過熱。",
+      "distractors": [
+        "推波助瀾",
+        "順其自然",
+        "袖手旁觀"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-052",
+      "word": "einbeziehen",
+      "phonetic": "/ˈaɪ̯nbəˌtsiːən/",
+      "partOfSpeech": "v.",
+      "translation": "納入考量；使參與其中",
+      "answer": "納入考量",
+      "example": "Bei der Stadtentwicklung sollte man die Anwohner möglichst früh in die Planung einbeziehen.",
+      "exampleTranslation": "都市發展過程中應該盡早讓居民參與規劃。",
+      "distractors": [
+        "排除在外",
+        "事後告知",
+        "單方拍板"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-053",
+      "word": "ausblenden",
+      "phonetic": "/ˈaʊ̯sˌblɛndn̩/",
+      "partOfSpeech": "v.",
+      "translation": "忽略排除；遮蔽不看",
+      "answer": "忽略排除",
+      "example": "Eine seriöse Kostenrechnung darf langfristige Umweltschäden nicht einfach ausblenden.",
+      "exampleTranslation": "嚴謹的成本核算不可輕易忽略長期的環境損害。",
+      "distractors": [
+        "重點呈現",
+        "詳細記錄",
+        "反覆強調"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-054",
+      "word": "zugrunde",
+      "phonetic": "/tsuˈɡʁʊndə/",
+      "partOfSpeech": "adv.",
+      "translation": "作為基礎（zugrunde liegen / legen）",
+      "answer": "作為基礎",
+      "example": "Dieser Berechnung liegen aktuelle Erhebungen des Statistischen Bundesamtes zugrunde.",
+      "exampleTranslation": "這項計算是以聯邦統計局的最新調查為基礎。",
+      "distractors": [
+        "毫無關聯",
+        "位於表面",
+        "完全相反"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-055",
+      "word": "nachgehen",
+      "phonetic": "/ˈnaːxˌɡeːən/",
+      "partOfSpeech": "v.",
+      "translation": "追查；探究；從事（+ Dativ）",
+      "answer": "探究追查",
+      "example": "In diesem Forschungsprojekt wollen wir der Frage nachgehen, wie Sprache Denken prägt.",
+      "exampleTranslation": "在這項研究計畫中，我們想探究語言如何塑造思維的問題。",
+      "distractors": [
+        "草草結案",
+        "迴避討論",
+        "直接否定"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-056",
+      "word": "aufzeigen",
+      "phonetic": "/ˈaʊ̯fˌtsaɪ̯ɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "指出；揭示；展示",
+      "answer": "揭示指出",
+      "example": "Die Studie kann klare Handlungsoptionen für die kommunale Verkehrspolitik aufzeigen.",
+      "exampleTranslation": "這項研究能為地方交通政策揭示明確的行動選項。",
+      "distractors": [
+        "刻意遮掩",
+        "模糊焦點",
+        "全盤抹消"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-057",
+      "word": "herausstellen",
+      "phonetic": "/hɛˈʁaʊ̯sˌʃtɛlən/",
+      "partOfSpeech": "v.",
+      "translation": "結果顯示（sich）；突出強調",
+      "answer": "顯現證實",
+      "example": "Erst nach Monaten konnte sich die wahre Ursache des technischen Fehlers herausstellen.",
+      "exampleTranslation": "直到數個月後，這起技術故障的真正原因才得以水落石出。",
+      "distractors": [
+        "永遠成謎",
+        "遭到篡改",
+        "立刻遺忘"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-058",
+      "word": "zurückführen",
+      "phonetic": "/tsuˈʁʏkˌfyːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "歸因於（auf + A）",
+      "answer": "歸因於",
+      "example": "Der Rückgang der Unfallzahlen lässt sich maßgeblich auf strengere Kontrollen zurückführen.",
+      "exampleTranslation": "事故數量的下降很大程度上可歸因於更嚴格的稽查。",
+      "distractors": [
+        "推託給未來",
+        "完全切割",
+        "視為巧合"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-059",
+      "word": "anführen",
+      "phonetic": "/ˈanˌfyːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "列舉（論據／例子）；帶領",
+      "answer": "列舉引述",
+      "example": "Zur Unterstützung seiner These konnte der Referent mehrere internationale Beispiele anführen.",
+      "exampleTranslation": "為了支持自己的論點，講者能列舉多個國際實例。",
+      "distractors": [
+        "刪去省略",
+        "私下否認",
+        "故意遺漏"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-060",
+      "word": "einräumen",
+      "phonetic": "/ˈaɪ̯nˌʁɔɪ̯mən/",
+      "partOfSpeech": "v.",
+      "translation": "承認（缺點／事實）；賦予權利",
+      "answer": "坦承承認",
+      "example": "Auch Befürworter des Projekts müssen gewisse finanzielle Risiken offen einräumen.",
+      "exampleTranslation": "即使是這項計畫的支持者，也必須坦承存在若干財務風險。",
+      "distractors": [
+        "堅決抵賴",
+        "徹底隱瞞",
+        "反咬一口"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-061",
+      "word": "nahelegen",
+      "phonetic": "/ˈnaːəˌleːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "暗示；顯示出；建議",
+      "answer": "顯示暗示",
+      "example": "Die bisherigen Messdaten können zumindest einen saisonalen Einfluss nahelegen.",
+      "exampleTranslation": "目前的測量數據至少能顯示出存在某種季節性影響。",
+      "distractors": [
+        "明確排除",
+        "徹底推翻",
+        "強力禁止"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-062",
+      "word": "widerrufen",
+      "phonetic": "/viːdɐˈʁuːfn̩/",
+      "partOfSpeech": "v.",
+      "translation": "撤回；撤銷（聲明／合約）",
+      "answer": "撤回撤銷",
+      "example": "Die Zeitschrift musste den fehlerhaften Bericht nach der Überprüfung öffentlich widerrufen.",
+      "exampleTranslation": "該期刊在查核後必須公開撤回那篇有誤的報導。",
+      "distractors": [
+        "正式頒布",
+        "再度重申",
+        "永久保留"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-063",
+      "word": "empirisch",
+      "phonetic": "/ɛmˈpiːʁɪʃ/",
+      "partOfSpeech": "adj.",
+      "translation": "實證的；經驗驗證的",
+      "answer": "實證的",
+      "example": "Ohne belastbare Daten bleibt diese interessante Theorie leider nicht empirisch belegt.",
+      "exampleTranslation": "缺乏可靠數據的話，這個有趣的理論很可惜未獲實證支持。",
+      "distractors": [
+        "純屬臆測的",
+        "神話傳說的",
+        "主觀抒情的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-064",
+      "word": "repräsentativ",
+      "phonetic": "/ʁepʁɛzɛntaˈtiːf/",
+      "partOfSpeech": "adj.",
+      "translation": "具代表性的",
+      "answer": "具代表性的",
+      "example": "Eine Befragung unter nur dreißig Studierenden ist statistisch keinesfalls repräsentativ.",
+      "exampleTranslation": "僅針對三十名大學生所做的調查在統計上絕不具代表性。",
+      "distractors": [
+        "隨機無效的",
+        "過於昂貴的",
+        "重複冗長的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-065",
+      "word": "signifikant",
+      "phonetic": "/zɪɡnifiˈkant/",
+      "partOfSpeech": "adj.",
+      "translation": "顯著的；具統計意義的",
+      "answer": "顯著的",
+      "example": "Der Unterschied zwischen der Kontrollgruppe und der Testgruppe ist statistisch signifikant.",
+      "exampleTranslation": "控制組與實驗組之間的差異在統計上具有顯著性。",
+      "distractors": [
+        "微不足道的",
+        "無法測量的",
+        "完全相同的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-066",
+      "word": "plausibel",
+      "phonetic": "/plaʊ̯ˈziːbl̩/",
+      "partOfSpeech": "adj.",
+      "translation": "合情合理的；說得通的",
+      "answer": "合情合理的",
+      "example": "Die Erklärung der Klimaforscher für die trockenen Sommer klingt durchaus plausibel.",
+      "exampleTranslation": "氣候研究人員對乾燥夏季的解釋聽起來相當合情合理。",
+      "distractors": [
+        "荒誕離奇的",
+        "毫無根據的",
+        "自相矛盾的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-067",
+      "word": "belastbar",
+      "phonetic": "/bəˈlastbaːɐ̯/",
+      "partOfSpeech": "adj.",
+      "translation": "可靠的（數據）；抗壓耐用的",
+      "answer": "可靠經得起檢驗的",
+      "example": "Für eine fundierte Prognose sind unsere bisherigen Messwerte noch nicht ausreichend belastbar.",
+      "exampleTranslation": "若要做出有根據的預測，我們目前的測量值還不夠可靠。",
+      "distractors": [
+        "脆弱易碎的",
+        "過時失效的",
+        "隨手捏造的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-068",
+      "word": "fundiert",
+      "phonetic": "/fʊnˈdiːɐ̯t/",
+      "partOfSpeech": "adj.",
+      "translation": "有充分根據的；紮實深厚的",
+      "answer": "紮實有據的",
+      "example": "Ihr Vortrag über europäische Energiepolitik war hervorragend strukturiert und fachlich fundiert.",
+      "exampleTranslation": "她關於歐洲能源政策的演講結構極佳且專業論據紮實。",
+      "distractors": [
+        "膚淺空洞的",
+        "倉促拼湊的",
+        "偏激武斷的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-069",
+      "word": "maßgeblich",
+      "phonetic": "/ˈmaːsˌɡeːplɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "決定性的；關鍵性的；權威的",
+      "answer": "關鍵決定性的",
+      "example": "Die neue Batterietechnik war für den Durchbruch der Elektromobilität maßgeblich verantwortlich.",
+      "exampleTranslation": "新電池技術對電動車的突破負有關鍵性的貢獻。",
+      "distractors": [
+        "微弱次要的",
+        "間接偶發的",
+        "毫無幫助的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-070",
+      "word": "einschlägig",
+      "phonetic": "/ˈaɪ̯nˌʃlɛːɡɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "相關專業領域的；權威的",
+      "answer": "相關專業的",
+      "example": "Die Bewerberin verfügt über viel Erfahrung, die für diese Forschungsstelle einschlägig ist.",
+      "exampleTranslation": "這位女申請人擁有許多與這個研究職位直接相關的專業經驗。",
+      "distractors": [
+        "完全無關的",
+        "初學入門的",
+        "業餘興趣的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-071",
+      "word": "ambivalent",
+      "phonetic": "/ambivaˈlɛnt/",
+      "partOfSpeech": "adj.",
+      "translation": "矛盾的；利弊並存的",
+      "answer": "矛盾兩面的",
+      "example": "Die gesellschaftliche Wirkung von Algorithmen bleibt aus ethischer Sicht höchst ambivalent.",
+      "exampleTranslation": "從倫理角度來看，演算法的社會影響仍然高度充滿兩面性。",
+      "distractors": [
+        "單純無害的",
+        "絕對正面的",
+        "徹底明確的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-072",
+      "word": "tiefgreifend",
+      "phonetic": "/ˈtiːfˌɡʁaɪ̯fn̩t/",
+      "partOfSpeech": "adj.",
+      "translation": "深刻的；深遠的；徹底的",
+      "answer": "深刻徹底的",
+      "example": "Die Automatisierung verändert zahlreiche klassische Berufsbilder ungewöhnlich tiefgreifend.",
+      "exampleTranslation": "自動化正以異常深刻的方式改變許多傳統職業樣貌。",
+      "distractors": [
+        "流於表面的",
+        "短暫輕微的",
+        "局部裝飾的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-073",
+      "word": "wegweisend",
+      "phonetic": "/ˈveːkˌvaɪ̯zn̩t/",
+      "partOfSpeech": "adj.",
+      "translation": "開創性的；具指標意義的",
+      "answer": "具開創性的",
+      "example": "Diese Studie zur Speichertechnik war für die gesamte Energieforschung wegweisend.",
+      "exampleTranslation": "這項關於儲能技術的研究對整個能源研究領域具有開創性意義。",
+      "distractors": [
+        "墨守成規的",
+        "微不足道的",
+        "早已過時的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-074",
+      "word": "unabdingbar",
+      "phonetic": "/ˈʊnʔapˌdɪŋbaːɐ̯/",
+      "partOfSpeech": "adj.",
+      "translation": "絕對必要的；不可或缺的",
+      "answer": "絕對必要的",
+      "example": "Für eine objektive Berichterstattung ist redaktionelle Unabhängigkeit absolut unabdingbar.",
+      "exampleTranslation": "對於客觀報導而言，編輯獨立性是絕對必要的。",
+      "distractors": [
+        "多此一舉的",
+        "暫時可省的",
+        "無關緊要的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-075",
+      "word": "stichhaltig",
+      "phonetic": "/ˈʃtɪçˌhaltɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "站得住腳的；有力的（論據）",
+      "answer": "站得住腳的",
+      "example": "Ohne aktuelle Vergleichsdaten wirkt dieses Gegenargument leider nicht wirklich stichhaltig.",
+      "exampleTranslation": "若缺乏最新對照數據，這個反駁論點很可惜不太站得住腳。",
+      "distractors": [
+        "無懈可擊的",
+        "過於冗長的",
+        "過度客氣的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-076",
+      "word": "stringent",
+      "phonetic": "/ʃtʁɪŋˈɡɛnt/",
+      "partOfSpeech": "adj.",
+      "translation": "嚴謹連貫的；邏輯嚴密的",
+      "answer": "邏輯嚴密的",
+      "example": "Die gesamte Argumentationskette der Doktorarbeit ist klar aufgebaut und äußerst stringent.",
+      "exampleTranslation": "這篇博士論文的整體論證鏈條架構清晰且邏輯極為嚴密。",
+      "distractors": [
+        "雜亂無章的",
+        "前後跳脫的",
+        "情感豐沛的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-077",
+      "word": "heterogen",
+      "phonetic": "/heteʁoˈɡeːn/",
+      "partOfSpeech": "adj.",
+      "translation": "異質的；組成多元差異大的",
+      "answer": "異質多元的",
+      "example": "Die Lerngruppe ist hinsichtlich Alter und Vorwissen außergewöhnlich heterogen.",
+      "exampleTranslation": "這個學習小組在年齡與先備知識方面格外異質多元。",
+      "distractors": [
+        "完全同質的",
+        "高度一致的",
+        "單一封閉的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-078",
+      "word": "homogen",
+      "phonetic": "/homoˈɡeːn/",
+      "partOfSpeech": "adj.",
+      "translation": "同質的；均勻一致的",
+      "answer": "同質均勻的",
+      "example": "Gesellschaften in modernen Großstädten sind kulturell längst nicht mehr homogen.",
+      "exampleTranslation": "現代大都市的社會在文化上早已不再是單一同質的。",
+      "distractors": [
+        "差異懸殊的",
+        "雜亂混雜的",
+        "彼此對立的"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-079",
+      "word": "kohärent",
+      "phonetic": "/kohɛˈʁɛnt/",
+      "partOfSpeech": "adj.",
+      "translation": "連貫一致的；前後呼應的",
+      "answer": "連貫一致的",
+      "example": "Die Übergänge zwischen den einzelnen Kapiteln wirken logisch und sehr kohärent.",
+      "exampleTranslation": "各章節之間的銜接顯得合乎邏輯且非常連貫一致。",
+      "distractors": [
+        "支離破碎的",
+        "毫無關聯的",
+        "冗長重複的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-080",
+      "word": "prägnant",
+      "phonetic": "/pʁɛɡˈnant/",
+      "partOfSpeech": "adj.",
+      "translation": "精練的；言簡意賅的",
+      "answer": "精練扼要的",
+      "example": "Im Schlusssatz fasst die Autorin ihre Hauptthese bemerkenswert prägnant zusammen.",
+      "exampleTranslation": "在結尾句中，女作者極為精練扼要地總結了她的核心論點。",
+      "distractors": [
+        "囉唆冗長的",
+        "含糊繞圈的",
+        "晦澀難懂的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-081",
+      "word": "subtil",
+      "phonetic": "/zʊpˈtiːl/",
+      "partOfSpeech": "adj.",
+      "translation": "細微的；微妙的；含蓄精巧的",
+      "answer": "微妙細微的",
+      "example": "Der Unterschied zwischen den beiden Synonymen ist im Alltag oft sehr subtil.",
+      "exampleTranslation": "這兩個同義詞在日常生活中的差異往往非常細微。",
+      "distractors": [
+        "粗暴明顯的",
+        "巨大懸殊的",
+        "極端對立的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-082",
+      "word": "kontraproduktiv",
+      "phonetic": "/ˈkɔntʁapʁodʊkˌtiːf/",
+      "partOfSpeech": "adj.",
+      "translation": "適得其反的；弄巧成拙的",
+      "answer": "適得其反的",
+      "example": "Ständige Kontrolle ohne Vertrauen wirkt auf kreative Teams meistens kontraproduktiv.",
+      "exampleTranslation": "缺乏信任的持續監控對創意團隊而言往往會適得其反。",
+      "distractors": [
+        "事半功倍的",
+        "立竿見影的",
+        "錦上添花的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-083",
+      "word": "vorrangig",
+      "phonetic": "/ˈfoːɐ̯ˌʁaŋɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "首要的；優先的",
+      "answer": "首要優先的",
+      "example": "Bei der Sanierung alter Gebäude sollte die Wärmedämmung vorrangig behandelt werden.",
+      "exampleTranslation": "翻修老舊建築時，隔熱保溫應該被列為首要優先事項。",
+      "distractors": [
+        "排在末位的",
+        "無關緊要的",
+        "延後處理的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-084",
+      "word": "weitreichend",
+      "phonetic": "/ˈvaɪ̯tˌʁaɪ̯çn̩t/",
+      "partOfSpeech": "adj.",
+      "translation": "影響深遠的；廣泛的",
+      "answer": "影響深遠的",
+      "example": "Die Entscheidung des Gerichtshofs ist für den gesamten digitalen Markt weitreichend.",
+      "exampleTranslation": "法院的這項裁決對整個數位市場具有深遠影響。",
+      "distractors": [
+        "微不足道的",
+        "僅限當日的",
+        "局部狹隘的"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-085",
+      "word": "folglich",
+      "phonetic": "/ˈfɔlklɪç/",
+      "partOfSpeech": "adv.",
+      "translation": "因此；從而；結果是",
+      "answer": "因此從而",
+      "example": "Die Messreihe war unvollständig; folglich musste das gesamte Experiment wiederholt werden.",
+      "exampleTranslation": "測量序列並不完整；因此整項實驗必須重做。",
+      "distractors": [
+        "相反地",
+        "儘管如此",
+        "順帶一提"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-086",
+      "word": "mithin",
+      "phonetic": "/mɪtˈhɪn/",
+      "partOfSpeech": "adv.",
+      "translation": "由此可見；因而",
+      "answer": "由此因而",
+      "example": "Die Frist ist abgelaufen, der Antrag ist mithin rechtlich nicht mehr gültig.",
+      "exampleTranslation": "期限已過，因此該申請在法律上已不再有效。",
+      "distractors": [
+        "除此之外",
+        "反過來說",
+        "恰巧碰巧"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-087",
+      "word": "indessen",
+      "phonetic": "/ɪnˈdɛsn̩/",
+      "partOfSpeech": "adv.",
+      "translation": "然而；與此同時",
+      "answer": "然而與此同時",
+      "example": "Die Investitionen stiegen stark; die Löhne entwickelten sich indessen nur sehr langsam.",
+      "exampleTranslation": "投資大幅增加；然而薪資成長卻非常緩慢。",
+      "distractors": [
+        "總而言之",
+        "毫無疑問",
+        "依此類推"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-088",
+      "word": "vielmehr",
+      "phonetic": "/ˈfiːlˌmeːɐ̯/",
+      "partOfSpeech": "adv.",
+      "translation": "寧可說；毋寧是；反倒是",
+      "answer": "毋寧是反倒是",
+      "example": "Es handelt sich nicht um ein technisches Problem, vielmehr fehlt eine klare Strategie.",
+      "exampleTranslation": "這並不是技術問題，毋寧說是缺乏明確策略。",
+      "distractors": [
+        "更何況",
+        "緊接著",
+        "同樣地"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-089",
+      "word": "gleichwohl",
+      "phonetic": "/ˈɡlaɪ̯çˌvoːl/",
+      "partOfSpeech": "adv.",
+      "translation": "儘管如此；仍然",
+      "answer": "儘管如此仍然",
+      "example": "Die Studie weist methodische Grenzen auf; gleichwohl liefert sie wertvolle Impulse.",
+      "exampleTranslation": "這項研究在方法上有所侷限；儘管如此它仍提供了寶貴啟發。",
+      "distractors": [
+        "因此導致",
+        "順理成章",
+        "換句話說"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-090",
+      "word": "insofern",
+      "phonetic": "/ɪnˈzoːfɛʁn/",
+      "partOfSpeech": "adv.",
+      "translation": "就這點而言；在此意義上",
+      "answer": "就這點而言",
+      "example": "Ihr Einwand ist berechtigt; insofern sollten wir den Entwurf noch einmal überarbeiten.",
+      "exampleTranslation": "您的異議有理；就這點而言我們應該再修訂一次草案。",
+      "distractors": [
+        "無論如何",
+        "與此相反",
+        "毫無例外"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-091",
+      "word": "demnach",
+      "phonetic": "/ˈdeːmˌnaːx/",
+      "partOfSpeech": "adv.",
+      "translation": "據此；照這樣看來",
+      "answer": "據此推斷",
+      "example": "Demnach verbringen Berufstätige durchschnittlich fast eine Stunde täglich auf dem Arbeitsweg.",
+      "exampleTranslation": "據此看來，上班族平均每天花費將近一小時在通勤路上。",
+      "distractors": [
+        "反過來看",
+        "事先預告",
+        "順便補充"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-092",
+      "word": "weitgehend",
+      "phonetic": "/ˈvaɪ̯tˌɡeːənt/",
+      "partOfSpeech": "adv.",
+      "translation": "大致上；在很大程度上",
+      "answer": "在很大程度上",
+      "example": "Die Ergebnisse der beiden unabhängigen Forschergruppen stimmen weitgehend überein.",
+      "exampleTranslation": "兩個獨立研究團隊的結果在很大程度上彼此吻合。",
+      "distractors": [
+        "絲毫不差",
+        "完全背離",
+        "僅僅偶爾"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-093",
+      "word": "vorwiegend",
+      "phonetic": "/ˈfoːɐ̯ˌviːɡn̩t/",
+      "partOfSpeech": "adv.",
+      "translation": "主要地；大多數",
+      "answer": "主要地大多",
+      "example": "In dieser Studie wurden vorwiegend Unternehmen aus dem Maschinenbau untersucht.",
+      "exampleTranslation": "這項研究主要調查了來自機械製造業的企業。",
+      "distractors": [
+        "極少數地",
+        "意外隨機地",
+        "完全排除地"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-094",
+      "word": "ausschließlich",
+      "phonetic": "/ˈaʊ̯sˌʃliːslɪç/",
+      "partOfSpeech": "adv.",
+      "translation": "僅僅；專門；排他性地",
+      "answer": "專門僅限於",
+      "example": "Die Fördergelder dürfen ausschließlich für ökologische Bildungsprojekte verwendet werden.",
+      "exampleTranslation": "這筆補助經費僅限專門用於生態教育專案。",
+      "distractors": [
+        "普遍開放地",
+        "偶爾順便地",
+        "自由挪用地"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-095",
+      "word": "zunehmend",
+      "phonetic": "/ˈtsuːˌneːmənt/",
+      "partOfSpeech": "adv.",
+      "translation": "日益；越來越",
+      "answer": "日益越來越",
+      "example": "Hochschulen setzen in großen Vorlesungen zunehmend digitale Werkzeuge für Rückmeldungen ein.",
+      "exampleTranslation": "大學在大型課堂中日益採用數位工具來收集回饋。",
+      "distractors": [
+        "逐漸減少",
+        "完全停止",
+        "偶爾嘗試"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-096",
+      "word": "durchaus",
+      "phonetic": "/ˈdʊʁçˌʔaʊ̯s/",
+      "partOfSpeech": "adv.",
+      "translation": "完全；確實；頗為",
+      "answer": "確實完全",
+      "example": "Obwohl das Verfahren neu ist, sind die ersten Praxiserfahrungen durchaus ermutigend.",
+      "exampleTranslation": "雖然這套方法很新，但初步的實務經驗確實令人鼓舞。",
+      "distractors": [
+        "絕不可能",
+        "微乎其微",
+        "勉強湊合"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-097",
+      "word": "schätzungsweise",
+      "phonetic": "/ˈʃɛtsʊŋsˌvaɪ̯zə/",
+      "partOfSpeech": "adv.",
+      "translation": "估計大約；據估計",
+      "answer": "估計大約",
+      "example": "Weltweit werden täglich schätzungsweise mehrere Milliarden Textnachrichten verschickt.",
+      "exampleTranslation": "據估計全球每天發送數十億則文字訊息。",
+      "distractors": [
+        "精確無誤地",
+        "絕對不會",
+        "強制規定地"
+      ],
+      "tags": [
+        "research",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-098",
+      "word": "hinsichtlich",
+      "phonetic": "/ˈhɪnˌzɪçtlɪç/",
+      "partOfSpeech": "prep.",
+      "translation": "關於；就…方面而言（+ Genitiv）",
+      "answer": "就…方面而言",
+      "example": "Hinsichtlich der Finanzierung müssen die Partner noch eine klare Lösung finden.",
+      "exampleTranslation": "就籌資方面而言，合作夥伴還必須找到明確的解決方案。",
+      "distractors": [
+        "反對抵制",
+        "早於之前",
+        "遠離避開"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-099",
+      "word": "anhand",
+      "phonetic": "/anˈhant/",
+      "partOfSpeech": "prep.",
+      "translation": "根據；借助；透過（+ Genitiv）",
+      "answer": "根據借助",
+      "example": "Anhand zweier Fallbeispiele wird die Wirkung des neuen Gesetzes anschaulich erklärt.",
+      "exampleTranslation": "透過兩個案例，新法律的效力被清楚生動地說明。",
+      "distractors": [
+        "脫離背離",
+        "無視忽略",
+        "反駁推翻"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    },
+    {
+      "id": "de-lv9-100",
+      "word": "ungeachtet",
+      "phonetic": "/ˈʊnɡəˌʔaxtət/",
+      "partOfSpeech": "prep.",
+      "translation": "不管；不顧；儘管（+ Genitiv）",
+      "answer": "不顧儘管",
+      "example": "Ungeachtet aller Kritik hielt der Ausschuss an seinem ursprünglichen Zeitplan fest.",
+      "exampleTranslation": "不顧所有批評，委員會仍堅持原本的時程表。",
+      "distractors": [
+        "完全依照",
+        "基於尊重",
+        "因為配合"
+      ],
+      "tags": [
+        "academic",
+        "c1"
+      ]
+    }
+  ]
+}

@@ -27,6 +27,7 @@ import {
 import {
   applyDailyResetIfNeeded,
   createInitialTrainerProfile,
+  migrateTrainerProfile,
   toPublicSummary,
 } from '../engine/progression-engine';
 import type {
@@ -213,7 +214,7 @@ export class FirebaseAdapter implements DataRepository {
     const ref = doc(this.db!, 'trainers', uid);
     const snap = await getDoc(ref);
     if (!snap.exists()) return null;
-    const data = snap.data() as TrainerProfile;
+    const data = migrateTrainerProfile(snap.data() as TrainerProfile);
     if (applyDailyResetIfNeeded(data)) {
       await this.saveProfile(data, true);
     }

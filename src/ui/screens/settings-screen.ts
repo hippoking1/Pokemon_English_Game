@@ -1,12 +1,22 @@
 import { SoundEngine } from '../../audio/sound-engine';
-import type { ThemePreference } from '../../types/domain';
+import { getLanguageModule } from '../../languages/registry';
+import type { LanguageId, ThemePreference } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
 import type { AppContext } from '../app-context';
 import { escapeHtml, iconMarkup, refreshIcons, showToast } from '../feedback';
 import { applyTheme, getSavedTheme } from '../theme-manager';
 
+const TTS_TEST_SAMPLE: Readonly<Record<LanguageId, string>> = {
+  en: 'Hello! Welcome to PokeEnglish.',
+  ja: 'こんにちは。いっしょに勉強しましょう。',
+  it: 'Ciao! Benvenuto nel mondo delle lingue.',
+  de: 'Hallo! Willkommen in der Sprachwelt.',
+};
+
 export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): void {
   const profile = ctx.getProfile();
+  const activeLang = ctx.getActiveLanguage();
+  const langMod = getLanguageModule(activeLang);
   const s = profile.settings;
   const currentTheme = getSavedTheme();
   const isFirebase = ctx.repo.mode === 'firebase';
@@ -52,12 +62,18 @@ export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): v
         </label>
 
         <div class="field">
-          <label class="field-label" for="set-speech-rate">英語發音語速</label>
-          <select id="set-speech-rate" class="select" style="max-width:240px;">
-            <option value="0.75" ${s.speechRate === 0.75 ? 'selected' : ''}>0.75x 慢速清晰</option>
-            <option value="0.9" ${s.speechRate === 0.9 ? 'selected' : ''}>0.90x 標準學習（推薦）</option>
-            <option value="1.05" ${s.speechRate === 1.05 ? 'selected' : ''}>1.05x 自然流暢</option>
-          </select>
+          <label class="field-label" for="set-speech-rate">${escapeHtml(langMod.name)}發音語速（${escapeHtml(langMod.bcp47)}）</label>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+            <select id="set-speech-rate" class="select" style="max-width:240px;">
+              <option value="0.75" ${s.speechRate === 0.75 ? 'selected' : ''}>0.75x 慢速清晰</option>
+              <option value="0.9" ${s.speechRate === 0.9 ? 'selected' : ''}>0.90x 標準學習（推薦）</option>
+              <option value="1.05" ${s.speechRate === 1.05 ? 'selected' : ''}>1.05x 自然流暢</option>
+            </select>
+            <button type="button" id="btn-test-tts" class="btn btn-sm">
+              ${iconMarkup('volume-2')}
+              <span>試聽${escapeHtml(langMod.name)}發音</span>
+            </button>
+          </div>
         </div>
 
         <div class="field">
@@ -113,6 +129,15 @@ export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): v
       profile.settings.theme = pref;
       await ctx.persistProfile(true);
       renderSettingsScreen(container, ctx);
+    });
+  });
+
+  container.querySelector('#btn-test-tts')?.addEventListener('click', () => {
+    const rate = Number(container.querySelector<HTMLSelectElement>('#set-speech-rate')!.value) || 0.9;
+    SoundEngine.speak(TTS_TEST_SAMPLE[activeLang], {
+      lang: activeLang,
+      rateOverride: rate,
+      userInitiated: true,
     });
   });
 

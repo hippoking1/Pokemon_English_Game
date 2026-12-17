@@ -23,6 +23,18 @@ export default defineConfig({
           if (id.includes('src/data/packs/advanced/')) {
             return 'adv-lv7-10-vocab';
           }
+          if (id.includes('src/data/packs/ja/')) {
+            return 'vocab-ja';
+          }
+          if (id.includes('src/data/packs/it/')) {
+            return 'vocab-it';
+          }
+          if (id.includes('src/data/packs/de/')) {
+            return 'vocab-de';
+          }
+          if (id.includes('src/data/beginner/')) {
+            return 'beginner-curricula';
+          }
           return undefined;
         },
       },

@@ -1,6 +1,7 @@
 import { BUILTIN_NPC_OPPONENTS } from '../../data/npc-opponents';
 import { TYPE_META, getPokemonById } from '../../data/pokemon';
 import { toPublicSummary } from '../../engine/progression-engine';
+import { getLanguageModule } from '../../languages/registry';
 import type { PublicTrainerSummary } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
 import type { AppContext } from '../app-context';
@@ -8,6 +9,8 @@ import { escapeHtml, iconMarkup, refreshIcons, showToast } from '../feedback';
 
 export function renderArenaScreen(container: HTMLElement, ctx: AppContext): void {
   const profile = ctx.getProfile();
+  const activeLang = ctx.getActiveLanguage();
+  const langMod = getLanguageModule(activeLang);
   let tab: 'opponents' | 'leaderboard' | 'history' = 'opponents';
   let leaderboard: PublicTrainerSummary[] = [];
   let loading = true;
@@ -52,7 +55,7 @@ export function renderArenaScreen(container: HTMLElement, ctx: AppContext): void
                     <div>
                       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                         <span style="font-weight:500;">${escapeHtml(opp.username)}</span>
-                        <span class="dex-stamp">Lv.${opp.level}</span>
+                        <span class="dex-stamp">${escapeHtml(langMod.code)} Lv.${opp.languageLevels?.[activeLang] ?? opp.level}</span>
                         <span class="type-badge" style="color:${tMeta.color};background:${tMeta.softBg};">${ace.name}</span>
                         ${isNpc ? '<span class="dex-stamp">系統模擬</span>' : ''}
                       </div>
@@ -86,7 +89,7 @@ export function renderArenaScreen(container: HTMLElement, ctx: AppContext): void
                   <img src="${ace.sprite}" alt="${ace.name}" style="width:40px;height:40px;object-fit:contain;" loading="lazy" />
                   <div>
                     <div style="font-weight:500;">${escapeHtml(t.username)} ${isSelf ? '<span class="dex-stamp">你</span>' : ''}</div>
-                    <div class="mono" style="font-size:0.78rem;color:var(--text-secondary);">Lv.${t.level} · 圖鑑 ${t.capturedUnique} 種 · 徽章 ${t.badgesCount}</div>
+                    <div class="mono" style="font-size:0.78rem;color:var(--text-secondary);">${escapeHtml(langMod.code)} Lv.${t.languageLevels?.[activeLang] ?? t.level} · 圖鑑 ${t.capturedUnique} 種 · 徽章 ${t.badgesCount}</div>
                   </div>
                 </div>
                 <div class="mono" style="font-size:0.875rem;font-weight:500;">${t.pvpWins} 勝 / ${t.pvpLosses} 敗</div>
@@ -121,8 +124,8 @@ export function renderArenaScreen(container: HTMLElement, ctx: AppContext): void
     container.innerHTML = `
       <div class="page-header">
         <div>
-          <h1 class="page-title">訓練家競技場</h1>
-          <p class="page-subtitle">出戰夥伴：${escapeHtml(activeSpecies.name)} · 個人戰績 ${profile.pvpWins} 勝 / ${profile.pvpLosses} 敗</p>
+          <h1 class="page-title">${escapeHtml(langMod.name)}訓練家競技場</h1>
+          <p class="page-subtitle">出戰夥伴：${escapeHtml(activeSpecies.name)}（${escapeHtml(activeSpecies.ultimateMove.name)}） · 個人戰績 ${profile.pvpWins} 勝 / ${profile.pvpLosses} 敗</p>
         </div>
         <button type="button" id="btn-arena-refresh" class="btn btn-sm">
           ${iconMarkup('refresh-cw')}

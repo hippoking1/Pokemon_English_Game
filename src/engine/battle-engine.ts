@@ -5,10 +5,13 @@ import {
   getPokemonByTier,
   resolveEvolutionTarget,
 } from '../data/pokemon';
+import { getCachedLanguageResources, getLanguageModule } from '../languages/registry';
 import type {
   BattleMode,
   GymLeader,
   ItemId,
+  LanguageId,
+  PokemonMoveSpec,
   PokemonSpecies,
   PublicTrainerSummary,
   QuestionPack,
@@ -18,8 +21,10 @@ import type {
 import {
   adjustDifficulty,
   commitEvolutionSuccess,
+  getActiveLanguageProgress,
   getTodayDateString,
   grantXp,
+  syncActiveLanguageMirror,
   updateQuestProgress,
 } from './progression-engine';
 import { generateNextQuestion, updateWordMastery } from './question-engine';
@@ -38,6 +43,7 @@ export interface Combatant {
 
 export interface BattleSession {
   readonly mode: BattleMode;
+  readonly language: LanguageId;
   readonly levelTier: number;
   readonly player: Combatant;
   readonly enemy: Combatant;
@@ -59,6 +65,7 @@ export interface BattleSession {
 
 export interface AnswerOutcome {
   readonly isCorrect: boolean;
+  readonly moveUsed: PokemonMoveSpec;
   readonly damageDealt: number;
   readonly damageTaken: number;
   readonly effectiveness: TypeEffectiveness;
@@ -75,6 +82,8 @@ export interface AnswerOutcome {
 export interface OpponentTurnOutcome {
   readonly hit: boolean;
   readonly moveName: string;
+  readonly moveUsed: PokemonMoveSpec;
+  readonly isUltimate: boolean;
   readonly damageTaken: number;
   readonly playerDefeated: boolean;
 }
@@ -86,20 +95,13 @@ export interface CaptureOutcome {
   readonly message: string;
 }
 
-const AI_MOVES = [
-  '電光一閃',
-  '鐵尾突襲',
-  '高速星星',
-  '暗影球',
-  '能量波',
-  '龍息衝擊',
-] as const;
-
 export function createBattleSession(
   profile: TrainerProfile,
   customPacks: readonly QuestionPack[],
   params: {
     mode: BattleMode;
+    language?: LanguageId;
+    builtinPacks?: readonly QuestionPack[];
     gymTier?: number;
     opponent?: PublicTrainerSummary;
     evolutionSourceId?: string;
@@ -109,6 +111,11 @@ export function createBattleSession(
 ): BattleSession {
   const rng = params.rng ?? Math.random;
   const now = params.now ?? Date.now();
+  const language: LanguageId = params.language ?? profile.activeLanguage ?? 'en';
+  const lp = getActiveLanguageProgress(profile, language);
+  const cachedRes = getCachedLanguageResources(language);
+  const builtinPacks = params.builtinPacks ?? cachedRes.packs;
+  const grammarTemplates = cachedRes.grammarTemplates;
 
   const activeId =
     params.mode === 'evolution' && params.evolutionSourceId
@@ -123,19 +130,19 @@ export function createBattleSession(
   const copiesBonus = Math.min(25, ((profile.capturedPokemons[playerSpecies.id] ?? 1) - 1) * 4);
 
   const playerMaxHp =
-    playerSpecies.baseHp + profile.level * 5 + training.hp * 12 + copiesBonus;
+    playerSpecies.baseHp + lp.level * 5 + training.hp * 12 + copiesBonus;
   const player: Combatant = {
     id: playerSpecies.id,
     name: playerSpecies.name,
     species: playerSpecies,
-    level: profile.level,
+    level: lp.level,
     maxHp: playerMaxHp,
     hp: playerMaxHp,
     atk: playerSpecies.baseAtk + training.atk * 3,
     def: playerSpecies.baseDef + training.def * 2,
   };
 
-  let levelTier = profile.difficultyLevel || 1;
+  let levelTier = lp.difficultyLevel || 1;
   let enemySpecies: PokemonSpecies;
   let enemyName: string;
   let enemyLevel: number;
@@ -170,22 +177,25 @@ export function createBattleSession(
     enemyDef = 5 + target.levelTier;
   } else if (params.mode === 'arena' && params.opponent) {
     const opp = params.opponent;
+    const oppLangLevel = opp.languageLevels?.[language] ?? opp.level;
     enemySpecies = getPokemonById(opp.acePokemonId) ?? getPokemonById('pkmn-025')!;
     enemyName = `${opp.username}的${enemySpecies.name}`;
-    enemyLevel = opp.level;
+    enemyLevel = oppLangLevel;
     enemyMaxHp =
-      enemySpecies.baseHp + opp.level * 5 + (opp.aceTraining?.hp ?? 0) * 12;
+      enemySpecies.baseHp + oppLangLevel * 5 + (opp.aceTraining?.hp ?? 0) * 12;
     enemyAtk = enemySpecies.baseAtk + (opp.aceTraining?.atk ?? 0) * 3;
     enemyDef = enemySpecies.baseDef + (opp.aceTraining?.def ?? 0) * 2;
   } else {
-    // adventure 或 review 模式：依難度抽野生寶可夢（已通關該道館提高遇見稀有高編號機率）
     const pool = getPokemonByTier(levelTier);
-    const hasBadge = profile.badges.includes(levelTier);
+    const hasBadge = lp.badges.includes(levelTier);
     const index = hasBadge
       ? Math.min(pool.length - 1, Math.floor(Math.pow(rng(), 0.72) * pool.length))
       : Math.floor(rng() * pool.length);
     enemySpecies = pool[index] ?? getPokemonById('pkmn-025')!;
-    enemyName = params.mode === 'review' ? `特訓野生 ${enemySpecies.name}` : `野生 ${enemySpecies.name}`;
+    enemyName =
+      params.mode === 'review'
+        ? `特訓野生 ${enemySpecies.name}`
+        : `野生 ${enemySpecies.name}`;
     enemyLevel = (levelTier - 1) * 4 + Math.floor(rng() * 4) + 1;
     enemyMaxHp = 100 + (levelTier - 1) * 8;
     enemyAtk = 22 + levelTier * 2;
@@ -204,8 +214,11 @@ export function createBattleSession(
   };
 
   const firstQuestion = generateNextQuestion({
+    language,
+    builtinPacks,
+    grammarTemplates,
     levelTier,
-    masteryMap: profile.masteryMap,
+    masteryMap: lp.masteryMap,
     customPacks,
     disabledPackIds: profile.settings.disabledPackIds,
     recentWordIds: [],
@@ -216,6 +229,7 @@ export function createBattleSession(
 
   return {
     mode: params.mode,
+    language,
     levelTier,
     player,
     enemy,
@@ -243,12 +257,18 @@ export function drawNextBattleQuestion(
   now: number = Date.now(),
   rng: () => number = Math.random,
 ): RenderedQuestion {
+  const lp = getActiveLanguageProgress(profile, session.language);
+  const cachedRes = getCachedLanguageResources(session.language);
+
   const next = generateNextQuestion({
+    language: session.language,
+    builtinPacks: cachedRes.packs,
+    grammarTemplates: cachedRes.grammarTemplates,
     levelTier:
       session.mode === 'adventure' || session.mode === 'arena'
-        ? profile.difficultyLevel
+        ? lp.difficultyLevel
         : session.levelTier,
-    masteryMap: profile.masteryMap,
+    masteryMap: lp.masteryMap,
     customPacks,
     disabledPackIds: profile.settings.disabledPackIds,
     recentWordIds: session.recentWordIds.slice(-8),
@@ -294,13 +314,13 @@ export function useBattleItem(
     const q = session.currentQuestion;
     if (q.mode === 'spelling') {
       if (session.spellingRevealedCount >= q.answer.length) {
-        return { ok: false, message: '所有字母已提示完畢。' };
+        return { ok: false, message: '所有字元已提示完畢。' };
       }
       session.spellingRevealedCount += 1;
       profile.items.hint_card = owned - 1;
       return {
         ok: true,
-        message: `已揭示前 ${session.spellingRevealedCount} 個字母：「${q.answer.slice(0, session.spellingRevealedCount)}」`,
+        message: `已揭示前 ${session.spellingRevealedCount} 格：「${q.answer.slice(0, session.spellingRevealedCount)}」`,
       };
     }
 
@@ -328,8 +348,11 @@ export function submitBattleAnswer(
   now: number = Date.now(),
 ): AnswerOutcome {
   const q = session.currentQuestion;
-  const normalizedSubmitted = submittedAnswer.trim().toLowerCase();
-  const normalizedExpected = q.answer.trim().toLowerCase();
+  const langMod = getLanguageModule(session.language);
+  const lp = getActiveLanguageProgress(profile, session.language);
+
+  const normalizedSubmitted = langMod.normalizeAnswer(submittedAnswer);
+  const normalizedExpected = langMod.normalizeAnswer(q.answer);
   const isCorrect = normalizedSubmitted === normalizedExpected;
   const elapsedMs = Math.max(0, now - session.questionStartedAt);
   const effectiveness = getTypeEffectiveness(
@@ -337,24 +360,26 @@ export function submitBattleAnswer(
     session.enemy.species.type,
   );
 
-  profile.todayTotal += 1;
-  profile.masteryMap[q.sourceWordId] = updateWordMastery(
-    profile.masteryMap[q.sourceWordId],
+  lp.todayTotal += 1;
+  lp.masteryMap[q.sourceWordId] = updateWordMastery(
+    lp.masteryMap[q.sourceWordId],
     q.sourceWordId,
     isCorrect,
     now,
   );
 
   if (isCorrect) {
-    profile.todayCorrect += 1;
+    lp.todayCorrect += 1;
     session.combo += 1;
     session.maxCombo = Math.max(session.maxCombo, session.combo);
     updateQuestProgress(profile, { type: 'correct', streak: session.combo });
 
     const isFastCrit = elapsedMs <= 5500;
     const usedUltimate = session.ultimateArmed && session.ultimateCharge >= 100;
+    const moveUsed = usedUltimate
+      ? session.player.species.ultimateMove
+      : session.player.species.normalMove;
 
-    // 傷害公式：基礎(ATK - DEF/2) * 屬性相剋 * 連擊倍率 * 速度爆擊 * 必殺技
     const comboMult = 1 + Math.min(0.45, (session.combo - 1) * 0.1);
     const critMult = isFastCrit ? 1.25 : 1.0;
     const ultMult = usedUltimate ? 2.1 : 1.0;
@@ -382,14 +407,19 @@ export function submitBattleAnswer(
       (session.mode === 'arena' ? 3 : 2) + (isFastCrit ? 1 : 0) + (session.combo >= 3 ? 1 : 0);
     const xpEarned = session.mode === 'review' ? 12 : 15;
     profile.coins += coinsEarned;
-    const xpRes = grantXp(profile, xpEarned);
-    const diffRes = adjustDifficulty(profile, 5);
+    // 嚴格寫入當前語言專屬 XP（不疊加至其他語言）
+    const xpRes = grantXp(profile, xpEarned, session.language);
+    const diffRes = adjustDifficulty(profile, 5, session.language);
+    if (session.language === profile.activeLanguage) {
+      syncActiveLanguageMirror(profile);
+    }
 
     if (session.enemy.hp <= 0) {
       if (session.mode === 'adventure' || session.mode === 'review') {
         session.stage = 'capture';
         return {
           isCorrect: true,
+          moveUsed,
           damageDealt,
           damageTaken: 0,
           effectiveness,
@@ -407,6 +437,7 @@ export function submitBattleAnswer(
       const summaryBanner = settleVictoryRewards(session, profile);
       return {
         isCorrect: true,
+        moveUsed,
         damageDealt,
         damageTaken: 0,
         effectiveness,
@@ -423,6 +454,7 @@ export function submitBattleAnswer(
 
     return {
       isCorrect: true,
+      moveUsed,
       damageDealt,
       damageTaken: 0,
       effectiveness,
@@ -436,14 +468,19 @@ export function submitBattleAnswer(
     };
   }
 
-  // 答錯
+  // 答錯：敵方以自己的專有招式反擊
   session.combo = 0;
   session.ultimateArmed = false;
-  const diffRes = adjustDifficulty(profile, -10);
+  const diffRes = adjustDifficulty(profile, -10, session.language);
+  if (session.language === profile.activeLanguage) {
+    syncActiveLanguageMirror(profile);
+  }
+  const enemyMoveUsed = session.enemy.species.normalMove;
 
   if (session.mode === 'arena') {
     return {
       isCorrect: false,
+      moveUsed: enemyMoveUsed,
       damageDealt: 0,
       damageTaken: 0,
       effectiveness,
@@ -471,6 +508,7 @@ export function submitBattleAnswer(
     session.stage = 'ended';
     return {
       isCorrect: false,
+      moveUsed: enemyMoveUsed,
       damageDealt: 0,
       damageTaken,
       effectiveness: enemyEff,
@@ -487,6 +525,7 @@ export function submitBattleAnswer(
 
   return {
     isCorrect: false,
+    moveUsed: enemyMoveUsed,
     damageDealt: 0,
     damageTaken,
     effectiveness: enemyEff,
@@ -505,12 +544,25 @@ export function resolveOpponentTurn(
   profile: TrainerProfile,
   rng: () => number = Math.random,
 ): OpponentTurnOutcome {
-  const oppLevel = session.opponent?.level ?? session.enemy.level;
+  const oppLevel =
+    session.opponent?.languageLevels?.[session.language] ??
+    session.opponent?.level ??
+    session.enemy.level;
   const hitChance = Math.min(0.82, 0.36 + oppLevel * 0.04);
-  const moveName = AI_MOVES[Math.floor(rng() * AI_MOVES.length)] ?? '電光一閃';
+  const useUlt = session.enemy.hp <= session.enemy.maxHp * 0.45 && rng() < 0.45;
+  const moveUsed = useUlt
+    ? session.enemy.species.ultimateMove
+    : session.enemy.species.normalMove;
 
   if (rng() >= hitChance) {
-    return { hit: false, moveName, damageTaken: 0, playerDefeated: false };
+    return {
+      hit: false,
+      moveName: moveUsed.name,
+      moveUsed,
+      isUltimate: useUlt,
+      damageTaken: 0,
+      playerDefeated: false,
+    };
   }
 
   const eff = getTypeEffectiveness(
@@ -520,7 +572,8 @@ export function resolveOpponentTurn(
   const damageTaken = Math.max(
     12,
     Math.round(
-      (session.enemy.atk * 0.85 - Math.floor(session.player.def * 0.5)) * eff.multiplier,
+      (session.enemy.atk * (useUlt ? 1.05 : 0.85) - Math.floor(session.player.def * 0.5)) *
+        eff.multiplier,
     ),
   );
   session.player.hp = Math.max(0, session.player.hp - damageTaken);
@@ -531,38 +584,56 @@ export function resolveOpponentTurn(
     if (session.opponent) {
       profile.battleHistory.unshift({
         opponentName: session.opponent.username,
-        opponentLevel: session.opponent.level,
+        opponentLevel: oppLevel,
         opponentAceId: session.opponent.acePokemonId,
+        language: session.language,
         result: 'loss',
         date: getTodayDateString(),
       });
       profile.battleHistory = profile.battleHistory.slice(0, 8);
     }
-    return { hit: true, moveName, damageTaken, playerDefeated: true };
+    return {
+      hit: true,
+      moveName: moveUsed.name,
+      moveUsed,
+      isUltimate: useUlt,
+      damageTaken,
+      playerDefeated: true,
+    };
   }
 
-  return { hit: true, moveName, damageTaken, playerDefeated: false };
+  return {
+    hit: true,
+    moveName: moveUsed.name,
+    moveUsed,
+    isUltimate: useUlt,
+    damageTaken,
+    playerDefeated: false,
+  };
 }
 
 function settleVictoryRewards(
   session: BattleSession,
   profile: TrainerProfile,
 ): string {
+  const lp = getActiveLanguageProgress(profile, session.language);
+  const langMod = getLanguageModule(session.language);
+
   if (session.mode === 'gym' && session.gymLeader) {
-    const firstClear = !profile.badges.includes(session.gymLeader.levelTier);
+    const firstClear = !lp.badges.includes(session.gymLeader.levelTier);
     if (firstClear) {
-      profile.badges.push(session.gymLeader.levelTier);
-      profile.badges.sort((a, b) => a - b);
+      lp.badges.push(session.gymLeader.levelTier);
+      lp.badges.sort((a, b) => a - b);
     }
     const rewardCoins = firstClear
       ? session.gymLeader.rewardCoins
       : Math.round(session.gymLeader.rewardCoins * 0.4);
     const rewardXp = firstClear ? session.gymLeader.rewardXp : 25;
     profile.coins += rewardCoins;
-    grantXp(profile, rewardXp);
+    grantXp(profile, rewardXp, session.language);
     return firstClear
-      ? `擊敗 ${session.gymLeader.name}！獲得「${session.gymLeader.badgeName}」、${rewardCoins} 金幣與 +${rewardXp} XP。`
-      : `再次擊敗 ${session.gymLeader.name}！獲得 ${rewardCoins} 金幣與 +${rewardXp} XP。`;
+      ? `擊敗 ${session.gymLeader.name}！獲得 ${langMod.code}「${session.gymLeader.badgeName}」、${rewardCoins} 金幣與 +${rewardXp} ${langMod.code} XP。`
+      : `再次擊敗 ${session.gymLeader.name}！獲得 ${rewardCoins} 金幣與 +${rewardXp} ${langMod.code} XP。`;
   }
 
   if (session.mode === 'evolution' && session.evolutionSourceId) {
@@ -578,23 +649,24 @@ function settleVictoryRewards(
 
   if (session.mode === 'arena' && session.opponent) {
     profile.pvpWins += 1;
+    const oppLevel =
+      session.opponent.languageLevels?.[session.language] ?? session.opponent.level;
     const baseCoins = 32;
     const ratio =
-      session.opponent.level < profile.level
-        ? Math.max(0.25, session.opponent.level / profile.level)
-        : 1;
+      oppLevel < lp.level ? Math.max(0.25, oppLevel / lp.level) : 1;
     const earnedCoins = Math.round(baseCoins * ratio);
     profile.coins += earnedCoins;
-    grantXp(profile, 40);
+    grantXp(profile, 40, session.language);
     profile.battleHistory.unshift({
       opponentName: session.opponent.username,
-      opponentLevel: session.opponent.level,
+      opponentLevel: oppLevel,
       opponentAceId: session.opponent.acePokemonId,
+      language: session.language,
       result: 'win',
       date: getTodayDateString(),
     });
     profile.battleHistory = profile.battleHistory.slice(0, 8);
-    return `競技場獲勝！擊敗 ${session.opponent.username}，獲得 ${earnedCoins} 金幣與 +40 XP。`;
+    return `競技場獲勝！擊敗 ${session.opponent.username}，獲得 ${earnedCoins} 金幣與 +40 ${langMod.code} XP。`;
   }
 
   return '戰鬥勝利！';
@@ -608,7 +680,9 @@ export function attemptCapture(
 ): CaptureOutcome {
   const ballDef = ITEM_MAP.get(ballId);
   const effectiveBall: ItemId =
-    ballDef && ballDef.category === 'ball' && (ballId === 'pokeball' || (profile.items[ballId] ?? 0) > 0)
+    ballDef &&
+    ballDef.category === 'ball' &&
+    (ballId === 'pokeball' || (profile.items[ballId] ?? 0) > 0)
       ? ballId
       : 'pokeball';
 
@@ -638,7 +712,6 @@ export function attemptCapture(
     };
   }
 
-  // 掙脫：恢復 40% HP 繼續作戰
   session.enemy.hp = Math.round(session.enemy.maxHp * 0.4);
   session.stage = 'question';
   return {

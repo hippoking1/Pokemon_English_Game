@@ -10,8 +10,10 @@ import {
   useBattleItem,
   type BattleSession,
 } from '../../engine/battle-engine';
+import { getActiveLanguageProgress } from '../../engine/progression-engine';
 import { getTypeEffectiveness } from '../../engine/type-chart';
-import type { ItemId, QuestionMode } from '../../types/domain';
+import { getLanguageModule, getTierMeta } from '../../languages/registry';
+import type { ItemId } from '../../types/domain';
 import { AnimationDirector, type StageElements } from '../animation-director';
 import {
   formatSecondsClock,
@@ -21,25 +23,18 @@ import {
 } from '../app-context';
 import { escapeHtml, iconMarkup, refreshIcons, showToast } from '../feedback';
 
-const MODE_LABELS: Readonly<Record<QuestionMode, string>> = {
-  'en-to-zh': '英選中',
-  'zh-to-en': '中選英',
-  listening: '聽力辨識',
-  spelling: '拼字重組',
-  cloze: '情境填空',
-  grammar: '文法實戰',
-};
-
 export function mountBattleScreen(
   container: HTMLElement,
   ctx: AppContext,
   req: StartBattleRequest,
 ): () => void {
   const profile = ctx.getProfile();
+  const activeLang = ctx.getActiveLanguage();
+  const langMod = getLanguageModule(activeLang);
   const session: BattleSession = createBattleSession(
     profile,
     ctx.getCustomPacks(),
-    req,
+    { ...req, language: activeLang },
   );
 
   // 預載敵我立繪與進化目標立繪
@@ -80,6 +75,7 @@ export function mountBattleScreen(
                       : '競技場對戰'
                 }</span>`
           }
+          <span class="dex-stamp">${escapeHtml(langMod.code)} · ${escapeHtml(getTierMeta(activeLang, session.levelTier).examBadge)}</span>
           <span class="dex-stamp" id="battle-diff-stamp">Lv.${session.levelTier}</span>
           ${
             effHint.label !== 'neutral'
@@ -158,9 +154,9 @@ export function mountBattleScreen(
               </div>
             </div>
             <div class="battle-items-bar">
-              <button type="button" id="btn-arm-ult" class="btn btn-sm" disabled>
+              <button type="button" id="btn-arm-ult" class="btn btn-sm" disabled title="必殺奧義：${escapeHtml(session.player.species.ultimateMove.name)}">
                 ${iconMarkup('flame')}
-                <span>必殺技</span>
+                <span>${escapeHtml(session.player.species.ultimateMove.name)}</span>
                 <span class="keycap">U</span>
               </button>
               <button type="button" id="btn-use-hint" class="btn btn-sm">
@@ -209,10 +205,11 @@ export function mountBattleScreen(
     const hintCnt = container.querySelector('#item-hint-count');
     const potCnt = container.querySelector('#item-potion-count');
 
+    const lpNow = getActiveLanguageProgress(profile, session.language);
     if (eText) eText.textContent = `${session.enemy.hp}/${session.enemy.maxHp}`;
     if (pText) pText.textContent = `${session.player.hp}/${session.player.maxHp}`;
     if (cStamp) cStamp.textContent = `Combo ${session.combo}`;
-    if (dStamp) dStamp.textContent = `Lv.${profile.difficultyLevel}`;
+    if (dStamp) dStamp.textContent = `Lv.${lpNow.difficultyLevel}`;
     if (uText) uText.textContent = `${session.ultimateCharge}%`;
     if (uFill) uFill.style.width = `${session.ultimateCharge}%`;
     if (btnUlt) {
@@ -297,23 +294,31 @@ export function mountBattleScreen(
       `;
     }
 
+    const articleBadgeHtml =
+      q.article && q.gender
+        ? `<span class="gender-chip gender-chip--${q.gender}">${escapeHtml(q.article)}</span> `
+        : '';
+    const headlineInnerHtml = q.reading
+      ? `<ruby>${escapeHtml(q.headline)}<rt>${escapeHtml(q.reading)}</rt></ruby>`
+      : `${articleBadgeHtml}${escapeHtml(q.headline)}`;
+
     questionPanel.innerHTML = `
       <div class="question-meta-row">
         <div style="display:flex;align-items:center;gap:8px;">
-          <span class="dex-stamp">${MODE_LABELS[q.mode]}</span>
+          <span class="dex-stamp">${escapeHtml(langMod.modeLabels[q.mode])}</span>
           <span style="font-size:0.8125rem;color:var(--text-secondary);">${escapeHtml(q.prompt)}</span>
         </div>
         ${speakBtnHtml}
       </div>
 
-      <div style="display:flex;flex-direction:column;gap:6px;">
+      <div style="display:flex;flex-direction:column;gap:6px;" lang="${session.language}">
         ${
           q.mode === 'listening' && q.speakText
             ? `<button type="button" id="btn-q-listen-hero" class="listen-hero-btn">
                  ${iconMarkup('volume-2')}
-                 <span>點擊播放英文發音</span>
+                 <span>點擊播放${escapeHtml(langMod.name)}發音</span>
                </button>`
-            : `<h2 class="question-headline">${escapeHtml(q.headline)}</h2>`
+            : `<h2 class="question-headline">${headlineInnerHtml}</h2>`
         }
         ${
           q.phonetic || q.subtext
@@ -353,6 +358,7 @@ export function mountBattleScreen(
     const triggerSpeak = (userInitiated: boolean) => {
       if (!q.speakText) return;
       SoundEngine.speak(q.speakText, {
+        lang: session.language,
         userInitiated,
         onStart: () => setSpeakingState(true),
         onEnd: () => setSpeakingState(false),
@@ -549,13 +555,16 @@ export function mountBattleScreen(
     const oppRes = resolveOpponentTurn(session, profile);
 
     if (oppRes.hit) {
-      SoundEngine.playWrong();
+      SoundEngine.playMoveSfx(oppRes.moveUsed.vfx, oppRes.isUltimate);
       const playerPct = Math.round((session.player.hp / session.player.maxHp) * 100);
       await AnimationDirector.playAttackSequence(stageEls, {
         attacker: 'enemy',
+        attackerName: session.enemy.name,
+        move: oppRes.moveUsed,
         damage: oppRes.damageTaken,
         targetHpPercent: playerPct,
-        typeColor: enemyTypeMeta.color,
+        typeColor: oppRes.moveUsed.color || enemyTypeMeta.color,
+        isUltimate: oppRes.isUltimate,
         tagText: oppRes.moveName,
       });
       if (isUnmounted) return;
@@ -602,20 +611,23 @@ export function mountBattleScreen(
     });
 
     if (outcome.isCorrect) {
+      SoundEngine.playMoveSfx(outcome.moveUsed.vfx, outcome.usedUltimate);
       if (outcome.usedUltimate) SoundEngine.playUltimate();
       else SoundEngine.playCorrect(session.combo);
 
       const tags: string[] = [];
-      if (outcome.usedUltimate) tags.push('必殺技');
+      if (outcome.usedUltimate) tags.push(outcome.moveUsed.name);
       else if (outcome.isFastCrit) tags.push('迅捷爆擊');
       if (outcome.effectiveness.text) tags.push(outcome.effectiveness.text);
 
       const enemyPct = Math.round((session.enemy.hp / session.enemy.maxHp) * 100);
       await AnimationDirector.playAttackSequence(stageEls, {
         attacker: 'player',
+        attackerName: session.player.name,
+        move: outcome.moveUsed,
         damage: outcome.damageDealt,
         targetHpPercent: enemyPct,
-        typeColor: playerTypeMeta.color,
+        typeColor: outcome.moveUsed.color || playerTypeMeta.color,
         isCrit: outcome.isFastCrit,
         isUltimate: outcome.usedUltimate,
         tagText: tags.join('·'),
@@ -623,12 +635,16 @@ export function mountBattleScreen(
     } else {
       SoundEngine.playWrong();
       if (outcome.damageTaken > 0) {
+        SoundEngine.playMoveSfx(outcome.moveUsed.vfx, false);
         const playerPct = Math.round((session.player.hp / session.player.maxHp) * 100);
         await AnimationDirector.playAttackSequence(stageEls, {
           attacker: 'enemy',
+          attackerName: session.enemy.name,
+          move: outcome.moveUsed,
           damage: outcome.damageTaken,
           targetHpPercent: playerPct,
-          typeColor: enemyTypeMeta.color,
+          typeColor: outcome.moveUsed.color || enemyTypeMeta.color,
+          tagText: outcome.moveUsed.name,
         });
       }
     }
@@ -640,13 +656,15 @@ export function mountBattleScreen(
     );
     ctx.refreshChrome();
 
+    const lpAfter = getActiveLanguageProgress(profile, session.language);
     if (outcome.leveledUp) {
-      showToast(`訓練家等級提升至 Lv.${profile.level}`, 'ok', 2800);
+      showToast(`${langMod.name}獨立等級提升至 Lv.${lpAfter.level}`, 'ok', 2800);
     }
     if (outcome.difficultyShift === 'up') {
-      showToast(`英語難度晉級至 Lv.${profile.difficultyLevel}`, 'ok', 2800);
+      const nextTierMeta = getTierMeta(session.language, lpAfter.difficultyLevel);
+      showToast(`${langMod.name}難度晉級至 ${nextTierMeta.examBadge} (Lv.${lpAfter.difficultyLevel})`, 'ok', 2800);
     } else if (outcome.difficultyShift === 'down') {
-      showToast(`英語難度調整為 Lv.${profile.difficultyLevel}，穩固基礎`, 'warn', 2600);
+      showToast(`${langMod.name}難度調整為 Lv.${lpAfter.difficultyLevel}，穩固基礎`, 'warn', 2600);
     }
 
     // 處理進化演出
@@ -701,7 +719,7 @@ export function mountBattleScreen(
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
             <strong style="font-weight:500;">${
               outcome.isCorrect
-                ? `答對！造成 ${outcome.damageDealt} 點傷害 · +${outcome.coinsEarned} 金幣`
+                ? `${escapeHtml(session.player.name)} 使出「${escapeHtml(outcome.moveUsed.name)}」造成 ${outcome.damageDealt} 傷害 · +${outcome.xpEarned} ${langMod.code} XP · +${outcome.coinsEarned} 金幣`
                 : `正確答案：${escapeHtml(q.answer)}`
             }</strong>
             ${
@@ -737,7 +755,13 @@ export function mountBattleScreen(
   container.querySelector('#btn-arm-ult')?.addEventListener('click', () => {
     const armed = armUltimateSkill(session);
     updateHudNumbers();
-    if (armed) showToast('必殺技已就緒！下次答對將釋放 2.1× 傷害', 'warn', 1800);
+    if (armed) {
+      showToast(
+        `必殺奧義「${session.player.species.ultimateMove.name}」已就緒！下次答對將釋放 2.1× 傷害`,
+        'warn',
+        1800,
+      );
+    }
   });
 
   container.querySelector('#btn-use-hint')?.addEventListener('click', () => {
@@ -774,7 +798,10 @@ export function mountBattleScreen(
     }
     if (e.code === 'Space' && session.currentQuestion.speakText) {
       e.preventDefault();
-      SoundEngine.speak(session.currentQuestion.speakText, { userInitiated: true });
+      SoundEngine.speak(session.currentQuestion.speakText, {
+        lang: session.language,
+        userInitiated: true,
+      });
       return;
     }
     if (isBusy || session.stage !== 'question') return;
@@ -786,7 +813,7 @@ export function mountBattleScreen(
         questionPanel.querySelector<HTMLButtonElement>('#btn-spell-clear')?.click();
         return;
       }
-      if (/^[a-zA-Z]$/.test(e.key)) {
+      if (/^\p{L}$/u.test(e.key)) {
         const target = e.key.toLowerCase();
         const letters = session.currentQuestion.spellingLetters;
         const foundIdx = letters.findIndex(

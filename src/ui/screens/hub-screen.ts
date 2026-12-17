@@ -1,19 +1,23 @@
+import { SoundEngine } from '../../audio/sound-engine';
 import { GYM_LEADERS, TYPE_META, formatDexNumber, getPokemonById } from '../../data/pokemon';
 import {
   buyShopItem,
   claimDailyQuest,
+  getActiveLanguageProgress,
 } from '../../engine/progression-engine';
 import { getWrongOrDueWordIds } from '../../engine/question-engine';
-import { SoundEngine } from '../../audio/sound-engine';
+import { getLanguageModule, getTierMeta } from '../../languages/registry';
 import { AnimationDirector } from '../animation-director';
-import {
-  formatSecondsClock,
-  type AppContext,
-} from '../app-context';
+import { formatSecondsClock, type AppContext } from '../app-context';
 import { escapeHtml, iconMarkup, refreshIcons, showToast } from '../feedback';
 
 export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
   const profile = ctx.getProfile();
+  const lang = ctx.getActiveLanguage();
+  const langMod = getLanguageModule(lang);
+  const lp = getActiveLanguageProgress(profile, lang);
+  const tierMeta = getTierMeta(lang, lp.difficultyLevel);
+
   const activeSpecies =
     getPokemonById(profile.activePokemonId) ?? getPokemonById(profile.starterId)!;
   const activeType = TYPE_META[activeSpecies.type];
@@ -21,23 +25,31 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
 
   const uniqueCaptured = Object.values(profile.capturedPokemons).filter((c) => c > 0).length;
   const accuracy =
-    profile.todayTotal > 0
-      ? Math.round((profile.todayCorrect / profile.todayTotal) * 100)
-      : 0;
-  const dueReviewCount = getWrongOrDueWordIds(profile.masteryMap).length;
+    lp.todayTotal > 0 ? Math.round((lp.todayCorrect / lp.todayTotal) * 100) : 0;
+  const dueReviewCount = getWrongOrDueWordIds(lp.masteryMap).length;
   const energyLow = profile.energyLeftSeconds <= 0;
+  const hallCount = lp.beginnerHall.completedLessonIds.length;
 
   const nextGym =
-    GYM_LEADERS.find((g) => !profile.badges.includes(g.levelTier)) ??
+    GYM_LEADERS.find((g) => !lp.badges.includes(g.levelTier)) ??
     GYM_LEADERS[GYM_LEADERS.length - 1]!;
 
   container.innerHTML = `
     <div class="page-header">
       <div>
-        <h1 class="page-title">冒險總部</h1>
-        <p class="page-subtitle">目前英語自適應難度 Lv.${profile.difficultyLevel} · 準備好與 ${escapeHtml(activeSpecies.name)} 一同探索了嗎</p>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+          <span class="dex-stamp">${escapeHtml(langMod.realmName)}</span>
+          <span class="dex-stamp">${escapeHtml(tierMeta.examBadge)} · Lv.${lp.difficultyLevel}</span>
+          <span class="dex-stamp">${escapeHtml(langMod.code)} 獨立 Lv.${lp.level}</span>
+        </div>
+        <h1 class="page-title">${escapeHtml(langMod.name)}冒險總部</h1>
+        <p class="page-subtitle">${escapeHtml(tierMeta.title)} · 準備好與 ${escapeHtml(activeSpecies.name)} 一同挑戰了嗎</p>
       </div>
-      <div style="display:flex;align-items:center;gap:8px;">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <button type="button" id="btn-hub-atlas" class="btn btn-sm">
+          ${iconMarkup('globe')}
+          <span>切換語言星系</span>
+        </button>
         <span class="dex-stamp">能量 ${formatSecondsClock(profile.energyLeftSeconds)}</span>
         <button type="button" id="btn-hub-energy" class="btn btn-sm">
           ${iconMarkup('zap')}
@@ -46,26 +58,47 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
       </div>
     </div>
 
+    ${
+      !lp.beginnerHall.graduated
+        ? `
+      <section class="card card-compact hall-callout-banner" style="margin-bottom:18px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <span class="hall-callout-icon">${iconMarkup('graduation-cap')}</span>
+            <div>
+              <div style="font-weight:600;font-size:0.95rem;">零基礎也能起步：${escapeHtml(langMod.name)}入門殿堂（${hallCount}/4 單元）</div>
+              <div style="font-size:0.8125rem;color:var(--text-secondary);">從發音表、拼讀規則到生存會話，不扣能量無壓聽練，通關送 ${escapeHtml(langMod.code)} 獨立 XP！</div>
+            </div>
+          </div>
+          <button type="button" id="btn-hub-beginner" class="btn btn-primary btn-sm">
+            ${iconMarkup('arrow-right')}
+            <span>前往入門殿堂</span>
+          </button>
+        </div>
+      </section>`
+        : ''
+    }
+
     <div class="stats-row">
       <div class="stat-card">
-        <span class="stat-label">今日正確率</span>
+        <span class="stat-label">${escapeHtml(langMod.code)} 今日正確率</span>
         <span class="stat-value">${accuracy}%</span>
-        <span class="stat-meta">${profile.todayCorrect} / ${profile.todayTotal} 題</span>
+        <span class="stat-meta">${lp.todayCorrect} / ${lp.todayTotal} 題</span>
       </div>
       <div class="stat-card">
-        <span class="stat-label">圖鑑收集</span>
+        <span class="stat-label">圖鑑收集（跨語共用）</span>
         <span class="stat-value">${uniqueCaptured}/150</span>
-        <span class="stat-meta">道館徽章 ${profile.badges.length}/10</span>
+        <span class="stat-meta">${escapeHtml(langMod.code)} 道館徽章 ${lp.badges.length}/10</span>
       </div>
       <div class="stat-card">
-        <span class="stat-label">持有金幣</span>
+        <span class="stat-label">持有金幣（跨語共用）</span>
         <span class="stat-value">${profile.coins}</span>
         <span class="stat-meta">可用於商店與訓練</span>
       </div>
       <div class="stat-card">
-        <span class="stat-label">待複習錯題</span>
+        <span class="stat-label">${escapeHtml(langMod.code)} 待複習錯題</span>
         <span class="stat-value">${dueReviewCount}</span>
-        <span class="stat-meta">SRS 間隔記憶追蹤</span>
+        <span class="stat-meta">獨立 SRS 間隔記憶追蹤</span>
       </div>
     </div>
 
@@ -83,6 +116,10 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
                 <span class="dex-stamp">現役出戰夥伴</span>
               </div>
               <h2 style="font-size:1.5rem;">${escapeHtml(activeSpecies.name)} <span style="font-size:0.9rem;color:var(--text-muted);font-weight:400;">${activeSpecies.enName}</span></h2>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                <span class="move-chip" style="--move-color:${activeSpecies.normalMove.color};">一般技：${escapeHtml(activeSpecies.normalMove.name)}</span>
+                <span class="move-chip is-ult" style="--move-color:${activeSpecies.ultimateMove.color};">必殺：${escapeHtml(activeSpecies.ultimateMove.name)}</span>
+              </div>
               <div style="display:flex;flex-wrap:wrap;gap:12px;font-size:0.8125rem;color:var(--text-secondary);" class="mono">
                 <span>HP +${training.hp * 12} (Lv.${training.hp})</span>
                 <span>ATK +${training.atk * 3} (Lv.${training.atk})</span>
@@ -93,6 +130,10 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
                   ${iconMarkup('repeat')}
                   <span>更換夥伴 / 強化</span>
                 </button>
+                <button type="button" id="btn-hub-beginner-inline" class="btn btn-sm">
+                  ${iconMarkup('graduation-cap')}
+                  <span>${escapeHtml(langMod.name)}入門殿堂</span>
+                </button>
               </div>
             </div>
           </div>
@@ -100,7 +141,7 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
           <div class="action-grid">
             <button type="button" id="btn-start-adventure" class="btn btn-primary btn-lg" ${energyLow ? 'disabled' : ''}>
               ${iconMarkup('compass')}
-              <span>野外冒險（Lv.${profile.difficultyLevel}）</span>
+              <span>野外冒險（${escapeHtml(tierMeta.examBadge)} · Lv.${lp.difficultyLevel}）</span>
             </button>
             <button type="button" id="btn-start-gym" class="btn btn-dark btn-lg" ${energyLow ? 'disabled' : ''}>
               ${iconMarkup('shield')}
@@ -108,7 +149,7 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
             </button>
             <button type="button" id="btn-start-review" class="btn btn-lg" ${energyLow || dueReviewCount === 0 ? 'disabled' : ''}>
               ${iconMarkup('rotate-ccw')}
-              <span>錯題特訓（${dueReviewCount} 題）</span>
+              <span>${escapeHtml(langMod.code)} 錯題特訓（${dueReviewCount} 題）</span>
             </button>
             <button type="button" id="btn-go-arena-hub" class="btn btn-lg">
               ${iconMarkup('swords')}
@@ -119,25 +160,26 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
 
         <section class="card">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
-            <h2 class="section-title" style="margin:0;">關都道館挑戰</h2>
-            <span class="dex-stamp">${profile.badges.length} / 10 徽章</span>
+            <h2 class="section-title" style="margin:0;">${escapeHtml(langMod.name)}檢定道館挑戰（${escapeHtml(langMod.examSystem)}）</h2>
+            <span class="dex-stamp">${lp.badges.length} / 10 徽章</span>
           </div>
           <div class="gym-grid">
             ${GYM_LEADERS.map((gym) => {
-              const cleared = profile.badges.includes(gym.levelTier);
+              const cleared = lp.badges.includes(gym.levelTier);
               const ace = getPokemonById(gym.acePokemonId)!;
               const tMeta = TYPE_META[gym.type];
+              const gTier = getTierMeta(lang, gym.levelTier);
               return `
                 <div class="gym-card ${cleared ? 'cleared' : ''}">
-                  <div style="display:flex;align-items:center;justify-content:space-between;">
-                    <span class="dex-stamp">Lv.${gym.levelTier}</span>
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+                    <span class="dex-stamp">${escapeHtml(gTier.examBadge)}</span>
                     <span class="type-badge" style="color:${tMeta.color};background:${tMeta.softBg};">${tMeta.label}</span>
                   </div>
                   <div style="display:flex;align-items:center;gap:10px;">
                     <img src="${ace.sprite}" alt="${ace.name}" style="width:44px;height:44px;object-fit:contain;" loading="lazy" />
                     <div style="min-inline-size:0;">
                       <div style="font-weight:500;font-size:0.9rem;">${gym.name}</div>
-                      <div style="font-size:0.75rem;color:var(--text-muted);">${gym.badgeName}</div>
+                      <div style="font-size:0.75rem;color:var(--text-muted);">${gym.badgeName} · ${escapeHtml(ace.ultimateMove.name)}</div>
                     </div>
                   </div>
                   <button
@@ -190,16 +232,16 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
         </section>
 
         <section class="card">
-          <h2 class="section-title">自適應英語等級</h2>
+          <h2 class="section-title">${escapeHtml(langMod.name)}自適應檢定等級</h2>
           <div style="display:flex;justify-content:space-between;font-size:0.8125rem;margin-bottom:6px;">
-            <span>目前難度 Lv.${profile.difficultyLevel}</span>
-            <span class="mono">${profile.difficultyScore} / 100</span>
+            <span>${escapeHtml(tierMeta.examBadge)} · Lv.${lp.difficultyLevel}</span>
+            <span class="mono">${lp.difficultyScore} / 100</span>
           </div>
           <div class="progress-track">
-            <div class="progress-fill ok" style="width:${profile.difficultyScore}%"></div>
+            <div class="progress-fill ok" style="width:${lp.difficultyScore}%"></div>
           </div>
           <p style="font-size:0.8125rem;color:var(--text-secondary);margin-top:10px;">
-            答對累積至 80 分自動晉級，解鎖更稀有的野生寶可夢與更豐富的進階題型。
+            此處等級與 XP 僅屬於「${escapeHtml(langMod.name)}」模式，切換語言後各模式獨立計算、互不疊加。
           </p>
         </section>
       </aside>
@@ -208,6 +250,18 @@ export function renderHubScreen(container: HTMLElement, ctx: AppContext): void {
 
   refreshIcons(container);
   AnimationDirector.animateViewEnter(container);
+
+  container.querySelector('#btn-hub-atlas')?.addEventListener('click', () => {
+    ctx.navigate('atlas');
+  });
+
+  container.querySelector('#btn-hub-beginner')?.addEventListener('click', () => {
+    ctx.navigate('beginner');
+  });
+
+  container.querySelector('#btn-hub-beginner-inline')?.addEventListener('click', () => {
+    ctx.navigate('beginner');
+  });
 
   container.querySelector('#btn-hub-energy')?.addEventListener('click', async () => {
     const res = buyShopItem(profile, 'energy_drink');

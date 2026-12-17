@@ -1,7 +1,17 @@
 import { SoundEngine } from '../audio/sound-engine';
 import { getPokemonById } from '../data/pokemon';
+import {
+  getActiveLanguageProgress,
+  migrateTrainerProfile,
+  switchActiveLanguage,
+} from '../engine/progression-engine';
+import {
+  getLanguageModule,
+  preloadLanguageResources,
+} from '../languages/registry';
 import type { DataRepository } from '../storage/repository';
-import type { QuestionPack, TrainerProfile } from '../types/domain';
+import type { LanguageId, QuestionPack, TrainerProfile } from '../types/domain';
+import { AnimationDirector } from './animation-director';
 import {
   formatSecondsClock,
   type AppContext,
@@ -12,7 +22,9 @@ import { escapeHtml, iconMarkup, refreshIcons, showToast } from './feedback';
 import { renderArenaScreen } from './screens/arena-screen';
 import { renderAuthScreen } from './screens/auth-screen';
 import { mountBattleScreen } from './screens/battle-screen';
+import { mountBeginnerHallScreen } from './screens/beginner-hall-screen';
 import { renderHubScreen } from './screens/hub-screen';
+import { mountLanguageAtlasScreen } from './screens/language-atlas-screen';
 import { renderPokedexScreen } from './screens/pokedex-screen';
 import { renderSettingsScreen } from './screens/settings-screen';
 import { renderShopScreen } from './screens/shop-screen';
@@ -27,10 +39,12 @@ interface NavItem {
 }
 
 const NAV_ITEMS: readonly NavItem[] = [
+  { route: 'atlas', label: '語言星系', icon: 'globe', mobile: true },
   { route: 'hub', label: '冒險總部', icon: 'compass', mobile: true },
+  { route: 'beginner', label: '入門殿堂', icon: 'graduation-cap', mobile: true },
   { route: 'pokedex', label: '圖鑑養成', icon: 'book-open', mobile: true },
-  { route: 'arena', label: '競技場', icon: 'swords', mobile: true },
-  { route: 'shop', label: '商店', icon: 'shopping-bag', mobile: true },
+  { route: 'arena', label: '競技場', icon: 'swords', mobile: false },
+  { route: 'shop', label: '商店', icon: 'shopping-bag', mobile: false },
   { route: 'studio', label: '題庫工作坊', icon: 'layers', mobile: false },
   { route: 'settings', label: '設定', icon: 'sliders-horizontal', mobile: true },
 ];
@@ -46,7 +60,7 @@ export class AppController {
   ) {}
 
   async start(): Promise<void> {
-    this.root.innerHTML = `<div class="auth-layout"><p style="color:var(--text-secondary);">正在初始化 PokeEnglish…</p></div>`;
+    this.root.innerHTML = `<div class="auth-layout"><p style="color:var(--text-secondary);">正在初始化 PokeEnglish 多語星系…</p></div>`;
     await this.repo.init();
     const uid = this.repo.getCurrentUid();
     if (uid) {
@@ -63,27 +77,46 @@ export class AppController {
     this.cleanupActiveView();
     this.profile = null;
     this.customPacks = [];
+    document.documentElement.dataset.lang = 'en';
     renderAuthScreen(this.root, this.repo, (profile) => {
       void this.enterApp(profile);
     });
   }
 
-  private async enterApp(profile: TrainerProfile): Promise<void> {
+  private async enterApp(rawProfile: TrainerProfile): Promise<void> {
+    const profile = migrateTrainerProfile(rawProfile);
     this.profile = profile;
+    const activeLang = profile.activeLanguage || 'en';
+    document.documentElement.dataset.lang = activeLang;
+
     SoundEngine.configure({
       enabled: profile.settings.soundEnabled,
       speechRate: profile.settings.speechRate,
+      language: activeLang,
     });
     if (profile.settings.theme) {
       applyTheme(profile.settings.theme);
     }
-    try {
-      this.customPacks = await this.repo.listCustomPacks(profile.uid);
-    } catch {
-      this.customPacks = [];
-    }
+
+    await Promise.all([
+      preloadLanguageResources(activeLang).catch(() => undefined),
+      this.repo
+        .listCustomPacks(profile.uid)
+        .then((packs) => {
+          this.customPacks = packs;
+        })
+        .catch(() => {
+          this.customPacks = [];
+        }),
+    ]);
+
     this.renderShell();
-    this.navigate('hub');
+    // 新帳號首次登入引導至語言星系挑選第一座星球；老帳號直進上次語言總部
+    if (!profile.hasSelectedInitialRealm) {
+      this.navigate('atlas');
+    } else {
+      this.navigate('hub');
+    }
   }
 
   private cleanupActiveView(): void {
@@ -93,10 +126,43 @@ export class AppController {
     }
   }
 
+  private async switchLanguage(
+    nextLang: LanguageId,
+    targetRoute: AppRoute = 'hub',
+  ): Promise<void> {
+    if (!this.profile) return;
+    const targetMod = getLanguageModule(nextLang);
+    const sameLang = this.profile.activeLanguage === nextLang;
+
+    if (sameLang) {
+      this.profile.hasSelectedInitialRealm = true;
+      await preloadLanguageResources(nextLang);
+      await this.repo.saveProfile(this.profile, true);
+      this.updateChrome();
+      this.navigate(targetRoute);
+      return;
+    }
+
+    SoundEngine.playWarp();
+    await AnimationDirector.playLanguageWarpTransition(targetMod, async () => {
+      await preloadLanguageResources(nextLang);
+      if (!this.profile) return;
+      switchActiveLanguage(this.profile, nextLang);
+      document.documentElement.dataset.lang = nextLang;
+      SoundEngine.setLanguage(nextLang);
+      await this.repo.saveProfile(this.profile, true);
+      this.updateChrome();
+      this.navigate(targetRoute);
+    });
+    showToast(`已抵達「${targetMod.realmName}」（${targetMod.examSystem}）`, 'ok', 2400);
+  }
+
   private buildContext(): AppContext {
     return {
       repo: this.repo,
       getProfile: () => this.profile!,
+      getActiveLanguage: () => this.profile?.activeLanguage ?? 'en',
+      switchLanguage: (lang, targetRoute) => this.switchLanguage(lang, targetRoute),
       getCustomPacks: () => this.customPacks,
       setCustomPacks: (packs) => {
         this.customPacks = packs;
@@ -108,7 +174,7 @@ export class AppController {
       },
       refreshChrome: () => this.updateChrome(),
       navigate: (route) => this.navigate(route),
-      startBattle: (req) => this.startBattle(req),
+      startBattle: (req) => void this.startBattle(req),
       logout: async () => {
         this.cleanupActiveView();
         await this.repo.logout();
@@ -133,13 +199,22 @@ export class AppController {
             </button>
           </div>
 
+          <button type="button" id="btn-sidebar-realm" class="realm-pill-btn" title="切換語言星系">
+            <span class="realm-pill-dot" id="chrome-realm-dot"></span>
+            <span style="min-inline-size:0;flex:1;text-align:left;">
+              <span id="chrome-realm-name" style="display:block;font-weight:600;font-size:0.84rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">關都英語星</span>
+              <span id="chrome-realm-exam" class="mono" style="display:block;font-size:0.7rem;color:var(--text-muted);">MOE · 學測 · 多益</span>
+            </span>
+            ${iconMarkup('repeat')}
+          </button>
+
           <div class="sidebar-trainer-card">
             <div class="sidebar-trainer-top">
               <img id="chrome-avatar" class="sidebar-avatar" alt="現役夥伴" />
               <div style="min-inline-size:0;flex:1;">
                 <div id="chrome-username" style="font-weight:500;font-size:0.9375rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"></div>
                 <div style="display:flex;gap:8px;font-size:0.78rem;color:var(--text-secondary);" class="mono">
-                  <span id="chrome-level">Lv.1</span>
+                  <span id="chrome-level">EN Lv.1</span>
                   <span id="chrome-coins">0 金幣</span>
                 </div>
               </div>
@@ -148,7 +223,7 @@ export class AppController {
               <div id="chrome-xp-bar" class="progress-fill" style="width:0%"></div>
             </div>
             <div style="display:flex;justify-content:space-between;font-size:0.72rem;color:var(--text-muted);" class="mono">
-              <span id="chrome-xp-text">XP 0/100</span>
+              <span id="chrome-xp-text">獨立 XP 0/100</span>
               <span id="chrome-energy">15:00</span>
             </div>
           </div>
@@ -178,12 +253,16 @@ export class AppController {
 
         <main class="app-main" id="app-main">
           <header class="mobile-topbar" id="mobile-topbar">
-            <div class="brand-mark" style="font-size:1rem;">
-              <span class="brand-dot" aria-hidden="true"></span>
-              <span id="mobile-username">PokeEnglish</span>
-            </div>
+            <button type="button" id="btn-mobile-realm" class="mobile-realm-chip" aria-label="切換語言星系">
+              <span class="realm-pill-dot" id="mobile-realm-dot"></span>
+              <span id="mobile-realm-code" class="mono" style="font-weight:600;">EN</span>
+              <span id="mobile-username" style="font-size:0.86rem;font-weight:500;"></span>
+            </button>
             <div class="mobile-topbar-metrics mono">
               <span id="mobile-coins">0 金幣</span>
+              <button type="button" id="btn-mobile-arena" class="btn btn-sm" aria-label="競技場">
+                ${iconMarkup('swords')}
+              </button>
               <button type="button" id="btn-mobile-studio" class="btn btn-sm" aria-label="題庫工作坊">
                 ${iconMarkup('layers')}
               </button>
@@ -230,8 +309,17 @@ export class AppController {
       this.updateThemeIcons();
     };
 
+    this.root.querySelector('#btn-sidebar-realm')?.addEventListener('click', () => {
+      this.navigate('atlas');
+    });
+    this.root.querySelector('#btn-mobile-realm')?.addEventListener('click', () => {
+      this.navigate('atlas');
+    });
     this.root.querySelector('#btn-sidebar-theme')?.addEventListener('click', handleThemeToggle);
     this.root.querySelector('#btn-mobile-theme')?.addEventListener('click', handleThemeToggle);
+    this.root.querySelector('#btn-mobile-arena')?.addEventListener('click', () => {
+      this.navigate('arena');
+    });
     this.root.querySelector('#btn-mobile-studio')?.addEventListener('click', () => {
       this.navigate('studio');
     });
@@ -251,6 +339,10 @@ export class AppController {
 
   private updateChrome(): void {
     if (!this.profile) return;
+    const lang = this.profile.activeLanguage || 'en';
+    const langMod = getLanguageModule(lang);
+    const lp = getActiveLanguageProgress(this.profile, lang);
+
     const activeSpecies =
       getPokemonById(this.profile.activePokemonId) ??
       getPokemonById(this.profile.starterId)!;
@@ -265,17 +357,29 @@ export class AppController {
     const xpText = this.root.querySelector('#chrome-xp-text');
     const energyEl = this.root.querySelector('#chrome-energy');
 
+    const realmName = this.root.querySelector('#chrome-realm-name');
+    const realmExam = this.root.querySelector('#chrome-realm-exam');
+    const realmDot = this.root.querySelector<HTMLElement>('#chrome-realm-dot');
+    const mobRealmDot = this.root.querySelector<HTMLElement>('#mobile-realm-dot');
+    const mobRealmCode = this.root.querySelector('#mobile-realm-code');
+
+    if (realmName) realmName.textContent = langMod.realmName;
+    if (realmExam) realmExam.textContent = langMod.examSystem;
+    if (realmDot) realmDot.style.backgroundColor = langMod.theme.planetPrimary;
+    if (mobRealmDot) mobRealmDot.style.backgroundColor = langMod.theme.planetPrimary;
+    if (mobRealmCode) mobRealmCode.textContent = langMod.code;
+
     if (avatar) {
       avatar.src = activeSpecies.sprite;
       avatar.alt = activeSpecies.name;
     }
     if (nameEl) nameEl.textContent = this.profile.username;
     if (mobName) mobName.innerHTML = escapeHtml(this.profile.username);
-    if (lvlEl) lvlEl.textContent = `Lv.${this.profile.level}`;
+    if (lvlEl) lvlEl.textContent = `${langMod.code} Lv.${lp.level}`;
     if (coinsEl) coinsEl.textContent = `${this.profile.coins} 金幣`;
     if (mobCoins) mobCoins.textContent = `${this.profile.coins} 金幣`;
-    if (xpBar) xpBar.style.width = `${Math.min(100, this.profile.xp)}%`;
-    if (xpText) xpText.textContent = `XP ${this.profile.xp}/100`;
+    if (xpBar) xpBar.style.width = `${Math.min(100, lp.xp)}%`;
+    if (xpText) xpText.textContent = `${langMod.code} XP ${lp.xp}/100`;
     if (energyEl) energyEl.textContent = formatSecondsClock(this.profile.energyLeftSeconds);
   }
 
@@ -300,8 +404,14 @@ export class AppController {
     const ctx = this.buildContext();
 
     switch (route) {
+      case 'atlas':
+        this.unmountCurrentView = mountLanguageAtlasScreen(outlet, ctx);
+        break;
       case 'hub':
         renderHubScreen(outlet, ctx);
+        break;
+      case 'beginner':
+        this.unmountCurrentView = mountBeginnerHallScreen(outlet, ctx);
         break;
       case 'pokedex':
         renderPokedexScreen(outlet, ctx);
@@ -323,12 +433,15 @@ export class AppController {
     }
   }
 
-  private startBattle(req: StartBattleRequest): void {
+  private async startBattle(req: StartBattleRequest): Promise<void> {
     if (!this.profile) return;
     if (this.profile.energyLeftSeconds <= 0) {
       showToast('今日學習能量已耗盡，請先前往商店或總部補充能量', 'warn');
       return;
     }
+
+    const lang = this.profile.activeLanguage || 'en';
+    await preloadLanguageResources(lang);
 
     this.cleanupActiveView();
     this.setActiveNav('battle');

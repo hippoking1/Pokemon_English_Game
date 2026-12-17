@@ -1,0 +1,2027 @@
+{
+  "id": "builtin-de-lv6",
+  "language": "de",
+  "name": "德語 Goethe B1 進階（Lv.6）",
+  "description": "環境永續、媒體文化、觀點表達與歌德檢定 B1 核心進階字彙",
+  "levelTier": 6,
+  "entries": [
+    {
+      "id": "de-lv6-001",
+      "word": "Umweltschutz",
+      "phonetic": "/ˈʊmvɛltˌʃʊts/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "環境保護；環保",
+      "answer": "環境保護",
+      "example": "Der Umweltschutz spielt in vielen Schulen heute eine wichtige Rolle.",
+      "exampleTranslation": "環境保護如今在許多學校中扮演重要角色。",
+      "distractors": [
+        "經濟發展",
+        "城市規劃",
+        "交通安全"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-002",
+      "word": "Klimawandel",
+      "phonetic": "/ˈkliːmaˌvandl̩/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "氣候變遷",
+      "answer": "氣候變遷",
+      "example": "Der Klimawandel verändert das Wetter auf der ganzen Erde.",
+      "exampleTranslation": "氣候變遷正在改變全球的天氣。",
+      "distractors": [
+        "季節交替",
+        "地殼變動",
+        "海洋潮汐"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-003",
+      "word": "Mülltrennung",
+      "phonetic": "/ˈmʏlˌtʁɛnʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "垃圾分類",
+      "answer": "垃圾分類",
+      "example": "In Deutschland gehört die Mülltrennung zum normalen Alltag.",
+      "exampleTranslation": "在德國，垃圾分類是日常生活的一部分。",
+      "distractors": [
+        "廢水處理",
+        "能源回收",
+        "資源開採"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-004",
+      "word": "Stromverbrauch",
+      "phonetic": "/ˈʃtʁoːmfɛɐ̯ˌbʁaʊ̯x/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "用電量；電力消耗",
+      "answer": "用電量",
+      "example": "Neue Haushaltsgeräte senken den Stromverbrauch deutlich.",
+      "exampleTranslation": "新款家電能明顯降低用電量。",
+      "distractors": [
+        "水費帳單",
+        "發電廠房",
+        "電線維修"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-005",
+      "word": "Verschmutzung",
+      "phonetic": "/fɛɐ̯ˈʃmʊtsʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "汙染；弄髒",
+      "answer": "汙染",
+      "example": "Die Verschmutzung der Flüsse schadet vielen Tieren.",
+      "exampleTranslation": "河流的汙染危害了許多動物。",
+      "distractors": [
+        "淨化",
+        "乾旱",
+        "灌溉"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-006",
+      "word": "Abfall",
+      "phonetic": "/ˈapˌfal/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "廢棄物；垃圾",
+      "answer": "廢棄物",
+      "example": "Bitte werfen Sie keinen Abfall in den Wald.",
+      "exampleTranslation": "請不要把廢棄物丟進森林裡。",
+      "distractors": [
+        "肥料",
+        "原料",
+        "包裹"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-007",
+      "word": "Sonnenenergie",
+      "phonetic": "/ˈzɔnənʔenɛʁˌɡiː/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "太陽能",
+      "answer": "太陽能",
+      "example": "Immer mehr Häuser nutzen Sonnenenergie auf dem Dach.",
+      "exampleTranslation": "越來越多房子在屋頂使用太陽能。",
+      "distractors": [
+        "核能發電",
+        "天然氣源",
+        "地熱資源"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-008",
+      "word": "Windkraft",
+      "phonetic": "/ˈvɪntˌkʁaft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "風力；風能",
+      "answer": "風力發電",
+      "example": "An der Nordsee erzeugt man viel Strom durch Windkraft.",
+      "exampleTranslation": "在北海沿岸，人們透過風力產生大量電力。",
+      "distractors": [
+        "水力發電",
+        "火力發電",
+        "蒸汽動力"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-009",
+      "word": "Naturschutz",
+      "phonetic": "/naˈtuːɐ̯ˌʃʊts/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "自然保育",
+      "answer": "自然保育",
+      "example": "Dieser Park steht seit zwanzig Jahren unter Naturschutz.",
+      "exampleTranslation": "這座公園二十年來一直受到自然保育的保護。",
+      "distractors": [
+        "古蹟修復",
+        "觀光開發",
+        "農業耕作"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-010",
+      "word": "Verpackung",
+      "phonetic": "/fɛɐ̯ˈpakʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "包裝；外包裝",
+      "answer": "包裝",
+      "example": "Viele Kunden kaufen lieber Obst ohne Plastik als Verpackung.",
+      "exampleTranslation": "許多顧客比較喜歡買沒有塑膠當包裝的水果。",
+      "distractors": [
+        "收據",
+        "標籤",
+        "運費"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-011",
+      "word": "Rohstoff",
+      "phonetic": "/ˈʁoːˌʃtɔf/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "原料；原材料",
+      "answer": "原料",
+      "example": "Holz ist ein wichtiger Rohstoff für die Möbelindustrie.",
+      "exampleTranslation": "木材是家具業的重要原料。",
+      "distractors": [
+        "成品",
+        "零件",
+        "工具"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-012",
+      "word": "Verkehrsmittel",
+      "phonetic": "/fɛɐ̯ˈkeːɐ̯sˌmɪtl̩/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "交通工具",
+      "answer": "交通工具",
+      "example": "Die Straßenbahn ist ein schnelles Verkehrsmittel in der Innenstadt.",
+      "exampleTranslation": "路面電車是市中心便捷的交通工具。",
+      "distractors": [
+        "交通號誌",
+        "停車空間",
+        "道路標線"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-013",
+      "word": "Luftqualität",
+      "phonetic": "/ˈlʊftkvaliˌtɛːt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "空氣品質",
+      "answer": "空氣品質",
+      "example": "Weniger Autos verbessern die Luftqualität im Stadtzentrum.",
+      "exampleTranslation": "減少汽車能改善市中心的空氣品質。",
+      "distractors": [
+        "氣溫變化",
+        "降雨機率",
+        "濕度指標"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-014",
+      "word": "Artenschutz",
+      "phonetic": "/ˈaʁtn̩ˌʃʊts/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "物種保護",
+      "answer": "物種保護",
+      "example": "Der Artenschutz hilft seltenen Vögeln und Insekten.",
+      "exampleTranslation": "物種保護能幫助稀有的鳥類與昆蟲。",
+      "distractors": [
+        "動物飼養",
+        "森林砍伐",
+        "漁業捕撈"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-015",
+      "word": "Treibhausgas",
+      "phonetic": "/ˈtʁaɪ̯phaʊ̯sˌɡaːs/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "溫室氣體",
+      "answer": "溫室氣體",
+      "example": "Kohlendioxid ist ein bekanntes Treibhausgas.",
+      "exampleTranslation": "二氧化碳是一種常見的溫室氣體。",
+      "distractors": [
+        "氧氣成分",
+        "工業廢水",
+        "化學溶劑"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-016",
+      "word": "recyceln",
+      "phonetic": "/ʁiˈsaɪ̯kl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "回收再利用",
+      "answer": "回收再利用",
+      "example": "Wir sollten Glas, Papier und Metall konsequent recyceln.",
+      "exampleTranslation": "我們應該徹底回收再利用玻璃、紙張與金屬。",
+      "distractors": [
+        "焚燒處理",
+        "大量囤積",
+        "隨意丟棄"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-017",
+      "word": "verschmutzen",
+      "phonetic": "/fɛɐ̯ˈʃmʊtsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "汙染；弄髒",
+      "answer": "汙染",
+      "example": "Alte Fabriken dürfen das Trinkwasser nicht verschmutzen.",
+      "exampleTranslation": "老舊工廠不得汙染飲用水。",
+      "distractors": [
+        "過濾",
+        "儲存",
+        "輸送"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-018",
+      "word": "verbrauchen",
+      "phonetic": "/fɛɐ̯ˈbʁaʊ̯xn̩/",
+      "partOfSpeech": "v.",
+      "translation": "消耗；耗費",
+      "answer": "消耗",
+      "example": "Moderne Autos verbrauchen weniger Benzin als alte Modelle.",
+      "exampleTranslation": "現代汽車比舊款車型消耗更少汽油。",
+      "distractors": [
+        "生產",
+        "累積",
+        "販售"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-019",
+      "word": "vermeiden",
+      "phonetic": "/fɛɐ̯ˈmaɪ̯dn̩/",
+      "partOfSpeech": "v.",
+      "translation": "避免；避開",
+      "answer": "避免",
+      "example": "Mit einer Stofftasche kann man unnötigen Plastikmüll vermeiden.",
+      "exampleTranslation": "使用布袋就能避免不必要的塑膠垃圾。",
+      "distractors": [
+        "製造",
+        "增加",
+        "要求"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-020",
+      "word": "nachhaltig",
+      "phonetic": "/ˈnaːxˌhaltɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "永續的；可持續的",
+      "answer": "永續的",
+      "example": "Unser Unternehmen möchte künftig deutlich nachhaltig produzieren.",
+      "exampleTranslation": "我們公司未來希望能以更永續的方式生產。",
+      "distractors": [
+        "短暫的",
+        "昂貴的",
+        "傳統的"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-021",
+      "word": "erneuerbar",
+      "phonetic": "/ɛɐ̯ˈnɔɪ̯ɐbaːɐ̯/",
+      "partOfSpeech": "adj.",
+      "translation": "可再生的",
+      "answer": "可再生的",
+      "example": "Energie aus Sonne und Wind gilt als erneuerbar.",
+      "exampleTranslation": "來自太陽與風力的能源被視為可再生的。",
+      "distractors": [
+        "不可逆的",
+        "高耗能的",
+        "有限制的"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-022",
+      "word": "schädlich",
+      "phonetic": "/ˈʃɛːtlɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "有害的",
+      "answer": "有害的",
+      "example": "Zu viel Lärm in der Stadt ist für die Gesundheit schädlich.",
+      "exampleTranslation": "城市裡過多噪音對健康有害。",
+      "distractors": [
+        "有益的",
+        "微弱的",
+        "正常的"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-023",
+      "word": "sparsam",
+      "phonetic": "/ˈʃpaːɐ̯zaːm/",
+      "partOfSpeech": "adj.",
+      "translation": "節省的；省電的",
+      "answer": "節省的",
+      "example": "Wir sollten im Sommer mit Wasser sehr sparsam umgehen.",
+      "exampleTranslation": "我們在夏天應該非常節省地用水。",
+      "distractors": [
+        "浪費的",
+        "大方的",
+        "隨便的"
+      ],
+      "tags": [
+        "environment",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-024",
+      "word": "Bericht",
+      "phonetic": "/bəˈʁɪçt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "報導；報告",
+      "answer": "報導",
+      "example": "Der Bericht über das neue Museum war sehr interessant.",
+      "exampleTranslation": "關於這座新博物館的報導非常有趣。",
+      "distractors": [
+        "廣告",
+        "小說",
+        "劇本"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-025",
+      "word": "Sendung",
+      "phonetic": "/ˈzɛndʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "廣播／電視節目；寄送物",
+      "answer": "節目",
+      "example": "Heute Abend läuft im Fernsehen eine spannende Sendung über Tiere.",
+      "exampleTranslation": "今晚電視上會播出一個精彩的動物節目。",
+      "distractors": [
+        "頻道",
+        "字幕",
+        "遙控器"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-026",
+      "word": "Zeitschrift",
+      "phonetic": "/ˈtsaɪ̯tˌʃʁɪft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "雜誌；期刊",
+      "answer": "雜誌",
+      "example": "Im Wartezimmer lese ich gern eine Zeitschrift über Reisen.",
+      "exampleTranslation": "在候診室裡我喜歡看旅遊雜誌。",
+      "distractors": [
+        "字典",
+        "目錄",
+        "傳單"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-027",
+      "word": "Artikel",
+      "phonetic": "/aʁˈtiːkl̩/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "文章；報導；冠詞；商品",
+      "answer": "文章",
+      "example": "Ich habe gestern einen kurzen Artikel über künstliche Intelligenz gelesen.",
+      "exampleTranslation": "我昨天讀了一篇關於人工智慧的短文。",
+      "distractors": [
+        "標題",
+        "註腳",
+        "封面"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-028",
+      "word": "Überschrift",
+      "phonetic": "/ˈyːbɐˌʃʁɪft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "標題",
+      "answer": "標題",
+      "example": "Die Überschrift auf der ersten Seite fällt sofort auf.",
+      "exampleTranslation": "頭版上的標題立刻吸引目光。",
+      "distractors": [
+        "簽名",
+        "段落",
+        "附錄"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-029",
+      "word": "Werbung",
+      "phonetic": "/ˈvɛʁbʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "廣告；宣傳",
+      "answer": "廣告",
+      "example": "Viele Zuschauer finden zu viel Werbung im Film störend.",
+      "exampleTranslation": "許多觀眾覺得電影裡太多廣告很干擾。",
+      "distractors": [
+        "新聞",
+        "預告",
+        "評論"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-030",
+      "word": "Redaktion",
+      "phonetic": "/ʁedakˈtsjoːn/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "編輯部",
+      "answer": "編輯部",
+      "example": "Die Redaktion prüft jede Meldung vor dem Druck.",
+      "exampleTranslation": "編輯部在印刷前會核對每則消息。",
+      "distractors": [
+        "印刷廠",
+        "發行商",
+        "圖書館"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-031",
+      "word": "Tageszeitung",
+      "phonetic": "/ˈtaːɡəsˌtsaɪ̯tʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "日報",
+      "answer": "日報",
+      "example": "Beim Frühstück liest mein Großvater noch immer eine gedruckte Tageszeitung.",
+      "exampleTranslation": "吃早餐時，我祖父至今仍會看一份紙本日報。",
+      "distractors": [
+        "週刊目錄",
+        "旅遊手冊",
+        "漫畫書"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-032",
+      "word": "Suchmaschine",
+      "phonetic": "/ˈzuːxmaˌʃiːnə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "搜尋引擎",
+      "answer": "搜尋引擎",
+      "example": "Mit einer Suchmaschine findet man Informationen in wenigen Sekunden.",
+      "exampleTranslation": "透過搜尋引擎幾秒鐘內就能找到資訊。",
+      "distractors": [
+        "瀏覽器",
+        "作業系統",
+        "防毒軟體"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-033",
+      "word": "Kommentar",
+      "phonetic": "/kɔmɛnˈtaːɐ̯/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "評論；留言",
+      "answer": "評論",
+      "example": "Unter dem Video hat sie einen freundlichen Kommentar geschrieben.",
+      "exampleTranslation": "她在影片下方寫了一則友善的留言。",
+      "distractors": [
+        "密碼",
+        "連結",
+        "截圖"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-034",
+      "word": "Quelle",
+      "phonetic": "/ˈkvɛlə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "來源；資料出處；泉源",
+      "answer": "資料來源",
+      "example": "Vor dem Teilen sollte man immer die Quelle einer Meldung prüfen.",
+      "exampleTranslation": "分享前應該總是先查證一則消息的來源。",
+      "distractors": [
+        "結果",
+        "草稿",
+        "備份"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-035",
+      "word": "berichten",
+      "phonetic": "/bəˈʁɪçtn̩/",
+      "partOfSpeech": "v.",
+      "translation": "報導；報告",
+      "answer": "報導",
+      "example": "Die Reporter sollen live vom Musikfestival berichten.",
+      "exampleTranslation": "記者們將在音樂節現場進行即時報導。",
+      "distractors": [
+        "隱瞞",
+        "批評",
+        "拒絕"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-036",
+      "word": "veröffentlichen",
+      "phonetic": "/fɛɐ̯ˈʔœfn̩tlɪçn̩/",
+      "partOfSpeech": "v.",
+      "translation": "發表；出版；公開",
+      "answer": "發表出版",
+      "example": "Die Autorin möchte nächstes Jahr ihr neues Buch veröffentlichen.",
+      "exampleTranslation": "這位女作家想在明年出版她的新書。",
+      "distractors": [
+        "刪除收回",
+        "私下保存",
+        "重新翻譯"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-037",
+      "word": "recherchieren",
+      "phonetic": "/ʁeʃɛʁˈʃiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "調查研究；查證資料",
+      "answer": "查證研究",
+      "example": "Für das Referat muss ich noch einige Fakten im Netz recherchieren.",
+      "exampleTranslation": "為了報告，我還得在網路上查證一些事實。",
+      "distractors": [
+        "隨口編造",
+        "直接抄寫",
+        "快速略過"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-038",
+      "word": "Schlagzeile",
+      "phonetic": "/ˈʃlaːkˌtsaɪ̯lə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "頭條新聞；大標題",
+      "answer": "頭條新聞",
+      "example": "Die große Schlagzeile auf der Titelseite machte alle Leser sofort neugierig.",
+      "exampleTranslation": "頭版上的大字頭條立刻引起所有讀者的好奇。",
+      "distractors": [
+        "讀者來信",
+        "分類廣告",
+        "氣象預報"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-039",
+      "word": "vermitteln",
+      "phonetic": "/fɛɐ̯ˈmɪtl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "傳達；調解；仲介",
+      "answer": "傳達調解",
+      "example": "Gute Dokumentarfilme können komplexes Wissen leicht verständlich vermitteln.",
+      "exampleTranslation": "優秀的紀錄片能以淺顯易懂的方式傳達複雜知識。",
+      "distractors": [
+        "刻意隱瞞",
+        "徹底刪除",
+        "隨意打斷"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-040",
+      "word": "abonnieren",
+      "phonetic": "/aboˈniːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "訂閱",
+      "answer": "訂閱",
+      "example": "Viele junge Leute wollen lieber einen Podcast als eine Zeitung abonnieren.",
+      "exampleTranslation": "許多年輕人寧願訂閱播客也不願訂閱報紙。",
+      "distractors": [
+        "取消",
+        "封鎖",
+        "轉寄"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-041",
+      "word": "aktuell",
+      "phonetic": "/aktuˈɛl/",
+      "partOfSpeech": "adj.",
+      "translation": "目前的；最新的；時事的",
+      "answer": "最新的",
+      "example": "Diese Zahlen auf der Karte sind leider nicht mehr aktuell.",
+      "exampleTranslation": "地圖上的這些數據很可惜已經不是最新的了。",
+      "distractors": [
+        "過時的",
+        "虛構的",
+        "古老的"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-042",
+      "word": "glaubwürdig",
+      "phonetic": "/ˈɡlaʊ̯pˌvʏʁdɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "可信的；有公信力的",
+      "answer": "可信的",
+      "example": "Ohne Belege wirkt diese Nachricht kaum glaubwürdig.",
+      "exampleTranslation": "沒有佐證的話，這則消息顯得不太可信。",
+      "distractors": [
+        "誇張的",
+        "模糊的",
+        "有趣的"
+      ],
+      "tags": [
+        "media",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-043",
+      "word": "Ausstellung",
+      "phonetic": "/ˈaʊ̯sˌʃtɛlʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "展覽；展覽會",
+      "answer": "展覽",
+      "example": "Am Samstag besuchen wir eine neue Ausstellung über moderne Fotografie.",
+      "exampleTranslation": "星期六我們要去參觀一場現代攝影的新展覽。",
+      "distractors": [
+        "拍賣會",
+        "研討會",
+        "畢業典禮"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-044",
+      "word": "Veranstaltung",
+      "phonetic": "/fɛɐ̯ˈʔanʃtaltʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "活動；盛會",
+      "answer": "活動",
+      "example": "Die kulturelle Veranstaltung im Stadtpark war völlig ausverkauft.",
+      "exampleTranslation": "在市立公園舉行的文化活動門票全數售罄。",
+      "distractors": [
+        "機構",
+        "建築物",
+        "交通網"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-045",
+      "word": "Aufführung",
+      "phonetic": "/ˈaʊ̯fˌfyːʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "演出；上演",
+      "answer": "演出",
+      "example": "Nach der Aufführung applaudierte das Publikum fünf Minuten lang.",
+      "exampleTranslation": "演出結束後，觀眾鼓掌長達五分鐘。",
+      "distractors": [
+        "彩排",
+        "劇本",
+        "休息時間"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-046",
+      "word": "Publikum",
+      "phonetic": "/ˈpuːblikʊm/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "觀眾；聽眾",
+      "answer": "觀眾",
+      "example": "Das Publikum war von dem jungen Pianisten tief beeindruckt.",
+      "exampleTranslation": "觀眾對這位年輕鋼琴家印象非常深刻。",
+      "distractors": [
+        "評審團",
+        "樂團成員",
+        "舞台工作人員"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-047",
+      "word": "Bühne",
+      "phonetic": "/ˈbyːnə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "舞台",
+      "answer": "舞台",
+      "example": "Die Sängerin betritt mit einem Lächeln die Bühne.",
+      "exampleTranslation": "女歌手面帶微笑走上舞台。",
+      "distractors": [
+        "後台",
+        "售票口",
+        "觀眾席"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-048",
+      "word": "Gemälde",
+      "phonetic": "/ɡəˈmɛːldə/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "畫作；油畫",
+      "answer": "畫作",
+      "example": "Dieses berühmte Gemälde hängt in der Alten Nationalgalerie in Berlin.",
+      "exampleTranslation": "這幅著名的畫作掛在柏林的舊國家美術館裡。",
+      "distractors": [
+        "雕塑",
+        "陶瓷",
+        "手稿"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-049",
+      "word": "Kulturerbe",
+      "phonetic": "/kʊlˈtuːɐ̯ˌʔɛʁbə/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "文化遺產",
+      "answer": "文化遺產",
+      "example": "Die historische Altstadt von Bamberg gehört zum geschützten Kulturerbe der Menschheit.",
+      "exampleTranslation": "班貝格的歷史舊城區屬於受保護的人類文化遺產。",
+      "distractors": [
+        "現代商場",
+        "工業園區",
+        "交通系統"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-050",
+      "word": "Brauch",
+      "phonetic": "/bʁaʊ̯x/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "風俗；習俗",
+      "answer": "習俗",
+      "example": "Dieser alte Brauch wird in dem kleinen Dorf noch jedes Jahr gepflegt.",
+      "exampleTranslation": "這個古老的習俗在那個小村莊裡依然每年延續著。",
+      "distractors": [
+        "規章",
+        "制度",
+        "傳說"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-051",
+      "word": "Denkmal",
+      "phonetic": "/ˈdɛŋkˌmaːl/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "紀念碑；古蹟",
+      "answer": "紀念碑",
+      "example": "Auf dem Marktplatz steht ein altes Denkmal aus Bronze.",
+      "exampleTranslation": "市集廣場上矗立著一座古老的青銅紀念碑。",
+      "distractors": [
+        "噴水池",
+        "鐘樓",
+        "拱門"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-052",
+      "word": "Freizeitangebot",
+      "phonetic": "/ˈfʁaɪ̯tsaɪ̯tˌʔanɡəboːt/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "休閒活動選擇；文娛設施",
+      "answer": "休閒活動選擇",
+      "example": "Das große Freizeitangebot am See zieht im Sommer viele Familien an.",
+      "exampleTranslation": "湖畔豐富的休閒活動選擇在夏天吸引許多家庭前來。",
+      "distractors": [
+        "就業職缺",
+        "交通罰則",
+        "稅務優惠"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-053",
+      "word": "Erlebnis",
+      "phonetic": "/ɛɐ̯ˈleːpnɪs/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "經歷；體驗",
+      "answer": "體驗",
+      "example": "Das Open-Air-Konzert im Sommer war ein unvergessliches Erlebnis.",
+      "exampleTranslation": "夏天的露天音樂會是一次難忘的體驗。",
+      "distractors": [
+        "任務",
+        "考驗",
+        "教訓"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-054",
+      "word": "Eindruck",
+      "phonetic": "/ˈaɪ̯nˌdʁʊk/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "印象",
+      "answer": "印象",
+      "example": "Die Altstadt hat bei unseren Gästen einen sehr guten Eindruck hinterlassen.",
+      "exampleTranslation": "舊城區給我們的客人留下了非常好的印象。",
+      "distractors": [
+        "疑問",
+        "遺憾",
+        "誤會"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-055",
+      "word": "begeistern",
+      "phonetic": "/bəˈɡaɪ̯stɐn/",
+      "partOfSpeech": "v.",
+      "translation": "使著迷；使興奮",
+      "answer": "使著迷",
+      "example": "Die neue Inszenierung konnte Jung und Alt gleichermaßen begeistern.",
+      "exampleTranslation": "這場新的舞台改編能讓男女老少都為之著迷。",
+      "distractors": [
+        "使厭煩",
+        "使擔憂",
+        "使困惑"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-056",
+      "word": "beeindrucken",
+      "phonetic": "/bəˈʔaɪ̯ndʁʊkn̩/",
+      "partOfSpeech": "v.",
+      "translation": "使印象深刻",
+      "answer": "使印象深刻",
+      "example": "Die Architektur der historischen Bibliothek wird dich sicher beeindrucken.",
+      "exampleTranslation": "這座歷史圖書館的建築一定會讓你印象深刻。",
+      "distractors": [
+        "使失望",
+        "使分心",
+        "使緊張"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-057",
+      "word": "vielfältig",
+      "phonetic": "/ˈfiːlˌfɛltɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "多元的；豐富多樣的",
+      "answer": "多元的",
+      "example": "Das Kulturangebot in dieser Stadt ist wirklich vielfältig.",
+      "exampleTranslation": "這座城市的文化活動選擇真的非常多元。",
+      "distractors": [
+        "單調的",
+        "稀少的",
+        "封閉的"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-058",
+      "word": "einzigartig",
+      "phonetic": "/ˈaɪ̯ntsɪçˌʔaːɐ̯tɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "獨一無二的",
+      "answer": "獨一無二的",
+      "example": "Die Stimmung bei diesem kleinen Straßenfest war einfach einzigartig.",
+      "exampleTranslation": "這場小型街頭慶典的氣氛簡直獨一無二。",
+      "distractors": [
+        "平凡無奇的",
+        "隨處可見的",
+        "重複出現的"
+      ],
+      "tags": [
+        "culture",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-059",
+      "word": "Ansicht",
+      "phonetic": "/ˈanˌzɪçt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "觀點；看法；景觀",
+      "answer": "觀點",
+      "example": "Meiner Ansicht nach sollten Schüler früher eine zweite Fremdsprache lernen.",
+      "exampleTranslation": "依我看來，學生應該更早學習第二外語。",
+      "distractors": [
+        "義務",
+        "習慣",
+        "背景"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-060",
+      "word": "Standpunkt",
+      "phonetic": "/ˈʃtantˌpʊŋkt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "立場；觀點",
+      "answer": "立場",
+      "example": "In der Debatte hat jeder Teilnehmer seinen Standpunkt klar erklärt.",
+      "exampleTranslation": "在辯論中，每位參與者都清楚說明了自己的立場。",
+      "distractors": [
+        "起點",
+        "地點",
+        "重點"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-061",
+      "word": "Argument",
+      "phonetic": "/aʁɡuˈmɛnt/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "論點；理由",
+      "answer": "論點",
+      "example": "Das ist ein sehr starkes Argument für flexiblere Arbeitszeiten.",
+      "exampleTranslation": "這是支持彈性工時的一個非常強而有力的論點。",
+      "distractors": [
+        "藉口",
+        "傳聞",
+        "疑問"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-062",
+      "word": "Gegenargument",
+      "phonetic": "/ˈɡeːɡn̩ʔaʁɡuˌmɛnt/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "反面論點；反駁理由",
+      "answer": "反面論點",
+      "example": "In der Debatte nannte sie ein sehr starkes Gegenargument gegen das neue Verbot.",
+      "exampleTranslation": "在辯論中，她提出了一個反對新禁令的強有力反面論點。",
+      "distractors": [
+        "補充範例",
+        "開場問候",
+        "會議結論"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-063",
+      "word": "Rückmeldung",
+      "phonetic": "/ˈʁʏkˌmɛldʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "回饋；回覆意見",
+      "answer": "回饋回覆",
+      "example": "Über eine kurze Rückmeldung zu unserem Entwurf würden wir uns sehr freuen.",
+      "exampleTranslation": "若您能對我們的草案提供簡短回饋，我們會非常高興。",
+      "distractors": [
+        "請假通知",
+        "付款收據",
+        "會員資格"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-064",
+      "word": "Kompromiss",
+      "phonetic": "/kɔmpʁoˈmɪs/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "妥協；折衷方案",
+      "answer": "妥協",
+      "example": "Nach einem langen Gespräch fanden beide Seiten einen guten Kompromiss.",
+      "exampleTranslation": "經過長談後，雙方找到了一個良好的折衷方案。",
+      "distractors": [
+        "衝突",
+        "拒絕",
+        "挑戰"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-065",
+      "word": "Zustimmung",
+      "phonetic": "/ˈtsuːˌʃtɪmʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "同意；贊成",
+      "answer": "同意",
+      "example": "Sein Vorschlag erhielt im Team sofort breite Zustimmung.",
+      "exampleTranslation": "他的提議在團隊裡立刻獲得廣泛同意。",
+      "distractors": [
+        "反對",
+        "懷疑",
+        "抗議"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-066",
+      "word": "Kritik",
+      "phonetic": "/kʁiˈtiːk/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "批評；評論",
+      "answer": "批評",
+      "example": "Sachliche Kritik hilft uns dabei, das Projekt besser zu machen.",
+      "exampleTranslation": "客觀的批評能幫助我們把專案做得更好。",
+      "distractors": [
+        "讚美",
+        "安慰",
+        "鼓勵"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-067",
+      "word": "Vorschlag",
+      "phonetic": "/ˈfoːɐ̯ˌʃlaːk/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "建議；提案",
+      "answer": "建議",
+      "example": "Dein Vorschlag für das Sommerfest gefällt mir wirklich sehr.",
+      "exampleTranslation": "我很喜歡你對夏日慶典的建議。",
+      "distractors": [
+        "命令",
+        "抱怨",
+        "警告"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-068",
+      "word": "Begründung",
+      "phonetic": "/bəˈɡʁʏndʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "理由說明；根據",
+      "answer": "理由說明",
+      "example": "Bitte geben Sie für Ihren Antrag eine kurze Begründung an.",
+      "exampleTranslation": "請為您的申請附上簡短的理由說明。",
+      "distractors": [
+        "簽名欄",
+        "聯絡方式",
+        "附加費用"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-069",
+      "word": "Zweifel",
+      "phonetic": "/ˈtsvaɪ̯fl̩/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "懷疑；疑問",
+      "answer": "懷疑",
+      "example": "Ohne Zweifel war das die richtige Entscheidung für die Klasse.",
+      "exampleTranslation": "毫無疑問，這對全班而言是正確的決定。",
+      "distractors": [
+        "信心",
+        "喜悅",
+        "驚訝"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-070",
+      "word": "Überzeugung",
+      "phonetic": "/yːbɐˈtsɔɪ̯ɡʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "信念；確信",
+      "answer": "信念",
+      "example": "Sie vertritt ihre Überzeugung ruhig und respektvoll.",
+      "exampleTranslation": "她冷靜且充滿尊重地表達自己的信念。",
+      "distractors": [
+        "猶豫",
+        "猜測",
+        "偏見"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-071",
+      "word": "zustimmen",
+      "phonetic": "/ˈtsuːˌʃtɪmən/",
+      "partOfSpeech": "v.",
+      "translation": "同意；贊成",
+      "answer": "同意",
+      "example": "In diesem Punkt kann ich dir voll und ganz zustimmen.",
+      "exampleTranslation": "在這一點上，我完全可以同意你的看法。",
+      "distractors": [
+        "反駁",
+        "猶豫",
+        "忽略"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-072",
+      "word": "ablehnen",
+      "phonetic": "/ˈapˌleːnən/",
+      "partOfSpeech": "v.",
+      "translation": "拒絕；否決",
+      "answer": "拒絕",
+      "example": "Leider müssen wir das Angebot aus Kostengründen ablehnen.",
+      "exampleTranslation": "很遺憾，基於成本考量我們必須拒絕這個報價。",
+      "distractors": [
+        "接受",
+        "推薦",
+        "簽署"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-073",
+      "word": "überzeugen",
+      "phonetic": "/yːbɐˈtsɔɪ̯ɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "說服；使信服",
+      "answer": "說服",
+      "example": "Mit klaren Beispielen konnte er die Jury schnell überzeugen.",
+      "exampleTranslation": "他用清楚的例子迅速說服了評審團。",
+      "distractors": [
+        "欺騙",
+        "打斷",
+        "責備"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-074",
+      "word": "begründen",
+      "phonetic": "/bəˈɡʁʏndn̩/",
+      "partOfSpeech": "v.",
+      "translation": "說明理由；闡述根據",
+      "answer": "說明理由",
+      "example": "In der Prüfung sollen Sie Ihre eigene Meinung gut begründen.",
+      "exampleTranslation": "在考試中，您應該好好說明自己觀點的理由。",
+      "distractors": [
+        "隨意猜測",
+        "保持沉默",
+        "轉移話題"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-075",
+      "word": "bezweifeln",
+      "phonetic": "/bəˈtsvaɪ̯fl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "懷疑；質疑",
+      "answer": "質疑",
+      "example": "Viele Experten bezweifeln, dass der Plan so schnell gelingt.",
+      "exampleTranslation": "許多專家質疑這個計畫能否如此快速成功。",
+      "distractors": [
+        "保證",
+        "慶祝",
+        "證實"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-076",
+      "word": "widersprechen",
+      "phonetic": "/viːdɐˈʃpʁɛçn̩/",
+      "partOfSpeech": "v.",
+      "translation": "反駁；與…矛盾",
+      "answer": "反駁",
+      "example": "Ich möchte dir nicht unhöflich widersprechen, aber die Zahlen stimmen nicht.",
+      "exampleTranslation": "我不想無禮地反駁你，但這些數字不正確。",
+      "distractors": [
+        "附和",
+        "稱讚",
+        "感謝"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-077",
+      "word": "empfehlen",
+      "phonetic": "/ɛmˈpfeːlən/",
+      "partOfSpeech": "v.",
+      "translation": "推薦；建議",
+      "answer": "推薦",
+      "example": "Welches Wörterbuch können Sie für die Prüfung empfehlen?",
+      "exampleTranslation": "針對這場考試，您可以推薦哪本字典？",
+      "distractors": [
+        "禁止",
+        "借出",
+        "收回"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-078",
+      "word": "vermuten",
+      "phonetic": "/fɛɐ̯ˈmuːtn̩/",
+      "partOfSpeech": "v.",
+      "translation": "推測；猜測",
+      "answer": "推測",
+      "example": "Ich kann nur vermuten, warum der Zug heute so spät ankommt.",
+      "exampleTranslation": "我只能推測為什麼火車今天這麼晚才到。",
+      "distractors": [
+        "確定",
+        "命令",
+        "通知"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-079",
+      "word": "bewerten",
+      "phonetic": "/bəˈveːɐ̯tn̩/",
+      "partOfSpeech": "v.",
+      "translation": "評價；評分",
+      "answer": "評價",
+      "example": "Nach dem Kurs können alle Teilnehmer den Unterricht online bewerten.",
+      "exampleTranslation": "課程結束後，所有學員都可以在線上評價教學內容。",
+      "distractors": [
+        "取消",
+        "延期",
+        "複製"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-080",
+      "word": "vorschlagen",
+      "phonetic": "/ˈfoːɐ̯ˌʃlaːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "提議；建議",
+      "answer": "提議",
+      "example": "Ich möchte einen neuen Termin für unser Treffen vorschlagen.",
+      "exampleTranslation": "我想為我們的會面提議一個新時間。",
+      "distractors": [
+        "取消",
+        "延遲",
+        "忘記"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-081",
+      "word": "sinnvoll",
+      "phonetic": "/ˈzɪnˌfɔl/",
+      "partOfSpeech": "adj.",
+      "translation": "有意義的；合理的",
+      "answer": "有意義的",
+      "example": "Regelmäßige Pausen beim Lernen sind sehr sinnvoll.",
+      "exampleTranslation": "學習時定期休息是非常有意義的。",
+      "distractors": [
+        "無用的",
+        "危險的",
+        "多餘的"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-082",
+      "word": "überflüssig",
+      "phonetic": "/ˈyːbɐˌflʏsɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "多餘的；不必要的",
+      "answer": "多餘的",
+      "example": "Viele gedruckte Prospekte sind heute eigentlich überflüssig.",
+      "exampleTranslation": "許多紙本宣傳冊在今天其實是多餘的。",
+      "distractors": [
+        "必需的",
+        "珍貴的",
+        "緊急的"
+      ],
+      "tags": [
+        "opinion",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-083",
+      "word": "Lösungsvorschlag",
+      "phonetic": "/ˈløːzʊŋsˌfoːɐ̯ʃlaːk/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "解決建議；解決方案提案",
+      "answer": "解決建議",
+      "example": "Jeder im Team kann einen praktischen Lösungsvorschlag für das Problem einbringen.",
+      "exampleTranslation": "團隊中的每個人都可以為這個問題提出務實的解決建議。",
+      "distractors": [
+        "問題清單",
+        "罰款標準",
+        "活動邀請"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-084",
+      "word": "Gelegenheit",
+      "phonetic": "/ɡəˈleːɡn̩haɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "機會；場合",
+      "answer": "機會",
+      "example": "Diese Reise ist eine tolle Gelegenheit, mein Deutsch zu üben.",
+      "exampleTranslation": "這趟旅行是練習我德語的絕佳機會。",
+      "distractors": [
+        "障礙",
+        "藉口",
+        "規則"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-085",
+      "word": "Bedingung",
+      "phonetic": "/bəˈdɪŋʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "條件；前提",
+      "answer": "條件",
+      "example": "Gute Sprachkenntnisse sind eine wichtige Bedingung für das Stipendium.",
+      "exampleTranslation": "良好的語言能力是獲得這項獎學金的重要條件。",
+      "distractors": [
+        "結果",
+        "獎勵",
+        "例外"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-086",
+      "word": "Ergebnis",
+      "phonetic": "/ɛɐ̯ˈɡeːpnɪs/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "結果；成績",
+      "answer": "結果",
+      "example": "Mit dem Ergebnis unserer Gruppenarbeit sind alle zufrieden.",
+      "exampleTranslation": "大家對我們小組作業的結果都很滿意。",
+      "distractors": [
+        "過程",
+        "原因",
+        "目標"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-087",
+      "word": "Veränderung",
+      "phonetic": "/fɛɐ̯ˈʔɛndəʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "改變；變化",
+      "answer": "改變",
+      "example": "Manchmal braucht man im Leben eine kleine Veränderung.",
+      "exampleTranslation": "有時候人生中需要一點小小的改變。",
+      "distractors": [
+        "停滯",
+        "重複",
+        "穩定"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-088",
+      "word": "Verhalten",
+      "phonetic": "/fɛɐ̯ˈhaltn̩/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "行為；舉止",
+      "answer": "行為舉止",
+      "example": "Sein ruhiges Verhalten in der stressigen Situation hat allen geholfen.",
+      "exampleTranslation": "他在緊繃局勢下冷靜的舉止幫助了大家。",
+      "distractors": [
+        "外貌穿著",
+        "個人履歷",
+        "家庭背景"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-089",
+      "word": "Verständnis",
+      "phonetic": "/fɛɐ̯ˈʃtɛntnɪs/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "理解；體諒",
+      "answer": "體諒理解",
+      "example": "Vielen Dank für Ihr Verständnis während der Bauarbeiten.",
+      "exampleTranslation": "非常感謝您在施工期間的體諒。",
+      "distractors": [
+        "耐心等待",
+        "熱情贊助",
+        "積極參與"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-090",
+      "word": "Gewohnheit",
+      "phonetic": "/ɡəˈvoːnhaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "習慣",
+      "answer": "習慣",
+      "example": "Morgens eine Tasse Tee zu trinken, ist bei mir eine feste Gewohnheit.",
+      "exampleTranslation": "早上喝一杯茶是我的固定習慣。",
+      "distractors": [
+        "巧合",
+        "規定",
+        "意外"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-091",
+      "word": "erwarten",
+      "phonetic": "/ɛɐ̯ˈvaʁtn̩/",
+      "partOfSpeech": "v.",
+      "translation": "期待；預期",
+      "answer": "期待預期",
+      "example": "Bei diesem Wetter kann man am Wochenende viele Besucher erwarten.",
+      "exampleTranslation": "這樣的天氣下，週末可以預期會有許多訪客。",
+      "distractors": [
+        "忘記忽略",
+        "後悔惋惜",
+        "阻止攔截"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-092",
+      "word": "erreichen",
+      "phonetic": "/ɛɐ̯ˈʁaɪ̯çn̩/",
+      "partOfSpeech": "v.",
+      "translation": "達到；到達；聯繫上",
+      "answer": "達成到達",
+      "example": "Mit regelmäßigem Üben kannst du dein Lernziel sicher erreichen.",
+      "exampleTranslation": "透過規律練習，你一定能達成你的學習目標。",
+      "distractors": [
+        "放棄中斷",
+        "錯過失去",
+        "推遲延後"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-093",
+      "word": "entwickeln",
+      "phonetic": "/ɛntˈvɪkl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "發展；開發",
+      "answer": "發展開發",
+      "example": "Die Firma will eine neue App für den Nahverkehr entwickeln.",
+      "exampleTranslation": "這家公司想為當地交通開發一款新應用程式。",
+      "distractors": [
+        "拆除銷毀",
+        "模仿抄襲",
+        "暫停凍結"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-094",
+      "word": "beeinflussen",
+      "phonetic": "/bəˈʔaɪ̯nflʊsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "影響",
+      "answer": "影響",
+      "example": "Soziale Medien können die Kaufentscheidung junger Menschen stark beeinflussen.",
+      "exampleTranslation": "社群媒體能強烈影響年輕人的購買決定。",
+      "distractors": [
+        "保護",
+        "紀錄",
+        "取代"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-095",
+      "word": "teilnehmen",
+      "phonetic": "/ˈtaɪ̯lˌneːmən/",
+      "partOfSpeech": "v.",
+      "translation": "參加；參與",
+      "answer": "參加",
+      "example": "Möchten Sie am nächsten Freitag an unserem Workshop teilnehmen?",
+      "exampleTranslation": "您想在下星期五參加我們的工作坊嗎？",
+      "distractors": [
+        "退出",
+        "旁觀",
+        "主持"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-096",
+      "word": "verlassen",
+      "phonetic": "/fɛɐ̯ˈlasn̩/",
+      "partOfSpeech": "v.",
+      "translation": "離開；信賴（sich verlassen auf）",
+      "answer": "離開",
+      "example": "Wir müssen das Gebäude bis achtzehn Uhr verlassen.",
+      "exampleTranslation": "我們必須在十八點以前離開這棟建築物。",
+      "distractors": [
+        "進入",
+        "停留",
+        "參觀"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-097",
+      "word": "zuverlässig",
+      "phonetic": "/ˈtsuːfɛɐ̯ˌlɛsɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "可靠的；值得信賴的",
+      "answer": "可靠的",
+      "example": "Unsere Kollegin arbeitet stets pünktlich und zuverlässig.",
+      "exampleTranslation": "我們的女同事工作總是準時又可靠。",
+      "distractors": [
+        "粗心的",
+        "遲鈍的",
+        "固執的"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-098",
+      "word": "selbstständig",
+      "phonetic": "/ˈzɛlpstˌʃtɛndɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "獨立的；自主的；自營的",
+      "answer": "獨立自主的",
+      "example": "Nach der Einarbeitung können die Praktikanten weitgehend selbstständig arbeiten.",
+      "exampleTranslation": "經過入職培訓後，實習生大多能獨立自主工作。",
+      "distractors": [
+        "依賴他人的",
+        "臨時兼職的",
+        "被動等待的"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-099",
+      "word": "außerdem",
+      "phonetic": "/ˈaʊ̯sɐdeːm/",
+      "partOfSpeech": "adv.",
+      "translation": "此外；而且",
+      "answer": "此外",
+      "example": "Die Wohnung ist hell; außerdem liegt sie direkt neben einem Park.",
+      "exampleTranslation": "這間公寓很明亮；此外它就在公園旁邊。",
+      "distractors": [
+        "相反地",
+        "否則",
+        "因此"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    },
+    {
+      "id": "de-lv6-100",
+      "word": "trotzdem",
+      "phonetic": "/ˈtʁɔtsdeːm/",
+      "partOfSpeech": "adv.",
+      "translation": "儘管如此；仍然",
+      "answer": "儘管如此",
+      "example": "Es hat den ganzen Morgen geregnet, trotzdem sind wir wandern gegangen.",
+      "exampleTranslation": "整個早上都在下雨，儘管如此我們還是去健行了。",
+      "distractors": [
+        "所以",
+        "同時",
+        "於是"
+      ],
+      "tags": [
+        "core",
+        "b1"
+      ]
+    }
+  ]
+}

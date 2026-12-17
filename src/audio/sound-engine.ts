@@ -1,48 +1,117 @@
+import type { LanguageId, MoveVfxStyle } from '../types/domain';
+
 // 44-byte 靜音 WAV，用於首次使用者觸控時解鎖 iOS/iPadOS Safari 的 HTMLAudioElement 播放權限
 const SILENT_WAV_DATA_URI =
   'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
 
-const FALLBACK_TTS_ENDPOINTS = [
-  (text: string) =>
-    `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=2`,
-  (text: string) =>
-    `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en-US&q=${encodeURIComponent(text)}`,
-] as const;
+const LANG_SPEECH_CONFIG: Readonly<
+  Record<
+    LanguageId,
+    {
+      readonly bcp47: string;
+      readonly prefix: string;
+      readonly naturalHint: RegExp;
+      readonly fallbackEndpoints: ReadonlyArray<(text: string) => string>;
+    }
+  >
+> = {
+  en: {
+    bcp47: 'en-US',
+    prefix: 'en',
+    naturalHint: /samantha|ava|allison|alex|nicky|aaron|google|aria|natural/i,
+    fallbackEndpoints: [
+      (text: string) =>
+        `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&type=2`,
+      (text: string) =>
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en-US&q=${encodeURIComponent(text)}`,
+    ],
+  },
+  ja: {
+    bcp47: 'ja-JP',
+    prefix: 'ja',
+    naturalHint: /kyoko|otoya|haruka|nanami|keita|google|natural|o-ren/i,
+    fallbackEndpoints: [
+      (text: string) =>
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ja&q=${encodeURIComponent(text)}`,
+      (text: string) =>
+        `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(text)}&le=jap`,
+    ],
+  },
+  it: {
+    bcp47: 'it-IT',
+    prefix: 'it',
+    naturalHint: /alice|luca|elsa|diego|federica|google|natural/i,
+    fallbackEndpoints: [
+      (text: string) =>
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=it&q=${encodeURIComponent(text)}`,
+    ],
+  },
+  de: {
+    bcp47: 'de-DE',
+    prefix: 'de',
+    naturalHint: /anna|helena|martin|viktor|katja|conrad|google|natural/i,
+    fallbackEndpoints: [
+      (text: string) =>
+        `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=de&q=${encodeURIComponent(text)}`,
+    ],
+  },
+};
 
 export interface SpeakOptions {
+  /** 指定朗讀語系（省略則使用目前啟用語言） */
+  readonly lang?: LanguageId;
+  /** 覆寫單次語速（例如入門殿堂 0.75x 慢速模式） */
+  readonly rateOverride?: number;
   /** 是否由使用者直接點擊／按鍵觸發（行動端需要此訊號同步解鎖並啟用逾時備援） */
   readonly userInitiated?: boolean;
   readonly onStart?: () => void;
   readonly onEnd?: () => void;
 }
 
-export function selectPreferredEnglishVoice(
+export function selectPreferredVoice(
   voices: readonly SpeechSynthesisVoice[],
+  lang: LanguageId = 'en',
 ): SpeechSynthesisVoice | null {
   if (voices.length === 0) return null;
-  const norm = (lang: string) => lang.replace(/_/g, '-').toLowerCase();
-  const isNatural = (name: string) =>
-    /samantha|ava|allison|alex|nicky|aaron|google|aria|natural/i.test(name);
+  const cfg = LANG_SPEECH_CONFIG[lang] ?? LANG_SPEECH_CONFIG.en;
+  const norm = (l: string) => l.replace(/_/g, '-').toLowerCase();
+  const targetExact = cfg.bcp47.toLowerCase();
+  const targetPrefix = cfg.prefix.toLowerCase();
+  const isNatural = (name: string) => cfg.naturalHint.test(name);
 
   return (
     // 行動端優先選擇本機離線語音（localService），避免雲端語音未下載或逾時導致無聲
     voices.find(
-      (v) => v.localService && norm(v.lang).startsWith('en-us') && isNatural(v.name),
+      (v) => v.localService && norm(v.lang).startsWith(targetExact) && isNatural(v.name),
     ) ??
-    voices.find((v) => v.localService && norm(v.lang).startsWith('en-us')) ??
-    voices.find((v) => v.localService && norm(v.lang).startsWith('en')) ??
-    voices.find((v) => norm(v.lang).startsWith('en-us') && isNatural(v.name)) ??
-    voices.find((v) => norm(v.lang).startsWith('en-us')) ??
-    voices.find((v) => norm(v.lang).startsWith('en')) ??
+    voices.find((v) => v.localService && norm(v.lang).startsWith(targetExact)) ??
+    voices.find((v) => v.localService && norm(v.lang).startsWith(targetPrefix)) ??
+    voices.find((v) => norm(v.lang).startsWith(targetExact) && isNatural(v.name)) ??
+    voices.find((v) => norm(v.lang).startsWith(targetExact)) ??
+    voices.find((v) => norm(v.lang).startsWith(targetPrefix)) ??
     null
   );
+}
+
+/** 向後相容舊測試匯出 */
+export function selectPreferredEnglishVoice(
+  voices: readonly SpeechSynthesisVoice[],
+): SpeechSynthesisVoice | null {
+  return selectPreferredVoice(voices, 'en');
+}
+
+export function getFallbackTtsEndpoints(
+  lang: LanguageId = 'en',
+): ReadonlyArray<(text: string) => string> {
+  return (LANG_SPEECH_CONFIG[lang] ?? LANG_SPEECH_CONFIG.en).fallbackEndpoints;
 }
 
 export class SoundEngineImpl {
   private ctx: AudioContext | null = null;
   private enabled = true;
   private speechRate = 0.9;
-  private preferredVoice: SpeechSynthesisVoice | null = null;
+  private activeLanguage: LanguageId = 'en';
+  private preferredVoices = new Map<LanguageId, SpeechSynthesisVoice | null>();
 
   // 持有目前播報中的 Utterance 參考，防止 iOS Safari / Android WebView 提前 GC 導致中斷無聲
   private activeUtterance: SpeechSynthesisUtterance | null = null;
@@ -53,9 +122,22 @@ export class SoundEngineImpl {
   private unlocked = false;
   private unlockListenersBound = false;
 
-  configure(options: { enabled?: boolean; speechRate?: number }): void {
+  configure(options: {
+    enabled?: boolean;
+    speechRate?: number;
+    language?: LanguageId;
+  }): void {
     if (options.enabled !== undefined) this.enabled = options.enabled;
     if (options.speechRate !== undefined) this.speechRate = options.speechRate;
+    if (options.language !== undefined) this.activeLanguage = options.language;
+  }
+
+  setLanguage(lang: LanguageId): void {
+    this.activeLanguage = lang;
+  }
+
+  getLanguage(): LanguageId {
+    return this.activeLanguage;
   }
 
   /**
@@ -80,9 +162,11 @@ export class SoundEngineImpl {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     try {
       const voices = window.speechSynthesis.getVoices();
-      this.preferredVoice = selectPreferredEnglishVoice(voices);
+      (['en', 'ja', 'it', 'de'] as const).forEach((lang) => {
+        this.preferredVoices.set(lang, selectPreferredVoice(voices, lang));
+      });
     } catch {
-      this.preferredVoice = null;
+      this.preferredVoices.clear();
     }
   }
 
@@ -119,10 +203,8 @@ export class SoundEngineImpl {
     if (this.unlocked || typeof window === 'undefined') return;
     this.unlocked = true;
 
-    // 1. 解鎖 Web Audio
     this.ensureContext();
 
-    // 2. 解鎖共用的 HTMLAudioElement，確保 iOS Safari 在非同步備援時仍可播放 MP3
     if (typeof Audio !== 'undefined') {
       try {
         if (!this.fallbackAudio) {
@@ -149,7 +231,6 @@ export class SoundEngineImpl {
       }
     }
 
-    // 3. 喚醒 Web Speech API（僅在非緊接著播報且閒置時觸發靜音空句，避免與真實發音競爭）
     if ('speechSynthesis' in window) {
       this.refreshVoices();
       if (skipSpeechPrimer) return;
@@ -213,9 +294,11 @@ export class SoundEngineImpl {
     const trimmed = text.trim();
     if (!trimmed) return;
 
+    const lang = options.lang ?? this.activeLanguage;
+    const langCfg = LANG_SPEECH_CONFIG[lang] ?? LANG_SPEECH_CONFIG.en;
+    const rate = options.rateOverride ?? this.speechRate;
     const userInitiated = options.userInitiated ?? false;
 
-    // 行動端尚未有首次手勢前，避免自動播音把 Safari speechSynthesis 佇列卡死
     if (!userInitiated && !this.unlocked && this.isTouchMobileOrTablet()) {
       return;
     }
@@ -231,16 +314,16 @@ export class SoundEngineImpl {
       'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
 
     if (!hasSpeechApi) {
-      this.playFallbackAudio(trimmed, reqId, options, 0);
+      this.playFallbackAudio(trimmed, lang, rate, reqId, options, 0);
       return;
     }
 
     const synth = window.speechSynthesis;
-    if (!this.preferredVoice) {
+    if (!this.preferredVoices.get(lang)) {
       this.refreshVoices();
     }
+    const preferredVoice = this.preferredVoices.get(lang) ?? null;
 
-    // 行動端若處於 paused 卡死狀態，先喚醒
     try {
       if (synth.paused) synth.resume();
     } catch {
@@ -252,11 +335,11 @@ export class SoundEngineImpl {
       if (reqId !== this.speakRequestId) return;
       try {
         const utterance = new SpeechSynthesisUtterance(trimmed);
-        utterance.lang = 'en-US';
-        utterance.rate = this.speechRate;
+        utterance.lang = langCfg.bcp47;
+        utterance.rate = rate;
         utterance.volume = 1;
-        if (useVoice && this.preferredVoice) {
-          utterance.voice = this.preferredVoice;
+        if (useVoice && preferredVoice) {
+          utterance.voice = preferredVoice;
         }
 
         let started = false;
@@ -267,8 +350,7 @@ export class SoundEngineImpl {
           settled = true;
           this.clearSpeechTimers();
           if (this.activeUtterance === utterance) this.activeUtterance = null;
-          // 若指定 voice 失敗，先無 voice 重試一次系統預設美語
-          if (useVoice && this.preferredVoice) {
+          if (useVoice && preferredVoice) {
             try {
               if (synth.speaking || synth.pending) synth.cancel();
             } catch {
@@ -277,13 +359,12 @@ export class SoundEngineImpl {
             dispatchNative(false);
             return;
           }
-          // 系統語音仍失敗或無聲（如 LINE/IG 內建瀏覽器、缺 TTS 引擎平板）→ 自動切 MP3 備援
           try {
             if (synth.speaking || synth.pending) synth.cancel();
           } catch {
             // ignore
           }
-          this.playFallbackAudio(trimmed, reqId, options, 0);
+          this.playFallbackAudio(trimmed, lang, rate, reqId, options, 0);
         };
 
         utterance.onstart = () => {
@@ -315,12 +396,10 @@ export class SoundEngineImpl {
           finishFallback();
         };
 
-        // 保留實例參考避免行動端瀏覽器提前 GC
         this.activeUtterance = utterance;
         synth.speak(utterance);
         if (synth.paused) synth.resume();
 
-        // 若使用者主動點擊發音但系統 TTS 在 750ms 內完全未啟動，自動無縫切換至線上 MP3 語音
         if (userInitiated) {
           this.watchdogTimer = setTimeout(() => {
             if (!started && !settled && reqId === this.speakRequestId) {
@@ -329,12 +408,11 @@ export class SoundEngineImpl {
           }, 750);
         }
       } catch {
-        this.playFallbackAudio(trimmed, reqId, options, 0);
+        this.playFallbackAudio(trimmed, lang, rate, reqId, options, 0);
       }
     };
 
     if (wasActive) {
-      // 僅在真的有前一句正在播報時才 cancel，並延遲 60ms 避開 iOS/Android cancel-speak 競爭清空 bug
       try {
         synth.cancel();
       } catch {
@@ -345,13 +423,14 @@ export class SoundEngineImpl {
         dispatchNative(true);
       }, 60);
     } else {
-      // 閒置時直接同步在點擊手勢內呼叫 speak()，完整保留 iOS Safari 手勢權限
       dispatchNative(true);
     }
   }
 
   private playFallbackAudio(
     text: string,
+    lang: LanguageId,
+    rate: number,
     reqId: number,
     options: SpeakOptions,
     endpointIdx: number,
@@ -360,7 +439,8 @@ export class SoundEngineImpl {
       options.onEnd?.();
       return;
     }
-    const buildUrl = FALLBACK_TTS_ENDPOINTS[endpointIdx];
+    const endpoints = getFallbackTtsEndpoints(lang);
+    const buildUrl = endpoints[endpointIdx];
     if (!buildUrl) {
       options.onEnd?.();
       return;
@@ -373,7 +453,7 @@ export class SoundEngineImpl {
       const audio = this.fallbackAudio;
       audio.muted = false;
       audio.src = buildUrl(text);
-      audio.playbackRate = Math.max(0.75, Math.min(1.25, this.speechRate));
+      audio.playbackRate = Math.max(0.75, Math.min(1.25, rate));
 
       audio.onplaying = () => {
         if (reqId === this.speakRequestId) options.onStart?.();
@@ -383,18 +463,18 @@ export class SoundEngineImpl {
       };
       audio.onerror = () => {
         if (reqId !== this.speakRequestId) return;
-        this.playFallbackAudio(text, reqId, options, endpointIdx + 1);
+        this.playFallbackAudio(text, lang, rate, reqId, options, endpointIdx + 1);
       };
 
       const playPromise = audio.play();
       if (playPromise && typeof playPromise.catch === 'function') {
         playPromise.catch(() => {
           if (reqId !== this.speakRequestId) return;
-          this.playFallbackAudio(text, reqId, options, endpointIdx + 1);
+          this.playFallbackAudio(text, lang, rate, reqId, options, endpointIdx + 1);
         });
       }
     } catch {
-      this.playFallbackAudio(text, reqId, options, endpointIdx + 1);
+      this.playFallbackAudio(text, lang, rate, reqId, options, endpointIdx + 1);
     }
   }
 
@@ -429,7 +509,7 @@ export class SoundEngineImpl {
       osc.type = type;
       osc.frequency.setValueAtTime(freq, t0);
       if (rampTo) {
-        osc.frequency.exponentialRampToValueAtTime(rampTo, t0 + duration);
+        osc.frequency.exponentialRampToValueAtTime(Math.max(20, rampTo), t0 + duration);
       }
       g.gain.setValueAtTime(gain, t0);
       g.gain.exponentialRampToValueAtTime(0.001, t0 + duration);
@@ -442,8 +522,89 @@ export class SoundEngineImpl {
     }
   }
 
+  /**
+   * 招式專屬 8-bit 合成音效（17 種招式風格分組演出）
+   */
+  playMoveSfx(vfx: MoveVfxStyle, isUltimate = false): void {
+    const boost = isUltimate ? 1.25 : 1;
+    switch (vfx) {
+      case 'thunderbolt':
+        this.tone(1480, 'sawtooth', 0.06, 0.065 * boost, 0, 420);
+        this.tone(1920, 'square', 0.08, 0.055 * boost, 0.055, 620);
+        this.tone(980, 'sawtooth', 0.14, 0.06 * boost, 0.12, 180);
+        break;
+      case 'flamethrower':
+      case 'fireblast':
+        this.tone(240, 'sawtooth', 0.24, 0.065 * boost, 0, 520);
+        this.tone(360, 'triangle', 0.22, 0.055 * boost, 0.08, 140);
+        if (isUltimate) this.tone(180, 'sawtooth', 0.28, 0.07, 0.16, 85);
+        break;
+      case 'hydro-stream':
+        this.tone(320, 'sine', 0.18, 0.065 * boost, 0, 740);
+        this.tone(520, 'triangle', 0.18, 0.05 * boost, 0.09, 240);
+        break;
+      case 'vine-leaf':
+      case 'slash-rush':
+        this.tone(1200, 'triangle', 0.07, 0.065 * boost, 0, 320);
+        this.tone(1560, 'sawtooth', 0.08, 0.055 * boost, 0.07, 460);
+        break;
+      case 'solar-beam':
+        this.tone(380, 'sine', 0.16, 0.05 * boost, 0, 1180);
+        this.tone(1320, 'sawtooth', 0.22, 0.065 * boost, 0.16, 660);
+        break;
+      case 'blizzard':
+        this.tone(1760, 'sine', 0.09, 0.05 * boost, 0, 1120);
+        this.tone(2093, 'triangle', 0.12, 0.05 * boost, 0.07, 1320);
+        this.tone(1568, 'sine', 0.16, 0.05 * boost, 0.14, 880);
+        break;
+      case 'psychic-wave':
+        this.tone(660, 'sine', 0.14, 0.06 * boost, 0, 990);
+        this.tone(990, 'sine', 0.14, 0.055 * boost, 0.07, 520);
+        this.tone(820, 'triangle', 0.18, 0.05 * boost, 0.14, 1240);
+        break;
+      case 'shadow-claw':
+        this.tone(260, 'sawtooth', 0.15, 0.065 * boost, 0, 120);
+        this.tone(420, 'square', 0.12, 0.05 * boost, 0.08, 175);
+        break;
+      case 'rock-quake':
+        this.tone(130, 'sawtooth', 0.22, 0.08 * boost, 0, 52);
+        this.tone(98, 'triangle', 0.24, 0.075 * boost, 0.1, 45);
+        break;
+      case 'poison-sludge':
+        this.tone(340, 'triangle', 0.1, 0.055 * boost, 0, 210);
+        this.tone(280, 'sine', 0.12, 0.055 * boost, 0.09, 440);
+        this.tone(220, 'triangle', 0.14, 0.055 * boost, 0.17, 150);
+        break;
+      case 'gust-dive':
+        this.tone(480, 'sine', 0.18, 0.055 * boost, 0, 1120);
+        this.tone(880, 'triangle', 0.14, 0.05 * boost, 0.1, 360);
+        break;
+      case 'martial-combo':
+        this.tone(240, 'square', 0.06, 0.07 * boost, 0, 110);
+        this.tone(290, 'square', 0.06, 0.07 * boost, 0.08, 120);
+        this.tone(360, 'sawtooth', 0.11, 0.075 * boost, 0.16, 90);
+        break;
+      case 'dragon-meteor':
+        this.tone(540, 'sawtooth', 0.18, 0.065 * boost, 0, 190);
+        this.tone(720, 'square', 0.2, 0.06 * boost, 0.1, 260);
+        break;
+      case 'sing-notes':
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, idx) => {
+          this.tone(f, 'sine', 0.14, 0.055 * boost, idx * 0.07);
+        });
+        break;
+      default:
+        this.tone(280, 'square', 0.11, 0.07 * boost, 0, 125);
+        break;
+    }
+  }
+
+  playWarp(): void {
+    this.tone(330, 'sine', 0.22, 0.05, 0, 880);
+    this.tone(554.37, 'triangle', 0.26, 0.045, 0.09, 1108.73);
+  }
+
   playCorrect(combo = 1): void {
-    // 連擊越高音階越亮（最高升 6 個半音）
     const pitchMult = Math.pow(2, Math.min(6, Math.max(0, combo - 1)) / 12);
     const notes = [523.25, 659.25, 783.99, 1046.5];
     notes.forEach((f, i) => {

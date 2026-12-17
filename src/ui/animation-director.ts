@@ -1,5 +1,7 @@
 import gsap from 'gsap';
-import type { ItemId } from '../types/domain';
+import type { LanguageModule } from '../languages/types';
+import type { ItemId, PokemonMoveSpec } from '../types/domain';
+import { attachMoveVfxToTimeline, spawnMoveCallout } from './move-vfx';
 
 let reduceMotion = false;
 if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
@@ -47,6 +49,109 @@ export const AnimationDirector = {
         clearProps: 'transform,opacity,visibility',
       },
     );
+  },
+
+  /**
+   * 語言星系切換輪播彈性聚焦
+   */
+  animateAtlasCarousel(el: HTMLElement, direction: 'prev' | 'next'): void {
+    if (reduceMotion) return;
+    const fromX = direction === 'next' ? 36 : -36;
+    gsap.fromTo(
+      el,
+      { x: fromX, scale: 0.94, autoAlpha: 0.35 },
+      {
+        x: 0,
+        scale: 1,
+        autoAlpha: 1,
+        duration: 0.34,
+        ease: 'back.out(1.25)',
+        clearProps: 'transform,opacity,visibility',
+      },
+    );
+  },
+
+  /**
+   * 星球躍遷轉場動畫（借鏡彩虹島嶼星球 .flyov 概念，GSAP 60fps 實作）
+   */
+  async playLanguageWarpTransition(
+    targetLang: LanguageModule,
+    onMidpoint: () => Promise<void> | void,
+  ): Promise<void> {
+    if (typeof document === 'undefined') {
+      await onMidpoint();
+      return;
+    }
+
+    if (reduceMotion) {
+      await onMidpoint();
+      return;
+    }
+
+    const overlay = document.createElement('div');
+    overlay.className = 'warp-overlay';
+    overlay.style.setProperty('--warp-sky', targetLang.theme.skyTint);
+    overlay.style.setProperty('--warp-primary', targetLang.theme.planetPrimary);
+    overlay.style.setProperty('--warp-secondary', targetLang.theme.planetSecondary);
+    overlay.innerHTML = `
+      <div class="warp-backdrop"></div>
+      <div class="warp-orbit-arc" aria-hidden="true"></div>
+      <div class="warp-planet">
+        <span class="warp-planet-ring"></span>
+        <span class="warp-planet-code mono">${targetLang.code}</span>
+      </div>
+      <div class="warp-caption">
+        <div class="warp-realm-name">${targetLang.realmName}</div>
+        <div class="warp-realm-sub">${targetLang.examSystem}</div>
+      </div>
+    `;
+    document.body.appendChild(overlay);
+
+    const backdrop = overlay.querySelector('.warp-backdrop')!;
+    const planet = overlay.querySelector('.warp-planet')!;
+    const arc = overlay.querySelector('.warp-orbit-arc')!;
+    const caption = overlay.querySelector('.warp-caption')!;
+
+    await new Promise<void>((resolve) => {
+      const enterTl = gsap.timeline({ onComplete: resolve });
+      enterTl
+        .fromTo(backdrop, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.22, ease: 'power2.out' }, 0)
+        .fromTo(
+          planet,
+          { scale: 0.35, y: 40, autoAlpha: 0 },
+          { scale: 1.05, y: 0, autoAlpha: 1, duration: 0.34, ease: 'back.out(1.4)' },
+          0.04,
+        )
+        .fromTo(
+          arc,
+          { xPercent: -80, yPercent: 55, rotation: -24, autoAlpha: 0 },
+          { xPercent: 85, yPercent: -55, autoAlpha: 1, duration: 0.36, ease: 'power2.inOut' },
+          0.02,
+        )
+        .fromTo(
+          caption,
+          { y: 12, autoAlpha: 0 },
+          { y: 0, autoAlpha: 1, duration: 0.22, ease: 'power2.out' },
+          0.12,
+        );
+    });
+
+    try {
+      await onMidpoint();
+    } finally {
+      await new Promise<void>((resolve) => {
+        const exitTl = gsap.timeline({
+          onComplete: () => {
+            overlay.remove();
+            resolve();
+          },
+        });
+        exitTl
+          .to(planet, { scale: 1.35, autoAlpha: 0, duration: 0.24, ease: 'power2.in' }, 0)
+          .to(caption, { y: -10, autoAlpha: 0, duration: 0.18, ease: 'power2.in' }, 0)
+          .to(backdrop, { autoAlpha: 0, duration: 0.26, ease: 'power2.inOut' }, 0.06);
+      });
+    }
   },
 
   /**
@@ -102,12 +207,14 @@ export const AnimationDirector = {
   },
 
   /**
-   * 戰鬥攻擊與延遲白條扣血 Timeline（60fps compositor-only）
+   * 角色專有招式戰鬥演出 + 延遲白條扣血 Timeline（60fps compositor-only）
    */
   playAttackSequence(
     els: StageElements,
     params: {
       attacker: 'player' | 'enemy';
+      attackerName?: string;
+      move?: PokemonMoveSpec;
       damage: number;
       targetHpPercent: number;
       typeColor: string;
@@ -123,15 +230,28 @@ export const AnimationDirector = {
     const hpTrail = isPlayerAtk ? els.enemyHpTrail : els.playerHpTrail;
     const pct = Math.max(0, Math.min(1, params.targetHpPercent / 100));
 
-    // 更新 HP 顏色
+    const move: PokemonMoveSpec = params.move ?? {
+      name: params.isUltimate ? '必殺強襲' : '屬性衝擊',
+      vfx: 'tackle-impact',
+      color: params.typeColor,
+      accentColor: '#ffffff',
+    };
+    const attackerName = params.attackerName ?? (isPlayerAtk ? '夥伴' : '對手');
+
     hpFill.classList.remove('mid', 'low');
     if (params.targetHpPercent <= 25) hpFill.classList.add('low');
     else if (params.targetHpPercent <= 50) hpFill.classList.add('mid');
 
     if (reduceMotion) {
+      const callout = spawnMoveCallout(els.fxLayer, attackerName, move, Boolean(params.isUltimate));
       gsap.set(hpFill, { scaleX: pct });
       gsap.set(hpTrail, { scaleX: pct });
-      return Promise.resolve();
+      return new Promise((resolve) => {
+        setTimeout(() => {
+          callout.remove();
+          resolve();
+        }, 320);
+      });
     }
 
     return new Promise((resolve) => {
@@ -144,57 +264,65 @@ export const AnimationDirector = {
       const endX = defRect.left - stageRect.left + defRect.width * 0.5;
       const endY = defRect.top - stageRect.top + defRect.height * 0.5;
 
-      // 建立屬性光彈與浮動傷害數字
-      const orb = document.createElement('div');
-      orb.className = 'fx-orb';
-      orb.style.backgroundColor = params.typeColor;
-      orb.style.width = params.isUltimate ? '36px' : '22px';
-      orb.style.height = params.isUltimate ? '36px' : '22px';
-      els.fxLayer.appendChild(orb);
-
+      const callout = spawnMoveCallout(els.fxLayer, attackerName, move, Boolean(params.isUltimate));
       const pop = document.createElement('div');
       pop.className = `damage-pop${params.isCrit || params.isUltimate ? ' crit' : ''}`;
       pop.textContent = `-${params.damage}${params.tagText ? ` ${params.tagText}` : ''}`;
       els.fxLayer.appendChild(pop);
 
+      let vfxNodes: HTMLElement[] = [];
       const lungeDir = isPlayerAtk ? 1 : -1;
       const tl = gsap.timeline({
         onComplete: () => {
-          orb.remove();
+          callout.remove();
           pop.remove();
+          vfxNodes.forEach((n) => n.remove());
           resolve();
         },
       });
 
-      // 1. 蓄力與衝刺
-      tl.to(atkEl, {
-        x: -10 * lungeDir,
-        scale: params.isUltimate ? 1.12 : 1.04,
-        duration: 0.1,
-        ease: 'power2.in',
-      })
+      // 1. 招式宣言橫幅滑入 + 蓄力衝刺
+      tl.fromTo(
+        callout,
+        { y: -16, autoAlpha: 0, scale: 0.94 },
+        { y: 0, autoAlpha: 1, scale: 1, duration: 0.18, ease: 'back.out(1.5)' },
+        0,
+      )
+        .to(
+          atkEl,
+          {
+            x: -10 * lungeDir,
+            scale: params.isUltimate ? 1.14 : 1.05,
+            duration: 0.1,
+            ease: 'power2.in',
+          },
+          0.02,
+        )
         .to(atkEl, {
           x: 24 * lungeDir,
           duration: 0.12,
           ease: 'power3.out',
-        })
-        // 2. 光彈飛向對手
-        .fromTo(
-          orb,
-          { x: startX - 11, y: startY - 11, scale: 0.6, autoAlpha: 1 },
-          {
-            x: endX - 11,
-            y: endY - 11,
-            scale: params.isUltimate ? 1.7 : 1.15,
-            duration: 0.22,
-            ease: 'power2.in',
-          },
-          '<0.02',
-        )
-        .to(orb, { autoAlpha: 0, scale: 2.1, duration: 0.14, ease: 'power1.out' })
-        // 3. 攻擊者復位
-        .to(atkEl, { x: 0, scale: 1, duration: 0.2, ease: 'power2.out' }, '<')
-        // 4. 受擊震動 + 傷害數字彈跳
+        });
+
+      // 2. 專屬招式 SVG/GSAP 演出
+      vfxNodes = attachMoveVfxToTimeline(
+        tl,
+        {
+          fxLayer: els.fxLayer,
+          stage: els.stage,
+          startX,
+          startY,
+          endX,
+          endY,
+          attackerName,
+          move,
+          isUltimate: Boolean(params.isUltimate),
+        },
+        0.14,
+      );
+
+      // 3. 攻擊者復位 + 受擊震動 + 傷害數字 + 雙層 HP 條
+      tl.to(atkEl, { x: 0, scale: 1, duration: 0.2, ease: 'power2.out' }, 0.34)
         .to(
           defEl,
           {
@@ -204,11 +332,11 @@ export const AnimationDirector = {
             yoyo: true,
             clearProps: 'x',
           },
-          '<',
+          0.32,
         )
         .fromTo(
           pop,
-          { x: endX - 28, y: endY - 24, autoAlpha: 0, scale: 0.75 },
+          { x: endX - 32, y: endY - 22, autoAlpha: 0, scale: 0.75 },
           {
             y: endY - 62,
             autoAlpha: 1,
@@ -216,18 +344,15 @@ export const AnimationDirector = {
             duration: 0.34,
             ease: 'back.out(1.6)',
           },
-          '<',
+          0.32,
         )
-        // 5. HP 主條即刻扣減 + 延遲白條 0.42s 追趕
-        .to(hpFill, { scaleX: pct, duration: 0.2, ease: 'power2.out' }, '<')
-        .to(hpTrail, { scaleX: pct, duration: 0.42, ease: 'power2.inOut' }, '<0.14')
-        .to(pop, { autoAlpha: 0, y: endY - 76, duration: 0.22 }, '>-0.1');
+        .to(hpFill, { scaleX: pct, duration: 0.2, ease: 'power2.out' }, 0.32)
+        .to(hpTrail, { scaleX: pct, duration: 0.42, ease: 'power2.inOut' }, 0.44)
+        .to(pop, { autoAlpha: 0, y: endY - 78, duration: 0.22 }, 0.68)
+        .to(callout, { y: -10, autoAlpha: 0, duration: 0.2 }, 0.74);
     });
   },
 
-  /**
-   * 更新回復藥水 HP 條動畫
-   */
   animateHeal(els: StageElements, targetHpPercent: number): void {
     const pct = Math.max(0, Math.min(1, targetHpPercent / 100));
     els.playerHpFill.classList.remove('mid', 'low');
@@ -245,9 +370,6 @@ export const AnimationDirector = {
     });
   },
 
-  /**
-   * 精靈球拋物線投擲 -> 紅光吸入 -> 3 次懸念搖晃 -> 成功/掙脫 Timeline
-   */
   playCaptureSequence(
     els: StageElements,
     ballId: ItemId,
@@ -277,7 +399,6 @@ export const AnimationDirector = {
         },
       });
 
-      // 1. 拋出精靈球並吸入敵方寶可夢
       tl.set(els.captureBallWrap, {
         x: -110,
         y: 90,
@@ -305,7 +426,6 @@ export const AnimationDirector = {
           ease: 'bounce.out',
         });
 
-      // 2. 三次懸念搖晃
       for (let i = 0; i < 3; i++) {
         tl.call(() => onWiggleTick?.(), undefined, '+=0.22')
           .to(els.captureBallWrap, {
@@ -328,7 +448,6 @@ export const AnimationDirector = {
           });
       }
 
-      // 3. 收尾
       if (isSuccess) {
         tl.to(els.captureBallWrap, {
           scale: 1.15,
@@ -348,9 +467,6 @@ export const AnimationDirector = {
     });
   },
 
-  /**
-   * 進化試煉成功剪影閃爍蛻變演出
-   */
   playEvolutionSequence(spriteEl: HTMLImageElement, targetSpriteUrl: string): Promise<void> {
     if (reduceMotion) {
       spriteEl.src = targetSpriteUrl;

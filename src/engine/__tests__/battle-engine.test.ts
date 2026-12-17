@@ -40,6 +40,7 @@ describe('BattleEngine & ProgressionEngine', () => {
     );
     expect(res1.isCorrect).toBe(true);
     expect(res1.isFastCrit).toBe(true);
+    expect(res1.moveUsed.name).toBe('電擊');
     expect(res1.damageDealt).toBeGreaterThan(0);
     expect(session.enemy.hp).toBeLessThan(initialEnemyHp);
     expect(session.combo).toBe(1);
@@ -55,6 +56,7 @@ describe('BattleEngine & ProgressionEngine', () => {
       now + 6000,
     );
     expect(resUlt.usedUltimate).toBe(true);
+    expect(resUlt.moveUsed.name).toBe('十萬伏特');
     expect(session.ultimateCharge).toBe(0);
 
     // 測試高級球 100% 必中捕捉
@@ -99,5 +101,30 @@ describe('BattleEngine & ProgressionEngine', () => {
     expect(evo?.targetId).toBe('pkmn-002');
     expect(profile.activePokemonId).toBe('pkmn-002');
     expect(profile.pokemonTraining['pkmn-002']).toEqual({ hp: 2, atk: 2, def: 1 });
+  });
+
+  it('uses enemy signature move on wrong answer and keeps gym badges/XP isolated per language', () => {
+    const profile = createInitialTrainerProfile('u4', '小剛', 'pkmn-006');
+    const session = createBattleSession(profile, [], {
+      mode: 'gym',
+      language: 'en',
+      gymTier: 1,
+      rng: () => 0.1,
+    });
+
+    const wrong = submitBattleAnswer(session, profile, '___wrong___', Date.now());
+    expect(wrong.isCorrect).toBe(false);
+    expect(wrong.moveUsed.name).toBe(session.enemy.species.normalMove.name);
+
+    // 擊敗英語道館 Lv.1 僅寫入 en 徽章與 en XP，不汙染 ja/it/de
+    session.enemy.hp = 1;
+    const win = submitBattleAnswer(session, profile, session.currentQuestion.answer, Date.now());
+    expect(win.nextStage).toBe('victory');
+    expect(profile.languageProgress.en.badges).toContain(1);
+    expect(profile.languageProgress.en.xp + (profile.languageProgress.en.level - 1) * 100).toBeGreaterThan(0);
+    expect(profile.languageProgress.ja.badges).toEqual([]);
+    expect(profile.languageProgress.ja.xp).toBe(0);
+    expect(profile.languageProgress.de.xp).toBe(0);
+    expect(profile.languageProgress.it.xp).toBe(0);
   });
 });

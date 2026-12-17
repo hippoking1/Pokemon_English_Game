@@ -1,0 +1,1987 @@
+{
+  "id": "builtin-it-lv7",
+  "language": "it",
+  "name": "義語 CILS B2 基礎（Lv.7）",
+  "description": "CILS B2 基礎核心字彙：時事社會、經濟金融、科技數位與論證分析",
+  "levelTier": 7,
+  "entries": [
+    {
+      "id": "it-lv7-001",
+      "word": "attualità",
+      "phonetic": "/at.twa.liˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "時事；現況",
+      "answer": "時事",
+      "example": "Il programma settimanale commenta i principali temi di attualità.",
+      "exampleTranslation": "這檔每週節目評論主要的時事議題。",
+      "distractors": [
+        "傳說",
+        "歷史",
+        "神話"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-002",
+      "word": "riforma",
+      "phonetic": "/riˈfor.ma/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "改革；革新",
+      "answer": "改革",
+      "example": "Il parlamento ha approvato una riforma del sistema scolastico.",
+      "exampleTranslation": "國會通過了一項教育體制改革。",
+      "distractors": [
+        "習慣",
+        "儀式",
+        "慶典"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-003",
+      "word": "protesta",
+      "phonetic": "/proˈtɛ.sta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "抗議；抗議活動",
+      "answer": "抗議",
+      "example": "Una protesta pacifica si è svolta davanti al municipio.",
+      "exampleTranslation": "一場和平抗議活動在市政廳前舉行。",
+      "distractors": [
+        "典禮",
+        "宴會",
+        "表揚"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-004",
+      "word": "sciopero",
+      "phonetic": "/ˈʃɔ.pe.ro/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "lo",
+      "translation": "罷工",
+      "answer": "罷工",
+      "example": "Lo sciopero dei trasporti ha causato ritardi su tutta la rete.",
+      "exampleTranslation": "運輸業罷工導致整個路網出現延誤。",
+      "distractors": [
+        "加班",
+        "升遷",
+        "招募"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-005",
+      "word": "migrazione",
+      "phonetic": "/mi.ɡratˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "遷移；移民潮",
+      "answer": "遷移",
+      "example": "La migrazione verso le metropoli trasforma i piccoli borghi.",
+      "exampleTranslation": "往大都會的遷移潮改變了許多小鎮的面貌。",
+      "distractors": [
+        "觀光",
+        "探險",
+        "通勤"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-006",
+      "word": "disuguaglianza",
+      "phonetic": "/di.zu.ɡwaʎˈʎan.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "不平等；差距",
+      "answer": "不平等",
+      "example": "Molte politiche fiscali mirano a ridurre la disuguaglianza sociale.",
+      "exampleTranslation": "許多財政政策旨在縮減社會不平等。",
+      "distractors": [
+        "和諧",
+        "繁榮",
+        "效率"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-007",
+      "word": "democrazia",
+      "phonetic": "/de.mo.kratˈtsi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "民主；民主制度",
+      "answer": "民主",
+      "example": "La libertà di stampa è un pilastro della democrazia moderna.",
+      "exampleTranslation": "新聞自由是現代民主制度的基石。",
+      "distractors": [
+        "獨裁",
+        "階級",
+        "封閉"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-008",
+      "word": "elezione",
+      "phonetic": "/e.letˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "選舉",
+      "answer": "選舉",
+      "example": "L'affluenza a questa elezione regionale ha superato le attese.",
+      "exampleTranslation": "這次地方選舉的投票率超出了預期。",
+      "distractors": [
+        "任命",
+        "繼承",
+        "抽籤"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-009",
+      "word": "consenso",
+      "phonetic": "/konˈsɛn.so/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "共識；同意；支持度",
+      "answer": "共識",
+      "example": "La proposta ha ottenuto un ampio consenso tra i sindaci.",
+      "exampleTranslation": "這項提案在各位市長之間獲得了廣泛共識。",
+      "distractors": [
+        "抵制",
+        "否決",
+        "質疑"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-010",
+      "word": "emergenza",
+      "phonetic": "/e.merˈdʒɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "緊急狀況；急迫危機",
+      "answer": "緊急狀況",
+      "example": "La protezione civile interviene subito in caso di emergenza.",
+      "exampleTranslation": "民防單位在發生緊急狀況時會立即介入。",
+      "distractors": [
+        "日常",
+        "假期",
+        "常態"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-011",
+      "word": "vigilanza",
+      "phonetic": "/vi.dʒiˈlan.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "監管；警覺監督",
+      "answer": "監管監督",
+      "example": "L'autorità rafforza la vigilanza sui mercati finanziari europei.",
+      "exampleTranslation": "主管機關強化了對歐洲金融市場的監管。",
+      "distractors": [
+        "放任",
+        "混亂",
+        "忽視"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-012",
+      "word": "disoccupazione",
+      "phonetic": "/di.zok.ku.patˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "失業；失業率",
+      "answer": "失業",
+      "example": "I corsi di formazione aiutano a contrastare la disoccupazione giovanile.",
+      "exampleTranslation": "職業培訓課程有助於對抗青年失業問題。",
+      "distractors": [
+        "退休",
+        "晉升",
+        "創業"
+      ],
+      "tags": [
+        "current-affairs",
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-013",
+      "word": "sanità",
+      "phonetic": "/sa.niˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "醫療衛生體系",
+      "answer": "醫療體系",
+      "example": "Gli investimenti nella sanità pubblica migliorano l'accesso alle cure.",
+      "exampleTranslation": "對公共醫療體系的投資能改善就醫可及性。",
+      "distractors": [
+        "交通網",
+        "司法界",
+        "觀光業"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-014",
+      "word": "didattica",
+      "phonetic": "/diˈdat.ti.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "教學法；教學活動",
+      "answer": "教學法",
+      "example": "L'università sperimenta una didattica moderna basata su progetti reali.",
+      "exampleTranslation": "大學正在試行以真實專案為基礎的現代教學法。",
+      "distractors": [
+        "娛樂",
+        "競賽",
+        "商業"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-015",
+      "word": "cittadinanza",
+      "phonetic": "/tʃit.ta.diˈnan.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "公民身分；國籍",
+      "answer": "公民身分",
+      "example": "La cittadinanza comporta diritti fondamentali e doveri civici.",
+      "exampleTranslation": "公民身分包含基本權利與公民義務。",
+      "distractors": [
+        "簽證",
+        "居留",
+        "護照"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-016",
+      "word": "trasparenza",
+      "phonetic": "/tra.spaˈrɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "透明度；公開透明",
+      "answer": "透明度",
+      "example": "I cittadini chiedono maggiore trasparenza negli appalti pubblici.",
+      "exampleTranslation": "公民要求公共標案有更高的透明度。",
+      "distractors": [
+        "隱瞞",
+        "複雜性",
+        "獨斷"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-017",
+      "word": "corruzione",
+      "phonetic": "/kor.rutˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "貪腐；賄賂腐敗",
+      "answer": "貪腐",
+      "example": "La lotta contro la corruzione rafforza la fiducia nelle istituzioni.",
+      "exampleTranslation": "打擊貪腐能強化民眾對機構的信任。",
+      "distractors": [
+        "廉潔",
+        "公正",
+        "效率"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-018",
+      "word": "solidarietà",
+      "phonetic": "/so.li.da.rjeˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "團結互助；聲援",
+      "answer": "團結互助",
+      "example": "Dopo il terremoto il quartiere ha mostrato grande solidarietà.",
+      "exampleTranslation": "地震過後，這個社區展現了極大的團結互助精神。",
+      "distractors": [
+        "冷漠",
+        "敵對",
+        "競爭"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-019",
+      "word": "integrazione",
+      "phonetic": "/in.te.ɡratˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "融合；整合",
+      "answer": "整合融合",
+      "example": "I laboratori linguistici favoriscono l'integrazione culturale nelle scuole.",
+      "exampleTranslation": "語言工作坊促進校園內的文化融合。",
+      "distractors": [
+        "隔離",
+        "分裂",
+        "排斥"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-020",
+      "word": "referendum",
+      "phonetic": "/re.feˈrɛn.dum/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "公民投票",
+      "answer": "公投",
+      "example": "Gli elettori saranno chiamati a esprimersi con un referendum.",
+      "exampleTranslation": "選民將被召集透過公民投票表達意見。",
+      "distractors": [
+        "訴訟",
+        "遊行",
+        "聽證"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-021",
+      "word": "coalizione",
+      "phonetic": "/ko.a.litˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "聯盟；聯合陣線",
+      "answer": "聯盟",
+      "example": "I tre partiti hanno formato una coalizione stabile in parlamento.",
+      "exampleTranslation": "這三個政黨在國會中組成了穩定的聯盟。",
+      "distractors": [
+        "反對派",
+        "獨立派",
+        "分支"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-022",
+      "word": "sanzione",
+      "phonetic": "/sanˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "制裁；處罰",
+      "answer": "制裁",
+      "example": "Chi viola il regolamento ambientale rischia una severa sanzione.",
+      "exampleTranslation": "違反環保法規者將面臨嚴厲的處罰。",
+      "distractors": [
+        "獎金",
+        "豁免",
+        "津貼"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-023",
+      "word": "diplomazia",
+      "phonetic": "/di.plo.matˈtsi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "外交；圓融手腕",
+      "answer": "外交",
+      "example": "La diplomazia internazionale lavora per evitare nuove tensioni.",
+      "exampleTranslation": "國際外交致力於避免新的緊張局勢。",
+      "distractors": [
+        "軍事",
+        "貿易",
+        "司法"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-024",
+      "word": "sovranità",
+      "phonetic": "/so.vra.niˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "主權",
+      "answer": "主權",
+      "example": "La costituzione stabilisce che la sovranità appartiene al popolo.",
+      "exampleTranslation": "憲法規定主權屬於人民。",
+      "distractors": [
+        "領土",
+        "稅制",
+        "邊境"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-025",
+      "word": "fenomeno",
+      "phonetic": "/feˈnɔ.me.no/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "現象",
+      "answer": "現象",
+      "example": "Il lavoro da remoto è diventato un fenomeno strutturale.",
+      "exampleTranslation": "遠距工作已成為一種結構性現象。",
+      "distractors": [
+        "規則",
+        "工具",
+        "指令"
+      ],
+      "tags": [
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-026",
+      "word": "bilancio",
+      "phonetic": "/biˈlan.tʃo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "預算；收支決算",
+      "answer": "預算決算",
+      "example": "Il consiglio comunale ha approvato il bilancio per il prossimo anno.",
+      "exampleTranslation": "市議會通過了明年度的預算案。",
+      "distractors": [
+        "罰單",
+        "收據",
+        "支票"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-027",
+      "word": "inflazione",
+      "phonetic": "/iɱ.flatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "通貨膨脹",
+      "answer": "通貨膨脹",
+      "example": "Un'alta inflazione riduce il potere d'acquisto delle famiglie.",
+      "exampleTranslation": "高通貨膨脹會削弱家庭的購買力。",
+      "distractors": [
+        "降價",
+        "儲蓄",
+        "分紅"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-028",
+      "word": "investimento",
+      "phonetic": "/iɱ.ve.stiˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "投資",
+      "answer": "投資",
+      "example": "La ricerca medica richiede un investimento costante a lungo termine.",
+      "exampleTranslation": "醫學研究需要長期且持續的投資。",
+      "distractors": [
+        "消費",
+        "虧損",
+        "贈與"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-029",
+      "word": "debito",
+      "phonetic": "/ˈde.bi.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "債務；負債",
+      "answer": "債務",
+      "example": "L'impresa ha estinto il proprio debito bancario in anticipo.",
+      "exampleTranslation": "這家企業提前清償了銀行債務。",
+      "distractors": [
+        "股息",
+        "紅利",
+        "押金"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-030",
+      "word": "reddito",
+      "phonetic": "/ˈrɛd.di.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "所得；收入",
+      "answer": "所得",
+      "example": "L'imposta viene calcolata in base al reddito annuale dichiarato.",
+      "exampleTranslation": "稅額是根據申報的年度所得計算的。",
+      "distractors": [
+        "成本",
+        "支出",
+        "折扣"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-031",
+      "word": "profitto",
+      "phonetic": "/proˈfit.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "利潤；收益",
+      "answer": "利潤",
+      "example": "La società ha reinvestito gran parte del profitto nella formazione.",
+      "exampleTranslation": "該公司將大部分利潤重新投入員工培訓。",
+      "distractors": [
+        "赤字",
+        "稅金",
+        "罰金"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-032",
+      "word": "concorrenza",
+      "phonetic": "/koŋ.korˈrɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "競爭；同業競爭",
+      "answer": "競爭",
+      "example": "Una sana concorrenza stimola le imprese a offrire servizi migliori.",
+      "exampleTranslation": "良性競爭會激勵企業提供更好的服務。",
+      "distractors": [
+        "壟斷",
+        "停業",
+        "併購"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-033",
+      "word": "recessione",
+      "phonetic": "/re.tʃesˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "經濟衰退",
+      "answer": "經濟衰退",
+      "example": "Gli economisti temono una breve recessione nel secondo semestre.",
+      "exampleTranslation": "經濟學家擔心下半年會出現短暫的經濟衰退。",
+      "distractors": [
+        "景氣繁榮",
+        "市場擴張",
+        "經濟復甦"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-034",
+      "word": "esportazione",
+      "phonetic": "/e.spor.tatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "出口；輸出",
+      "answer": "出口",
+      "example": "L'esportazione di prodotti agroalimentari sostiene l'economia locale.",
+      "exampleTranslation": "農產食品的出口支撐了地方經濟。",
+      "distractors": [
+        "內銷",
+        "倉儲",
+        "採購"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-035",
+      "word": "importazione",
+      "phonetic": "/im.por.tatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "進口；輸入",
+      "answer": "進口",
+      "example": "Il Paese dipende dall'importazione di materie prime strategiche.",
+      "exampleTranslation": "該國依賴戰略原物料的進口。",
+      "distractors": [
+        "外銷",
+        "製造",
+        "批發"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-036",
+      "word": "sussidio",
+      "phonetic": "/susˈsi.djo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "補貼；補助金",
+      "answer": "補貼",
+      "example": "Il governo eroga un sussidio per l'installazione di pannelli solari.",
+      "exampleTranslation": "政府針對安裝太陽能板發放補貼。",
+      "distractors": [
+        "關稅",
+        "貸款",
+        "租金"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-037",
+      "word": "imposta",
+      "phonetic": "/imˈpɔ.sta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "稅捐；稅收",
+      "answer": "稅捐",
+      "example": "Ogni contribuente versa l'imposta secondo la propria fascia.",
+      "exampleTranslation": "每位納稅人依所屬級距繳納稅捐。",
+      "distractors": [
+        "薪資",
+        "津貼",
+        "退費"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-038",
+      "word": "tasso",
+      "phonetic": "/ˈtas.so/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "比率；利率",
+      "answer": "利率比率",
+      "example": "La banca centrale ha deciso di mantenere invariato il tasso d'interesse.",
+      "exampleTranslation": "中央銀行決定維持利率不變。",
+      "distractors": [
+        "總額",
+        "餘額",
+        "面額"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-039",
+      "word": "valuta",
+      "phonetic": "/vaˈlu.ta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "貨幣；幣別",
+      "answer": "貨幣",
+      "example": "Il tasso di cambio tra la valuta europea e il dollaro oscilla.",
+      "exampleTranslation": "歐洲貨幣與美元之間的匯率持續波動。",
+      "distractors": [
+        "股票",
+        "債券",
+        "基金"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-040",
+      "word": "capitale",
+      "phonetic": "/ka.piˈta.le/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "資本；資金本金",
+      "answer": "資本資金",
+      "example": "I soci hanno versato nuovo capitale per espandere la produzione.",
+      "exampleTranslation": "股東們投入了新資本以擴大產能。",
+      "distractors": [
+        "負債",
+        "開銷",
+        "赤字"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-041",
+      "word": "produttività",
+      "phonetic": "/pro.dut.ti.viˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "生產力",
+      "answer": "生產力",
+      "example": "L'aggiornamento tecnologico ha aumentato la produttività dello stabilimento.",
+      "exampleTranslation": "技術升級提升了這座工廠的生產力。",
+      "distractors": [
+        "耗損率",
+        "閒置率",
+        "流動率"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-042",
+      "word": "crescita",
+      "phonetic": "/ˈkreʃ.ʃi.ta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "成長；增長",
+      "answer": "成長",
+      "example": "Il settore delle energie pulite registra una crescita costante.",
+      "exampleTranslation": "潔淨能源產業呈現穩定的成長。",
+      "distractors": [
+        "萎縮",
+        "倒退",
+        "停擺"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-043",
+      "word": "crisi",
+      "phonetic": "/ˈkri.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "危機",
+      "answer": "危機",
+      "example": "La crisi energetica ha accelerato la transizione verso il rinnovabile.",
+      "exampleTranslation": "能源危機加速了向再生能源的轉型。",
+      "distractors": [
+        "繁榮",
+        "順境",
+        "契機"
+      ],
+      "tags": [
+        "economy",
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-044",
+      "word": "risparmio",
+      "phonetic": "/riˈspar.mjo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "儲蓄；節省",
+      "answer": "儲蓄",
+      "example": "Il risparmio privato rappresenta una risorsa vitale per le famiglie.",
+      "exampleTranslation": "個人儲蓄是家庭至關重要的資源。",
+      "distractors": [
+        "透支",
+        "借款",
+        "浪費"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-045",
+      "word": "finanziamento",
+      "phonetic": "/fi.nan.tsjaˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "融資；經費資助",
+      "answer": "資助融資",
+      "example": "La start-up ha ottenuto un finanziamento europeo per la ricerca.",
+      "exampleTranslation": "這家新創公司獲得了歐盟的研究經費資助。",
+      "distractors": [
+        "扣押",
+        "裁員",
+        "清算"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-046",
+      "word": "imprenditore",
+      "phonetic": "/im.pren.diˈto.re/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "企業家；創業者",
+      "answer": "企業家",
+      "example": "Un giovane imprenditore ha rilanciato lo storico laboratorio tessile.",
+      "exampleTranslation": "一位年輕企業家重振了這間歷史悠久的紡織工坊。",
+      "distractors": [
+        "公務員",
+        "檢察官",
+        "實習生"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-047",
+      "word": "sindacato",
+      "phonetic": "/sin.daˈka.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "工會",
+      "answer": "工會",
+      "example": "Il sindacato negozia il rinnovo del contratto collettivo nazionale.",
+      "exampleTranslation": "工會正就全國團體協約的續簽進行談判。",
+      "distractors": [
+        "董事會",
+        "商會",
+        "法院"
+      ],
+      "tags": [
+        "economy",
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-048",
+      "word": "fatturato",
+      "phonetic": "/fat.tuˈra.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "營業額；營收",
+      "answer": "營業額",
+      "example": "Il fatturato annuo dell'azienda è aumentato del dodici per cento.",
+      "exampleTranslation": "該公司的年營業額成長了百分之十二。",
+      "distractors": [
+        "淨債",
+        "資本額",
+        "折舊"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-049",
+      "word": "monopolio",
+      "phonetic": "/mo.noˈpɔ.ljo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "壟斷；獨佔",
+      "answer": "壟斷",
+      "example": "Le autorità vigilano per impedire la formazione di un monopolio.",
+      "exampleTranslation": "主管機關嚴密監控以防止壟斷的形成。",
+      "distractors": [
+        "合作社",
+        "自由貿易",
+        "合資"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-050",
+      "word": "solvibilità",
+      "phonetic": "/sol.vi.bi.liˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "償債能力；信用可靠度",
+      "answer": "償債能力",
+      "example": "Prima di concedere il prestito la banca verifica la solvibilità.",
+      "exampleTranslation": "銀行在核發貸款前會核查償債能力。",
+      "distractors": [
+        "通膨率",
+        "成交量",
+        "市佔率"
+      ],
+      "tags": [
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-051",
+      "word": "algoritmo",
+      "phonetic": "/al.ɡoˈrit.mo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "演算法",
+      "answer": "演算法",
+      "example": "Questo algoritmo seleziona i contenuti in base alle preferenze.",
+      "exampleTranslation": "這個演算法會依據偏好來篩選內容。",
+      "distractors": [
+        "硬體",
+        "電源",
+        "光碟"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-052",
+      "word": "automazione",
+      "phonetic": "/au.to.matˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "自動化",
+      "answer": "自動化",
+      "example": "L'automazione industriale riduce gli errori nelle attività ripetitive.",
+      "exampleTranslation": "工業自動化減少了重複性作業中的錯誤。",
+      "distractors": [
+        "手工化",
+        "簡化",
+        "停機"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-053",
+      "word": "crittografia",
+      "phonetic": "/krit.to.ɡraˈfi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "加密技術；密碼學",
+      "answer": "加密技術",
+      "example": "La crittografia protegge i pagamenti elettronici da accessi indebiti.",
+      "exampleTranslation": "加密技術保護電子支付免受未經授權的存取。",
+      "distractors": [
+        "印刷術",
+        "攝影術",
+        "壓縮檔"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-054",
+      "word": "innovazione",
+      "phonetic": "/in.no.vatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "創新；革新",
+      "answer": "創新",
+      "example": "L'innovazione tecnologica trasforma il modo in cui impariamo.",
+      "exampleTranslation": "科技創新改變了我們學習的方式。",
+      "distractors": [
+        "守舊",
+        "複製",
+        "停滯"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-055",
+      "word": "dispositivo",
+      "phonetic": "/di.spo.ziˈti.vo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "裝置；設備",
+      "answer": "裝置",
+      "example": "Puoi sincronizzare l'account su qualsiasi dispositivo mobile.",
+      "exampleTranslation": "你可以在任何行動裝置上同步帳號。",
+      "distractors": [
+        "訊號",
+        "帳號",
+        "密碼"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-056",
+      "word": "connessione",
+      "phonetic": "/kon.nesˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "連線；連結",
+      "answer": "連線",
+      "example": "Una connessione veloce è indispensabile per le videoconferenze.",
+      "exampleTranslation": "高速連線對視訊會議而言不可或缺。",
+      "distractors": [
+        "斷電",
+        "重開機",
+        "下載"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-057",
+      "word": "archivio",
+      "phonetic": "/arˈki.vjo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "檔案庫；資料庫",
+      "answer": "檔案庫",
+      "example": "Tutti i contratti firmati sono conservati nell'archivio digitale.",
+      "exampleTranslation": "所有已簽署的合約都保存在數位檔案庫中。",
+      "distractors": [
+        "垃圾桶",
+        "捷徑",
+        "桌面"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-058",
+      "word": "interfaccia",
+      "phonetic": "/in.terˈfat.tʃa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "介面",
+      "answer": "介面",
+      "example": "L'interfaccia intuitiva permette anche ai principianti di orientarsi.",
+      "exampleTranslation": "直覺化的介面讓初學者也能輕鬆上手。",
+      "distractors": [
+        "主機板",
+        "記憶體",
+        "處理器"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-059",
+      "word": "riservatezza",
+      "phonetic": "/ri.zer.vaˈtet.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "隱私權；保密性",
+      "answer": "隱私保密",
+      "example": "La normativa europea tutela la riservatezza dei dati personali.",
+      "exampleTranslation": "歐盟法規保護個人資料的隱私保密性。",
+      "distractors": [
+        "公開性",
+        "曝光度",
+        "分享權"
+      ],
+      "tags": [
+        "tech",
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "it-lv7-060",
+      "word": "sensore",
+      "phonetic": "/senˈso.re/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "感測器",
+      "answer": "感測器",
+      "example": "Il sensore rileva automaticamente la qualità dell'aria in aula.",
+      "exampleTranslation": "感測器會自動偵測教室內的空氣品質。",
+      "distractors": [
+        "投影機",
+        "印表機",
+        "揚聲器"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-061",
+      "word": "elaborazione",
+      "phonetic": "/e.la.bo.ratˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "資料處理；運算加工",
+      "answer": "資料處理",
+      "example": "L'elaborazione di grandi moli di dati richiede server potenti.",
+      "exampleTranslation": "處理龐大資料量需要高效能伺服器。",
+      "distractors": [
+        "清除",
+        "列印",
+        "掃描"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-062",
+      "word": "tracciamento",
+      "phonetic": "/trat.tʃaˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "追蹤；軌跡記錄",
+      "answer": "追蹤",
+      "example": "L'utente può disattivare il tracciamento pubblicitario dalle impostazioni.",
+      "exampleTranslation": "使用者可以在設定中停用廣告追蹤。",
+      "distractors": [
+        "加密",
+        "更新",
+        "備份"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-063",
+      "word": "digitalizzazione",
+      "phonetic": "/di.dʒi.ta.lid.dzatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "數位化",
+      "answer": "數位化",
+      "example": "La digitalizzazione dei servizi comunali riduce le file agli sportelli.",
+      "exampleTranslation": "市政服務的數位化減少了櫃檯排隊人潮。",
+      "distractors": [
+        "紙本化",
+        "私有化",
+        "標準化"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-064",
+      "word": "applicativo",
+      "phonetic": "/ap.pli.kaˈti.vo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "應用程式；軟體系統",
+      "answer": "應用程式",
+      "example": "Abbiamo installato un nuovo applicativo per gestire le prenotazioni.",
+      "exampleTranslation": "我們安裝了一套新的應用程式來管理預約。",
+      "distractors": [
+        "瀏覽器",
+        "路由器",
+        "伺服器"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-065",
+      "word": "infrastruttura",
+      "phonetic": "/iɱ.fra.strutˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "基礎設施",
+      "answer": "基礎設施",
+      "example": "La fibra ottica è un'infrastruttura strategica per la competitività.",
+      "exampleTranslation": "光纖是提升競爭力的戰略基礎設施。",
+      "distractors": [
+        "零組件",
+        "消耗品",
+        "裝飾品"
+      ],
+      "tags": [
+        "tech",
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-066",
+      "word": "protocollo",
+      "phonetic": "/pro.toˈkɔl.lo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "協定；作業規範",
+      "answer": "協定規範",
+      "example": "Il team informatico segue un rigoroso protocollo di sicurezza.",
+      "exampleTranslation": "資訊團隊遵循嚴格的安全協定規範。",
+      "distractors": [
+        "草稿",
+        "備忘錄",
+        "手冊"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-067",
+      "word": "simulazione",
+      "phonetic": "/si.mu.latˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "模擬；演練",
+      "answer": "模擬",
+      "example": "La simulazione al computer prevede il comportamento del ponte.",
+      "exampleTranslation": "電腦模擬能預測這座橋樑的受力表現。",
+      "distractors": [
+        "實測",
+        "維修",
+        "拆解"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-068",
+      "word": "vulnerabilità",
+      "phonetic": "/vul.ne.ra.bi.liˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "安全漏洞；脆弱性",
+      "answer": "漏洞脆弱性",
+      "example": "Gli ingegneri hanno corretto subito la vulnerabilità del sistema.",
+      "exampleTranslation": "工程師立即修補了這個系統漏洞。",
+      "distractors": [
+        "相容性",
+        "穩定性",
+        "擴充性"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-069",
+      "word": "brevetto",
+      "phonetic": "/breˈvet.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "專利；專利權",
+      "answer": "專利",
+      "example": "Il laboratorio ha depositato un brevetto per la nuova batteria.",
+      "exampleTranslation": "這間實驗室為新款電池申請了專利。",
+      "distractors": [
+        "商標",
+        "執照",
+        "保固"
+      ],
+      "tags": [
+        "tech",
+        "economy"
+      ]
+    },
+    {
+      "id": "it-lv7-070",
+      "word": "prototipo",
+      "phonetic": "/proˈtɔ.ti.po/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "原型機；雛型",
+      "answer": "原型",
+      "example": "Il primo prototipo del veicolo elettrico sarà testato in primavera.",
+      "exampleTranslation": "這款電動車的首輛原型將於春季進行測試。",
+      "distractors": [
+        "量產版",
+        "仿製品",
+        "淘汰品"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-071",
+      "word": "connettività",
+      "phonetic": "/kon.net.ti.viˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "網路連通性",
+      "answer": "連通性",
+      "example": "Il piano nazionale estende la connettività anche alle aree montane.",
+      "exampleTranslation": "這項國家計畫將網路連通性延伸至山區。",
+      "distractors": [
+        "儲存量",
+        "解析度",
+        "續航力"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-072",
+      "word": "virtuale",
+      "phonetic": "/vir.tuˈa.le/",
+      "partOfSpeech": "adj.",
+      "translation": "虛擬的",
+      "answer": "虛擬的",
+      "example": "Il museo offre un tour virtuale accessibile da tutto il mondo.",
+      "exampleTranslation": "這座博物館提供全球皆可造訪的虛擬導覽。",
+      "distractors": [
+        "實體的",
+        "古老的",
+        "手繪的"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-073",
+      "word": "digitale",
+      "phonetic": "/di.dʒiˈta.le/",
+      "partOfSpeech": "adj.",
+      "translation": "數位的",
+      "answer": "數位的",
+      "example": "Il documento digitale ha lo stesso valore legale di quello cartaceo.",
+      "exampleTranslation": "數位文件與紙本文件具有同等的法律效力。",
+      "distractors": [
+        "類比的",
+        "手寫的",
+        "口頭的"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-074",
+      "word": "obsoleto",
+      "phonetic": "/ob.soˈlɛ.to/",
+      "partOfSpeech": "adj.",
+      "translation": "過時的；淘汰的",
+      "answer": "過時的",
+      "example": "Questo software è ormai obsoleto e non riceve più aggiornamenti.",
+      "exampleTranslation": "這套軟體現已過時，不再獲得任何更新。",
+      "distractors": [
+        "尖端的",
+        "熱門的",
+        "免費的"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-075",
+      "word": "interattivo",
+      "phonetic": "/in.te.ratˈti.vo/",
+      "partOfSpeech": "adj.",
+      "translation": "互動式的",
+      "answer": "互動的",
+      "example": "Gli studenti preferiscono un corso interattivo con esercizi pratici.",
+      "exampleTranslation": "學生偏愛附有實作練習的互動式課程。",
+      "distractors": [
+        "被動的",
+        "單向的",
+        "靜態的"
+      ],
+      "tags": [
+        "tech"
+      ]
+    },
+    {
+      "id": "it-lv7-076",
+      "word": "assunto",
+      "phonetic": "/asˈsun.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "基本論斷；預設前提",
+      "answer": "論斷前提",
+      "example": "L'autrice dimostra il proprio assunto con dati statistici aggiornati.",
+      "exampleTranslation": "作者以最新統計數據證明自己的論斷。",
+      "distractors": [
+        "附註",
+        "標題",
+        "插圖"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-077",
+      "word": "ipotesi",
+      "phonetic": "/iˈpɔ.te.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "假設；假說",
+      "answer": "假設",
+      "example": "Gli esperimenti in laboratorio confermano l'ipotesi iniziale.",
+      "exampleTranslation": "實驗室的實驗證實了最初的假設。",
+      "distractors": [
+        "定論",
+        "法條",
+        "事實"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-078",
+      "word": "dimostrazione",
+      "phonetic": "/di.mo.stratˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "證明；論證；示範",
+      "answer": "論證證明",
+      "example": "La dimostrazione matematica richiede passaggi logici impeccabili.",
+      "exampleTranslation": "數學證明需要無懈可擊的邏輯步驟。",
+      "distractors": [
+        "猜測",
+        "傳言",
+        "敘述"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-079",
+      "word": "obiezione",
+      "phonetic": "/o.bjetˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "異議；反對理由",
+      "answer": "異議",
+      "example": "Il relatore ha risposto con chiarezza a ogni obiezione sollevata.",
+      "exampleTranslation": "主講人清楚回應了每一項提出的異議。",
+      "distractors": [
+        "附議",
+        "稱讚",
+        "提問"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-080",
+      "word": "premessa",
+      "phonetic": "/preˈmes.sa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "前提；序言",
+      "answer": "前提",
+      "example": "Se la premessa è errata, anche la conclusione risulta fragile.",
+      "exampleTranslation": "如果前提有誤，結論也會變得站不住腳。",
+      "distractors": [
+        "結語",
+        "例外",
+        "推論"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-081",
+      "word": "sintesi",
+      "phonetic": "/ˈsin.te.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "摘要；綜合歸納",
+      "answer": "摘要歸納",
+      "example": "La relatrice ha offerto una brillante sintesi del convegno.",
+      "exampleTranslation": "主講人對這場研討會做了精彩的摘要歸納。",
+      "distractors": [
+        "逐字稿",
+        "詳解",
+        "離題"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-082",
+      "word": "coerenza",
+      "phonetic": "/ko.eˈrɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "一致性；前後連貫",
+      "answer": "一致性",
+      "example": "Un buon testo argomentativo si distingue per la sua coerenza.",
+      "exampleTranslation": "一篇好的議論文以邏輯一致性見長。",
+      "distractors": [
+        "混亂",
+        "冗長",
+        "浮誇"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-083",
+      "word": "contraddizione",
+      "phonetic": "/kon.trad.ditˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "矛盾",
+      "answer": "矛盾",
+      "example": "C'è una palese contraddizione tra le promesse e i risultati.",
+      "exampleTranslation": "承諾與結果之間存在明顯的矛盾。",
+      "distractors": [
+        "一致",
+        "互補",
+        "延續"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-084",
+      "word": "analizzare",
+      "phonetic": "/a.na.lidˈdza.re/",
+      "partOfSpeech": "v.",
+      "translation": "分析",
+      "answer": "分析",
+      "example": "Dobbiamo analizzare le cause del calo prima di intervenire.",
+      "exampleTranslation": "在採取行動之前，我們必須先分析下滑的原因。",
+      "distractors": [
+        "忽視",
+        "猜想",
+        "跳過"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-085",
+      "word": "valutare",
+      "phonetic": "/va.luˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "評估；評價",
+      "answer": "評估",
+      "example": "La commissione deve valutare tutte le candidature con equità.",
+      "exampleTranslation": "委員會必須公平評估所有申請者的資格。",
+      "distractors": [
+        "拒絕",
+        "隨機",
+        "延遲"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-086",
+      "word": "dimostrare",
+      "phonetic": "/di.moˈstra.re/",
+      "partOfSpeech": "v.",
+      "translation": "證明；展現",
+      "answer": "證明",
+      "example": "I dati raccolti riescono a dimostrare l'efficacia del vaccino.",
+      "exampleTranslation": "收集到的數據足以證明這款疫苗的有效性。",
+      "distractors": [
+        "否認",
+        "質疑",
+        "隱藏"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-087",
+      "word": "confutare",
+      "phonetic": "/koɱ.fuˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "反駁；駁斥",
+      "answer": "反駁",
+      "example": "Lo storico ha portato nuovi documenti per confutare quella teoria.",
+      "exampleTranslation": "這位歷史學家提出新文獻來反駁該理論。",
+      "distractors": [
+        "贊同",
+        "引用",
+        "重述"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-088",
+      "word": "dedurre",
+      "phonetic": "/deˈdur.re/",
+      "partOfSpeech": "v.",
+      "translation": "推論；演繹",
+      "answer": "推論",
+      "example": "Da questi indizi possiamo dedurre che il mercato sta cambiando.",
+      "exampleTranslation": "從這些跡象我們可以推論市場正在改變。",
+      "distractors": [
+        "遺忘",
+        "編造",
+        "背誦"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-089",
+      "word": "giustificare",
+      "phonetic": "/dʒu.sti.fiˈka.re/",
+      "partOfSpeech": "v.",
+      "translation": "為…辯護；證明合理",
+      "answer": "證明合理",
+      "example": "È difficile giustificare spese così elevate senza benefici evidenti.",
+      "exampleTranslation": "在沒有明顯效益的情況下，很難為如此高昂的支出辯護。",
+      "distractors": [
+        "責罰",
+        "取消",
+        "隱匿"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-090",
+      "word": "indagare",
+      "phonetic": "/in.daˈɡa.re/",
+      "partOfSpeech": "v.",
+      "translation": "調查；深入探究",
+      "answer": "調查探究",
+      "example": "Durante il seminario potremo indagare gli aspetti economici del piano.",
+      "exampleTranslation": "在研討會期間，我們將能深入探究這項計畫的經濟層面。",
+      "distractors": [
+        "簡化",
+        "略過",
+        "中斷"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-091",
+      "word": "sintetizzare",
+      "phonetic": "/sin.te.tidˈdza.re/",
+      "partOfSpeech": "v.",
+      "translation": "歸納總結；合成",
+      "answer": "歸納總結",
+      "example": "Proviamo a sintetizzare il rapporto in tre punti essenziali.",
+      "exampleTranslation": "我們試著將這份報告歸納總結為三個重點。",
+      "distractors": [
+        "擴寫",
+        "打散",
+        "翻譯"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-092",
+      "word": "sottolineare",
+      "phonetic": "/sot.to.li.neˈa.re/",
+      "partOfSpeech": "v.",
+      "translation": "強調；劃線標記",
+      "answer": "強調",
+      "example": "Vorrei sottolineare l'importanza della prevenzione sanitaria.",
+      "exampleTranslation": "我想強調醫療預防的重要性。",
+      "distractors": [
+        "淡化",
+        "省略",
+        "刪除"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-093",
+      "word": "attribuire",
+      "phonetic": "/at.tri.buˈi.re/",
+      "partOfSpeech": "v.",
+      "translation": "歸因於；賦予",
+      "answer": "歸因賦予",
+      "example": "Non possiamo attribuire il ritardo solo alle condizioni meteo.",
+      "exampleTranslation": "我們不能將延誤完全歸因於天候狀況。",
+      "distractors": [
+        "剝奪",
+        "分離",
+        "拒絕"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-094",
+      "word": "prevedere",
+      "phonetic": "/pre.veˈde.re/",
+      "partOfSpeech": "v.",
+      "translation": "預測；規定；預期",
+      "answer": "預測",
+      "example": "Gli analisti cercano di prevedere l'andamento dei prezzi energetici.",
+      "exampleTranslation": "分析師試圖預測能源價格的走勢。",
+      "distractors": [
+        "回顧",
+        "隱瞞",
+        "修改"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-095",
+      "word": "determinare",
+      "phonetic": "/de.ter.miˈna.re/",
+      "partOfSpeech": "v.",
+      "translation": "決定；測定；造成",
+      "answer": "決定測定",
+      "example": "Questi fattori possono determinare il successo dell'iniziativa.",
+      "exampleTranslation": "這些因素可能決定這項倡議的成敗。",
+      "distractors": [
+        "動搖",
+        "阻止",
+        "依賴"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-096",
+      "word": "implicare",
+      "phonetic": "/im.pliˈka.re/",
+      "partOfSpeech": "v.",
+      "translation": "意味著；牽涉",
+      "answer": "意味著",
+      "example": "Aderire al trattato può implicare nuovi vincoli ambientali.",
+      "exampleTranslation": "加入這項條約可能意味著新的環保約束。",
+      "distractors": [
+        "排除",
+        "免除",
+        "脫離"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-097",
+      "word": "prevalere",
+      "phonetic": "/pre.vaˈle.re/",
+      "partOfSpeech": "v.",
+      "translation": "佔優勢；勝出；盛行",
+      "answer": "佔優勢",
+      "example": "Alla fine deve prevalere il buon senso nell'interesse comune.",
+      "exampleTranslation": "為了共同利益，理性常識最終應該勝出。",
+      "distractors": [
+        "退讓",
+        "落敗",
+        "消失"
+      ],
+      "tags": [
+        "argumentation",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv7-098",
+      "word": "efficace",
+      "phonetic": "/ef.fiˈka.tʃe/",
+      "partOfSpeech": "adj.",
+      "translation": "有效的；有成效的",
+      "answer": "有效的",
+      "example": "Questo metodo di studio si è rivelato estremamente efficace.",
+      "exampleTranslation": "這個學習方法被證明極為有效。",
+      "distractors": [
+        "無效的",
+        "費力的",
+        "隨機的"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-099",
+      "word": "rilevante",
+      "phonetic": "/ri.leˈvan.te/",
+      "partOfSpeech": "adj.",
+      "translation": "重要的；顯著相關的",
+      "answer": "顯著重要的",
+      "example": "Il rapporto evidenzia un dato rilevante per il settore agricolo.",
+      "exampleTranslation": "這份報告突顯了一項對農業部門相當重要的數據。",
+      "distractors": [
+        "微小的",
+        "無關的",
+        "次要的"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    },
+    {
+      "id": "it-lv7-100",
+      "word": "oggettivo",
+      "phonetic": "/od.dʒetˈti.vo/",
+      "partOfSpeech": "adj.",
+      "translation": "客觀的",
+      "answer": "客觀的",
+      "example": "Un osservatore oggettivo esamina i fatti senza pregiudizi.",
+      "exampleTranslation": "客觀的觀察者會不帶偏見地檢視事實。",
+      "distractors": [
+        "主觀的",
+        "偏激的",
+        "盲目的"
+      ],
+      "tags": [
+        "argumentation"
+      ]
+    }
+  ]
+}

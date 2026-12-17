@@ -53,6 +53,10 @@ export function renderPokedexScreen(container: HTMLElement, ctx: AppContext): vo
                 <span class="dex-stamp">收服 ×${p.capturedPokemons[species.id] ?? 0}</span>
               </div>
               <div style="font-size:1.25rem;font-weight:500;">${escapeHtml(species.name)} <span style="font-size:0.875rem;color:var(--text-muted);">${species.enName}</span></div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                <span class="move-chip" style="--move-color:${species.normalMove.color};">一般技：${escapeHtml(species.normalMove.name)}</span>
+                <span class="move-chip is-ult" style="--move-color:${species.ultimateMove.color};">必殺：${escapeHtml(species.ultimateMove.name)}</span>
+              </div>
               <div style="font-size:0.8125rem;color:var(--text-secondary);" class="mono">持有金幣：${p.coins}</div>
             </div>
           </div>

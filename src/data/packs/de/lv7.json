@@ -1,0 +1,2031 @@
+{
+  "id": "builtin-de-lv7",
+  "language": "de",
+  "name": "德語 Goethe B2 基礎（Lv.7）",
+  "description": "職場溝通、經濟市場、政治公民與功能動詞核心字彙",
+  "levelTier": 7,
+  "entries": [
+    {
+      "id": "de-lv7-001",
+      "word": "Arbeitsmarkt",
+      "phonetic": "/ˈaʁbaɪ̯tsˌmaʁkt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "勞動市場；就業市場",
+      "answer": "勞動市場",
+      "example": "Auf dem Arbeitsmarkt werden derzeit viele IT-Fachkräfte gesucht.",
+      "exampleTranslation": "目前勞動市場上急需許多資訊專業人才。",
+      "distractors": [
+        "股票市場",
+        "傳統市集",
+        "房地產市場"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-002",
+      "word": "Niederlassung",
+      "phonetic": "/ˈniːdɐˌlasʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "分公司；駐外據點",
+      "answer": "分公司據點",
+      "example": "Ab Montag übernimmt sie die Leitung der neuen Niederlassung in Frankfurt.",
+      "exampleTranslation": "從星期一起，她將接任法蘭克福新分公司的主管。",
+      "distractors": [
+        "總部大樓",
+        "員工餐廳",
+        "原料倉庫"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-003",
+      "word": "Sitzung",
+      "phonetic": "/ˈzɪtsʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "正式會議；會期",
+      "answer": "正式會議",
+      "example": "Die wöchentliche Sitzung des Projektteams findet jeden Dienstag um zehn Uhr statt.",
+      "exampleTranslation": "專案團隊的每週例行會議在每個星期二上午十點舉行。",
+      "distractors": [
+        "面試",
+        "演講",
+        "慶功宴"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-004",
+      "word": "Verhandlung",
+      "phonetic": "/fɛɐ̯ˈhandlʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "談判；協商；庭審",
+      "answer": "談判協商",
+      "example": "Die Verhandlung über höhere Löhne dauerte bis spät in die Nacht.",
+      "exampleTranslation": "關於調高薪資的談判持續到深夜。",
+      "distractors": [
+        "表決投票",
+        "簽約儀式",
+        "公開招標"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-005",
+      "word": "Vereinbarung",
+      "phonetic": "/fɛɐ̯ˈʔaɪ̯nbaːʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "協議；約定",
+      "answer": "協議約定",
+      "example": "Beide Unternehmen haben sich an die schriftliche Vereinbarung gehalten.",
+      "exampleTranslation": "兩家公司都遵守了書面協議。",
+      "distractors": [
+        "罰款通知",
+        "競業禁止",
+        "離職證明"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-006",
+      "word": "Probezeit",
+      "phonetic": "/ˈpʁoːbəˌtsaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "試用期",
+      "answer": "試用期",
+      "example": "In Deutschland dauert die Probezeit bei einer neuen Stelle häufig sechs Monate.",
+      "exampleTranslation": "在德國，新職位的試用期通常為六個月。",
+      "distractors": [
+        "退休期",
+        "育嬰假",
+        "實習證明"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-007",
+      "word": "Fortbildung",
+      "phonetic": "/ˈfɔʁtˌbɪldʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "專業進修；職涯培訓",
+      "answer": "專業進修",
+      "example": "Der Arbeitgeber bezahlt jedes Jahr eine fachliche Fortbildung im IT-Bereich.",
+      "exampleTranslation": "雇主每年都會補助一次資訊領域的專業進修。",
+      "distractors": [
+        "海外出差",
+        "帶薪年假",
+        "退休年金"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-008",
+      "word": "Eignung",
+      "phonetic": "/ˈaɪ̯ɡnʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "適任性；資質能力",
+      "answer": "適任資質",
+      "example": "Im Auswahlverfahren prüft die Personalabteilung vor allem die fachliche Eignung.",
+      "exampleTranslation": "在甄選過程中，人資部門主要檢核專業適任性。",
+      "distractors": [
+        "年資紀錄",
+        "加班時數",
+        "薪資結構"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-009",
+      "word": "Beförderung",
+      "phonetic": "/bəˈfœʁdəʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "升遷；晉升；運送",
+      "answer": "升遷晉升",
+      "example": "Nach fünf Jahren hervorragender Arbeit erhielt er endlich eine Beförderung.",
+      "exampleTranslation": "在表現優異五年後，他終於獲得升遷。",
+      "distractors": [
+        "降職處分",
+        "留職停薪",
+        "輪調實習"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-010",
+      "word": "Gehaltserhöhung",
+      "phonetic": "/ɡəˈhaltsʔɛɐ̯ˌhøːʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "加薪；調薪",
+      "answer": "加薪",
+      "example": "Im Jahresgespräch möchte sie eine angemessene Gehaltserhöhung ansprechen.",
+      "exampleTranslation": "她想在年度績效面談中提出合理的加薪要求。",
+      "distractors": [
+        "減薪",
+        "獎金",
+        "津貼"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-011",
+      "word": "Gleitzeit",
+      "phonetic": "/ˈɡlaɪ̯tˌtsaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "彈性工時；彈性上下班制",
+      "answer": "彈性工時",
+      "example": "Dank der Gleitzeit können Eltern ihre Kinder morgens entspannt zur Schule bringen.",
+      "exampleTranslation": "多虧了彈性工時，家長早上可以從容地送孩子上學。",
+      "distractors": [
+        "大夜班",
+        "無薪假",
+        "試用期"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-012",
+      "word": "Vertretung",
+      "phonetic": "/fɛɐ̯ˈtʁeːtʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "代理；代理人；代表處",
+      "answer": "代理代表",
+      "example": "Während meines Urlaubs übernimmt Herr Weber meine Vertretung.",
+      "exampleTranslation": "我休假期間由韋伯先生擔任我的職務代理。",
+      "distractors": [
+        "稽核審查",
+        "客戶投訴",
+        "設備交接"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-013",
+      "word": "Auftrag",
+      "phonetic": "/ˈaʊ̯fˌtʁaːk/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "訂單；委託任務",
+      "answer": "訂單委託",
+      "example": "Die Firma hat einen großen Auftrag aus der Schweiz gewonnen.",
+      "exampleTranslation": "這家公司贏得了一筆來自瑞士的大型訂單。",
+      "distractors": [
+        "退貨申請",
+        "付款發票",
+        "違約罰金"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-014",
+      "word": "Frist",
+      "phonetic": "/fʁɪst/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "期限；截止日期",
+      "answer": "期限",
+      "example": "Die Frist für die Abgabe der Unterlagen endet am Freitag.",
+      "exampleTranslation": "繳交文件的期限在星期五截止。",
+      "distractors": [
+        "順序",
+        "費用",
+        "標準"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-015",
+      "word": "Unterlage",
+      "phonetic": "/ˈʊntɐˌlaːɡə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "文件資料；底墊",
+      "answer": "文件資料",
+      "example": "Jede fehlende Unterlage verzögert die Bearbeitung des Antrags.",
+      "exampleTranslation": "任何缺漏的文件資料都會延誤申請案的處理。",
+      "distractors": [
+        "電子設備",
+        "辦公家具",
+        "通訊軟體"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-016",
+      "word": "Zusammenarbeit",
+      "phonetic": "/tsuˈzamənˌʔaʁbaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "合作；協作",
+      "answer": "合作",
+      "example": "Eine enge Zusammenarbeit zwischen beiden Teams beschleunigt den Erfolg.",
+      "exampleTranslation": "兩個團隊之間的緊密合作加速了成功。",
+      "distractors": [
+        "競爭",
+        "分工",
+        "監督"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-017",
+      "word": "Arbeitsklima",
+      "phonetic": "/ˈaʁbaɪ̯tsˌkliːma/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "職場氣氛；工作氛圍",
+      "answer": "職場氣氛",
+      "example": "Ein angenehmes Arbeitsklima steigert die Motivation aller Mitarbeiter.",
+      "exampleTranslation": "愉快的工作氛圍能提升全體員工的動力。",
+      "distractors": [
+        "辦公地點",
+        "通勤距離",
+        "福利制度"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-018",
+      "word": "Fachkraft",
+      "phonetic": "/ˈfaxˌkʁaft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "專業人才；技術人員",
+      "answer": "專業人才",
+      "example": "Ohne eine erfahrene Fachkraft lässt sich die neue Anlage nicht bedienen.",
+      "exampleTranslation": "沒有經驗豐富的專業人才，就無法操作這套新設備。",
+      "distractors": [
+        "外包廠商",
+        "臨時工讀",
+        "實習學員"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-019",
+      "word": "Bewerbungsgespräch",
+      "phonetic": "/bəˈvɛʁbʊŋsɡəˌʃpʁɛːç/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "求職面試",
+      "answer": "求職面試",
+      "example": "Auf das Bewerbungsgespräch hat sie sich eine ganze Woche vorbereitet.",
+      "exampleTranslation": "她為這場求職面試準備了整整一週。",
+      "distractors": [
+        "離職訪談",
+        "線上測驗",
+        "業務簡報"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-020",
+      "word": "Wettbewerb",
+      "phonetic": "/ˈvɛtbəˌvɛʁp/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "競爭；競賽",
+      "answer": "競爭",
+      "example": "Im internationalen Wettbewerb müssen Unternehmen ständig innovativ bleiben.",
+      "exampleTranslation": "在國際競爭中，企業必須不斷保持創新。",
+      "distractors": [
+        "壟斷",
+        "補貼",
+        "合併"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-021",
+      "word": "Marktanteil",
+      "phonetic": "/ˈmaʁktˌʔantaɪ̯l/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "市占率；市場份額",
+      "answer": "市占率",
+      "example": "Durch das neue Elektroauto konnte der Hersteller seinen Marktanteil deutlich ausbauen.",
+      "exampleTranslation": "憑藉新款電動車，這家製造商成功大幅提升市占率。",
+      "distractors": [
+        "通膨率",
+        "失業率",
+        "所得稅率"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-022",
+      "word": "Umsatz",
+      "phonetic": "/ˈʊmˌzats/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "營業額；銷售額",
+      "answer": "營業額",
+      "example": "Im letzten Quartal stieg der Umsatz im Onlinehandel um zwölf Prozent.",
+      "exampleTranslation": "上一季網路零售的營業額成長了百分之十二。",
+      "distractors": [
+        "淨利潤",
+        "資本額",
+        "負債比"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-023",
+      "word": "Bilanz",
+      "phonetic": "/biˈlants/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "資產負債表；結算總結（Bilanz ziehen）",
+      "answer": "財務結算總結",
+      "example": "Am Ende des Geschäftsjahres zieht das Unternehmen eine durchweg positive Bilanz.",
+      "exampleTranslation": "會計年度結束時，該公司做出一份整體正面的結算總結。",
+      "distractors": [
+        "行銷傳單",
+        "員工手冊",
+        "租賃契約"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-024",
+      "word": "Defizit",
+      "phonetic": "/ˈdeːfitsiːt/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "赤字；虧空；不足",
+      "answer": "赤字虧空",
+      "example": "Der plötzliche Ausfall der Produktion verursachte in diesem Jahr ein hohes Defizit.",
+      "exampleTranslation": "生產突然中斷在今年造成了高額赤字。",
+      "distractors": [
+        "盈餘收益",
+        "退稅補助",
+        "股息分紅"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-025",
+      "word": "Investition",
+      "phonetic": "/ɪnvɛstiˈtsjoːn/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "投資",
+      "answer": "投資",
+      "example": "Diese langfristige Investition in moderne Software zahlt sich bereits aus.",
+      "exampleTranslation": "這項對現代軟體的長期投資已經開始回收。",
+      "distractors": [
+        "消費",
+        "借款",
+        "捐贈"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-026",
+      "word": "Nachfrage",
+      "phonetic": "/ˈnaːxˌfʁaːɡə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "需求；詢問",
+      "answer": "市場需求",
+      "example": "Die Nachfrage nach Elektrofahrrädern wächst seit drei Jahren stark.",
+      "exampleTranslation": "市場對電動腳踏車的需求三年來大幅成長。",
+      "distractors": [
+        "庫存供給",
+        "定價策略",
+        "品牌行銷"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-027",
+      "word": "Verbraucher",
+      "phonetic": "/fɛɐ̯ˈbʁaʊ̯xɐ/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "消費者",
+      "answer": "消費者",
+      "example": "Als Verbraucher hat man beim Onlinekauf ein gesetzliches Widerrufsrecht.",
+      "exampleTranslation": "身為消費者，網路購物時享有法定的撤銷權。",
+      "distractors": [
+        "製造商",
+        "批發商",
+        "監管員"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-028",
+      "word": "Inflation",
+      "phonetic": "/ɪnflaˈtsjoːn/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "通貨膨脹",
+      "answer": "通貨膨脹",
+      "example": "Durch die hohe Inflation sind vor allem Lebensmittel spürbar teurer geworden.",
+      "exampleTranslation": "受到高通貨膨脹影響，尤其是食品價格明顯變貴了。",
+      "distractors": [
+        "利率調降",
+        "貿易順差",
+        "匯率貶值"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-029",
+      "word": "Steuer",
+      "phonetic": "/ˈʃtɔɪ̯ɐ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "稅金；稅收",
+      "answer": "稅收",
+      "example": "Jeder berufstätige Bürger zahlt regelmäßig eine Steuer an den Staat.",
+      "exampleTranslation": "每位在職公民都會定期向國家繳稅。",
+      "distractors": [
+        "保費",
+        "罰單",
+        "租金"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-030",
+      "word": "Subvention",
+      "phonetic": "/zʊpvɛnˈtsjoːn/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "政府補貼；津貼補助",
+      "answer": "政府補貼",
+      "example": "Viele landwirtschaftliche Betriebe erhalten für ökologischen Anbau eine staatliche Subvention.",
+      "exampleTranslation": "許多農業經營者因採用生態耕作而獲得國家補貼。",
+      "distractors": [
+        "違約罰金",
+        "進口關稅",
+        "強制徵收"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-031",
+      "word": "Wirtschaftszweig",
+      "phonetic": "/ˈvɪʁtʃaftsˌtsvaɪ̯k/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "經濟部門；產業分支",
+      "answer": "產業部門",
+      "example": "Der Tourismus ist in dieser Alpenregion der wichtigste Wirtschaftszweig.",
+      "exampleTranslation": "觀光業是這個阿爾卑斯山區最重要的產業部門。",
+      "distractors": [
+        "工會組織",
+        "商業區段",
+        "物流園區"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-032",
+      "word": "Konzern",
+      "phonetic": "/kɔnˈtsɛʁn/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "大型企業集團；財團",
+      "answer": "企業集團",
+      "example": "Der internationale Konzern beschäftigt weltweit über fünfzigtausend Menschen.",
+      "exampleTranslation": "這家跨國企業集團在全球雇用超過五萬名員工。",
+      "distractors": [
+        "新創團隊",
+        "家族小店",
+        "非營利協會"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-033",
+      "word": "Zins",
+      "phonetic": "/tsɪns/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "利息；利率",
+      "answer": "利息",
+      "example": "Wenn der Zins steigt, werden Kredite für Hauskäufer spürbar teurer.",
+      "exampleTranslation": "當利率上升時，購屋者的貸款會明顯變貴。",
+      "distractors": [
+        "本金",
+        "手續費",
+        "保證金"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-034",
+      "word": "Kredit",
+      "phonetic": "/kʁeˈdiːt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "貸款；信用額度",
+      "answer": "貸款",
+      "example": "Für den Kauf der neuen Maschinen nahm der Betrieb einen Kredit auf.",
+      "exampleTranslation": "為了購買新機器，這家工廠申請了一筆貸款。",
+      "distractors": [
+        "存款",
+        "保險",
+        "匯款"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-035",
+      "word": "Export",
+      "phonetic": "/ɛksˈpɔʁt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "出口；外銷",
+      "answer": "出口",
+      "example": "Der Export von Maschinen und Fahrzeugen ist eine Säule der deutschen Wirtschaft.",
+      "exampleTranslation": "機械與車輛的出口是德國經濟的支柱。",
+      "distractors": [
+        "進口",
+        "內需",
+        "關稅"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-036",
+      "word": "Regierung",
+      "phonetic": "/ʁeˈɡiːʁʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "政府；內閣",
+      "answer": "政府",
+      "example": "Die Regierung hat gestern ein neues Gesetz zur digitalen Verwaltung vorgestellt.",
+      "exampleTranslation": "政府昨天提出了一項數位行政新法案。",
+      "distractors": [
+        "法院",
+        "媒體",
+        "教會"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-037",
+      "word": "Parlament",
+      "phonetic": "/paʁlaˈmɛnt/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "國會；議會",
+      "answer": "國會",
+      "example": "Im Parlament wird morgen über die Reform des Bildungssystems abgestimmt.",
+      "exampleTranslation": "國會明天將針對教育制度改革進行表決。",
+      "distractors": [
+        "市政廳",
+        "大使館",
+        "最高法院"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-038",
+      "word": "Partei",
+      "phonetic": "/paʁˈtaɪ̯/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "政黨；當事人一方",
+      "answer": "政黨",
+      "example": "Vor der Wahl veröffentlicht jede Partei ihr aktuelles Programm.",
+      "exampleTranslation": "選舉前每個政黨都會公布其最新政綱。",
+      "distractors": [
+        "選區",
+        "協會",
+        "社群"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-039",
+      "word": "Wahl",
+      "phonetic": "/vaːl/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "選舉；選擇",
+      "answer": "選舉",
+      "example": "Die Wahl zum Bundestag findet in Deutschland alle vier Jahre statt.",
+      "exampleTranslation": "德國聯邦議院選舉每四年舉行一次。",
+      "distractors": [
+        "公投",
+        "罷工",
+        "遊行"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-040",
+      "word": "Bürger",
+      "phonetic": "/ˈbʏʁɡɐ/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "公民；市民",
+      "answer": "公民",
+      "example": "Jeder volljährige Bürger darf sich aktiv an der Demokratie beteiligen.",
+      "exampleTranslation": "每位成年公民都可以積極參與民主政治。",
+      "distractors": [
+        "遊客",
+        "官員",
+        "法官"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-041",
+      "word": "Demokratie",
+      "phonetic": "/demokʁaˈtiː/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "民主；民主制度",
+      "answer": "民主制度",
+      "example": "Freie Medien sind für eine funktionierende Demokratie unverzichtbar.",
+      "exampleTranslation": "自由媒體對於正常運作的民主制度不可或缺。",
+      "distractors": [
+        "中央集權",
+        "軍事統治",
+        "計畫經濟"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-042",
+      "word": "Verordnung",
+      "phonetic": "/fɛɐ̯ˈʔɔʁdnʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "行政法規；條例命令",
+      "answer": "行政法規",
+      "example": "Die neue Verordnung zum Schutz von Mietern tritt im Januar in Kraft.",
+      "exampleTranslation": "保護租屋族的新行政法規將於一月生效。",
+      "distractors": [
+        "慣例",
+        "聲明",
+        "報告"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-043",
+      "word": "Verfassung",
+      "phonetic": "/fɛɐ̯ˈfasʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "憲法；身心狀態",
+      "answer": "憲法",
+      "example": "Die Meinungsfreiheit ist fest in der Verfassung verankert.",
+      "exampleTranslation": "言論自由明確載入憲法之中。",
+      "distractors": [
+        "條約",
+        "命令",
+        "判決"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-044",
+      "word": "Gerechtigkeit",
+      "phonetic": "/ɡəˈʁɛçtɪçkaɪ̯t/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "正義；公平",
+      "answer": "公平正義",
+      "example": "Soziale Gerechtigkeit bleibt ein zentrales Thema in der politischen Debatte.",
+      "exampleTranslation": "社會公平正義仍是政治辯論中的核心議題。",
+      "distractors": [
+        "行政效率",
+        "國防安全",
+        "科技領先"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-045",
+      "word": "Gleichberechtigung",
+      "phonetic": "/ˈɡlaɪ̯çbəˌʁɛçtɪɡʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "平權；權利平等",
+      "answer": "平權",
+      "example": "Für echte Gleichberechtigung im Beruf sind transparente Gehälter wichtig.",
+      "exampleTranslation": "為了實現職場真正的平權，透明的薪資非常重要。",
+      "distractors": [
+        "特權",
+        "階級",
+        "審查"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-046",
+      "word": "Behörde",
+      "phonetic": "/bəˈhøːɐ̯də/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "政府機關；主管當局",
+      "answer": "政府機關",
+      "example": "Für die Verlängerung des Passes muss man einen Termin bei der Behörde buchen.",
+      "exampleTranslation": "要辦理護照延期必須向政府機關預約時間。",
+      "distractors": [
+        "民間團體",
+        "學術機構",
+        "私人診所"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-047",
+      "word": "Maßnahme",
+      "phonetic": "/ˈmaːsˌnaːmə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "措施；對策",
+      "answer": "措施對策",
+      "example": "Die Stadt plant eine wirksame Maßnahme gegen den täglichen Stau.",
+      "exampleTranslation": "市府正在規劃一項解決每日塞車的有效措施。",
+      "distractors": [
+        "統計數字",
+        "民意調查",
+        "選舉口號"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-048",
+      "word": "Reform",
+      "phonetic": "/ʁeˈfɔʁm/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "改革",
+      "answer": "改革",
+      "example": "Viele Experten fordern eine umfassende Reform des Rentensystems.",
+      "exampleTranslation": "許多專家呼籲對退休金制度進行全面改革。",
+      "distractors": [
+        "廢除",
+        "複製",
+        "延期"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-049",
+      "word": "Bündnis",
+      "phonetic": "/ˈbʏntnɪs/",
+      "partOfSpeech": "n.",
+      "gender": "n",
+      "article": "das",
+      "translation": "聯盟；同盟",
+      "answer": "聯盟",
+      "example": "Mehrere Umweltverbände haben ein gemeinsames Bündnis für saubere Flüsse gegründet.",
+      "exampleTranslation": "多個環保組織為潔淨河川成立了一個共同聯盟。",
+      "distractors": [
+        "敵對",
+        "分裂",
+        "抗爭"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-050",
+      "word": "Gewerkschaft",
+      "phonetic": "/ɡəˈvɛʁkʃaft/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "工會",
+      "answer": "工會",
+      "example": "Die Gewerkschaft setzt sich für bessere Arbeitsbedingungen im Pflegebereich ein.",
+      "exampleTranslation": "工會致力爭取照護領域更好的勞動條件。",
+      "distractors": [
+        "商會",
+        "股東會",
+        "董事會"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-051",
+      "word": "Streik",
+      "phonetic": "/ʃtʁaɪ̯k/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "罷工",
+      "answer": "罷工",
+      "example": "Durch den Streik im Nahverkehr fuhren heute Morgen keine Busse.",
+      "exampleTranslation": "因為大眾運輸罷工，今天早上沒有公車行駛。",
+      "distractors": [
+        "加班",
+        "裁員",
+        "復工"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-052",
+      "word": "Antrag",
+      "phonetic": "/ˈanˌtʁaːk/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "申請；提案（einen Antrag stellen）",
+      "answer": "申請提案",
+      "example": "Sie können den Antrag auf Wohngeld jetzt vollständig online stellen.",
+      "exampleTranslation": "您現在可以完全在線上提出租屋補助申請。",
+      "distractors": [
+        "審核結果",
+        "繳費憑證",
+        "身分證件"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-053",
+      "word": "Verfügung",
+      "phonetic": "/fɛɐ̯ˈfyːɡʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "支配；使用（zur Verfügung stehen）",
+      "answer": "供使用支配",
+      "example": "Bei Fragen zum Vertrag stehe ich Ihnen jederzeit gern zur Verfügung.",
+      "exampleTranslation": "若對合約有任何疑問，我隨時樂意為您效勞。",
+      "distractors": [
+        "嚴格限制",
+        "強制徵收",
+        "暫時保管"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-054",
+      "word": "Absprache",
+      "phonetic": "/ˈapˌʃpʁaːxə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "事前約定；協議（in Absprache mit）",
+      "answer": "事前協商約定",
+      "example": "Die Änderung des Zeitplans erfolgte in enger Absprache mit allen beteiligten Teams.",
+      "exampleTranslation": "時程變更是在與所有參與團隊密切協商約定下進行的。",
+      "distractors": [
+        "直接否決",
+        "公開表揚",
+        "自動轉交"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-055",
+      "word": "Rücksicht",
+      "phonetic": "/ˈʁʏkˌzɪçt/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "體諒；顧及（Rücksicht nehmen auf）",
+      "answer": "體諒顧及",
+      "example": "Im Großraumbüro sollte jeder Rücksicht auf telefonierende Kollegen nehmen.",
+      "exampleTranslation": "在開放式辦公室裡，每個人都應該體諒正在講電話的同事。",
+      "distractors": [
+        "嚴厲指責",
+        "暗中監視",
+        "完全放任"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-056",
+      "word": "Einfluss",
+      "phonetic": "/ˈaɪ̯nˌflʊs/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "影響力（Einfluss nehmen auf）",
+      "answer": "影響力",
+      "example": "Die Zentralbank hat großen Einfluss auf die Stabilität der Preise.",
+      "exampleTranslation": "中央銀行對物價穩定具有重大影響力。",
+      "distractors": [
+        "依賴性",
+        "排斥感",
+        "好奇心"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-057",
+      "word": "Anspruch",
+      "phonetic": "/ˈanˌʃpʁʊx/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "權利要求；請求權（in Anspruch nehmen）",
+      "answer": "權利請求",
+      "example": "Alle Mitarbeitenden haben Anspruch auf mindestens zwanzig Urlaubstage im Jahr.",
+      "exampleTranslation": "所有員工每年至少享有二十天休假的權利。",
+      "distractors": [
+        "義務負擔",
+        "罰則條款",
+        "違約賠償"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-058",
+      "word": "Beitrag",
+      "phonetic": "/ˈbaɪ̯ˌtʁaːk/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "貢獻；會費；投稿（einen Beitrag leisten）",
+      "answer": "貢獻",
+      "example": "Jeder Einzelne kann im Alltag einen Beitrag zum Klimaschutz leisten.",
+      "exampleTranslation": "每個人在日常生活中都能為氣候保護做出貢獻。",
+      "distractors": [
+        "阻礙",
+        "索賠",
+        "負擔"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-059",
+      "word": "Entscheidung",
+      "phonetic": "/ɛntˈʃaɪ̯dʊŋ/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "決定（eine Entscheidung treffen）",
+      "answer": "決定",
+      "example": "Der Vorstand will bis Ende der Woche eine endgültige Entscheidung treffen.",
+      "exampleTranslation": "董事會希望在本週末前做出最終決定。",
+      "distractors": [
+        "假設",
+        "延宕",
+        "抱怨"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-060",
+      "word": "Kritikpunkt",
+      "phonetic": "/kʁiˈtiːkˌpʊŋkt/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "der",
+      "translation": "批評點；遭質疑處",
+      "answer": "批評點",
+      "example": "Ein wesentlicher Kritikpunkt am Entwurf sind die hohen Folgekosten.",
+      "exampleTranslation": "草案遭到批評的一個主要關鍵點是高昂的後續成本。",
+      "distractors": [
+        "亮點優勢",
+        "補充說明",
+        "備用方案"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-061",
+      "word": "Stellungnahme",
+      "phonetic": "/ˈʃtɛlʊŋˌnaːmə/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "die",
+      "translation": "立場聲明；意見表態",
+      "answer": "立場聲明",
+      "example": "Das Ministerium hat noch keine offizielle Stellungnahme zu dem Bericht abgegeben.",
+      "exampleTranslation": "該部會尚未對這份報告發表正式立場聲明。",
+      "distractors": [
+        "內部帳冊",
+        "人員名單",
+        "活動日程"
+      ],
+      "tags": [
+        "fvg",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-062",
+      "word": "aushandeln",
+      "phonetic": "/ˈaʊ̯sˌhandl̩n/",
+      "partOfSpeech": "v.",
+      "translation": "談妥；協商達成（合約／條件）",
+      "answer": "協商談妥",
+      "example": "Vor der Unterschrift sollten wir noch faire Zahlungsbedingungen aushandeln.",
+      "exampleTranslation": "簽字之前，我們應該先協商談妥公平的付款條件。",
+      "distractors": [
+        "單方宣布",
+        "事後追討",
+        "無故毀約"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-063",
+      "word": "vereinbaren",
+      "phonetic": "/fɛɐ̯ˈʔaɪ̯nbaːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "約定；商定",
+      "answer": "約定商定",
+      "example": "Können wir für nächste Woche ein kurzes Telefonat vereinbaren?",
+      "exampleTranslation": "我們可以為下週約定一通簡短的電話嗎？",
+      "distractors": [
+        "臨時取消",
+        "無限拖延",
+        "單方面更改"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-064",
+      "word": "einhalten",
+      "phonetic": "/ˈaɪ̯nˌhaltn̩/",
+      "partOfSpeech": "v.",
+      "translation": "遵守；如期履行",
+      "answer": "遵守履行",
+      "example": "Trotz des engen Zeitplans konnten wir alle vereinbarten Termine einhalten.",
+      "exampleTranslation": "儘管時程緊湊，我們仍如期履行了所有約定的截止日。",
+      "distractors": [
+        "打破違背",
+        "重新修訂",
+        "暫時忽略"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-065",
+      "word": "umsetzen",
+      "phonetic": "/ˈʊmˌzɛtsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "落實；執行；轉換",
+      "answer": "落實執行",
+      "example": "Gemeinsam können wir die neue Marketingstrategie Schritt für Schritt umsetzen.",
+      "exampleTranslation": "只要攜手合作，我們就能一步步落實新的行銷策略。",
+      "distractors": [
+        "擱置封存",
+        "推翻否定",
+        "紙上談兵"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-066",
+      "word": "bewältigen",
+      "phonetic": "/bəˈvɛltɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "克服應付；妥善處理完成",
+      "answer": "應付克服",
+      "example": "Ohne zusätzliche Unterstützung kann das kleine Team diese hohe Arbeitslast kaum bewältigen.",
+      "exampleTranslation": "若沒有額外支援，這個小團隊幾乎難以應付如此龐大的工作量。",
+      "distractors": [
+        "推卸轉嫁",
+        "撤銷終止",
+        "外包移轉"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-067",
+      "word": "berücksichtigen",
+      "phonetic": "/bəˈʁʏkzɪçtɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "考慮；顧及",
+      "answer": "考慮顧及",
+      "example": "Bei der Planung müssen wir auch mögliche Lieferengpässe berücksichtigen.",
+      "exampleTranslation": "規劃時我們也必須考慮到可能發生的供貨瓶頸。",
+      "distractors": [
+        "刻意排除",
+        "完全遺忘",
+        "過度誇大"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-068",
+      "word": "beantragen",
+      "phonetic": "/bəˈʔantʁaːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "申請",
+      "answer": "申請",
+      "example": "Studierende aus dem Ausland müssen rechtzeitig ein Visum beantragen.",
+      "exampleTranslation": "外國留學生必須及早申請簽證。",
+      "distractors": [
+        "核發",
+        "吊銷",
+        "查驗"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-069",
+      "word": "genehmigen",
+      "phonetic": "/ɡəˈneːmɪɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "批准；核准",
+      "answer": "批准核准",
+      "example": "Die Abteilungsleiterin muss jeden Urlaubsantrag zuerst genehmigen.",
+      "exampleTranslation": "部門女主管必須先核准每一份請假申請。",
+      "distractors": [
+        "駁回否決",
+        "延後審查",
+        "轉交處理"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-070",
+      "word": "beschließen",
+      "phonetic": "/bəˈʃliːsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "決議；決定通過",
+      "answer": "決議通過",
+      "example": "Der Stadtrat will heute Abend neue Radwege für die Innenstadt beschließen.",
+      "exampleTranslation": "市議會今晚打算決議通過市中心的新自行車道計畫。",
+      "distractors": [
+        "無限期擱置",
+        "提出異議",
+        "私下討論"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-071",
+      "word": "vertreten",
+      "phonetic": "/fɛɐ̯ˈtʁeːtn̩/",
+      "partOfSpeech": "v.",
+      "translation": "代表；主張；代理",
+      "answer": "代表主張",
+      "example": "Auf der Messe wird Frau Klein unsere gesamte Niederlassung vertreten.",
+      "exampleTranslation": "克萊因女士將在展覽會上代表我們整個分公司。",
+      "distractors": [
+        "迴避出席",
+        "監督檢查",
+        "解散重組"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-072",
+      "word": "durchsetzen",
+      "phonetic": "/ˈdʊʁçˌzɛtsn̩/",
+      "partOfSpeech": "v.",
+      "translation": "貫徹；推動落實；脫穎而出",
+      "answer": "貫徹推行",
+      "example": "Ohne Mehrheit lässt sich dieser Gesetzentwurf im Parlament kaum durchsetzen.",
+      "exampleTranslation": "沒有多數席次的話，這項法案在國會幾乎難以推行通過。",
+      "distractors": [
+        "中途撤案",
+        "被動等待",
+        "私下妥協"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-073",
+      "word": "steigern",
+      "phonetic": "/ˈʃtaɪ̯ɡɐn/",
+      "partOfSpeech": "v.",
+      "translation": "提高；增加",
+      "answer": "提高增加",
+      "example": "Durch gezielte Schulungen lässt sich die Produktivität deutlich steigern.",
+      "exampleTranslation": "透過有針對性的培訓，可以明顯提高生產力。",
+      "distractors": [
+        "大幅縮減",
+        "維持不變",
+        "徹底消除"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-074",
+      "word": "senken",
+      "phonetic": "/ˈzɛŋkn̩/",
+      "partOfSpeech": "v.",
+      "translation": "降低；調降",
+      "answer": "降低調降",
+      "example": "Neue Verfahren helfen der Fabrik, die Produktionskosten zu senken.",
+      "exampleTranslation": "新製程協助工廠降低生產成本。",
+      "distractors": [
+        "大幅拉高",
+        "重新估算",
+        "延遲支付"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-075",
+      "word": "investieren",
+      "phonetic": "/ɪnvɛsˈtiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "投資；投入",
+      "answer": "投資",
+      "example": "Das Unternehmen will stärker in grüne Technologien investieren.",
+      "exampleTranslation": "該公司想大力投資綠色科技。",
+      "distractors": [
+        "撤資",
+        "課稅",
+        "清倉"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-076",
+      "word": "finanzieren",
+      "phonetic": "/finanˈtsiːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "資助；籌資；負擔費用",
+      "answer": "籌資資助",
+      "example": "Wie soll die Gemeinde den Bau der neuen Sporthalle finanzieren?",
+      "exampleTranslation": "地方政府該如何為新體育館的興建籌措資金？",
+      "distractors": [
+        "規劃設計",
+        "驗收啟用",
+        "拆除改建"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-077",
+      "word": "fördern",
+      "phonetic": "/ˈfœʁdɐn/",
+      "partOfSpeech": "v.",
+      "translation": "促進；扶植；補助",
+      "answer": "促進扶植",
+      "example": "Der Staat möchte junge Gründer mit günstigen Programmen gezielt fördern.",
+      "exampleTranslation": "國家希望透過優惠計畫有針對性地扶植年輕創業者。",
+      "distractors": [
+        "嚴格管制",
+        "課徵重稅",
+        "限制發展"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-078",
+      "word": "beauftragen",
+      "phonetic": "/bəˈʔaʊ̯ftʁaːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "委託；指派",
+      "answer": "委託指派",
+      "example": "Für die Neugestaltung der Webseite wollen wir eine Agentur beauftragen.",
+      "exampleTranslation": "為了重新設計網站，我們打算委託一家代理商。",
+      "distractors": [
+        "解約求償",
+        "公開批評",
+        "內部自製"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-079",
+      "word": "koordinieren",
+      "phonetic": "/koʔɔʁdiˈniːʁən/",
+      "partOfSpeech": "v.",
+      "translation": "協調；統籌",
+      "answer": "協調統籌",
+      "example": "Eine Projektleiterin muss die Aufgaben mehrerer Teams effizient koordinieren.",
+      "exampleTranslation": "女專案經理必須有效率地統籌多個團隊的任務。",
+      "distractors": [
+        "各自為政",
+        "單獨執行",
+        "事後評分"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-080",
+      "word": "abstimmen",
+      "phonetic": "/ˈapˌʃtɪmən/",
+      "partOfSpeech": "v.",
+      "translation": "投票表決；協調一致",
+      "answer": "投票協調",
+      "example": "Die Mitglieder sollen am Ende der Sitzung über den Antrag abstimmen.",
+      "exampleTranslation": "成員們將在會議尾聲針對這項提案進行投票表決。",
+      "distractors": [
+        "口頭朗讀",
+        "私下否決",
+        "延後紀錄"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-081",
+      "word": "beitragen",
+      "phonetic": "/ˈbaɪ̯ˌtʁaːɡn̩/",
+      "partOfSpeech": "v.",
+      "translation": "有助於；貢獻",
+      "answer": "貢獻有助於",
+      "example": "Offene Kommunikation kann entscheidend zu einem guten Teamgeist beitragen.",
+      "exampleTranslation": "開放的溝通能對良好的團隊精神做出關鍵貢獻。",
+      "distractors": [
+        "造成損害",
+        "毫無關聯",
+        "產生衝突"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-082",
+      "word": "erfordern",
+      "phonetic": "/ɛɐ̯ˈfɔʁdɐn/",
+      "partOfSpeech": "v.",
+      "translation": "需要；要求",
+      "answer": "需要要求",
+      "example": "Komplexe Verhandlungen können viel Geduld und Fingerspitzengefühl erfordern.",
+      "exampleTranslation": "複雜的談判可能需要極大的耐心與圓融手腕。",
+      "distractors": [
+        "省略免除",
+        "免費提供",
+        "自動解決"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-083",
+      "word": "gewährleisten",
+      "phonetic": "/ɡəˈvɛːɐ̯ˌlaɪ̯stn̩/",
+      "partOfSpeech": "v.",
+      "translation": "保障；確保",
+      "answer": "保障確保",
+      "example": "Regelmäßige Kontrollen sollen die Sicherheit am Arbeitsplatz gewährleisten.",
+      "exampleTranslation": "定期檢查旨在確保工作場所的安全。",
+      "distractors": [
+        "削弱破壞",
+        "暫時忽略",
+        "轉移焦點"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-084",
+      "word": "angewiesen",
+      "phonetic": "/ˈanɡəˌviːzn̩/",
+      "partOfSpeech": "adj.",
+      "translation": "依賴的；仰賴的（auf + A）",
+      "answer": "依賴的",
+      "example": "Viele kleine Zulieferer sind stark auf große Automobilhersteller angewiesen.",
+      "exampleTranslation": "許多小型供應商高度依賴大型汽車製造商。",
+      "distractors": [
+        "獨立的",
+        "反對的",
+        "滿意的"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-085",
+      "word": "zuständig",
+      "phonetic": "/ˈtsuːˌʃtɛndɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "負責的；主管的（für + A）",
+      "answer": "負責主管的",
+      "example": "Für technische Störungen im Netzwerk ist unsere IT-Abteilung zuständig.",
+      "exampleTranslation": "網路技術故障由我們的資訊部門負責。",
+      "distractors": [
+        "無關緊要的",
+        "臨時代理的",
+        "毫不知情的"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-086",
+      "word": "verbindlich",
+      "phonetic": "/fɛɐ̯ˈbɪntlɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "具約束力的；確定的",
+      "answer": "具約束力的",
+      "example": "Erst nach der schriftlichen Bestätigung ist die Buchung rechtlich verbindlich.",
+      "exampleTranslation": "只有在書面確認之後，這筆預訂才具備法律約束力。",
+      "distractors": [
+        "僅供參考的",
+        "隨意更動的",
+        "口頭試探的"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-087",
+      "word": "angemessen",
+      "phonetic": "/ˈanɡəˌmɛsn̩/",
+      "partOfSpeech": "adj.",
+      "translation": "適當的；合理的",
+      "answer": "適當合理的",
+      "example": "Der vorgeschlagene Preis erscheint für diese hohe Qualität absolut angemessen.",
+      "exampleTranslation": "以這樣的高品質來說，提議的價格顯得完全合理。",
+      "distractors": [
+        "過度浮誇的",
+        "微不足道的",
+        "完全失衡的"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-088",
+      "word": "effizient",
+      "phonetic": "/ɛfiˈtsjɛnt/",
+      "partOfSpeech": "adj.",
+      "translation": "有效率的",
+      "answer": "有效率的",
+      "example": "Mit klaren Abläufen arbeitet die neue Abteilung deutlich effizient.",
+      "exampleTranslation": "憑藉清楚的流程，新部門運作得相當有效率。",
+      "distractors": [
+        "冗長緩慢的",
+        "混亂失序的",
+        "耗費人力的"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-089",
+      "word": "transparent",
+      "phonetic": "/tʁanspaˈʁɛnt/",
+      "partOfSpeech": "adj.",
+      "translation": "透明的；公開清楚的",
+      "answer": "公開透明的",
+      "example": "Politische Entscheidungen sollten für alle Bürger nachvollziehbar und transparent sein.",
+      "exampleTranslation": "政治決策對所有公民而言都應該清楚易懂且公開透明。",
+      "distractors": [
+        "隱密不宣的",
+        "複雜難懂的",
+        "草率倉促的"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-090",
+      "word": "rentabel",
+      "phonetic": "/ʁɛnˈtaːbl̩/",
+      "partOfSpeech": "adj.",
+      "translation": "有利可圖的；划算的",
+      "answer": "有利可圖的",
+      "example": "Ohne genügend Fahrgäste ist eine neue Buslinie wirtschaftlich kaum rentabel.",
+      "exampleTranslation": "如果沒有足夠的乘客，新公車路線在經濟上幾乎不划算。",
+      "distractors": [
+        "連年虧損的",
+        "免費開放的",
+        "資金耗盡的"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-091",
+      "word": "wettbewerbsfähig",
+      "phonetic": "/ˈvɛtbəvɛʁpsˌfɛːɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "具競爭力的",
+      "answer": "具競爭力的",
+      "example": "Durch Digitalisierung bleibt auch ein mittelständischer Betrieb langfristig wettbewerbsfähig.",
+      "exampleTranslation": "透過數位化，中小企業也能長期保持競爭力。",
+      "distractors": [
+        "瀕臨倒閉的",
+        "固步自封的",
+        "缺乏特色的"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-092",
+      "word": "gesetzlich",
+      "phonetic": "/ɡəˈzɛtslɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "法定的；法律規定的",
+      "answer": "法定的",
+      "example": "Die Krankenversicherung ist in Deutschland für fast alle Menschen gesetzlich vorgeschrieben.",
+      "exampleTranslation": "在德國，幾乎所有人都受到法定醫療保險的規範。",
+      "distractors": [
+        "自願的",
+        "私下的",
+        "臨時的"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-093",
+      "word": "ehrenamtlich",
+      "phonetic": "/ˈeːʁənˌʔamtlɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "義務的；志工性質的",
+      "answer": "志工義務的",
+      "example": "Viele Menschen engagieren sich neben dem Beruf ehrenamtlich im Sportverein.",
+      "exampleTranslation": "許多人在正職之外以志工身分投入體育協會服務。",
+      "distractors": [
+        "高薪聘任的",
+        "強制徵召的",
+        "外包委任的"
+      ],
+      "tags": [
+        "politics",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-094",
+      "word": "fristgerecht",
+      "phonetic": "/ˈfʁɪstɡəˌʁɛçt/",
+      "partOfSpeech": "adj.",
+      "translation": "如期的；在期限內的",
+      "answer": "在期限內的",
+      "example": "Wir haben sämtliche Steuerunterlagen fristgerecht beim Finanzamt eingereicht.",
+      "exampleTranslation": "我們已如期向稅務局遞交所有報稅文件。",
+      "distractors": [
+        "逾期未交的",
+        "提前作廢的",
+        "分批補件的"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-095",
+      "word": "kurzfristig",
+      "phonetic": "/ˈkʊʁtsˌfʁɪstɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "短期的；臨時的",
+      "answer": "短期臨時的",
+      "example": "Leider musste der Termin heute Morgen sehr kurzfristig verschoben werden.",
+      "exampleTranslation": "很遺憾，今天早上的行程不得不臨時延期。",
+      "distractors": [
+        "長遠規劃的",
+        "固定不變的",
+        "週期重複的"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-096",
+      "word": "langfristig",
+      "phonetic": "/ˈlaŋˌfʁɪstɪç/",
+      "partOfSpeech": "adj.",
+      "translation": "長期的；長遠的",
+      "answer": "長期的",
+      "example": "Gute Bildung lohnt sich für eine ganze Gesellschaft langfristig.",
+      "exampleTranslation": "優質教育對整個社會而言從長期來看非常值得。",
+      "distractors": [
+        "短暫的",
+        "偶發的",
+        "即時的"
+      ],
+      "tags": [
+        "economy",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-097",
+      "word": "voraussichtlich",
+      "phonetic": "/foˈʁaʊ̯sˌzɪçtlɪç/",
+      "partOfSpeech": "adv.",
+      "translation": "預計；大概",
+      "answer": "預計大概",
+      "example": "Die neue Brücke wird voraussichtlich im Herbst nächsten Jahres eröffnet.",
+      "exampleTranslation": "這座新橋預計將於明年秋天通車啟用。",
+      "distractors": [
+        "絕對不會",
+        "早已完成",
+        "突然取消"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-098",
+      "word": "dementsprechend",
+      "phonetic": "/deːmʔɛntˈʃpʁɛçn̩t/",
+      "partOfSpeech": "adv.",
+      "translation": "相應地；因此",
+      "answer": "相應地",
+      "example": "Die Nachfrage ist enorm gestiegen; dementsprechend müssen wir mehr produzieren.",
+      "exampleTranslation": "需求大幅攀升；相應地我們必須增加產量。",
+      "distractors": [
+        "相反地",
+        "意外地",
+        "暫時地"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-099",
+      "word": "allerdings",
+      "phonetic": "/ˈalɐˌdɪŋs/",
+      "partOfSpeech": "adv.",
+      "translation": "不過；然而；的確",
+      "answer": "不過然而",
+      "example": "Der Plan klingt vielversprechend, allerdings fehlen uns noch die nötigen Mittel.",
+      "exampleTranslation": "這項計畫聽起來很有前景，不過我們仍缺少必要資金。",
+      "distractors": [
+        "因此所以",
+        "並且同時",
+        "最後總之"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    },
+    {
+      "id": "de-lv7-100",
+      "word": "dennoch",
+      "phonetic": "/ˈdɛnɔx/",
+      "partOfSpeech": "adv.",
+      "translation": "然而；依然",
+      "answer": "然而依然",
+      "example": "Die Verhandlungen waren zäh, dennoch erreichten beide Partner eine Lösung.",
+      "exampleTranslation": "談判過程相當艱難，然而雙方仍達成了解決方案。",
+      "distractors": [
+        "從此以後",
+        "順便一提",
+        "理所當然"
+      ],
+      "tags": [
+        "workplace",
+        "b2"
+      ]
+    }
+  ]
+}

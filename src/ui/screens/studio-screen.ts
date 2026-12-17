@@ -1,13 +1,14 @@
-import {
-  BUILTIN_QUESTION_PACKS,
-  SAMPLE_CUSTOM_PACK_TEMPLATE,
-} from '../../data/packs';
-import { GRAMMAR_TEMPLATES } from '../../data/packs/grammar-templates';
+import { SAMPLE_CUSTOM_PACK_TEMPLATE } from '../../data/packs';
 import {
   stripJsonCodeFence,
   validateQuestionPack,
 } from '../../engine/question-engine';
-import type { QuestionPack, VocabEntry } from '../../types/domain';
+import {
+  getCachedLanguageResources,
+  getLanguageModule,
+  preloadLanguageResources,
+} from '../../languages/registry';
+import type { LanguageId, QuestionPack, VocabEntry } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
 import type { AppContext } from '../app-context';
 import {
@@ -18,45 +19,39 @@ import {
   showToast,
 } from '../feedback';
 
-export const LLM_CONVERSION_PROMPT = `請閱讀我上傳的英語學習檔案（PDF、Word、圖片或文字檔），擷取其中的英語單字，並嚴格轉換為下方 PokeEnglish 題庫包 JSON 格式。
+function buildLlmConversionPrompt(lang: LanguageId): string {
+  const mod = getLanguageModule(lang);
+  const extraHint =
+    lang === 'ja'
+      ? '\n     - reading: 假名讀音（平假名或片假名，例如 "たべる"）'
+      : lang === 'de'
+        ? '\n     - gender: 名詞性別（"m" / "f" / "n"）\n     - article: 德語定冠詞（"der" / "die" / "das"）'
+        : lang === 'it'
+          ? '\n     - gender: 名詞性別（"m" / "f"）\n     - article: 義語定冠詞（"il" / "la" / "lo" / "l\'"）'
+          : '';
+  return `請閱讀我上傳的${mod.name}學習檔案（PDF、Word、圖片或文字檔），擷取其中的${mod.name}單字，並嚴格轉換為下方 PokeEnglish 題庫包 JSON 格式。
 
 【輸出規則】
 1. 只輸出合法的純 JSON，不要加任何前言、結語、說明或註解。
 2. 欄位規格：
-   - name: 題庫名稱（例如「五上期中考 Unit 1-3」）
+   - language: "${lang}"
+   - name: 題庫名稱（例如「${mod.name}單元 1」）
    - description: 一句話簡述題庫來源與範圍
-   - levelTier: 1 到 10 的整數難度（1-3 國小基礎、4-6 國小進階/國中初階、7-8 國中進階、9-10 高中以上）
+   - levelTier: 1 到 10 的整數難度（對應 ${mod.examSystem}）
    - entries: 單字物件陣列，每筆包含：
-     - word: 英文單字（單一單字或常見片語，小寫為主，專有名詞首字大寫）
-     - phonetic: 美式 IPA 音標（例如 "/ˈnoʊt.bʊk/"）
-     - partOfSpeech: 詞性縮寫（如 "n.", "v.", "adj.", "adv.", "prep."）
+     - word: ${mod.name}原形單字${extraHint}
+     - phonetic: IPA 音標或羅馬拼音
+     - partOfSpeech: 詞性縮寫（如 "n.", "v.", "adj.", "adv."）
      - translation: 完整繁體中文解釋
-     - answer: 適合按鈕顯示的精簡繁體中文（2~8 字，不含括號與多餘標點）
-     - example: 自然實用的英文例句，**必須完整包含 word 原字**（系統會自動挖空作為填空題）
+     - answer: 適合按鈕顯示的精簡繁體中文（2~8 字）
+     - example: 自然實用的${mod.name}例句，**必須完整包含 word 原字**（系統會自動挖空作為填空題）
      - exampleTranslation: 該例句的繁體中文翻譯
      - distractors: 3 個與 answer 詞性相近但不重複的錯誤繁體中文干擾選項陣列
-     - tags: 1~2 個英文主題標籤（如 ["school"]）
-3. 自動跳過頁碼、題號、姓名欄位與非單字內容，並去除重複單字。
+     - tags: 1~2 個主題標籤
+3. 自動跳過頁碼、題號與非單字內容，並去除重複單字。`;
+}
 
-【JSON 格式範例】
-{
-  "name": "範例單元 Unit 1",
-  "description": "從講義匯出的核心單字",
-  "levelTier": 4,
-  "entries": [
-    {
-      "word": "notebook",
-      "phonetic": "/ˈnoʊt.bʊk/",
-      "partOfSpeech": "n.",
-      "translation": "筆記本",
-      "answer": "筆記本",
-      "example": "Write the new words in your notebook.",
-      "exampleTranslation": "把新單字寫在你的筆記本裡。",
-      "distractors": ["課本", "字典", "鉛筆盒"],
-      "tags": ["school"]
-    }
-  ]
-}`;
+export const LLM_CONVERSION_PROMPT = buildLlmConversionPrompt('en');
 
 async function copyTextToClipboard(text: string): Promise<boolean> {
   if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -80,11 +75,29 @@ async function copyTextToClipboard(text: string): Promise<boolean> {
 
 export function renderStudioScreen(container: HTMLElement, ctx: AppContext): void {
   const profile = ctx.getProfile();
-  const customPacks = ctx.getCustomPacks();
+  const activeLang = ctx.getActiveLanguage();
+  const langMod = getLanguageModule(activeLang);
+  const cachedRes = getCachedLanguageResources(activeLang);
+  const builtinPacks = cachedRes.packs;
+  const grammarCount = cachedRes.grammarTemplates.length;
+  const customPacks = ctx.getCustomPacks().filter((p) => (p.language ?? 'en') === activeLang);
   const disabledSet = new Set(profile.settings.disabledPackIds);
+  const activePrompt = buildLlmConversionPrompt(activeLang);
+
+  if (builtinPacks.length === 0) {
+    container.innerHTML = `<div class="card" style="color:var(--text-secondary);">正在載入${escapeHtml(langMod.name)}檢定題庫…</div>`;
+    void preloadLanguageResources(activeLang).then(() => {
+      renderStudioScreen(container, ctx);
+    });
+    return;
+  }
 
   const openImportDialog = () => {
-    const sampleJson = JSON.stringify(SAMPLE_CUSTOM_PACK_TEMPLATE, null, 2);
+    const sampleJson = JSON.stringify(
+      { ...SAMPLE_CUSTOM_PACK_TEMPLATE, language: activeLang },
+      null,
+      2,
+    );
     openModalDialog(
       '匯入 JSON 自訂題庫包',
       `
@@ -105,7 +118,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
             </p>
             <details>
               <summary style="cursor:pointer;font-size:0.8125rem;color:var(--text-secondary);font-weight:500;">預覽完整 AI 轉換 Prompt</summary>
-              <textarea id="llm-prompt-preview" class="textarea" rows="8" readonly style="margin-top:8px;font-size:0.75rem;">${escapeHtml(LLM_CONVERSION_PROMPT)}</textarea>
+              <textarea id="llm-prompt-preview" class="textarea" rows="8" readonly style="margin-top:8px;font-size:0.75rem;">${escapeHtml(activePrompt)}</textarea>
             </details>
           </div>
 
@@ -132,7 +145,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
           const errEl = dialog.querySelector<HTMLElement>('#import-error')!;
 
           dialog.querySelector('#btn-copy-llm-prompt')?.addEventListener('click', async () => {
-            const ok = await copyTextToClipboard(LLM_CONVERSION_PROMPT);
+            const ok = await copyTextToClipboard(activePrompt);
             showToast(
               ok
                 ? '已複製 AI 轉檔 Prompt，貼給 ChatGPT / Gemini / Claude 並附上檔案即可'
@@ -158,7 +171,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
             try {
               const cleaned = stripJsonCodeFence(input.value);
               const parsed = JSON.parse(cleaned) as unknown;
-              const result = validateQuestionPack(parsed);
+              const result = validateQuestionPack(parsed, activeLang);
               if (!result.ok || !result.pack) {
                 errEl.textContent = result.errors.join(' ');
                 return;
@@ -244,9 +257,10 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
             }
 
             const pack: QuestionPack = {
-              id: `custom-${Date.now().toString(36)}`,
+              id: `custom-${activeLang}-${Date.now().toString(36)}`,
+              language: activeLang,
               name,
-              description: `共 ${entries.length} 筆自訂單字`,
+              description: `共 ${entries.length} 筆自訂${langMod.name}單字`,
               levelTier: Math.max(1, Math.min(10, levelTier)),
               isBuiltin: false,
               enabled: true,
@@ -297,14 +311,18 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
   };
 
   const totalBuiltinWords = new Set(
-    BUILTIN_QUESTION_PACKS.flatMap((p) => p.entries.map((e) => e.id)),
+    builtinPacks.flatMap((p) => p.entries.map((e) => e.id)),
   ).size;
 
   container.innerHTML = `
     <div class="page-header">
       <div>
-        <h1 class="page-title">題庫工作坊</h1>
-        <p class="page-subtitle">自由擴充老師指定單字、透過 AI 將 PDF/Word 轉為 JSON 題庫包，自動生成 6 種互動題型</p>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+          <span class="dex-stamp">${escapeHtml(langMod.realmName)}</span>
+          <span class="dex-stamp">${escapeHtml(langMod.examSystem)}</span>
+        </div>
+        <h1 class="page-title">${escapeHtml(langMod.name)}題庫工作坊</h1>
+        <p class="page-subtitle">管理 ${escapeHtml(langMod.name)} Lv.1–Lv.10 檢定題庫包，或透過 AI 轉檔匯入專屬單字表</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" id="btn-quick-create-pack" class="btn btn-primary btn-sm">
@@ -319,18 +337,18 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
     </div>
 
     <section style="margin-bottom:24px;">
-      <h2 class="section-title">我的自訂題庫（${customPacks.length}）</h2>
+      <h2 class="section-title">我的${escapeHtml(langMod.name)}自訂題庫（${customPacks.length}）</h2>
       ${
         customPacks.length === 0
-          ? `<div class="card" style="color:var(--text-secondary);">尚未建立自訂題庫。點擊右上方「匯入 JSON / AI 轉檔」可複製專屬 Prompt，讓 AI 把 PDF 或 Word 單字表一鍵轉成可匯入題庫。</div>`
+          ? `<div class="card" style="color:var(--text-secondary);">尚未建立${escapeHtml(langMod.name)}自訂題庫。點擊右上方「匯入 JSON / AI 轉檔」可複製專屬 Prompt，讓 AI 把 PDF 或 Word 單字表一鍵轉成可匯入題庫。</div>`
           : `<div class="list-stack">${customPacks.map(renderPackRow).join('')}</div>`
       }
     </section>
 
     <section>
-      <h2 class="section-title">內建分級核心題庫（Lv.1 ~ Lv.10，共 ${totalBuiltinWords.toLocaleString('zh-TW')} 單字 + ${GRAMMAR_TEMPLATES.length} 組動態文法）</h2>
+      <h2 class="section-title">${escapeHtml(langMod.name)}內建檢定核心題庫（Lv.1 ~ Lv.10，共 ${totalBuiltinWords.toLocaleString('zh-TW')} 單字 + ${grammarCount} 組動態文法）</h2>
       <div class="list-stack">
-        ${BUILTIN_QUESTION_PACKS.map(renderPackRow).join('')}
+        ${builtinPacks.map(renderPackRow).join('')}
       </div>
     </section>
   `;
@@ -341,7 +359,7 @@ export function renderStudioScreen(container: HTMLElement, ctx: AppContext): voi
   container.querySelector('#btn-quick-create-pack')?.addEventListener('click', openQuickCreateDialog);
   container.querySelector('#btn-import-json')?.addEventListener('click', openImportDialog);
 
-  const allPacks = [...customPacks, ...BUILTIN_QUESTION_PACKS];
+  const allPacks = [...customPacks, ...builtinPacks];
 
   container.querySelectorAll<HTMLButtonElement>('[data-toggle-pack]').forEach((btn) => {
     btn.addEventListener('click', async () => {

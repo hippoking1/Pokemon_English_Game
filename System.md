@@ -7,17 +7,18 @@ PokeEnglish v2.0 已由原 Google Apps Script（歸檔於 `legacy-gas/`）完整
 | 路徑 | 職責 |
 | :--- | :--- |
 | `src/types/domain.ts` | 核心領域型別（寶可夢、題庫包、SRS 熟練度、訓練家存檔、公開戰績） |
-| `src/data/pokemon.ts` | 150 隻初代寶可夢（屬性、基礎能力、官方立繪、進化鏈）與 10 座關都道館館主 |
-| `src/data/items.ts` | 商店與戰鬥道具定義（精靈球／超級球／高級球／傷藥／提示卡／活力能量飲） |
-| `src/data/packs/` | 內建 Lv.1~Lv.10 共 200 筆單字題庫包 + 16 組語意綁定動態文法模板 |
-| `src/engine/question-engine.ts` | 6 種題型策略引擎（英選中／中選英／聽力／拼字重組／例句挖空／文法）、Leitner SRS 權重抽題、JSON 題庫驗證器 |
-| `src/engine/battle-engine.ts` | 純函數戰鬥狀態機（野外／道館／進化試煉／競技場／錯題特訓）、屬性相剋、Combo、速度爆擊與必殺技 |
-| `src/engine/progression-engine.ts` | 每日重置、每日任務、升級曲線、自適應難度、屬性強化、進化繼承與商店交易 |
+| `src/data/pokemon.ts` & `pokemon-moves.ts` | 150 隻初代寶可夢（屬性、基礎能力、官方立繪、進化鏈、全員專屬一般技＋必殺奧義）與 10 座道館館主 |
+| `src/languages/` | 多語深模組 Seam（`en`/`ja`/`it`/`de`：題庫懶載入、假名／變音拼字規則、Unicode 挖空比對、檢定分級映射） |
+| `src/data/packs/` | 四語檢定核心題庫共 5,044 單字（英 2,044 + 日 JLPT N5–N1 1,000 + 義 CILS A1–C2 1,000 + 德 Goethe A1–C1 1,000）+ 各語動態文法模板 |
+| `src/data/beginner/` | 四語零基礎「入門殿堂」課程（英 Phonics、日五十音矩陣、義拼讀與陰陽性、德變音與三性冠詞） |
+| `src/engine/question-engine.ts` | 6 種多語動態題型策略引擎、Leitner SRS 權重抽題、JSON 題庫驗證器 |
+| `src/engine/battle-engine.ts` | 純函數戰鬥狀態機（野外／道館／進化試煉／競技場／錯題特訓）、專有招式結算、屬性相剋、Combo、速度爆擊與必殺技 |
+| `src/engine/progression-engine.ts` | 各語言完全獨立 XP／等級／難度／徽章／SRS 與入門殿堂進度、跨語共用圖鑑／金幣／能量、舊存檔自動遷移 |
 | `src/storage/` | 雙儲存層 Seam：`FirebaseAdapter`（Auth + Firestore 離線快取 + 防抖寫入）與 `LocalFallbackAdapter`（LocalStorage + SHA-256 + 內建模擬對手） |
-| `src/ui/animation-director.ts` | GSAP 60fps 戰鬥、延遲白條 HP、精靈球拋物線捕捉與進化演出（含 `prefers-reduced-motion`） |
-| `src/ui/theme-manager.ts` | 基於 `<meta name="color-scheme">` 與 CSS `light-dark()` 的亮／暗／跟隨系統三態切換 |
-| `src/audio/sound-engine.ts` | Web Audio 8-bit 音效合成器（含連擊升調）與 Web Speech API 英語發音 |
-| `src/ui/screens/` | Auth、Hub、Battle、Pokedex（含原生 `<dialog>` 養成）、Arena、Shop、Studio（題庫工作坊）、Settings |
+| `src/ui/animation-director.ts` & `move-vfx.ts` | GSAP 60fps 星球躍遷轉場、17 套專有招式 SVG 特效、招式宣言橫幅、延遲白條 HP、精靈球拋物線捕捉與進化演出 |
+| `src/ui/theme-manager.ts` | 基於 `<meta name="color-scheme">`、`data-lang` 與 CSS `light-dark()` 的亮／暗／四語星域主題 |
+| `src/audio/sound-engine.ts` | Web Audio 8-bit 音效與 17 套招式合成音效、四語 Web Speech API 與多語備援 MP3 發音 |
+| `src/ui/screens/` | Auth、Language Atlas（語言星系群島）、Beginner Hall（入門殿堂）、Hub、Battle、Pokedex、Arena、Shop、Studio、Settings |
 
 ## 常用指令
 

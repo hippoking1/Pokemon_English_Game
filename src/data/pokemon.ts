@@ -1,4 +1,5 @@
 import type { GymLeader, PokemonSpecies, PokemonType } from '../types/domain';
+import { getPokemonMoves } from './pokemon-moves';
 
 export const TYPE_META: Readonly<
   Record<PokemonType, { label: string; color: string; softBg: string }>
@@ -253,6 +254,7 @@ export const POKEMON_LIST: readonly PokemonSpecies[] = RAW_GEN1.map(([name, enNa
   const dexNumber = idx + 1;
   const id = `pkmn-${String(dexNumber).padStart(3, '0')}`;
   const levelTier = Math.min(10, Math.floor(idx / 15) + 1);
+  const moves = getPokemonMoves(id);
   return {
     id,
     dexNumber,
@@ -265,6 +267,8 @@ export const POKEMON_LIST: readonly PokemonSpecies[] = RAW_GEN1.map(([name, enNa
     baseDef: 4 + Math.floor(levelTier * 1.2),
     sprite: `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${dexNumber}.png`,
     evolvesTo: EVOLUTION_TABLE[id],
+    normalMove: moves.normalMove,
+    ultimateMove: moves.ultimateMove,
   };
 });
 

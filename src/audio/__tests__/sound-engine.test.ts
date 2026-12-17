@@ -1,6 +1,11 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { selectPreferredEnglishVoice, SoundEngineImpl } from '../sound-engine';
+import {
+  getFallbackTtsEndpoints,
+  selectPreferredEnglishVoice,
+  selectPreferredVoice,
+  SoundEngineImpl,
+} from '../sound-engine';
 
 describe('SoundEngine mobile/tablet speech reliability', () => {
   afterEach(() => {
@@ -135,5 +140,27 @@ describe('SoundEngine mobile/tablet speech reliability', () => {
       true,
     );
     expect(onStart).toHaveBeenCalled();
+  });
+
+  it('selects preferred voices and fallback endpoints across ja, it, de, and en', () => {
+    const voices = [
+      { name: 'Kyoko', lang: 'ja-JP', localService: true },
+      { name: 'Alice', lang: 'it_IT', localService: true },
+      { name: 'Anna', lang: 'de-DE', localService: true },
+      { name: 'Samantha', lang: 'en-US', localService: true },
+    ] as unknown as SpeechSynthesisVoice[];
+
+    expect(selectPreferredVoice(voices, 'ja')?.name).toBe('Kyoko');
+    expect(selectPreferredVoice(voices, 'it')?.name).toBe('Alice');
+    expect(selectPreferredVoice(voices, 'de')?.name).toBe('Anna');
+    expect(selectPreferredVoice(voices, 'en')?.name).toBe('Samantha');
+
+    expect(getFallbackTtsEndpoints('ja')[0]!('みず')).toContain('tl=ja');
+    expect(getFallbackTtsEndpoints('it')[0]!('acqua')).toContain('tl=it');
+    expect(getFallbackTtsEndpoints('de')[0]!('Wasser')).toContain('tl=de');
+
+    const engine = new SoundEngineImpl();
+    expect(() => engine.playMoveSfx('thunderbolt', true)).not.toThrow();
+    expect(() => engine.playWarp()).not.toThrow();
   });
 });

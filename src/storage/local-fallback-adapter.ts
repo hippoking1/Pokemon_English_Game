@@ -2,6 +2,7 @@ import { BUILTIN_NPC_OPPONENTS } from '../data/npc-opponents';
 import {
   applyDailyResetIfNeeded,
   createInitialTrainerProfile,
+  migrateTrainerProfile,
   toPublicSummary,
 } from '../engine/progression-engine';
 import type {
@@ -124,6 +125,7 @@ export class LocalFallbackAdapter implements DataRepository {
       throw new Error('密碼不正確，請重新輸入。');
     }
 
+    migrateTrainerProfile(account.profile);
     applyDailyResetIfNeeded(account.profile);
     this.writeAccounts(accounts);
     this.currentUid = account.uid;
@@ -136,6 +138,7 @@ export class LocalFallbackAdapter implements DataRepository {
     const accounts = this.readAccounts();
     const existing = accounts.find((a) => a.uid === 'local-guest');
     if (existing) {
+      migrateTrainerProfile(existing.profile);
       applyDailyResetIfNeeded(existing.profile);
       this.writeAccounts(accounts);
       this.currentUid = existing.uid;
@@ -169,6 +172,7 @@ export class LocalFallbackAdapter implements DataRepository {
     const accounts = this.readAccounts();
     const acc = accounts.find((a) => a.uid === uid);
     if (!acc) return null;
+    migrateTrainerProfile(acc.profile);
     if (applyDailyResetIfNeeded(acc.profile)) {
       this.writeAccounts(accounts);
     }

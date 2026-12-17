@@ -1,11 +1,15 @@
 import { ITEM_MAP } from '../data/items';
 import { getPokemonById, resolveEvolutionTarget } from '../data/pokemon';
-import type {
-  DailyQuest,
-  ItemId,
-  PokemonTrainingStats,
-  PublicTrainerSummary,
-  TrainerProfile,
+import {
+  ALL_LANGUAGE_IDS,
+  type BeginnerHallProgress,
+  type DailyQuest,
+  type ItemId,
+  type LanguageId,
+  type LanguageProgress,
+  type PokemonTrainingStats,
+  type PublicTrainerSummary,
+  type TrainerProfile,
 } from '../types/domain';
 
 export const EVOLUTION_COST_COINS = 120;
@@ -18,11 +22,33 @@ export function getTodayDateString(date: Date = new Date()): string {
   return `${y}-${m}-${d}`;
 }
 
+export function createInitialBeginnerProgress(): BeginnerHallProgress {
+  return {
+    completedLessonIds: [],
+    masteredItemIds: [],
+    graduated: false,
+  };
+}
+
+export function createInitialLanguageProgress(): LanguageProgress {
+  return {
+    level: 1,
+    xp: 0,
+    difficultyLevel: 1,
+    difficultyScore: 50,
+    badges: [],
+    todayCorrect: 0,
+    todayTotal: 0,
+    masteryMap: {},
+    beginnerHall: createInitialBeginnerProgress(),
+  };
+}
+
 export function createDailyQuests(): DailyQuest[] {
   return [
     {
       id: 'quest-correct-12',
-      title: '今日答對 12 題英語挑戰',
+      title: '今日答對 12 題語言挑戰',
       target: 12,
       progress: 0,
       rewardCoins: 35,
@@ -47,6 +73,128 @@ export function createDailyQuests(): DailyQuest[] {
   ];
 }
 
+export function syncActiveLanguageMirror(profile: TrainerProfile): void {
+  const lang = profile.activeLanguage || 'en';
+  const lp = profile.languageProgress[lang];
+  if (!lp) return;
+  profile.level = lp.level;
+  profile.xp = lp.xp;
+  profile.difficultyLevel = lp.difficultyLevel;
+  profile.difficultyScore = lp.difficultyScore;
+  profile.badges = lp.badges;
+  profile.todayCorrect = lp.todayCorrect;
+  profile.todayTotal = lp.todayTotal;
+  profile.masteryMap = lp.masteryMap;
+}
+
+/**
+ * 零破壞向後相容遷移：舊版單英語存檔自動搬移至 languageProgress.en，
+ * 並為日／義／德初始化完全獨立的 Lv.1 / 0 XP 進度槽。
+ */
+export function migrateTrainerProfile(raw: TrainerProfile): TrainerProfile {
+  const profile = raw as TrainerProfile & {
+    activeLanguage?: LanguageId;
+    languageProgress?: Partial<Record<LanguageId, Partial<LanguageProgress>>>;
+  };
+
+  const isLegacy = !profile.languageProgress;
+  const activeLang: LanguageId = ALL_LANGUAGE_IDS.includes(profile.activeLanguage as LanguageId)
+    ? (profile.activeLanguage as LanguageId)
+    : 'en';
+
+  const normalizedMap = {} as Record<LanguageId, LanguageProgress>;
+
+  for (const lang of ALL_LANGUAGE_IDS) {
+    const existing = profile.languageProgress?.[lang];
+    if (existing) {
+      normalizedMap[lang] = {
+        level: Number.isFinite(existing.level) && (existing.level ?? 0) >= 1 ? existing.level! : 1,
+        xp: Number.isFinite(existing.xp) && (existing.xp ?? 0) >= 0 ? existing.xp! : 0,
+        difficultyLevel:
+          Number.isFinite(existing.difficultyLevel) && (existing.difficultyLevel ?? 0) >= 1
+            ? Math.min(10, existing.difficultyLevel!)
+            : 1,
+        difficultyScore: Number.isFinite(existing.difficultyScore)
+          ? Math.max(0, Math.min(100, existing.difficultyScore!))
+          : 50,
+        badges: Array.isArray(existing.badges) ? [...existing.badges] : [],
+        todayCorrect: existing.todayCorrect ?? 0,
+        todayTotal: existing.todayTotal ?? 0,
+        masteryMap: existing.masteryMap ? { ...existing.masteryMap } : {},
+        beginnerHall: {
+          completedLessonIds: Array.isArray(existing.beginnerHall?.completedLessonIds)
+            ? [...existing.beginnerHall!.completedLessonIds]
+            : [],
+          masteredItemIds: Array.isArray(existing.beginnerHall?.masteredItemIds)
+            ? [...existing.beginnerHall!.masteredItemIds]
+            : [],
+          graduated: Boolean(existing.beginnerHall?.graduated),
+        },
+      };
+    } else if (isLegacy && lang === 'en') {
+      normalizedMap.en = {
+        level: Number.isFinite(profile.level) && profile.level >= 1 ? profile.level : 1,
+        xp: Number.isFinite(profile.xp) && profile.xp >= 0 ? profile.xp : 0,
+        difficultyLevel:
+          Number.isFinite(profile.difficultyLevel) && profile.difficultyLevel >= 1
+            ? Math.min(10, profile.difficultyLevel)
+            : 1,
+        difficultyScore: Number.isFinite(profile.difficultyScore)
+          ? Math.max(0, Math.min(100, profile.difficultyScore))
+          : 50,
+        badges: Array.isArray(profile.badges) ? [...profile.badges] : [],
+        todayCorrect: profile.todayCorrect ?? 0,
+        todayTotal: profile.todayTotal ?? 0,
+        masteryMap: profile.masteryMap ? { ...profile.masteryMap } : {},
+        beginnerHall: createInitialBeginnerProgress(),
+      };
+    } else {
+      normalizedMap[lang] = createInitialLanguageProgress();
+    }
+  }
+
+  profile.activeLanguage = activeLang;
+  profile.languageProgress = normalizedMap;
+  if (isLegacy) {
+    // 既有帳號保持直接進入上次語言冒險總部的零摩擦體驗
+    profile.hasSelectedInitialRealm = true;
+  } else if (profile.hasSelectedInitialRealm === undefined) {
+    profile.hasSelectedInitialRealm = true;
+  }
+
+  syncActiveLanguageMirror(profile as TrainerProfile);
+  return profile as TrainerProfile;
+}
+
+export function getActiveLanguageProgress(
+  profile: TrainerProfile,
+  lang?: LanguageId,
+): LanguageProgress {
+  if (!profile.languageProgress) {
+    migrateTrainerProfile(profile);
+  }
+  const target: LanguageId = lang ?? profile.activeLanguage ?? 'en';
+  if (!profile.languageProgress[target]) {
+    profile.languageProgress[target] = createInitialLanguageProgress();
+  }
+  return profile.languageProgress[target];
+}
+
+export function switchActiveLanguage(
+  profile: TrainerProfile,
+  nextLanguage: LanguageId,
+): LanguageProgress {
+  if (!profile.languageProgress) {
+    migrateTrainerProfile(profile);
+  }
+  profile.activeLanguage = nextLanguage;
+  profile.hasSelectedInitialRealm = true;
+  const lp = getActiveLanguageProgress(profile, nextLanguage);
+  syncActiveLanguageMirror(profile);
+  profile.updatedAt = Date.now();
+  return lp;
+}
+
 export function createInitialTrainerProfile(
   uid: string,
   username: string,
@@ -55,11 +203,21 @@ export function createInitialTrainerProfile(
   const safeStarter = getPokemonById(starterId)?.id ?? 'pkmn-025';
   const today = getTodayDateString();
 
-  return {
+  const languageProgress: Record<LanguageId, LanguageProgress> = {
+    en: createInitialLanguageProgress(),
+    ja: createInitialLanguageProgress(),
+    it: createInitialLanguageProgress(),
+    de: createInitialLanguageProgress(),
+  };
+
+  const profile: TrainerProfile = {
     uid,
     username,
     starterId: safeStarter,
     activePokemonId: safeStarter,
+    activeLanguage: 'en',
+    hasSelectedInitialRealm: false, // 新帳號首次登入引導至語言星系挑選第一座星球
+    languageProgress,
     level: 1,
     xp: 0,
     coins: 60, // 新手啟動資金，可體驗商店與訓練
@@ -75,7 +233,7 @@ export function createInitialTrainerProfile(
       hint_card: 2,
       energy_drink: 0,
     },
-    badges: [],
+    badges: languageProgress.en.badges,
     lastPlayedDate: today,
     todayPlaySeconds: 0,
     todayCorrect: 0,
@@ -84,7 +242,7 @@ export function createInitialTrainerProfile(
     pvpWins: 0,
     pvpLosses: 0,
     battleHistory: [],
-    masteryMap: {},
+    masteryMap: languageProgress.en.masteryMap,
     dailyQuests: createDailyQuests(),
     settings: {
       playTimeLimitMin: 15,
@@ -96,20 +254,27 @@ export function createInitialTrainerProfile(
     },
     updatedAt: Date.now(),
   };
+
+  return profile;
 }
 
 export function applyDailyResetIfNeeded(
   profile: TrainerProfile,
   today: string = getTodayDateString(),
 ): boolean {
+  migrateTrainerProfile(profile);
   if (profile.lastPlayedDate === today) return false;
   profile.lastPlayedDate = today;
   profile.todayPlaySeconds = 0;
-  profile.todayCorrect = 0;
-  profile.todayTotal = 0;
   profile.energyLeftSeconds = (profile.settings.playTimeLimitMin || 15) * 60;
   profile.dailyQuests = createDailyQuests();
-  profile.difficultyScore = 50;
+  for (const lang of ALL_LANGUAGE_IDS) {
+    const lp = profile.languageProgress[lang];
+    lp.todayCorrect = 0;
+    lp.todayTotal = 0;
+    lp.difficultyScore = 50;
+  }
+  syncActiveLanguageMirror(profile);
   profile.updatedAt = Date.now();
   return true;
 }
@@ -122,9 +287,12 @@ export interface DifficultyChange {
 export function adjustDifficulty(
   profile: TrainerProfile,
   delta: number,
+  lang?: LanguageId,
 ): DifficultyChange {
-  let score = (profile.difficultyScore ?? 50) + delta;
-  let level = profile.difficultyLevel || 1;
+  const targetLang = lang ?? profile.activeLanguage ?? 'en';
+  const lp = getActiveLanguageProgress(profile, targetLang);
+  let score = (lp.difficultyScore ?? 50) + delta;
+  let level = lp.difficultyLevel || 1;
   let direction: 'up' | 'down' | 'none' = 'none';
 
   if (score >= 80) {
@@ -145,23 +313,83 @@ export function adjustDifficulty(
     }
   }
 
-  profile.difficultyLevel = level;
-  profile.difficultyScore = score;
+  lp.difficultyLevel = level;
+  lp.difficultyScore = score;
+  if (targetLang === profile.activeLanguage) {
+    syncActiveLanguageMirror(profile);
+  }
   return { direction, newLevel: level };
 }
 
+/**
+ * 嚴格按語言模式發放獨立經驗值（各語言間絕不疊加計算）
+ */
 export function grantXp(
   profile: TrainerProfile,
   amount: number,
-): { leveledUp: boolean; newLevel: number } {
-  profile.xp += amount;
+  lang?: LanguageId,
+): { leveledUp: boolean; newLevel: number; language: LanguageId } {
+  const targetLang = lang ?? profile.activeLanguage ?? 'en';
+  const lp = getActiveLanguageProgress(profile, targetLang);
+  lp.xp += Math.max(0, Math.round(amount));
   let leveledUp = false;
-  while (profile.xp >= 100) {
-    profile.xp -= 100;
-    profile.level += 1;
+  while (lp.xp >= 100) {
+    lp.xp -= 100;
+    lp.level += 1;
     leveledUp = true;
   }
-  return { leveledUp, newLevel: profile.level };
+  if (targetLang === profile.activeLanguage) {
+    syncActiveLanguageMirror(profile);
+  }
+  profile.updatedAt = Date.now();
+  return { leveledUp, newLevel: lp.level, language: targetLang };
+}
+
+export function completeBeginnerLesson(
+  profile: TrainerProfile,
+  lang: LanguageId,
+  lessonId: string,
+  totalLessonsInLang: number,
+  xpReward: number,
+  coinReward: number,
+  masteredItemIds: readonly string[] = [],
+): {
+  firstClear: boolean;
+  xpEarned: number;
+  coinsEarned: number;
+  leveledUp: boolean;
+  graduatedNow: boolean;
+} {
+  const lp = getActiveLanguageProgress(profile, lang);
+  const firstClear = !lp.beginnerHall.completedLessonIds.includes(lessonId);
+  if (firstClear) {
+    lp.beginnerHall.completedLessonIds.push(lessonId);
+  }
+
+  const masteredSet = new Set(lp.beginnerHall.masteredItemIds);
+  for (const id of masteredItemIds) masteredSet.add(id);
+  lp.beginnerHall.masteredItemIds = Array.from(masteredSet);
+
+  const wasGraduated = lp.beginnerHall.graduated;
+  if (lp.beginnerHall.completedLessonIds.length >= totalLessonsInLang) {
+    lp.beginnerHall.graduated = true;
+  }
+  const graduatedNow = !wasGraduated && lp.beginnerHall.graduated;
+
+  const xpEarned = firstClear ? xpReward : Math.min(8, Math.round(xpReward * 0.25));
+  const coinsEarned = firstClear ? coinReward + (graduatedNow ? 30 : 0) : 5;
+
+  profile.coins += coinsEarned;
+  const xpRes = grantXp(profile, xpEarned, lang);
+  profile.updatedAt = Date.now();
+
+  return {
+    firstClear,
+    xpEarned,
+    coinsEarned,
+    leveledUp: xpRes.leveledUp,
+    graduatedNow,
+  };
 }
 
 export function getTrainingCost(currentStatLevel: number): number {
@@ -322,6 +550,8 @@ export function claimDailyQuest(
 }
 
 export function toPublicSummary(profile: TrainerProfile): PublicTrainerSummary {
+  migrateTrainerProfile(profile);
+  const lp = getActiveLanguageProgress(profile);
   const capturedEntries = Object.entries(profile.capturedPokemons).filter(
     ([, count]) => count > 0,
   );
@@ -333,13 +563,20 @@ export function toPublicSummary(profile: TrainerProfile): PublicTrainerSummary {
   return {
     uid: profile.uid,
     username: profile.username,
-    level: profile.level,
-    xp: profile.xp,
+    activeLanguage: profile.activeLanguage,
+    languageLevels: {
+      en: profile.languageProgress.en.level,
+      ja: profile.languageProgress.ja.level,
+      it: profile.languageProgress.it.level,
+      de: profile.languageProgress.de.level,
+    },
+    level: lp.level,
+    xp: lp.xp,
     pvpWins: profile.pvpWins,
     pvpLosses: profile.pvpLosses,
     capturedUnique,
     capturedTotal,
-    badgesCount: profile.badges.length,
+    badgesCount: lp.badges.length,
     acePokemonId: aceId,
     aceTraining,
     updatedAt: profile.updatedAt,

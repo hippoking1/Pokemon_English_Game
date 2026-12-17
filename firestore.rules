@@ -2,23 +2,41 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
-    // 訓練家私人存檔：僅本人可讀寫
-    match /trainers/{uid} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+    function isValidLanguage(lang) {
+      return lang in ['en', 'ja', 'it', 'de'];
+    }
 
-      // 訓練家個人自訂題庫包：僅本人可讀寫
+    // 訓練家私人存檔（含四語獨立 languageProgress 進度槽）：僅本人可讀寫
+    match /trainers/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && (!('activeLanguage' in request.resource.data)
+          || isValidLanguage(request.resource.data.activeLanguage));
+      allow delete: if request.auth != null && request.auth.uid == uid;
+
+      // 訓練家個人自訂題庫包（支援多語言 language 標籤）：僅本人可讀寫
       match /customPacks/{packId} {
-        allow read, write: if request.auth != null && request.auth.uid == uid;
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow create, update: if request.auth != null
+          && request.auth.uid == uid
+          && (!('language' in request.resource.data)
+            || isValidLanguage(request.resource.data.language));
+        allow delete: if request.auth != null && request.auth.uid == uid;
       }
     }
 
-    // 公開競技場與排行榜快照：所有登入訓練家可讀，僅本人可寫，且禁止包含敏感欄位
+    // 公開競技場與排行榜快照（含各語獨立等級 languageLevels）：所有登入訓練家可讀，僅本人可寫，禁止包含敏感或私人欄位
     match /publicProfiles/{uid} {
       allow read: if request.auth != null;
       allow create, update: if request.auth != null
         && request.auth.uid == uid
         && !('password' in request.resource.data)
-        && !('Password' in request.resource.data);
+        && !('Password' in request.resource.data)
+        && !('masteryMap' in request.resource.data)
+        && !('languageProgress' in request.resource.data)
+        && (!('activeLanguage' in request.resource.data)
+          || isValidLanguage(request.resource.data.activeLanguage));
       allow delete: if request.auth != null && request.auth.uid == uid;
     }
 

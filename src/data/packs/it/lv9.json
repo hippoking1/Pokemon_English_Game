@@ -1,0 +1,1990 @@
+{
+  "id": "builtin-it-lv9",
+  "language": "it",
+  "name": "義語 CILS C1 基礎（Lv.9）",
+  "description": "CILS C1 基礎高階字彙：學術寫作、修辭論述、法律政治與抽象思辨概念",
+  "levelTier": 9,
+  "entries": [
+    {
+      "id": "it-lv9-001",
+      "word": "metodologia",
+      "phonetic": "/me.to.do.loˈdʒi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "方法論；研究方法",
+      "answer": "方法論",
+      "example": "Il capitolo iniziale illustra la metodologia adottata nella ricerca.",
+      "exampleTranslation": "開頭章節說明了本研究採用的方法論。",
+      "distractors": [
+        "結論",
+        "附錄",
+        "致謝"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-002",
+      "word": "bibliografia",
+      "phonetic": "/bi.bljo.ɡraˈfi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "參考書目；文獻目錄",
+      "answer": "參考書目",
+      "example": "La tesi di dottorato include una bibliografia aggiornata e completa.",
+      "exampleTranslation": "這篇博士論文附有一份最新且完整的參考書目。",
+      "distractors": [
+        "摘要",
+        "目錄頁",
+        "前言"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-003",
+      "word": "citazione",
+      "phonetic": "/tʃi.tatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "引文；引用；傳票",
+      "answer": "引文引用",
+      "example": "Ogni citazione diretta deve riportare con precisione il numero di pagina.",
+      "exampleTranslation": "每一段直接引文都必須準確標註頁碼。",
+      "distractors": [
+        "改寫",
+        "抄襲",
+        "略稱"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-004",
+      "word": "paradigma",
+      "phonetic": "/pa.raˈdiɡ.ma/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "典範；範式",
+      "answer": "典範範式",
+      "example": "La scoperta ha imposto un nuovo paradigma nelle scienze cognitive.",
+      "exampleTranslation": "這項發現在認知科學領域樹立了新的典範。",
+      "distractors": [
+        "例外",
+        "特例",
+        "插曲"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-005",
+      "word": "correlazione",
+      "phonetic": "/kor.re.latˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "相關性；關聯",
+      "answer": "相關性",
+      "example": "Gli studiosi ricordano che la correlazione non implica automaticamente causalità.",
+      "exampleTranslation": "學者提醒，相關性並不自動代表因果關係。",
+      "distractors": [
+        "排斥性",
+        "獨立性",
+        "隨機性"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-006",
+      "word": "disamina",
+      "phonetic": "/diˈza.mi.na/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "詳盡剖析；仔細審查",
+      "answer": "詳盡剖析",
+      "example": "Il giurista ha compiuto una lucida disamina delle fonti storiche.",
+      "exampleTranslation": "這位法學家對歷史文獻進行了透徹的詳盡剖析。",
+      "distractors": [
+        "概覽",
+        "略讀",
+        "猜測"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-007",
+      "word": "saggio",
+      "phonetic": "/ˈsad.dʒo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "論著；學術專論",
+      "answer": "學術專論",
+      "example": "Il professore ha pubblicato un saggio critico sull'economia europea.",
+      "exampleTranslation": "這位教授發表了一篇關於歐洲經濟的評論專論。",
+      "distractors": [
+        "童話",
+        "劇本",
+        "詩集"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-008",
+      "word": "monografia",
+      "phonetic": "/mo.no.ɡraˈfi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "專著；專題著作",
+      "answer": "專著",
+      "example": "Questa monografia analizza l'evoluzione del diritto marittimo medievale.",
+      "exampleTranslation": "這部專著分析了中世紀海商法的演變。",
+      "distractors": [
+        "百科全書",
+        "字典",
+        "期刊"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-009",
+      "word": "postulato",
+      "phonetic": "/po.stuˈla.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "公設；基本假定",
+      "answer": "基本假定",
+      "example": "L'intera teoria geometrica poggia su un postulato fondamentale.",
+      "exampleTranslation": "整套幾何理論建立在一個基本公設之上。",
+      "distractors": [
+        "推論",
+        "反證",
+        "疑問"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-010",
+      "word": "empirico",
+      "phonetic": "/emˈpi.ri.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "實證的；經驗的",
+      "answer": "實證的",
+      "example": "Il modello teorico va verificato mediante un riscontro empirico.",
+      "exampleTranslation": "這套理論模型必須透過實證檢驗來核實。",
+      "distractors": [
+        "臆測的",
+        "神話的",
+        "純想像的"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-011",
+      "word": "epistemologia",
+      "phonetic": "/e.pi.ste.mo.loˈdʒi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "認識論；知識論",
+      "answer": "認識論",
+      "example": "L'epistemologia indaga i criteri di validità della conoscenza scientifica.",
+      "exampleTranslation": "認識論探討科學知識有效性的判斷準則。",
+      "distractors": [
+        "語源學",
+        "考古學",
+        "心理學"
+      ],
+      "tags": [
+        "academic",
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-012",
+      "word": "confutazione",
+      "phonetic": "/koɱ.fu.tatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "反駁；證偽",
+      "answer": "反駁證偽",
+      "example": "La confutazione della vecchia ipotesi ha aperto nuove linee di studio.",
+      "exampleTranslation": "對舊假說的證偽開啟了新的研究方向。",
+      "distractors": [
+        "證實",
+        "複述",
+        "預設"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-013",
+      "word": "attendibilità",
+      "phonetic": "/at.ten.di.bi.liˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "信度；可靠度",
+      "answer": "可靠度信度",
+      "example": "La revisione tra pari garantisce l'attendibilità degli articoli pubblicati.",
+      "exampleTranslation": "同儕審查確保已發表論文的可靠度。",
+      "distractors": [
+        "爭議度",
+        "知名度",
+        "閱讀率"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-014",
+      "word": "campionamento",
+      "phonetic": "/kam.pjo.naˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "抽樣",
+      "answer": "抽樣",
+      "example": "Un campionamento rappresentativo evita distorsioni nell'indagine sociologica.",
+      "exampleTranslation": "具代表性的抽樣能避免社會學調查中的偏差。",
+      "distractors": [
+        "普查",
+        "歸檔",
+        "編碼"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-015",
+      "word": "variabile",
+      "phonetic": "/vaˈrja.bi.le/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "變數；變項",
+      "answer": "變數",
+      "example": "Nell'esperimento bisogna isolare ogni variabile esterna.",
+      "exampleTranslation": "在實驗中必須將每一個外部變數隔離出來。",
+      "distractors": [
+        "常數",
+        "公式",
+        "圖表"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-016",
+      "word": "inferenza",
+      "phonetic": "/iɱ.feˈrɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "推論；演繹推理",
+      "answer": "推論",
+      "example": "Questa inferenza statistica si basa su dieci anni di osservazioni.",
+      "exampleTranslation": "這項統計推論建立在十年的觀察資料之上。",
+      "distractors": [
+        "直覺",
+        "複寫",
+        "觀察"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-017",
+      "word": "formulare",
+      "phonetic": "/for.muˈla.re/",
+      "partOfSpeech": "v.",
+      "translation": "闡述；擬定（假說／條文）",
+      "answer": "擬定闡述",
+      "example": "Prima di raccogliere i dati occorre formulare domande di ricerca chiare.",
+      "exampleTranslation": "在蒐集資料前，必須先擬定明確的研究問題。",
+      "distractors": [
+        "廢除",
+        "忘卻",
+        "打斷"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-018",
+      "word": "corroborare",
+      "phonetic": "/kor.ro.boˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "佐證；強化證實",
+      "answer": "佐證強化",
+      "example": "I reperti archeologici sembrano corroborare la testimonianza scritta.",
+      "exampleTranslation": "考古文物似乎佐證了書面文獻的記載。",
+      "distractors": [
+        "削弱",
+        "推翻",
+        "否定"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-019",
+      "word": "postulare",
+      "phonetic": "/po.stuˈla.re/",
+      "partOfSpeech": "v.",
+      "translation": "假定；預設前提",
+      "answer": "假定預設",
+      "example": "Non possiamo postulare una relazione causale senza verifiche rigorose.",
+      "exampleTranslation": "沒有嚴謹查證，我們不能預設存在因果關係。",
+      "distractors": [
+        "否認",
+        "刪除",
+        "實測"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-020",
+      "word": "delineare",
+      "phonetic": "/de.li.neˈa.re/",
+      "partOfSpeech": "v.",
+      "translation": "勾勒；概述輪廓",
+      "answer": "勾勒概述",
+      "example": "L'introduzione intende delineare il quadro storico del fenomeno.",
+      "exampleTranslation": "緒論旨在勾勒該現象的歷史框架。",
+      "distractors": [
+        "模糊",
+        "抹去",
+        "拆散"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-021",
+      "word": "circoscrivere",
+      "phonetic": "/tʃir.koˈskri.ve.re/",
+      "partOfSpeech": "v.",
+      "translation": "界定範圍；限縮",
+      "answer": "界定限縮",
+      "example": "È necessario circoscrivere l'ambito dell'indagine per renderla gestibile.",
+      "exampleTranslation": "有必要界定調查範圍以使其易於掌握。",
+      "distractors": [
+        "無限擴大",
+        "混為一談",
+        "任意延伸"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-022",
+      "word": "esplicitare",
+      "phonetic": "/e.spli.tʃiˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "明確闡明；明示",
+      "answer": "明確闡明",
+      "example": "L'autore dovrebbe esplicitare i criteri con cui ha selezionato i casi.",
+      "exampleTranslation": "作者應該明確闡明他篩選案例的標準。",
+      "distractors": [
+        "隱晦帶過",
+        "刻意留白",
+        "隻字未提"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-023",
+      "word": "discernere",
+      "phonetic": "/diʃˈʃɛr.ne.re/",
+      "partOfSpeech": "v.",
+      "translation": "辨別；明辨區分",
+      "answer": "明辨區分",
+      "example": "Lo spirito critico aiuta a discernere i fatti dalle opinioni interessate.",
+      "exampleTranslation": "批判性思維有助於明辨事實與別有用心的意見。",
+      "distractors": [
+        "混淆",
+        "盲從",
+        "合併"
+      ],
+      "tags": [
+        "academic",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-024",
+      "word": "sistematico",
+      "phonetic": "/si.steˈma.ti.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "系統性的；有條理的",
+      "answer": "系統性的",
+      "example": "Il comitato ha avviato un monitoraggio sistematico della qualità idrica.",
+      "exampleTranslation": "委員會已啟動針對水質的系統性監測。",
+      "distractors": [
+        "零散的",
+        "偶發的",
+        "隨興的"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-025",
+      "word": "rigoroso",
+      "phonetic": "/ri.ɡoˈro.zo/",
+      "partOfSpeech": "adj.",
+      "translation": "嚴謹的；嚴格的",
+      "answer": "嚴謹的",
+      "example": "La ricerca clinica richiede un protocollo rigoroso e trasparente.",
+      "exampleTranslation": "臨床研究需要一套嚴謹且透明的規範。",
+      "distractors": [
+        "寬鬆的",
+        "隨意的",
+        "粗略的"
+      ],
+      "tags": [
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-026",
+      "word": "retorica",
+      "phonetic": "/reˈtɔ.ri.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "修辭學；浮誇言詞",
+      "answer": "修辭",
+      "example": "Il discorso si concentra sui dati concreti, lontano da ogni vuota retorica.",
+      "exampleTranslation": "這場演說聚焦於具體數據，遠離任何空洞修辭。",
+      "distractors": [
+        "邏輯",
+        "語音",
+        "詞源"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-027",
+      "word": "eloquenza",
+      "phonetic": "/e.loˈkwɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "雄辯；流利口才",
+      "answer": "雄辯口才",
+      "example": "L'avvocata ha conquistato la giuria grazie alla sua pacata eloquenza.",
+      "exampleTranslation": "這位女律師憑藉沉穩的雄辯口才贏得了陪審團認同。",
+      "distractors": [
+        "沉默",
+        "結巴",
+        "冷漠"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-028",
+      "word": "persuasione",
+      "phonetic": "/per.swaˈzjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "說服力；勸說",
+      "answer": "說服力",
+      "example": "Nella negoziazione la persuasione funziona meglio dell'imposizione.",
+      "exampleTranslation": "在談判中，說服比強制壓迫更有效。",
+      "distractors": [
+        "脅迫",
+        "命令",
+        "順從"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-029",
+      "word": "metafora",
+      "phonetic": "/meˈta.fo.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "隱喻；暗喻",
+      "answer": "隱喻",
+      "example": "Lo scrittore usa la metafora del labirinto per descrivere la burocrazia.",
+      "exampleTranslation": "作家用迷宮的隱喻來描寫官僚體制。",
+      "distractors": [
+        "統計",
+        "引述",
+        "直譯"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-030",
+      "word": "analogia",
+      "phonetic": "/a.na.loˈdʒi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "類比；相似點",
+      "answer": "類比",
+      "example": "Il docente spiega il circuito elettrico mediante un'analogia idraulica.",
+      "exampleTranslation": "老師透過水力系統的類比來解釋電路。",
+      "distractors": [
+        "對立",
+        "反證",
+        "區隔"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-031",
+      "word": "ironia",
+      "phonetic": "/i.roˈni.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "反諷；諷刺",
+      "answer": "反諷",
+      "example": "La giornalista commenta la vicenda con sottile ironia.",
+      "exampleTranslation": "這位記者以細膩的反諷口吻評論這起事件。",
+      "distractors": [
+        "讚頌",
+        "哀悼",
+        "恐嚇"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-032",
+      "word": "paradosso",
+      "phonetic": "/pa.raˈdɔs.so/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "悖論；似非而是的現象",
+      "answer": "悖論",
+      "example": "È un curioso paradosso che più informazioni generino talvolta più confusione.",
+      "exampleTranslation": "資訊越多有時反而造成更多困惑，真是個奇妙的悖論。",
+      "distractors": [
+        "共識",
+        "常識",
+        "定則"
+      ],
+      "tags": [
+        "rhetoric",
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-033",
+      "word": "digressione",
+      "phonetic": "/di.ɡresˈsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "離題；題外話",
+      "answer": "離題插話",
+      "example": "Dopo una breve digressione storica, il relatore è tornato al tema.",
+      "exampleTranslation": "在一段簡短的歷史題外話後，講者回到了正題。",
+      "distractors": [
+        "主旨",
+        "結論",
+        "大綱"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-034",
+      "word": "allusione",
+      "phonetic": "/al.luˈzjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "影射；典故暗示",
+      "answer": "暗示影射",
+      "example": "Nel discorso parlamentare c'era una chiara allusione alla riforma fiscale.",
+      "exampleTranslation": "在國會演說中明顯影射了稅制改革。",
+      "distractors": [
+        "明文",
+        "宣告",
+        "否認"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-035",
+      "word": "eufemismo",
+      "phonetic": "/eu.feˈmi.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "委婉語；婉辭",
+      "answer": "委婉語",
+      "example": "Definire la crisi un semplice rallentamento è un evidente eufemismo.",
+      "exampleTranslation": "把危機稱作單純的放緩顯然是種委婉說法。",
+      "distractors": [
+        "誇張語",
+        "髒話",
+        "術語"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-036",
+      "word": "iperbole",
+      "phonetic": "/iˈpɛr.bo.le/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "誇飾法；言過其實",
+      "answer": "誇飾法",
+      "example": "L'uso costante dell'iperbole toglie credibilità all'articolo.",
+      "exampleTranslation": "不斷使用誇飾法會削弱這篇文章的可信度。",
+      "distractors": [
+        "白描",
+        "簡寫",
+        "引註"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-037",
+      "word": "antitesi",
+      "phonetic": "/anˈti.te.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "對立面；對仗反襯",
+      "answer": "對立反襯",
+      "example": "La democrazia partecipativa rappresenta l'antitesi dell'autoritarismo.",
+      "exampleTranslation": "參與式民主代表了威權主義的對立面。",
+      "distractors": [
+        "同義詞",
+        "延伸版",
+        "前身"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-038",
+      "word": "sillogismo",
+      "phonetic": "/sil.loˈdʒi.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "三段論",
+      "answer": "三段論",
+      "example": "Aristotele codificò il sillogismo come strumento della logica formale.",
+      "exampleTranslation": "亞里斯多德將三段論系統化為形式邏輯的工具。",
+      "distractors": [
+        "寓言",
+        "格言",
+        "民謠"
+      ],
+      "tags": [
+        "rhetoric",
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-039",
+      "word": "sofisma",
+      "phonetic": "/soˈfi.zma/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "詭辯；似是而非的論證",
+      "answer": "詭辯",
+      "example": "Un attento ascoltatore smaschera facilmente quel sofisma giuridico.",
+      "exampleTranslation": "細心的聽眾很容易識破那套法律詭辯。",
+      "distractors": [
+        "真理",
+        "公理",
+        "證詞"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-040",
+      "word": "asserzione",
+      "phonetic": "/as.serˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "斷言；肯定陳述",
+      "answer": "斷言",
+      "example": "Ogni asserzione del rapporto è accompagnata da fonti verificabili.",
+      "exampleTranslation": "報告中的每一項斷言都附有可查證的來源。",
+      "distractors": [
+        "疑問",
+        "請求",
+        "道歉"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-041",
+      "word": "perorazione",
+      "phonetic": "/pe.ro.ratˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "懇切陳詞；演說結語",
+      "answer": "懇切結語",
+      "example": "La perorazione finale del difensore ha emozionato l'intera aula.",
+      "exampleTranslation": "辯護律師最後的懇切陳詞感動了全場法庭。",
+      "distractors": [
+        "開場白",
+        "休庭令",
+        "筆錄"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-042",
+      "word": "enfasi",
+      "phonetic": "/ˈɛɱ.fa.zi/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "強調；語氣加重",
+      "answer": "強調重視",
+      "example": "Il documento pone particolare enfasi sulla formazione continua.",
+      "exampleTranslation": "這份文件特別強調持續進修的重要性。",
+      "distractors": [
+        "輕描淡寫",
+        "忽略",
+        "沉默"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-043",
+      "word": "sfatare",
+      "phonetic": "/sfaˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "破除（迷思／偏見）",
+      "answer": "破除迷思",
+      "example": "Questo studio aiuta a sfatare numerosi pregiudizi sull'apprendimento adulto.",
+      "exampleTranslation": "這項研究有助於破除許多對成人學習的偏見。",
+      "distractors": [
+        "散播",
+        "強化",
+        "神化"
+      ],
+      "tags": [
+        "rhetoric",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-044",
+      "word": "argomentare",
+      "phonetic": "/ar.ɡo.menˈta.re/",
+      "partOfSpeech": "v.",
+      "translation": "論證；提出論據",
+      "answer": "論證闡述",
+      "example": "All'esame C1 bisogna saper argomentare posizioni complesse con chiarezza.",
+      "exampleTranslation": "在 C1 考試中必須能清楚論證複雜的立場。",
+      "distractors": [
+        "默背",
+        "抄寫",
+        "敷衍"
+      ],
+      "tags": [
+        "rhetoric",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-045",
+      "word": "ribadire",
+      "phonetic": "/ri.baˈdi.re/",
+      "partOfSpeech": "v.",
+      "translation": "重申；再次強調",
+      "answer": "重申",
+      "example": "Il ministro ha voluto ribadire l'impegno per la transizione ecologica.",
+      "exampleTranslation": "部長特此重申對生態轉型的承諾。",
+      "distractors": [
+        "撤回",
+        "改口",
+        "遺忘"
+      ],
+      "tags": [
+        "rhetoric",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-046",
+      "word": "smentire",
+      "phonetic": "/zmenˈti.re/",
+      "partOfSpeech": "v.",
+      "translation": "否認；闢謠；證偽",
+      "answer": "否認闢謠",
+      "example": "L'ufficio stampa ha dovuto smentire le indiscrezioni circolate ieri.",
+      "exampleTranslation": "新聞處不得不出面否認昨天流傳的小道消息。",
+      "distractors": [
+        "證實",
+        "附和",
+        "擴大"
+      ],
+      "tags": [
+        "rhetoric",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-047",
+      "word": "insinuare",
+      "phonetic": "/in.si.nuˈa.re/",
+      "partOfSpeech": "v.",
+      "translation": "影射；暗指",
+      "answer": "影射暗指",
+      "example": "Non è corretto insinuare dubbi senza presentare alcuna prova.",
+      "exampleTranslation": "不提出任何證據就影射懷疑是不妥的。",
+      "distractors": [
+        "明言",
+        "讚美",
+        "澄清"
+      ],
+      "tags": [
+        "rhetoric",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-048",
+      "word": "eludere",
+      "phonetic": "/eˈlu.de.re/",
+      "partOfSpeech": "v.",
+      "translation": "迴避；規避",
+      "answer": "迴避規避",
+      "example": "Il portavoce ha cercato di eludere la domanda più scomoda.",
+      "exampleTranslation": "發言人試圖迴避這個最棘手的提問。",
+      "distractors": [
+        "直面",
+        "詳答",
+        "坦承"
+      ],
+      "tags": [
+        "rhetoric",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-049",
+      "word": "incisività",
+      "phonetic": "/in.tʃi.zi.viˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "銳利度；精闢穿透力",
+      "answer": "精闢銳利度",
+      "example": "La sua prosa colpisce per l'incisività e l'assenza di ornamenti.",
+      "exampleTranslation": "他的散文以精闢銳利且不事雕琢令人印象深刻。",
+      "distractors": [
+        "拖沓",
+        "平庸",
+        "含糊"
+      ],
+      "tags": [
+        "rhetoric"
+      ]
+    },
+    {
+      "id": "it-lv9-050",
+      "word": "concisione",
+      "phonetic": "/kon.tʃiˈzjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "簡潔凝練",
+      "answer": "簡潔凝練",
+      "example": "Nella scrittura accademica la concisione aumenta la leggibilità.",
+      "exampleTranslation": "在學術寫作中，簡潔凝練能提升可讀性。",
+      "distractors": [
+        "冗長",
+        "重複",
+        "繁瑣"
+      ],
+      "tags": [
+        "rhetoric",
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-051",
+      "word": "giurisprudenza",
+      "phonetic": "/dʒu.ri.spruˈdɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "法學；判例法",
+      "answer": "法學判例",
+      "example": "La nuova giurisprudenza amplia la tutela dei lavoratori digitali.",
+      "exampleTranslation": "新判例擴大了對數位工作者的法律保障。",
+      "distractors": [
+        "經濟學",
+        "社會學",
+        "財政學"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-052",
+      "word": "legislazione",
+      "phonetic": "/le.dʒi.zlatˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "立法；法規體系",
+      "answer": "立法法規",
+      "example": "La legislazione ambientale europea stabilisce soglie sempre più severe.",
+      "exampleTranslation": "歐洲環保法規訂立了日益嚴格的標準門檻。",
+      "distractors": [
+        "輿論",
+        "風俗",
+        "倡議"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-053",
+      "word": "normativa",
+      "phonetic": "/nor.maˈti.va/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "法規條例；規範",
+      "answer": "法規條例",
+      "example": "Ogni impresa deve adeguarsi alla normativa sulla sicurezza informatica.",
+      "exampleTranslation": "每家企業都必須遵循資訊安全法規條例。",
+      "distractors": [
+        "指南",
+        "廣告",
+        "評論"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-054",
+      "word": "decreto",
+      "phonetic": "/deˈkre.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "法令；行政命令",
+      "answer": "法令政令",
+      "example": "Il governo ha emanato un decreto urgente per sostenere le aree colpite.",
+      "exampleTranslation": "政府頒布了一項緊急法令以支援受災地區。",
+      "distractors": [
+        "民調",
+        "社論",
+        "請願"
+      ],
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-055",
+      "word": "emendamento",
+      "phonetic": "/e.men.daˈmen.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "修正案",
+      "answer": "修正案",
+      "example": "La commissione ha approvato un emendamento per tutelare le start-up.",
+      "exampleTranslation": "委員會通過了一項保護新創企業的修正案。",
+      "distractors": [
+        "否決案",
+        "休會案",
+        "彈劾案"
+      ],
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-056",
+      "word": "sentenza",
+      "phonetic": "/senˈtɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "司法判決；格言",
+      "answer": "判決",
+      "example": "La corte ha emesso una sentenza definitiva dopo mesi di udienze.",
+      "exampleTranslation": "法院在歷經數月開庭後作出了最終判決。",
+      "distractors": [
+        "起訴",
+        "傳喚",
+        "調解"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-057",
+      "word": "ricorso",
+      "phonetic": "/riˈkor.so/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "申訴；行政救濟／上訴",
+      "answer": "申訴上訴",
+      "example": "L'associazione ha presentato un ricorso contro la decisione amministrativa.",
+      "exampleTranslation": "該協會對這項行政處分提出了申訴。",
+      "distractors": [
+        "認罪",
+        "和解",
+        "撤告"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-058",
+      "word": "appello",
+      "phonetic": "/apˈpɛl.lo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "上訴；公開呼籲",
+      "answer": "上訴呼籲",
+      "example": "La difesa ha annunciato il ricorso in appello entro trenta giorni.",
+      "exampleTranslation": "辯方宣布將在三十天內提起上訴。",
+      "distractors": [
+        "初審",
+        "宣誓",
+        "休庭"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-059",
+      "word": "imputato",
+      "phonetic": "/im.puˈta.to/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "刑事被告",
+      "answer": "被告",
+      "example": "Nel processo penale l'imputato gode della presunzione di innocenza.",
+      "exampleTranslation": "在刑事訴訟中，被告享有無罪推定原則的保障。",
+      "distractors": [
+        "原告",
+        "法官",
+        "證人"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-060",
+      "word": "querela",
+      "phonetic": "/kweˈrɛ.la/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "告訴；控告",
+      "answer": "告訴控告",
+      "example": "Ha sporto querela per diffamazione dopo la diffusione di notizie false.",
+      "exampleTranslation": "在假消息流傳後，他提出了誹謗告訴。",
+      "distractors": [
+        "道歉",
+        "辯護",
+        "赦免"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-061",
+      "word": "legittimità",
+      "phonetic": "/le.dʒit.ti.miˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "合法性；正當性",
+      "answer": "合法正當性",
+      "example": "La corte verifica la legittimità delle norme approvate dal parlamento.",
+      "exampleTranslation": "法院審查國會所通過法規的合憲合法性。",
+      "distractors": [
+        "非法性",
+        "隨意性",
+        "保密性"
+      ],
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-062",
+      "word": "clausola",
+      "phonetic": "/ˈklau.zo.la/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "條款；但書",
+      "answer": "條款",
+      "example": "Legga con attenzione ogni clausola prima di apporre la firma.",
+      "exampleTranslation": "簽署之前請仔細閱讀每一項條款。",
+      "distractors": [
+        "封面",
+        "印章",
+        "日期"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-063",
+      "word": "giurisdizione",
+      "phonetic": "/dʒu.ri.zditˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "司法管轄權",
+      "answer": "管轄權",
+      "example": "La controversia rientra nella giurisdizione del tribunale amministrativo.",
+      "exampleTranslation": "這起爭議屬於行政法院的管轄權範圍。",
+      "distractors": [
+        "財產權",
+        "著作權",
+        "投票權"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-064",
+      "word": "magistratura",
+      "phonetic": "/ma.dʒi.straˈtu.ra/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "司法體系；法官群體",
+      "answer": "司法機關",
+      "example": "L'indipendenza della magistratura tutela lo Stato di diritto.",
+      "exampleTranslation": "司法機關的獨立性保障了法治國家。",
+      "distractors": [
+        "行政部門",
+        "立法議會",
+        "媒體界"
+      ],
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-065",
+      "word": "costituzione",
+      "phonetic": "/ko.sti.tutˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "憲法；構成",
+      "answer": "憲法",
+      "example": "La costituzione garantisce l'uguaglianza di tutti i cittadini davanti alla legge.",
+      "exampleTranslation": "憲法保障全體公民在法律之前一律平等。",
+      "distractors": [
+        "公約",
+        "章程",
+        "備忘錄"
+      ],
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-066",
+      "word": "promulgare",
+      "phonetic": "/pro.mulˈɡa.re/",
+      "partOfSpeech": "v.",
+      "translation": "正式頒布（法律）",
+      "answer": "頒布法律",
+      "example": "Spetta al Capo dello Stato promulgare le leggi approvate dalle Camere.",
+      "exampleTranslation": "國家元首負責頒布國會兩院通過的法律。",
+      "distractors": [
+        "廢止",
+        "違背",
+        "擱置"
+      ],
+      "tags": [
+        "law",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-067",
+      "word": "abrogare",
+      "phonetic": "/a.broˈɡa.re/",
+      "partOfSpeech": "v.",
+      "translation": "廢止（法令）",
+      "answer": "廢止法令",
+      "example": "Il referendum propone di abrogare una norma ritenuta ormai superata.",
+      "exampleTranslation": "這項公投提議廢止一條被認為已過時的法規。",
+      "distractors": [
+        "頒布",
+        "生效",
+        "延續"
+      ],
+      "tags": [
+        "law",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-068",
+      "word": "ratificare",
+      "phonetic": "/ra.ti.fiˈka.re/",
+      "partOfSpeech": "v.",
+      "translation": "批准（條約／協議）",
+      "answer": "批准條約",
+      "example": "Il parlamento dovrà ratificare l'accordo commerciale entro l'autunno.",
+      "exampleTranslation": "國會必須在秋季前批准這項貿易協定。",
+      "distractors": [
+        "撕毀",
+        "否決",
+        "延宕"
+      ],
+      "tags": [
+        "law",
+        "politics",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-069",
+      "word": "impugnare",
+      "phonetic": "/im.puɲˈɲa.re/",
+      "partOfSpeech": "v.",
+      "translation": "依法提起異議／上訴",
+      "answer": "提出上訴異議",
+      "example": "La regione ha deciso di impugnare il provvedimento davanti alla Corte.",
+      "exampleTranslation": "該大區決定向法院就這項措施提起法律異議。",
+      "distractors": [
+        "執行",
+        "默認",
+        "接受"
+      ],
+      "tags": [
+        "law",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-070",
+      "word": "ottemperare",
+      "phonetic": "/ot.tem.peˈra.re/",
+      "partOfSpeech": "v.",
+      "translation": "切實遵守履行（法令義務）",
+      "answer": "遵守履行",
+      "example": "Gli enti locali devono ottemperare alle direttive entro la scadenza.",
+      "exampleTranslation": "地方機關必須在期限前切實履行指令。",
+      "distractors": [
+        "違抗",
+        "推諉",
+        "撤銷"
+      ],
+      "tags": [
+        "law",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-071",
+      "word": "dirimere",
+      "phonetic": "/diˈri.me.re/",
+      "partOfSpeech": "v.",
+      "translation": "裁決解決（紛爭）",
+      "answer": "裁決紛爭",
+      "example": "Un arbitro neutrale è stato nominato per dirimere la controversia.",
+      "exampleTranslation": "一名中立仲裁員獲任命來裁決這起紛爭。",
+      "distractors": [
+        "挑起",
+        "惡化",
+        "擱置"
+      ],
+      "tags": [
+        "law",
+        "verb"
+      ]
+    },
+    {
+      "id": "it-lv9-072",
+      "word": "illecito",
+      "phonetic": "/ilˈle.tʃi.to/",
+      "partOfSpeech": "adj.",
+      "translation": "非法的；不法的",
+      "answer": "非法的",
+      "example": "La polizia finanziaria ha bloccato un traffico illecito di rifiuti.",
+      "exampleTranslation": "財經警察攔截了一起非法廢棄物交易。",
+      "distractors": [
+        "合法的",
+        "正當的",
+        "公開的"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-073",
+      "word": "vincolante",
+      "phonetic": "/viŋ.koˈlan.te/",
+      "partOfSpeech": "adj.",
+      "translation": "具法律約束力的",
+      "answer": "具約束力的",
+      "example": "Il parere della commissione non è soltanto consultivo, ma vincolante.",
+      "exampleTranslation": "委員會的意見不僅具諮詢性質，更具有約束力。",
+      "distractors": [
+        "自願的",
+        "任意的",
+        "無效的"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-074",
+      "word": "imparziale",
+      "phonetic": "/im.parˈtsja.le/",
+      "partOfSpeech": "adj.",
+      "translation": "公正無偏的；不偏不倚的",
+      "answer": "公正無偏的",
+      "example": "Ogni processo richiede un giudice indipendente e imparziale.",
+      "exampleTranslation": "每一場審判都需要獨立且公正無偏的法官。",
+      "distractors": [
+        "偏袒的",
+        "徇私的",
+        "草率的"
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-075",
+      "word": "costituzionale",
+      "phonetic": "/ko.sti.tut.tsjoˈna.le/",
+      "partOfSpeech": "adj.",
+      "translation": "憲法的；合憲的",
+      "answer": "合憲的",
+      "example": "Il diritto alla salute è un principio costituzionale fondamentale.",
+      "exampleTranslation": "健康權是一項根本的憲法原則。",
+      "distractors": [
+        "違憲的",
+        "私約的",
+        "臨時的"
+      ],
+      "tags": [
+        "law",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-076",
+      "word": "etica",
+      "phonetic": "/ˈɛ.ti.ka/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "倫理學；職業道德",
+      "answer": "倫理道德",
+      "example": "Lo sviluppo dell'intelligenza artificiale solleva grandi sfide di etica.",
+      "exampleTranslation": "人工智慧的發展帶來了重大的倫理挑戰。",
+      "distractors": [
+        "美學",
+        "邏輯",
+        "修辭"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-077",
+      "word": "egemonia",
+      "phonetic": "/e.dʒe.moˈni.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "霸權；主導權",
+      "answer": "霸權主導",
+      "example": "Gramsci analizzò il ruolo dell'egemonia culturale nella società moderna.",
+      "exampleTranslation": "葛蘭西分析了文化霸權在現代社會中的角色。",
+      "distractors": [
+        "弱勢",
+        "均權",
+        "邊緣化"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-078",
+      "word": "dicotomia",
+      "phonetic": "/di.ko.toˈmi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "二分法；兩極對立",
+      "answer": "二分法",
+      "example": "La realtà sociale è troppo sfumata per una rigida dicotomia.",
+      "exampleTranslation": "社會現實過於細緻複雜，無法套用僵化的二分法。",
+      "distractors": [
+        "融合",
+        "漸層",
+        "多元性"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-079",
+      "word": "ambivalenza",
+      "phonetic": "/am.bi.vaˈlɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "矛盾雙重性；愛恨交織",
+      "answer": "雙重矛盾性",
+      "example": "Il romanzo esplora l'ambivalenza del progresso tecnologico.",
+      "exampleTranslation": "這部小說探討了科技進步的雙重矛盾性。",
+      "distractors": [
+        "單純性",
+        "確定性",
+        "一致性"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-080",
+      "word": "autonomia",
+      "phonetic": "/au.to.noˈmi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "自主性；自治權",
+      "answer": "自主自治",
+      "example": "L'università difende la propria autonomia nella ricerca scientifica.",
+      "exampleTranslation": "大學捍衛自身在科學研究上的自主權。",
+      "distractors": [
+        "從屬",
+        "依賴",
+        "受控"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-081",
+      "word": "alterità",
+      "phonetic": "/al.te.riˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "他者性；異質差異",
+      "answer": "他者性",
+      "example": "L'incontro con l'alterità arricchisce la comprensione della propria identità.",
+      "exampleTranslation": "與他者性的相遇豐富了我們對自身認同的理解。",
+      "distractors": [
+        "同質性",
+        "封閉性",
+        "重複性"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-082",
+      "word": "coesione",
+      "phonetic": "/ko.eˈzjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "凝聚力；緊密結合",
+      "answer": "凝聚力",
+      "example": "I fondi europei mirano a rafforzare la coesione economica tra le regioni.",
+      "exampleTranslation": "歐盟基金旨在強化各地區之間的經濟凝聚力。",
+      "distractors": [
+        "分裂",
+        "疏離",
+        "瓦解"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-083",
+      "word": "resilienza",
+      "phonetic": "/re.ziˈljɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "韌性；抗壓復原力",
+      "answer": "韌性復原力",
+      "example": "La comunità ha dimostrato una straordinaria resilienza dopo la crisi.",
+      "exampleTranslation": "這個社區在危機過後展現了非凡的韌性。",
+      "distractors": [
+        "脆弱",
+        "崩潰",
+        "退縮"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-084",
+      "word": "equità",
+      "phonetic": "/e.kwiˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "公平；衡平正義",
+      "answer": "公平正義",
+      "example": "Una politica fiscale moderna deve coniugare efficienza ed equità.",
+      "exampleTranslation": "現代財政政策必須兼顧效率與公平。",
+      "distractors": [
+        "偏私",
+        "特權",
+        "不均"
+      ],
+      "tags": [
+        "abstract",
+        "law"
+      ]
+    },
+    {
+      "id": "it-lv9-085",
+      "word": "legittimazione",
+      "phonetic": "/le.dʒit.ti.matˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "正當化；獲得合法認可",
+      "answer": "正當化認可",
+      "example": "Il voto popolare conferisce piena legittimazione alle istituzioni democratiche.",
+      "exampleTranslation": "人民投票賦予民主機構充分的正當性認可。",
+      "distractors": [
+        "否定",
+        "剝奪",
+        "質疑"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-086",
+      "word": "alienazione",
+      "phonetic": "/a.lje.natˈtsjo.ne/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "異化；疏離感",
+      "answer": "疏離異化",
+      "example": "Molti sociologi studiano il senso di alienazione nelle grandi metropoli.",
+      "exampleTranslation": "許多社會學家研究大都會中的疏離感。",
+      "distractors": [
+        "歸屬感",
+        "親密感",
+        "認同感"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-087",
+      "word": "determinismo",
+      "phonetic": "/de.ter.miˈni.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "決定論",
+      "answer": "決定論",
+      "example": "La filosofia moderna critica ogni forma di rigido determinismo biologico.",
+      "exampleTranslation": "現代哲學批判任何僵化的生物決定論。",
+      "distractors": [
+        "自由意志",
+        "隨機論",
+        "虛無主義"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-088",
+      "word": "relativismo",
+      "phonetic": "/re.la.tiˈvi.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "相對主義",
+      "answer": "相對主義",
+      "example": "Il dibattito filosofico contrappone spesso universalismo e relativismo.",
+      "exampleTranslation": "哲學辯論經常將普遍主義與相對主義相對照。",
+      "distractors": [
+        "絕對主義",
+        "教條主義",
+        "極權主義"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-089",
+      "word": "pluralismo",
+      "phonetic": "/plu.raˈli.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "多元主義",
+      "answer": "多元主義",
+      "example": "Il pluralismo informativo è una condizione essenziale della libertà civica.",
+      "exampleTranslation": "資訊多元主義是公民自由的必要條件。",
+      "distractors": [
+        "一言堂",
+        "單一化",
+        "壟斷"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-090",
+      "word": "pragmatismo",
+      "phonetic": "/praɡ.maˈti.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "il",
+      "translation": "實用主義；務實精神",
+      "answer": "實用主義",
+      "example": "Il negoziatore ha risolto lo stallo con notevole pragmatismo.",
+      "exampleTranslation": "談判代表以顯著的務實精神化解了僵局。",
+      "distractors": [
+        "理想主義",
+        "空想論",
+        "形式主義"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-091",
+      "word": "utopia",
+      "phonetic": "/u.toˈpi.a/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "烏托邦；理想境界",
+      "answer": "烏托邦",
+      "example": "Una città a emissioni zero non è più una semplice utopia.",
+      "exampleTranslation": "零排放城市不再只是單純的烏托邦。",
+      "distractors": [
+        "現實",
+        "災難",
+        "過往"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-092",
+      "word": "egualitarismo",
+      "phonetic": "/e.ɡwa.li.taˈri.zmo/",
+      "partOfSpeech": "n.",
+      "gender": "m",
+      "article": "l'",
+      "translation": "平等主義",
+      "answer": "平等主義",
+      "example": "Il movimento promuove l'egualitarismo nell'accesso all'istruzione superiore.",
+      "exampleTranslation": "這場運動倡導高等教育機會的平等主義。",
+      "distractors": [
+        "菁英主義",
+        "階級制",
+        "特權論"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    },
+    {
+      "id": "it-lv9-093",
+      "word": "trascendenza",
+      "phonetic": "/traʃ.ʃenˈdɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "超越性",
+      "answer": "超越性",
+      "example": "Il saggio esamina il concetto di trascendenza nella metafisica classica.",
+      "exampleTranslation": "這篇論文探討古典形上學中的超越性概念。",
+      "distractors": [
+        "世俗性",
+        "物質性",
+        "表象"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-094",
+      "word": "immanenza",
+      "phonetic": "/im.maˈnɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "l'",
+      "translation": "內在性",
+      "answer": "內在性",
+      "example": "Spinoza elaborò una rigorosa filosofia fondata sul principio di immanenza.",
+      "exampleTranslation": "史賓諾沙建構了一套以內在性原則為基礎的嚴謹哲學。",
+      "distractors": [
+        "外在性",
+        "偶然性",
+        "虛構性"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-095",
+      "word": "contingenza",
+      "phonetic": "/kon.tinˈdʒɛn.tsa/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "偶然性；突發情勢",
+      "answer": "偶然情勢",
+      "example": "La strategia deve saper adattarsi a ogni contingenza storica.",
+      "exampleTranslation": "這套策略必須能適應各種歷史突發情勢。",
+      "distractors": [
+        "必然性",
+        "永恆性",
+        "常規"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-096",
+      "word": "causalità",
+      "phonetic": "/kau.za.liˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "因果關係",
+      "answer": "因果關係",
+      "example": "Dimostrare un nesso diretto di causalità è il cuore dell'indagine.",
+      "exampleTranslation": "證明直接的因果關係是這項調查的核心。",
+      "distractors": [
+        "巧合",
+        "並列",
+        "無關"
+      ],
+      "tags": [
+        "abstract",
+        "academic"
+      ]
+    },
+    {
+      "id": "it-lv9-097",
+      "word": "complessità",
+      "phonetic": "/kom.ples.siˈta/",
+      "partOfSpeech": "n.",
+      "gender": "f",
+      "article": "la",
+      "translation": "複雜性",
+      "answer": "複雜性",
+      "example": "Le sfide climatiche vanno affrontate riconoscendone la piena complessità.",
+      "exampleTranslation": "必須正視氣候挑戰的完整複雜性來加以應對。",
+      "distractors": [
+        "單純化",
+        "簡化",
+        "平庸"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-098",
+      "word": "intrinseco",
+      "phonetic": "/inˈtrin.se.ko/",
+      "partOfSpeech": "adj.",
+      "translation": "內在固有的；本質的",
+      "answer": "內在固有的",
+      "example": "L'opera possiede un valore intrinseco indipendente dalle mode.",
+      "exampleTranslation": "這件作品擁有不受潮流左右的內在固有價值。",
+      "distractors": [
+        "外加的",
+        "表面的",
+        "附帶的"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-099",
+      "word": "ineludibile",
+      "phonetic": "/i.ne.luˈdi.bi.le/",
+      "partOfSpeech": "adj.",
+      "translation": "無可迴避的；勢必面對的",
+      "answer": "無可迴避的",
+      "example": "La transizione energetica costituisce ormai un compito ineludibile.",
+      "exampleTranslation": "能源轉型如今已構成一項無可迴避的任務。",
+      "distractors": [
+        "可忽略的",
+        "可延後的",
+        "無關緊要的"
+      ],
+      "tags": [
+        "abstract"
+      ]
+    },
+    {
+      "id": "it-lv9-100",
+      "word": "trasversale",
+      "phonetic": "/tra.zverˈsa.le/",
+      "partOfSpeech": "adj.",
+      "translation": "跨領域的；橫向貫通的",
+      "answer": "跨領域的",
+      "example": "Il provvedimento ha raccolto un sostegno trasversale in parlamento.",
+      "exampleTranslation": "這項措施在國會中獲得了跨黨派的橫向支持。",
+      "distractors": [
+        "單邊的",
+        "狹隘的",
+        "孤立的"
+      ],
+      "tags": [
+        "abstract",
+        "politics"
+      ]
+    }
+  ]
+}

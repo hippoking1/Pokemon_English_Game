@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { BUILTIN_QUESTION_PACKS } from '../../data/packs';
 import { GRAMMAR_TEMPLATES } from '../../data/packs/grammar-templates';
+import { preloadLanguageResources } from '../../languages/registry';
 import {
   buildClozeRegex,
   generateNextQuestion,
@@ -9,7 +10,7 @@ import {
   updateWordMastery,
   validateQuestionPack,
 } from '../question-engine';
-import type { QuestionMode, QuestionPack, WordMastery } from '../../types/domain';
+import type { LanguageId, QuestionMode, QuestionPack, WordMastery } from '../../types/domain';
 
 describe('QuestionEngine', () => {
   it('generates valid structures across all 6 question modes without duplicate options', () => {
@@ -214,5 +215,47 @@ describe('QuestionEngine', () => {
     }
 
     expect(total).toBe(2044);
+  });
+
+  it('loads 1,000 unique exam words + grammar + beginner hall for ja, it, and de and generates valid questions', async () => {
+    const langs: LanguageId[] = ['ja', 'it', 'de'];
+
+    for (const lang of langs) {
+      const bundle = await preloadLanguageResources(lang);
+      expect(bundle.packs.length).toBe(10);
+      expect(bundle.grammarTemplates.length).toBeGreaterThanOrEqual(8);
+      expect(bundle.beginnerLessons.length).toBe(4);
+
+      const wordSet = new Set<string>();
+      for (const pack of bundle.packs) {
+        expect(pack.entries.length).toBe(100);
+        for (const entry of pack.entries) {
+          const key = entry.word.trim().toLowerCase();
+          expect(wordSet.has(key)).toBe(false);
+          wordSet.add(key);
+          expect(buildClozeRegex(entry.word, lang).test(entry.example)).toBe(true);
+        }
+      }
+      expect(wordSet.size).toBe(1000);
+
+      for (const mode of ['en-to-zh', 'zh-to-en', 'listening', 'spelling', 'cloze', 'grammar'] as QuestionMode[]) {
+        const q = generateNextQuestion({
+          language: lang,
+          builtinPacks: bundle.packs,
+          grammarTemplates: bundle.grammarTemplates,
+          levelTier: 4,
+          masteryMap: {},
+          customPacks: [],
+          preferredModes: [mode],
+        });
+        expect(q.language).toBe(lang);
+        expect(q.answer.length).toBeGreaterThan(0);
+        if (mode !== 'spelling') {
+          expect(q.options?.length).toBe(4);
+          expect(new Set(q.options).size).toBe(4);
+          expect(q.options).toContain(q.answer);
+        }
+      }
+    }
   });
 });
