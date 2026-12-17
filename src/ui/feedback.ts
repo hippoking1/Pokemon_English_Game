@@ -1,5 +1,6 @@
 import {
   ArrowLeft,
+  ArrowUpCircle,
   BookOpen,
   Bot,
   CheckCircle2,
@@ -27,9 +28,11 @@ import {
   RotateCcw,
   RotateCw,
   Save,
+  Share,
   Shield,
   ShoppingBag,
   SlidersHorizontal,
+  Smartphone,
   Sparkles,
   Sun,
   Swords,
@@ -45,6 +48,7 @@ import {
 
 const APP_ICONS = {
   ArrowLeft,
+  ArrowUpCircle,
   BookOpen,
   Bot,
   CheckCircle2,
@@ -72,9 +76,11 @@ const APP_ICONS = {
   RotateCcw,
   RotateCw,
   Save,
+  Share,
   Shield,
   ShoppingBag,
   SlidersHorizontal,
+  Smartphone,
   Sparkles,
   Sun,
   Swords,

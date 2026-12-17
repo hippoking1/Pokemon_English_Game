@@ -16,7 +16,8 @@ PokeEnglish v2.0 已由原 Google Apps Script（歸檔於 `legacy-gas/`）完整
 | `src/engine/progression-engine.ts` | 各語言完全獨立 XP／等級／難度／徽章／SRS 與入門殿堂進度、跨語共用圖鑑／金幣／能量、舊存檔自動遷移 |
 | `src/storage/` | 雙儲存層 Seam：`FirebaseAdapter`（Auth + Firestore 離線快取 + 防抖寫入）與 `LocalFallbackAdapter`（LocalStorage + SHA-256 + 內建模擬對手） |
 | `src/ui/animation-director.ts` & `move-vfx.ts` | GSAP 60fps 星球躍遷轉場、17 套專有招式 SVG 特效、招式宣言橫幅、延遲白條 HP、精靈球拋物線捕捉與進化演出 |
-| `src/ui/theme-manager.ts` | 基於 `<meta name="color-scheme">`、`data-lang` 與 CSS `light-dark()` 的亮／暗／四語星域主題 |
+| `src/ui/theme-manager.ts` | 基於 `<meta name="color-scheme">`、`theme-color`、`data-lang` 與 CSS `light-dark()` 的亮／暗／四語星域主題 |
+| `src/pwa/` & `public/manifest.webmanifest` | 跨裝置 PWA 安裝（手機／平板／電腦一鍵提示＋iOS/iPadOS/Safari 引導）、Network-First Service Worker、啟動優先版本檢查與自動更新機制 |
 | `src/audio/sound-engine.ts` | Web Audio 8-bit 音效與 17 套招式合成音效、四語 Web Speech API 與多語備援 MP3 發音 |
 | `src/ui/screens/` | Auth、Language Atlas（語言星系群島）、Beginner Hall（入門殿堂）、Hub、Battle、Pokedex、Arena、Shop、Studio、Settings |
 

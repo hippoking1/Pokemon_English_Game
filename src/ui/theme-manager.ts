@@ -18,6 +18,11 @@ export function applyTheme(pref: ThemePreference): void {
   if (meta) {
     meta.content = metaContent;
   }
+  const themeColorMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+  if (themeColorMeta) {
+    const effective = getEffectiveTheme(pref);
+    themeColorMeta.content = effective === 'dark' ? '#111318' : '#f7f4ee';
+  }
   try {
     localStorage.setItem(STORAGE_KEY, pref);
   } catch {

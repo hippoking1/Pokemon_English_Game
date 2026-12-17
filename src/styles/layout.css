@@ -1408,3 +1408,134 @@ dialog.poke-dialog::backdrop {
     display: none;
   }
 }
+
+/* ================= PWA Install & Update Banner ================= */
+
+.pwa-install-btn-hidden {
+  display: none !important;
+}
+
+.pwa-update-banner {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  background: var(--bg-surface);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border-strong));
+  padding: max(10px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px))
+    10px max(16px, env(safe-area-inset-left, 0px));
+  box-shadow: var(--shadow-md);
+}
+
+.pwa-update-banner-inner {
+  max-width: 1280px;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.pwa-update-banner-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+}
+
+.pwa-update-banner-text svg {
+  color: var(--accent-ink);
+}
+
+.pwa-update-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pwa-device-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.pwa-notice-warn {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--border-hairline));
+  background: var(--warn-soft);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+}
+
+.pwa-install-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pwa-install-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-raised);
+  border: 1px solid var(--border-hairline);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.pwa-install-steps li svg {
+  display: inline-block;
+  vertical-align: -3px;
+  margin-inline: 2px;
+}
+
+.pwa-step-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.pwa-status-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 560px) {
+  .pwa-status-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.pwa-status-item {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-raised);
+  border: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+@media (display-mode: standalone) {
+  body {
+    overscroll-behavior-y: none;
+  }
+}

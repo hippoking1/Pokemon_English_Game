@@ -1,4 +1,6 @@
 import { STARTER_IDS, TYPE_META, getPokemonById } from '../../data/pokemon';
+import { pwaManager } from '../../pwa/pwa-manager';
+import { triggerInstallFlow } from '../../pwa/pwa-ui';
 import type { DataRepository } from '../../storage/repository';
 import type { TrainerProfile } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
@@ -19,20 +21,33 @@ export function renderAuthScreen(
   const render = () => {
     const isDark = getEffectiveTheme() === 'dark';
     const isFirebase = repo.mode === 'firebase';
+    const pwaSnap = pwaManager.getSnapshot();
 
     root.innerHTML = `
       <main class="auth-layout">
         <div class="auth-shell">
           <section class="auth-hero">
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
               <div class="brand-mark">
                 <span class="brand-dot" aria-hidden="true"></span>
                 <span>PokeEnglish</span>
               </div>
-              <button type="button" id="btn-auth-theme" class="btn btn-sm" aria-label="切換亮暗主題">
-                ${iconMarkup(isDark ? 'sun' : 'moon')}
-                <span>${isDark ? '亮色模式' : '深色模式'}</span>
-              </button>
+              <div style="display:flex;align-items:center;gap:8px;">
+                ${
+                  pwaSnap.isStandalone
+                    ? ''
+                    : `
+                      <button type="button" id="btn-auth-install" class="btn btn-sm" aria-label="下載安裝 App">
+                        ${iconMarkup('download')}
+                        <span>安裝 App</span>
+                      </button>
+                    `
+                }
+                <button type="button" id="btn-auth-theme" class="btn btn-sm" aria-label="切換亮暗主題">
+                  ${iconMarkup(isDark ? 'sun' : 'moon')}
+                  <span>${isDark ? '亮色模式' : '深色模式'}</span>
+                </button>
+              </div>
             </div>
 
             <h1 class="auth-headline">收集圖鑑的同時，把英語變成實戰反應</h1>
@@ -52,13 +67,14 @@ export function renderAuthScreen(
                 .join('')}
             </div>
 
-            <div style="display:flex;align-items:center;gap:8px;font-size:0.8125rem;color:var(--text-muted);">
+            <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:0.8125rem;color:var(--text-muted);">
               <span class="sync-dot ${isFirebase ? '' : 'local'}"></span>
               <span>${
                 isFirebase
                   ? 'Firebase 雲端同步已啟用'
                   : '本機 Demo 模式（填入 .env Firebase 設定即啟用雲端同步）'
               }</span>
+              <span class="dex-stamp">v${escapeHtml(pwaSnap.currentVersion)}</span>
             </div>
           </section>
 
@@ -161,6 +177,10 @@ export function renderAuthScreen(
     refreshIcons(root);
     AnimationDirector.animateViewEnter(root.querySelector('.auth-card')!);
 
+    root.querySelector('#btn-auth-install')?.addEventListener('click', () => {
+      void triggerInstallFlow(pwaManager);
+    });
+
     root.querySelector('#btn-auth-theme')?.addEventListener('click', () => {
       toggleQuickTheme();
       render();
@@ -209,6 +229,7 @@ export function renderAuthScreen(
           mode === 'login' ? `歡迎回來，${profile.username}` : `訓練家 ${profile.username} 建立完成`,
           'ok',
         );
+        unsubscribePwa();
         onAuthenticated(profile);
       } catch (err) {
         const msg = err instanceof Error ? err.message : '驗證失敗，請重試。';
@@ -224,6 +245,7 @@ export function renderAuthScreen(
       try {
         const profile = await repo.loginWithGoogle(selectedStarter);
         showToast(`已登入：${profile.username}`, 'ok');
+        unsubscribePwa();
         onAuthenticated(profile);
       } catch (err) {
         const msg = err instanceof Error ? err.message : '登入失敗，請稍後再試。';
@@ -233,6 +255,14 @@ export function renderAuthScreen(
       }
     });
   };
+
+  const syncAuthInstallBtn = () => {
+    const btn = root.querySelector('#btn-auth-install');
+    if (btn) {
+      btn.classList.toggle('pwa-install-btn-hidden', pwaManager.getSnapshot().isStandalone);
+    }
+  };
+  const unsubscribePwa = pwaManager.subscribe(syncAuthInstallBtn);
 
   void repo.listLocalTrainerNames().then((names) => {
     recentNames = names;

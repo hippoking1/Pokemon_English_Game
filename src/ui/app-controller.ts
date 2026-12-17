@@ -9,6 +9,8 @@ import {
   getLanguageModule,
   preloadLanguageResources,
 } from '../languages/registry';
+import { pwaManager } from '../pwa/pwa-manager';
+import { triggerInstallFlow } from '../pwa/pwa-ui';
 import type { DataRepository } from '../storage/repository';
 import type { LanguageId, QuestionPack, TrainerProfile } from '../types/domain';
 import { AnimationDirector } from './animation-director';
@@ -53,6 +55,7 @@ export class AppController {
   private profile: TrainerProfile | null = null;
   private customPacks: QuestionPack[] = [];
   private unmountCurrentView: (() => void) | null = null;
+  private unsubscribeShellPwa: (() => void) | null = null;
 
   constructor(
     private readonly root: HTMLElement,
@@ -60,7 +63,21 @@ export class AppController {
   ) {}
 
   async start(): Promise<void> {
-    this.root.innerHTML = `<div class="auth-layout"><p style="color:var(--text-secondary);">正在初始化 PokeEnglish 多語星系…</p></div>`;
+    this.root.innerHTML = `<div class="auth-layout"><div style="display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;"><div class="brand-mark"><span class="brand-dot" aria-hidden="true"></span><span>PokeEnglish</span></div><p id="boot-status-text" style="color:var(--text-secondary);font-size:0.9rem;">正在優先確認最新版本…</p></div></div>`;
+    const statusEl = this.root.querySelector<HTMLElement>('#boot-status-text');
+
+    const updateResult = await pwaManager.checkAndApplyStartupUpdate({
+      onStatus: (msg) => {
+        if (statusEl) statusEl.textContent = msg;
+      },
+    });
+    if (updateResult === 'reloading') {
+      return;
+    }
+
+    if (statusEl) {
+      statusEl.textContent = '正在初始化 PokeEnglish 多語星系…';
+    }
     await this.repo.init();
     const uid = this.repo.getCurrentUid();
     if (uid) {
@@ -75,6 +92,8 @@ export class AppController {
 
   private showAuth(): void {
     this.cleanupActiveView();
+    this.unsubscribeShellPwa?.();
+    this.unsubscribeShellPwa = null;
     this.profile = null;
     this.customPacks = [];
     document.documentElement.dataset.lang = 'en';
@@ -244,6 +263,10 @@ export class AppController {
               <span class="sync-dot ${this.repo.mode === 'firebase' ? '' : 'local'}"></span>
               <span>${this.repo.mode === 'firebase' ? 'Firebase 雲端同步' : '本機 Demo 模式'}</span>
             </div>
+            <button type="button" id="btn-sidebar-install" class="sidebar-nav-btn">
+              ${iconMarkup('download')}
+              <span>安裝 App</span>
+            </button>
             <button type="button" id="btn-sidebar-logout" class="sidebar-nav-btn">
               ${iconMarkup('log-out')}
               <span>登出</span>
@@ -260,6 +283,9 @@ export class AppController {
             </button>
             <div class="mobile-topbar-metrics mono">
               <span id="mobile-coins">0 金幣</span>
+              <button type="button" id="btn-mobile-install" class="btn btn-sm" aria-label="下載安裝 App" title="安裝 App">
+                ${iconMarkup('download')}
+              </button>
               <button type="button" id="btn-mobile-arena" class="btn btn-sm" aria-label="競技場">
                 ${iconMarkup('swords')}
               </button>
@@ -323,9 +349,32 @@ export class AppController {
     this.root.querySelector('#btn-mobile-studio')?.addEventListener('click', () => {
       this.navigate('studio');
     });
+    this.root.querySelector('#btn-sidebar-install')?.addEventListener('click', () => {
+      void triggerInstallFlow(pwaManager);
+    });
+    this.root.querySelector('#btn-mobile-install')?.addEventListener('click', () => {
+      void triggerInstallFlow(pwaManager);
+    });
     this.root.querySelector('#btn-sidebar-logout')?.addEventListener('click', () => {
       void this.buildContext().logout();
     });
+
+    this.unsubscribeShellPwa?.();
+    this.syncShellInstallButtons();
+    this.unsubscribeShellPwa = pwaManager.subscribe(() => {
+      this.syncShellInstallButtons();
+    });
+  }
+
+  private syncShellInstallButtons(): void {
+    const snap = pwaManager.getSnapshot();
+    const hideInstall = snap.isStandalone;
+    this.root
+      .querySelector('#btn-sidebar-install')
+      ?.classList.toggle('pwa-install-btn-hidden', hideInstall);
+    this.root
+      .querySelector('#btn-mobile-install')
+      ?.classList.toggle('pwa-install-btn-hidden', hideInstall);
   }
 
   private updateThemeIcons(): void {
@@ -426,7 +475,7 @@ export class AppController {
         renderStudioScreen(outlet, ctx);
         break;
       case 'settings':
-        renderSettingsScreen(outlet, ctx);
+        this.unmountCurrentView = renderSettingsScreen(outlet, ctx);
         break;
       default:
         renderHubScreen(outlet, ctx);

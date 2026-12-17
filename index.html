@@ -7,17 +7,36 @@
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
     <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f4ee" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="PokeEnglish" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
     <script>
       try {
         var savedTheme = localStorage.getItem('pokeenglish_color_scheme');
         var meta = document.querySelector('meta[name="color-scheme"]');
+        var resolvedScheme =
+          savedTheme === 'dark' || savedTheme === 'light'
+            ? savedTheme
+            : savedTheme === 'system'
+              ? 'light dark'
+              : 'light';
         if (meta) {
-          meta.content =
-            savedTheme === 'dark' || savedTheme === 'light'
-              ? savedTheme
-              : savedTheme === 'system'
-                ? 'light dark'
-                : 'light';
+          meta.content = resolvedScheme;
+        }
+        var themeMeta = document.querySelector('meta[name="theme-color"]');
+        if (themeMeta) {
+          var isDark =
+            resolvedScheme === 'dark' ||
+            (resolvedScheme === 'light dark' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          themeMeta.content = isDark ? '#111318' : '#f7f4ee';
         }
       } catch (e) {}
     </script>

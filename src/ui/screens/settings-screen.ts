@@ -1,5 +1,11 @@
 import { SoundEngine } from '../../audio/sound-engine';
 import { getLanguageModule } from '../../languages/registry';
+import { pwaManager, type PwaSnapshot } from '../../pwa/pwa-manager';
+import {
+  formatPlatformLabel,
+  formatUpdateStatusLabel,
+  triggerInstallFlow,
+} from '../../pwa/pwa-ui';
 import type { LanguageId, ThemePreference } from '../../types/domain';
 import { AnimationDirector } from '../animation-director';
 import type { AppContext } from '../app-context';
@@ -13,7 +19,86 @@ const TTS_TEST_SAMPLE: Readonly<Record<LanguageId, string>> = {
   de: 'Hallo! Willkommen in der Sprachwelt.',
 };
 
-export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): void {
+function formatCheckedTime(iso: string | null): string {
+  if (!iso) return '尚未檢查';
+  try {
+    return new Date(iso).toLocaleTimeString('zh-TW', {
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+    });
+  } catch {
+    return iso;
+  }
+}
+
+function renderPwaCardHtml(snap: PwaSnapshot): string {
+  const isChecking = snap.updateStatus === 'checking' || snap.updateStatus === 'updating';
+  const hasUpdate = snap.updateStatus === 'update-available';
+
+  return `
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+      <h2 class="section-title" style="margin:0;">App 下載安裝與自動更新</h2>
+      <span class="dex-stamp">v${escapeHtml(snap.currentVersion)} · ${escapeHtml(snap.currentBuildId.slice(0, 14))}</span>
+    </div>
+
+    <div class="pwa-status-grid">
+      <div class="pwa-status-item">
+        <span class="field-label">目前裝置環境</span>
+        <div style="font-weight:500;font-size:0.9rem;">
+          ${escapeHtml(formatPlatformLabel(snap))} · ${snap.isStandalone ? '已安裝為獨立 App' : '網頁瀏覽模式'}
+        </div>
+      </div>
+      <div class="pwa-status-item">
+        <span class="field-label">版本檢查狀態（每次開啟優先確認）</span>
+        <div style="font-weight:500;font-size:0.9rem;color:${
+          hasUpdate ? 'var(--accent-ink)' : snap.updateStatus === 'up-to-date' ? 'var(--ok)' : 'var(--text-primary)'
+        };">
+          ${escapeHtml(formatUpdateStatusLabel(snap))}
+        </div>
+        <div class="mono" style="font-size:0.74rem;color:var(--text-muted);">
+          上次檢查：${escapeHtml(formatCheckedTime(snap.lastCheckedAt))}
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      ${
+        snap.isStandalone
+          ? `
+            <span class="btn btn-sm" style="pointer-events:none;color:var(--ok);border-color:var(--ok);">
+              ${iconMarkup('check-circle-2')}
+              <span>已安裝至本機裝置</span>
+            </span>
+          `
+          : `
+            <button type="button" id="btn-settings-install-app" class="btn btn-primary btn-sm">
+              ${iconMarkup('download')}
+              <span>下載並安裝至手機／平板／電腦</span>
+            </button>
+          `
+      }
+
+      ${
+        hasUpdate
+          ? `
+            <button type="button" id="btn-settings-apply-update" class="btn btn-primary btn-sm">
+              ${iconMarkup('arrow-up-circle')}
+              <span>立即套用最新版本</span>
+            </button>
+          `
+          : ''
+      }
+
+      <button type="button" id="btn-settings-check-update" class="btn btn-sm" ${isChecking ? 'disabled' : ''}>
+        ${iconMarkup('refresh-cw')}
+        <span>${isChecking ? '檢查中…' : '立即檢查最新版本'}</span>
+      </button>
+    </div>
+  `;
+}
+
+export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): () => void {
   const profile = ctx.getProfile();
   const activeLang = ctx.getActiveLanguage();
   const langMod = getLanguageModule(activeLang);
@@ -116,11 +201,49 @@ export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): v
           </button>
         </div>
       </section>
+
+      <section id="pwa-settings-card" class="card" style="display:flex;flex-direction:column;gap:14px;">
+        ${renderPwaCardHtml(pwaManager.getSnapshot())}
+      </section>
     </div>
   `;
 
   refreshIcons(container);
   AnimationDirector.animateViewEnter(container);
+
+  const bindPwaCardEvents = () => {
+    const pwaCard = container.querySelector('#pwa-settings-card');
+    if (!pwaCard) return;
+
+    pwaCard.querySelector('#btn-settings-install-app')?.addEventListener('click', () => {
+      void triggerInstallFlow(pwaManager);
+    });
+
+    pwaCard.querySelector('#btn-settings-apply-update')?.addEventListener('click', () => {
+      void pwaManager.applyUpdateAndReload();
+    });
+
+    pwaCard.querySelector('#btn-settings-check-update')?.addEventListener('click', async () => {
+      const status = await pwaManager.checkForUpdates();
+      if (status === 'up-to-date') {
+        showToast('目前已經是最新版本', 'ok');
+      } else if (status === 'update-available') {
+        showToast('發現新版本，可立即點擊套用更新', 'warn', 3600);
+      } else if (status === 'offline') {
+        showToast('目前無法連線檢查，請確認網路狀態', 'warn');
+      }
+    });
+  };
+
+  bindPwaCardEvents();
+
+  const unsubscribePwa = pwaManager.subscribe((snap) => {
+    const pwaCard = container.querySelector('#pwa-settings-card');
+    if (!pwaCard) return;
+    pwaCard.innerHTML = renderPwaCardHtml(snap);
+    refreshIcons(pwaCard);
+    bindPwaCardEvents();
+  });
 
   container.querySelectorAll<HTMLButtonElement>('[data-theme-pref]').forEach((btn) => {
     btn.addEventListener('click', async () => {
@@ -128,7 +251,7 @@ export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): v
       applyTheme(pref);
       profile.settings.theme = pref;
       await ctx.persistProfile(true);
-      renderSettingsScreen(container, ctx);
+      ctx.navigate('settings');
     });
   });
 
@@ -170,4 +293,8 @@ export function renderSettingsScreen(container: HTMLElement, ctx: AppContext): v
   container.querySelector('#btn-logout-settings')?.addEventListener('click', () => {
     void ctx.logout();
   });
+
+  return () => {
+    unsubscribePwa();
+  };
 }
