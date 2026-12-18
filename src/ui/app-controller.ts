@@ -46,7 +46,7 @@ const NAV_ITEMS: readonly NavItem[] = [
   { route: 'beginner', label: '入門殿堂', icon: 'graduation-cap', mobile: true },
   { route: 'pokedex', label: '圖鑑養成', icon: 'book-open', mobile: true },
   { route: 'arena', label: '競技場', icon: 'swords', mobile: false },
-  { route: 'shop', label: '商店', icon: 'shopping-bag', mobile: false },
+  { route: 'shop', label: '商店', icon: 'shopping-bag', mobile: true },
   { route: 'studio', label: '題庫工作坊', icon: 'layers', mobile: false },
   { route: 'settings', label: '設定', icon: 'sliders-horizontal', mobile: true },
 ];
@@ -282,17 +282,17 @@ export class AppController {
               <span id="mobile-username" style="font-size:0.86rem;font-weight:500;"></span>
             </button>
             <div class="mobile-topbar-metrics mono">
-              <span id="mobile-coins">0 金幣</span>
+              <button type="button" id="mobile-coins" class="mobile-coins-btn" data-nav-route="shop" aria-label="前往商店" title="前往商店">0 金幣</button>
               <button type="button" id="btn-mobile-install" class="btn btn-sm" aria-label="下載安裝 App" title="安裝 App">
                 ${iconMarkup('download')}
               </button>
-              <button type="button" id="btn-mobile-arena" class="btn btn-sm" aria-label="競技場">
+              <button type="button" id="btn-mobile-arena" class="btn btn-sm" data-nav-route="arena" aria-label="競技場" title="競技場">
                 ${iconMarkup('swords')}
               </button>
-              <button type="button" id="btn-mobile-studio" class="btn btn-sm" aria-label="題庫工作坊">
+              <button type="button" id="btn-mobile-studio" class="btn btn-sm" data-nav-route="studio" aria-label="題庫工作坊" title="題庫工作坊">
                 ${iconMarkup('layers')}
               </button>
-              <button type="button" id="btn-mobile-theme" class="btn btn-sm" aria-label="切換亮暗主題">
+              <button type="button" id="btn-mobile-theme" class="btn btn-sm" aria-label="切換亮暗主題" title="切換亮暗主題">
                 ${iconMarkup(getEffectiveTheme() === 'dark' ? 'sun' : 'moon')}
               </button>
             </div>
@@ -343,12 +343,6 @@ export class AppController {
     });
     this.root.querySelector('#btn-sidebar-theme')?.addEventListener('click', handleThemeToggle);
     this.root.querySelector('#btn-mobile-theme')?.addEventListener('click', handleThemeToggle);
-    this.root.querySelector('#btn-mobile-arena')?.addEventListener('click', () => {
-      this.navigate('arena');
-    });
-    this.root.querySelector('#btn-mobile-studio')?.addEventListener('click', () => {
-      this.navigate('studio');
-    });
     this.root.querySelector('#btn-sidebar-install')?.addEventListener('click', () => {
       void triggerInstallFlow(pwaManager);
     });

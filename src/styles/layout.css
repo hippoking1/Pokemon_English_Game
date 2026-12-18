@@ -141,7 +141,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: var(--space-2);
   padding-bottom: var(--space-3);
   margin-bottom: var(--space-4);
   border-bottom: 1px solid var(--border-hairline);
@@ -150,8 +150,40 @@
 .mobile-topbar-metrics {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  font-size: 0.8125rem;
+  gap: 6px;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.mobile-topbar-metrics .btn-sm {
+  padding: 6px 8px;
+}
+
+.mobile-topbar-metrics .btn.active {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border-hairline));
+}
+
+.mobile-coins-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: var(--text-primary);
+  font: inherit;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+}
+
+.mobile-coins-btn:hover,
+.mobile-coins-btn.active {
+  color: var(--accent-ink);
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border-hairline));
 }
 
 .bottom-nav {
@@ -162,10 +194,10 @@
   background: var(--bg-sidebar);
   border-top: 1px solid var(--border-hairline);
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  padding: 6px max(8px, env(safe-area-inset-left, 0px))
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  padding: 6px max(4px, env(safe-area-inset-left, 0px))
     max(6px, env(safe-area-inset-bottom, 0px))
-    max(8px, env(safe-area-inset-right, 0px));
+    max(4px, env(safe-area-inset-right, 0px));
 }
 
 .bottom-nav.hidden {
@@ -185,10 +217,17 @@
   min-block-size: 48px;
   padding: 4px 2px;
   color: var(--text-muted);
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
   transition: color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
+}
+
+@media (min-width: 600px) {
+  .bottom-nav-btn {
+    font-size: 0.74rem;
+  }
 }
 
 .bottom-nav-btn.active {
@@ -969,11 +1008,20 @@ dialog.poke-dialog::backdrop {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  min-inline-size: 0;
+  max-inline-size: 100%;
   padding: 4px 10px;
   border-radius: 999px;
   border: 1px solid var(--border-strong);
   background: var(--bg-surface);
   cursor: pointer;
+}
+
+#mobile-username {
+  min-inline-size: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* GSAP Planet Warp Overlay (inspired by Rainbow Islands .flyov, restrained craft) */
