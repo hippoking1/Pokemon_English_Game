@@ -20,7 +20,7 @@ import {
   type AppRoute,
   type StartBattleRequest,
 } from './app-context';
-import { escapeHtml, iconMarkup, refreshIcons, showToast } from './feedback';
+import { escapeHtml, iconMarkup, refreshIcons, showToast, type IconName } from './feedback';
 import { renderArenaScreen } from './screens/arena-screen';
 import { renderAuthScreen } from './screens/auth-screen';
 import { mountBattleScreen } from './screens/battle-screen';
@@ -36,7 +36,7 @@ import { applyTheme, getEffectiveTheme, toggleQuickTheme } from './theme-manager
 interface NavItem {
   readonly route: AppRoute;
   readonly label: string;
-  readonly icon: string;
+  readonly icon: IconName;
   readonly mobile?: boolean;
 }
 

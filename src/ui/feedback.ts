@@ -145,7 +145,23 @@ export function refreshIcons(_root: ParentNode = document): void {
   });
 }
 
-export function iconMarkup(name: string): string {
+type Digit = '0' | '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9';
+
+type PascalToKebab<
+  S extends string,
+  IsFirst extends boolean = true,
+  PrevDigit extends boolean = false,
+> = S extends `${infer Head}${infer Tail}`
+  ? Head extends Digit
+    ? `${IsFirst extends true ? '' : PrevDigit extends true ? '' : '-'}${Head}${PascalToKebab<Tail, false, true>}`
+    : Head extends Uppercase<Head>
+      ? `${IsFirst extends true ? '' : '-'}${Lowercase<Head>}${PascalToKebab<Tail, false, false>}`
+      : `${Head}${PascalToKebab<Tail, false, false>}`
+  : '';
+
+export type IconName = PascalToKebab<keyof typeof APP_ICONS>;
+
+export function iconMarkup(name: IconName): string {
   return `<i data-lucide="${name}"></i>`;
 }
 

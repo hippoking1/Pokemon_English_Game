@@ -1,4 +1,5 @@
 import type { ItemId } from '../types/domain';
+import type { IconName } from '../ui/feedback';
 
 export interface ShopItemDefinition {
   readonly id: ItemId;
@@ -7,7 +8,7 @@ export interface ShopItemDefinition {
   readonly price: number;
   readonly category: 'ball' | 'battle' | 'energy';
   readonly captureRate?: number;
-  readonly iconName: string;
+  readonly iconName: IconName;
 }
 
 export const SHOP_ITEMS: readonly ShopItemDefinition[] = [
